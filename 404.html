@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="İşim Yanımda: ihtiyacınızı yazın; size uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da birden fazla işletmeden teklif alın.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="İşim Yanımda">
+  <meta property="og:title" content="İşim Yanımda — Hizmet, randevu ve teklif tek platformda">
+  <meta property="og:description" content="İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da teklif alın.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="İşim Yanımda — Hizmet, randevu ve teklif tek platformda">
+  <meta name="twitter:description" content="İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da teklif alın.">
+  <meta name="theme-color" content="#087A50" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1410" media="(prefers-color-scheme: dark)">
+  <meta name="application-name" content="İşim Yanımda">
+  <!-- Alan adı henüz satın alınmadığı/bağlanmadığı için canonical, og:url,
+       og:image ve hreflang bilerek yok: mutlak URL'ler alan adı doğrulanınca
+       docs/seo/ şablonlarından üretilecek (bkz. docs/YAYIN_VE_ALAN_ADI_HAZIRLIGI.md). -->
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"İşim Yanımda","inLanguage":"tr-TR","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da birden fazla işletmeden teklif alın."}
+  </script>
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="İşim Yanımda">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="icon" type="image/svg+xml" href="icons/isim-yanimda-isaret.svg"/>
+
+  <title>İşim Yanımda — Hizmet, randevu ve teklif tek platformda</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <script>if (window.top !== window.self) { document.documentElement.style.display = "none"; try { window.top.location = window.self.location.href; } catch (e) {} }</script>
+</head>
+<body>
+  <!-- JavaScript çalıştırmayan tarayıcılar ve tarayıcı botları için kısa,
+       gerçek açıklama. Hizmet/işletme sayfalarının taranabilir HTML'i
+       docs/mimari/urun-ekosistemi.md §7'deki seo-render ile üretilecek. -->
+  <noscript>
+    <h1>İşim Yanımda</h1>
+    <p>İhtiyacınızı yazın; size uygun hizmet kategorisini, yakınınızdaki
+      işletmeleri ve gerçek boş randevu saatlerini bulun ya da birden fazla
+      işletmeden teklif alıp karşılaştırın. Uygulamayı kullanmak için
+      JavaScript'i etkinleştirin.</p>
+  </noscript>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
