@@ -53,14 +53,29 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="İşim Yanımda">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=2">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-  <link rel="icon" type="image/svg+xml" href="icons/isim-yanimda-isaret.svg"/>
+  <!-- v=2: eski favicon önbelleğini aşmak için (2026-12-14). SVG, sistem
+       temasına göre açık/koyu çizilir; PNG/ICO eski tarayıcılar içindir. -->
+  <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=2"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png?v=2"/>
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png?v=2"/>
+
+  <!-- Uygulama yüklenmeden ve mobil klavye görünür alanı kaydırdığında
+       sayfa zemini uygulama zeminiyle aynı renkte kalır (beyaz/siyah şerit
+       oluşmaz). Flutter açıldıktan sonra PageBackgroundSync temayı izler. -->
+  <style>
+    html, body { background-color: #F5F8F7; }
+    @media (prefers-color-scheme: dark) {
+      html, body { background-color: #0B1422; }
+    }
+  </style>
 
   <title>İşim Yanımda — Hizmet, randevu ve teklif tek platformda</title>
-  <link rel="manifest" href="manifest.json">
+  <link rel="manifest" href="manifest.json?v=2">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script>if (window.top !== window.self) { document.documentElement.style.display = "none"; try { window.top.location = window.self.location.href; } catch (e) {} }</script>
