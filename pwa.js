@@ -1,0 +1,44 @@
+// İşim Yanımda — yükleme ve güncelleme köprüsü (2026-12-15).
+// Flutter tarafı window.iyPwa üzerinden okur. Yükleme istemi YALNIZCA
+// tarayıcının gerçek beforeinstallprompt olayıyla gösterilir (sahte istem yok).
+(function () {
+  var istem = null, bekleyen = null, dinleyiciler = [];
+  function bildir() { dinleyiciler.forEach(function (f) { try { f(); } catch (_) {} }); }
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); istem = e; bildir(); });
+  window.addEventListener('appinstalled', function () { istem = null; bildir(); });
+  var ua = navigator.userAgent || '';
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  window.iyPwa = {
+    standalone: function () { return window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true; },
+    ios: function () { return ios; },
+    iosSafari: function () { return ios && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua); },
+    android: function () { return /Android/.test(ua); },
+    canInstall: function () { return istem !== null; },
+    install: function () {
+      if (!istem) return Promise.resolve('unavailable');
+      var e = istem; istem = null; e.prompt();
+      return e.userChoice.then(function (c) { bildir(); return c && c.outcome || 'dismissed'; });
+    },
+    updateReady: function () { return bekleyen !== null; },
+    applyUpdate: function () { if (bekleyen) bekleyen.postMessage('SKIP_WAITING'); },
+    onChange: function (f) { dinleyiciler.push(f); }
+  };
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    var yenilendi = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (!yenilendi) { yenilendi = true; location.reload(); } });
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').then(function (kayit) {
+        function izle(w) {
+          if (!w) return;
+          w.addEventListener('statechange', function () {
+            if (w.state === 'installed' && navigator.serviceWorker.controller) { bekleyen = w; bildir(); }
+          });
+        }
+        if (kayit.waiting && navigator.serviceWorker.controller) { bekleyen = kayit.waiting; bildir(); }
+        izle(kayit.installing);
+        kayit.addEventListener('updatefound', function () { izle(kayit.installing); });
+        setInterval(function () { kayit.update().catch(function () {}); }, 30 * 60 * 1000);
+      }).catch(function () {});
+    });
+  }
+})();
