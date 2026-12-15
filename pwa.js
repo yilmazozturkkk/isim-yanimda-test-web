@@ -2,7 +2,7 @@
 // Flutter tarafı window.iyPwa üzerinden okur. Yükleme istemi YALNIZCA
 // tarayıcının gerçek beforeinstallprompt olayıyla gösterilir (sahte istem yok).
 (function () {
-  var istem = null, bekleyen = null, dinleyiciler = [];
+  var istem = null, bekleyen = null, dinleyiciler = [], guncellemeIstendi = false;
   function bildir() { dinleyiciler.forEach(function (f) { try { f(); } catch (_) {} }); }
   window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); istem = e; bildir(); });
   window.addEventListener('appinstalled', function () { istem = null; bildir(); });
@@ -20,12 +20,14 @@
       return e.userChoice.then(function (c) { bildir(); return c && c.outcome || 'dismissed'; });
     },
     updateReady: function () { return bekleyen !== null; },
-    applyUpdate: function () { if (bekleyen) bekleyen.postMessage('SKIP_WAITING'); },
+    applyUpdate: function () { if (bekleyen) { guncellemeIstendi = true; bekleyen.postMessage('SKIP_WAITING'); } },
     onChange: function (f) { dinleyiciler.push(f); }
   };
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     var yenilendi = false;
-    navigator.serviceWorker.addEventListener('controllerchange', function () { if (!yenilendi) { yenilendi = true; location.reload(); } });
+    // Yalnızca kullanıcı "Yenile" dediyse yeniden yüklenir; ilk kurulumdaki
+    // clients.claim() sayfayı kendiliğinden yenilemez.
+    navigator.serviceWorker.addEventListener('controllerchange', function () { if (guncellemeIstendi && !yenilendi) { yenilendi = true; location.reload(); } });
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('sw.js').then(function (kayit) {
         function izle(w) {
