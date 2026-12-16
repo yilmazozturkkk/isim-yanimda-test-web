@@ -6,7 +6,7 @@
 // - Yeni sürüm: derleme betiği SURUM değerini her derlemede değiştirir;
 //   tarayıcı yeni çalışanı "bekleyen" olarak kurar, uygulama "Yeni sürüm
 //   hazır · Yenile" gösterir; kullanıcı onaylayınca SKIP_WAITING ile geçilir.
-const SURUM = '218a0e19d10e';
+const SURUM = '11b382df8126';
 const ONBELLEK = 'iy-' + SURUM;
 const ONCEDEN = ['offline.html', 'icons/Icon-192.png', 'favicon.svg'];
 
@@ -33,7 +33,13 @@ self.addEventListener('fetch', (e) => {
   e.respondWith((async () => {
     const c = await caches.open(ONBELLEK);
     try {
-      const yanit = await fetch(r);
+      // 2026-12-16: HTTP önbelleğindeki (GitHub Pages max-age=600) eski
+      // kopya yerine sunucuya sorulur (ETag; değişmediyse 304). Yeni yayın
+      // açılışta hemen gelir; kullanıcıdan önbellek temizlemesi istenmez.
+      // Gezinme isteği RequestInit ile kopyalanamaz; adresle alınır.
+      const yanit = r.mode === 'navigate'
+        ? await fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' })
+        : await fetch(r, { cache: 'no-cache' });
       if (yanit.ok && yanit.type === 'basic') c.put(r, yanit.clone());
       return yanit;
     } catch (_) {

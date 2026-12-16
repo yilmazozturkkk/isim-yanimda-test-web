@@ -17,16 +17,19 @@
   <base href="/">
 
   <meta charset="UTF-8">
+  <!-- 2026-12-16: açılış katmanı telefonda gerçek genişlikte çizilsin
+       (viewport-fit=cover bilerek yok; Flutter yüklenince kendi ayarını uygular). -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="İşim Yanımda: ihtiyacınızı yazın; size uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da birden fazla işletmeden teklif alın.">
+  <meta name="description" content="İşim Yanımda: güven, teknoloji ve şeffaflık üzerine kurulu akıllı ekosistem. İhtiyacınızı doğal dilde yazın; keşif, işletme yönetimi, gelişim ve akıllı lojistik tek platformda.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="İşim Yanımda">
-  <meta property="og:title" content="İşim Yanımda — Hizmet, randevu ve teklif tek platformda">
-  <meta property="og:description" content="İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da teklif alın.">
+  <meta property="og:title" content="İşim Yanımda — Güvenle keşfet. Özgürce ilerle.">
+  <meta property="og:description" content="İhtiyaçların, işin ve gelişimin için tasarlanmış akıllı bir ekosistem.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="İşim Yanımda — Hizmet, randevu ve teklif tek platformda">
-  <meta name="twitter:description" content="İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da teklif alın.">
+  <meta name="twitter:title" content="İşim Yanımda — Güvenle keşfet. Özgürce ilerle.">
+  <meta name="twitter:description" content="İhtiyaçların, işin ve gelişimin için tasarlanmış akıllı bir ekosistem.">
   <meta name="theme-color" content="#087A50" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B1410" media="(prefers-color-scheme: dark)">
   <meta name="application-name" content="İşim Yanımda">
@@ -34,7 +37,7 @@
        og:image ve hreflang bilerek yok: mutlak URL'ler alan adı doğrulanınca
        docs/seo/ şablonlarından üretilecek (bkz. docs/YAYIN_VE_ALAN_ADI_HAZIRLIGI.md). -->
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"WebApplication","name":"İşim Yanımda","inLanguage":"tr-TR","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"İhtiyacınızı yazın; uygun hizmeti, işletmeyi ve boş randevu saatini bulun ya da birden fazla işletmeden teklif alın."}
+  {"@context":"https://schema.org","@type":"WebApplication","name":"İşim Yanımda","inLanguage":"tr-TR","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"İşim Yanımda: güven, teknoloji ve şeffaflık üzerine kurulu akıllı ekosistem. İhtiyacınızı doğal dilde yazın; keşif, işletme yönetimi, gelişim ve akıllı lojistik tek platformda."}
   </script>
 
   <!--
@@ -72,9 +75,44 @@
     @media (prefers-color-scheme: dark) {
       html, body { background-color: #0B1422; }
     }
+
+    /* Trust & Intelligence açılış katmanı (2026-12-16): Flutter dosyaları
+       inerken boş ekran yerine marka; ilk karede kısa geçişle kalkar. */
+    #iy-acilis { position: fixed; inset: 0; z-index: 2147483000; display: flex;
+      align-items: center; justify-content: center; padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: radial-gradient(1100px 620px at 18% -10%, rgba(34,195,142,.20), transparent 60%),
+                  radial-gradient(900px 600px at 100% 0%, rgba(59,123,255,.22), transparent 62%), #0B1422;
+      color: #EAF1FF; transition: opacity .32s ease; -webkit-font-smoothing: antialiased; }
+    #iy-acilis.acik { background: radial-gradient(1100px 620px at 18% -10%, rgba(14,143,106,.14), transparent 60%),
+                  radial-gradient(900px 600px at 100% 0%, rgba(47,95,208,.14), transparent 62%), #F5F8F7; color: #0F1B2D; }
+    #iy-acilis.bitti { opacity: 0; pointer-events: none; }
+    #iy-acilis .ic { max-width: 560px; width: 100%; animation: iyGiris .42s ease-out both; }
+    #iy-acilis .logo { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; letter-spacing: -.2px; }
+    #iy-acilis .logo img { width: 40px; height: 40px; border-radius: 11px; }
+    #iy-acilis .logo b { color: #3DDC97; font-weight: 700; }
+    #iy-acilis.acik .logo b { color: #087A50; }
+    #iy-acilis .ust { margin-top: 44px; display: flex; align-items: center; gap: 10px; font-size: 11.5px;
+      font-weight: 700; letter-spacing: 2.4px; color: #8FE3C6; }
+    #iy-acilis.acik .ust { color: #0E7A5C; }
+    #iy-acilis .ust i { width: 22px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, #22C38E, #3B7BFF); }
+    #iy-acilis h1 { margin: 14px 0 0; font-size: clamp(30px, 7.4vw, 52px); line-height: 1.08; letter-spacing: -.025em; font-weight: 700; }
+    #iy-acilis h1 span { background: linear-gradient(90deg, #5EE0B5, #6EA8FF); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    #iy-acilis.acik h1 span { background-image: linear-gradient(90deg, #0E8F6A, #2F5FD0); }
+    #iy-acilis p { margin: 14px 0 0; font-size: clamp(15px, 3.8vw, 18px); line-height: 1.45; color: rgba(234,241,255,.68); }
+    #iy-acilis.acik p { color: #4A5A6E; }
+    #iy-acilis .cizgi { margin-top: 36px; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(127,150,190,.18); }
+    #iy-acilis .cizgi::after { content: ""; display: block; width: 36%; height: 100%; border-radius: 2px;
+      background: linear-gradient(90deg, #22C38E, #3B7BFF); animation: iyCizgi 1.3s ease-in-out infinite; }
+    @keyframes iyGiris { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes iyCizgi { from { transform: translateX(-100%); } to { transform: translateX(280%); } }
+    @media (prefers-reduced-motion: reduce) {
+      #iy-acilis, #iy-acilis .ic { transition: none; animation: none; }
+      #iy-acilis .cizgi::after { animation: none; width: 100%; opacity: .5; }
+    }
   </style>
 
-  <title>İşim Yanımda — Hizmet, randevu ve teklif tek platformda</title>
+  <title>İşim Yanımda — Güvenle keşfet. Özgürce ilerle.</title>
   <link rel="manifest" href="manifest.json?v=2">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -99,6 +137,33 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <!-- Trust & Intelligence açılış katmanı (2026-12-16): ilk anda marka;
+       Flutter ilk karesini çizince (flutter-first-frame) kısa geçişle kalkar.
+       Tema, uygulamanın Otomatik kuralıyla aynı: kayıtlı tercih (pref.theme)
+       yoksa yerel saat 07:00–18:59 açık, diğer saatler koyu. -->
+  <div id="iy-acilis" role="status" aria-label="İşim Yanımda yükleniyor">
+    <div class="ic">
+      <div class="logo"><img src="favicon.svg?v=2" alt="" width="40" height="40"><span>İşim <b>Yanımda</b></span></div>
+      <div class="ust"><i></i>GÜVEN · TEKNOLOJİ · ŞEFFAFLIK</div>
+      <h1>Güvenle keşfet. <span>Özgürce ilerle.</span></h1>
+      <p>İhtiyaçların, işin ve gelişimin için tasarlanmış akıllı bir ekosistem.</p>
+      <div class="cizgi" aria-hidden="true"></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var el = document.getElementById('iy-acilis');
+      var t = null; try { t = localStorage.getItem('pref.theme'); } catch (e) {}
+      var h = new Date().getHours();
+      if (t === 'light' || (t !== 'dark' && h >= 7 && h < 19)) el.className = 'acik';
+      function kaldir() {
+        if (!el || el.classList.contains('bitti')) return;
+        el.classList.add('bitti');
+        setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 360);
+      }
+      window.addEventListener('flutter-first-frame', kaldir, { once: true });
+    })();
+  </script>
   <script src="pwa.js"></script>
   <script src="photo_helper.js" defer></script>
   <script src="flutter_bootstrap.js" async></script>
