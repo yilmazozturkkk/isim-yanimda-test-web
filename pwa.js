@@ -1,4 +1,4 @@
-// İşim Yanımda — yükleme ve güncelleme köprüsü (2026-12-15).
+// Çınar Yanımda — yükleme ve güncelleme köprüsü (2026-12-15).
 // Flutter tarafı window.iyPwa üzerinden okur. Yükleme istemi YALNIZCA
 // tarayıcının gerçek beforeinstallprompt olayıyla gösterilir (sahte istem yok).
 (function () {

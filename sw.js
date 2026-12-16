@@ -1,4 +1,4 @@
-// İşim Yanımda service worker (2026-12-15).
+// Çınar Yanımda service worker (2026-12-15).
 // - Ağ öncelikli: her istek önce ağdan; ağ yoksa son başarılı kopya, o da
 //   yoksa çevrimdışı sayfası. Böylece eski sürüm kalıcı olarak takılı kalmaz.
 // - Yalnızca aynı kökenli GET istekleri; Supabase/API istekleri ve diğer
@@ -6,9 +6,9 @@
 // - Yeni sürüm: derleme betiği SURUM değerini her derlemede değiştirir;
 //   tarayıcı yeni çalışanı "bekleyen" olarak kurar, uygulama "Yeni sürüm
 //   hazır · Yenile" gösterir; kullanıcı onaylayınca SKIP_WAITING ile geçilir.
-const SURUM = '3c164d3a5410';
+const SURUM = '990649f9c056';
 const ONBELLEK = 'iy-' + SURUM;
-const ONCEDEN = ['offline.html', 'icons/Icon-192.png', 'favicon.svg'];
+const ONCEDEN = ['offline.html', 'icons/Icon-192.png', 'favicon.svg', 'icons/cinar-mark-light.png', 'icons/cinar-mark-dark.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(ONBELLEK).then((c) => c.addAll(ONCEDEN)));

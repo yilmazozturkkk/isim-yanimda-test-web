@@ -1,4 +1,4 @@
-// İşim Yanımda — talep fotoğrafı yardımcısı (web).
+// Çınar Yanımda — talep fotoğrafı yardımcısı (web).
 //
 // pick(source, maxEdge): dosya/kamera seçtirir, cihazda küçültür ve yeniden
 //   kodlar (WebP; tarayıcı WebP üretemezse JPEG). Yeniden kodlama EXIF/GPS
