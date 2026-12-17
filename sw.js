@@ -6,7 +6,7 @@
 // - Yeni sürüm: derleme betiği SURUM değerini her derlemede değiştirir;
 //   tarayıcı yeni çalışanı "bekleyen" olarak kurar, uygulama "Yeni sürüm
 //   hazır · Yenile" gösterir; kullanıcı onaylayınca SKIP_WAITING ile geçilir.
-const SURUM = '990649f9c056';
+const SURUM = 'c91fb512080d';
 const ONBELLEK = 'iy-' + SURUM;
 const ONCEDEN = ['offline.html', 'icons/Icon-192.png', 'favicon.svg', 'icons/cinar-mark-light.png', 'icons/cinar-mark-dark.png'];
 

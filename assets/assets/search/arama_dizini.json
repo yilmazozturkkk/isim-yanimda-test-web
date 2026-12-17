@@ -1,0 +1,1464 @@
+{
+ "uretici": "services/arama_motoru/derle.py",
+ "ozet": "01ee980e06471822",
+ "bilgi": {
+  "surum": 1,
+  "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
+  "konumlar": [
+   "Adana",
+   "Adıyaman",
+   "Afyonkarahisar",
+   "Afyon",
+   "Ağrı",
+   "Amasya",
+   "Ankara",
+   "Antalya",
+   "Artvin",
+   "Aydın",
+   "Balıkesir",
+   "Bilecik",
+   "Bingöl",
+   "Bitlis",
+   "Bolu",
+   "Burdur",
+   "Bursa",
+   "Çanakkale",
+   "Çankırı",
+   "Çorum",
+   "Denizli",
+   "Diyarbakır",
+   "Edirne",
+   "Elazığ",
+   "Erzincan",
+   "Erzurum",
+   "Eskişehir",
+   "Gaziantep",
+   "Antep",
+   "Giresun",
+   "Gümüşhane",
+   "Hakkari",
+   "Hatay",
+   "Isparta",
+   "Mersin",
+   "İstanbul",
+   "İzmir",
+   "Kars",
+   "Kastamonu",
+   "Kayseri",
+   "Kırklareli",
+   "Kırşehir",
+   "Kocaeli",
+   "İzmit",
+   "Konya",
+   "Kütahya",
+   "Malatya",
+   "Manisa",
+   "Kahramanmaraş",
+   "Maraş",
+   "Mardin",
+   "Muğla",
+   "Muş",
+   "Nevşehir",
+   "Niğde",
+   "Ordu",
+   "Rize",
+   "Sakarya",
+   "Adapazarı",
+   "Samsun",
+   "Siirt",
+   "Sinop",
+   "Sivas",
+   "Tekirdağ",
+   "Tokat",
+   "Trabzon",
+   "Tunceli",
+   "Şanlıurfa",
+   "Urfa",
+   "Uşak",
+   "Van",
+   "Yozgat",
+   "Zonguldak",
+   "Aksaray",
+   "Bayburt",
+   "Karaman",
+   "Kırıkkale",
+   "Batman",
+   "Şırnak",
+   "Bartın",
+   "Ardahan",
+   "Iğdır",
+   "Yalova",
+   "Karabük",
+   "Kilis",
+   "Osmaniye",
+   "Düzce",
+   "Seyhan",
+   "Çukurova",
+   "Yüreğir",
+   "Sarıçam",
+   "Çankaya",
+   "Keçiören",
+   "Yenimahalle",
+   "Kadıköy",
+   "Beşiktaş",
+   "Üsküdar",
+   "Şişli",
+   "Bakırköy",
+   "Ataşehir",
+   "Bornova",
+   "Karşıyaka",
+   "Nilüfer",
+   "Osmangazi",
+   "Muratpaşa",
+   "Konyaaltı",
+   "Selçuklu",
+   "Meram"
+  ],
+  "dolgu": [
+   "bir",
+   "ve",
+   "ile",
+   "icin",
+   "için",
+   "bana",
+   "beni",
+   "benim",
+   "bize",
+   "lazim",
+   "lazım",
+   "gerek",
+   "gerekiyor",
+   "gerekli",
+   "istiyorum",
+   "isterim",
+   "arıyorum",
+   "ariyorum",
+   "bul",
+   "bulun",
+   "bulur",
+   "musun",
+   "misin",
+   "mısın",
+   "var",
+   "mi",
+   "mı",
+   "mu",
+   "mü",
+   "yakinimda",
+   "yakınımda",
+   "ihtiyacım",
+   "ihtiyacim",
+   "ihtiyaç",
+   "ihtiyac",
+   "istiyoruz",
+   "olan",
+   "biri",
+   "birisi",
+   "şimdi",
+   "acaba",
+   "tane",
+   "da",
+   "de",
+   "ta",
+   "te",
+   "ki",
+   "dan",
+   "den",
+   "ya",
+   "ye",
+   "ucuz",
+   "fiyatlı",
+   "kaliteli",
+   "güvenilir",
+   "profesyonel",
+   "usta",
+   "saat",
+   "24",
+   "7",
+   "merkez",
+   "cheap",
+   "best",
+   "good",
+   "nearby",
+   "yaptırmak",
+   "yaptirmak",
+   "yaptır",
+   "yaptırma",
+   "yaptırılacak",
+   "yapılacak",
+   "yapılması",
+   "evim",
+   "evime",
+   "evimin",
+   "evimi",
+   "evimde",
+   "bugünkü",
+   "çok",
+   "daha",
+   "looking",
+   "where",
+   "yakın",
+   "en",
+   "iyi",
+   "acil",
+   "hemen",
+   "lütfen",
+   "lutfen",
+   "nerede",
+   "nasıl",
+   "the",
+   "a",
+   "an",
+   "for",
+   "i",
+   "need",
+   "want",
+   "find",
+   "me",
+   "my",
+   "near",
+   "please",
+   "some",
+   "to",
+   "of",
+   "in",
+   "can",
+   "you",
+   "are"
+  ],
+  "ekler": [
+   "lerimiz",
+   "larımız",
+   "leri",
+   "ları",
+   "ler",
+   "lar",
+   "ciler",
+   "cılar",
+   "cıyı",
+   "ciyi",
+   "cuyu",
+   "cıya",
+   "ciye",
+   "sini",
+   "sını",
+   "sına",
+   "sine",
+   "si",
+   "sı",
+   "su",
+   "sü",
+   "yi",
+   "yı",
+   "yu",
+   "yü",
+   "ya",
+   "ye",
+   "dan",
+   "den",
+   "tan",
+   "ten",
+   "da",
+   "de",
+   "ta",
+   "te",
+   "mız",
+   "miz",
+   "muz",
+   "müz",
+   "nız",
+   "niz",
+   "ımı",
+   "imi",
+   "umu",
+   "ümü",
+   "ım",
+   "mek",
+   "mak",
+   "m",
+   "n",
+   "ım",
+   "im",
+   "um",
+   "üm",
+   "ı",
+   "i",
+   "u",
+   "ü",
+   "a",
+   "e",
+   "ın",
+   "in",
+   "un",
+   "ün",
+   "s"
+  ],
+  "kavramlar": [
+   {
+    "id": "randevu",
+    "baslik": "Randevu al",
+    "aciklama": "Kuaför, doktor, diş hekimi, güzellik ve benzeri hizmetlerden randevu.",
+    "hedef": {
+     "tur": "akis",
+     "deger": "randevu"
+    },
+    "terimler": [
+     "randevu",
+     "randevu al",
+     "randevu almak",
+     "appointment",
+     "book appointment",
+     "booking",
+     "sıra al",
+     "rezervasyon yaptır"
+    ],
+    "baglam": [
+     "saat",
+     "yarın",
+     "bugün",
+     "müsait",
+     "uygun"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "teklif",
+    "baslik": "Teklif iste",
+    "aciklama": "İşinizi anlatın, birden çok işletmeden fiyat teklifi alın.",
+    "hedef": {
+     "tur": "akis",
+     "deger": "teklif"
+    },
+    "terimler": [
+     "teklif",
+     "teklif al",
+     "teklif iste",
+     "fiyat teklifi",
+     "quote",
+     "get a quote",
+     "fiyat al",
+     "ne kadar tutar"
+    ],
+    "baglam": [
+     "fiyat",
+     "ücret",
+     "maliyet",
+     "price"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "teknik_servis",
+    "baslik": "Teknik servis",
+    "aciklama": "Arızalı cihaz ve tesisat için servis talebi.",
+    "hedef": {
+     "tur": "akis",
+     "deger": "teknik_servis"
+    },
+    "terimler": [
+     "teknik servis",
+     "servis",
+     "tamir",
+     "tamirci",
+     "arıza",
+     "bozuldu",
+     "repair",
+     "service",
+     "fix"
+    ],
+    "baglam": [
+     "cihaz",
+     "makine",
+     "çalışmıyor"
+    ],
+    "kategori": [
+     "teknik servis"
+    ]
+   },
+   {
+    "id": "taksi",
+    "baslik": "Taksim Yanımda",
+    "aciklama": "Taksi çağırma ve rezervasyon.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "taksim"
+    },
+    "terimler": [
+     "taksi",
+     "taxi",
+     "taksi çağır",
+     "cab",
+     "uber",
+     "bitaksi",
+     "araç çağır"
+    ],
+    "baglam": [
+     "havalimanı",
+     "durak",
+     "gece"
+    ],
+    "kategori": [
+     "taksi"
+    ]
+   },
+   {
+    "id": "nakliye",
+    "baslik": "Nakliyem Yanımda",
+    "aciklama": "Evden eve nakliyat, eşya ve yük taşıma.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "nakliyem"
+    },
+    "terimler": [
+     "nakliye",
+     "nakliyat",
+     "nakliyeci",
+     "evden eve",
+     "evden eve nakliyat",
+     "taşınma",
+     "ev taşıma",
+     "eşya taşıma",
+     "moving",
+     "movers",
+     "kamyonet"
+    ],
+    "baglam": [
+     "eşya",
+     "ev",
+     "daire",
+     "asansör"
+    ],
+    "kategori": [
+     "evden eve nakliyat",
+     "nakliyat"
+    ]
+   },
+   {
+    "id": "yuk",
+    "baslik": "Akıllı Taşıma (yük)",
+    "aciklama": "Ticari yük, parsiyel ve komple yük için taşıyıcı bulun.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "lojistik"
+    },
+    "terimler": [
+     "yük",
+     "yük taşıma",
+     "parsiyel",
+     "komple yük",
+     "tır",
+     "freight",
+     "cargo truck",
+     "lojistik",
+     "palet",
+     "taşıyıcı"
+    ],
+    "baglam": [
+     "ton",
+     "palet",
+     "şehirler arası"
+    ],
+    "kategori": [
+     "lojistik"
+    ]
+   },
+   {
+    "id": "kurye",
+    "baslik": "Kuryem Yanımda",
+    "aciklama": "Adresten adrese hızlı kurye.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "kuryem"
+    },
+    "terimler": [
+     "kurye",
+     "kurye çağır",
+     "courier",
+     "moto kurye",
+     "paket gönder",
+     "acil teslimat"
+    ],
+    "baglam": [
+     "paket",
+     "zarf",
+     "teslim"
+    ],
+    "kategori": [
+     "kurye"
+    ]
+   },
+   {
+    "id": "kargo",
+    "baslik": "Kargom Yanımda",
+    "aciklama": "Kargo gönderimi ve takibi.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "kargom"
+    },
+    "terimler": [
+     "kargo",
+     "kargo gönder",
+     "kargo takip",
+     "shipping",
+     "parcel",
+     "gönderi"
+    ],
+    "baglam": [
+     "paket",
+     "koli"
+    ],
+    "kategori": [
+     "kargo"
+    ]
+   },
+   {
+    "id": "restoran",
+    "baslik": "Restoranım Yanımda",
+    "aciklama": "Restoranlar ve uygun fiyatlı artan yemekler (Sıfır İsraf).",
+    "hedef": {
+     "tur": "hat",
+     "deger": "restoranim"
+    },
+    "terimler": [
+     "restoran",
+     "restaurant",
+     "lokanta",
+     "yemek",
+     "food",
+     "esnaf lokantası",
+     "yemek siparişi",
+     "dinner",
+     "lunch"
+    ],
+    "baglam": [
+     "akşam",
+     "öğle",
+     "menü",
+     "rezervasyon"
+    ],
+    "kategori": [
+     "restoran",
+     "yiyecek içecek"
+    ]
+   },
+   {
+    "id": "sifir_israf",
+    "baslik": "Sıfır İsraf yemekleri",
+    "aciklama": "Restoranların gün sonu artan yemeklerini uygun fiyata ayırtın.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "sifir_israf"
+    },
+    "terimler": [
+     "sıfır israf",
+     "artan yemek",
+     "israf",
+     "indirimli yemek",
+     "uygun yemek",
+     "zero waste",
+     "surplus food",
+     "too good to go"
+    ],
+    "baglam": [
+     "yemek",
+     "porsiyon",
+     "akşam"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "eczane",
+    "baslik": "Nöbetçi eczane",
+    "aciklama": "İl ve ilçeye göre nöbetçi eczaneler.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "eczane"
+    },
+    "terimler": [
+     "eczane",
+     "nöbetçi eczane",
+     "pharmacy",
+     "eczacı",
+     "ilaç"
+    ],
+    "baglam": [
+     "nöbetçi",
+     "gece",
+     "açık"
+    ],
+    "kategori": [
+     "eczane"
+    ]
+   },
+   {
+    "id": "efatura",
+    "baslik": "eFaturam Yanımda",
+    "aciklama": "e-Fatura ve e-Arşiv yönetimi.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "efaturam"
+    },
+    "terimler": [
+     "e-fatura",
+     "efatura",
+     "e-arşiv",
+     "fatura",
+     "invoice",
+     "e-invoice",
+     "fatura kes"
+    ],
+    "baglam": [
+     "kdv",
+     "vergi",
+     "gib"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "pos",
+    "baslik": "POS'um Yanımda",
+    "aciklama": "Sanal POS ve ödeme bağlantıları.",
+    "hedef": {
+     "tur": "hat",
+     "deger": "posum"
+    },
+    "terimler": [
+     "pos",
+     "sanal pos",
+     "ödeme linki",
+     "payment link",
+     "kredi kartı ile ödeme",
+     "pos cihazı"
+    ],
+    "baglam": [
+     "tahsilat",
+     "kart"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "egitim",
+    "baslik": "Eğitimim Yanımda",
+    "aciklama": "Kurs ve eğitim programları.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "egitim"
+    },
+    "terimler": [
+     "eğitim",
+     "kurs",
+     "course",
+     "training",
+     "sertifika",
+     "özel ders",
+     "ders",
+     "öğrenmek",
+     "bootcamp"
+    ],
+    "baglam": [
+     "online",
+     "sınav",
+     "dil"
+    ],
+    "kategori": [
+     "özel ders"
+    ]
+   },
+   {
+    "id": "kariyer",
+    "baslik": "Kariyer & Fırsatlar",
+    "aciklama": "İş ilanları ve başvurular.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "kariyer"
+    },
+    "terimler": [
+     "iş ilanı",
+     "iş arıyorum",
+     "kariyer",
+     "job",
+     "jobs",
+     "career",
+     "eleman",
+     "personel",
+     "staj",
+     "cv",
+     "özgeçmiş"
+    ],
+    "baglam": [
+     "maaş",
+     "tam zamanlı",
+     "yarı zamanlı"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "isletme",
+    "baslik": "İşletmemi ekle / yönet",
+    "aciklama": "İşletme hesabı, vitrin ve işletme paneli.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "isletme"
+    },
+    "terimler": [
+     "işletmemi ekle",
+     "işletme kaydı",
+     "işletme paneli",
+     "işletmem",
+     "vitrin",
+     "dükkanımı ekle",
+     "my business",
+     "business account"
+    ],
+    "baglam": [
+     "kayıt",
+     "panel",
+     "yönet"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "kesif",
+    "baslik": "Akıllı Keşif",
+    "aciklama": "Bölgenizdeki işletmeleri ve hizmetleri keşfedin.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "kesif"
+    },
+    "terimler": [
+     "keşfet",
+     "işletme",
+     "işletmeler",
+     "dükkan",
+     "mağaza",
+     "business",
+     "shop",
+     "store",
+     "hizmet"
+    ],
+    "baglam": [
+     "yakın",
+     "bölge",
+     "harita"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "destek",
+    "baslik": "İletişim ve Destek",
+    "aciklama": "Yardım, şikâyet ve destek talebi.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "destek"
+    },
+    "terimler": [
+     "destek",
+     "yardım",
+     "şikayet",
+     "support",
+     "help",
+     "iletişim",
+     "müşteri hizmetleri"
+    ],
+    "baglam": [
+     "sorun",
+     "hesap"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "power_platform",
+    "baslik": "Microsoft Power Platform",
+    "aciklama": "Power Apps, Power BI, Power Automate danışmanlık ve geliştirme.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "microsoft-power-platform"
+    },
+    "terimler": [
+     "power",
+     "power apps",
+     "powerapps",
+     "power bi",
+     "powerbi",
+     "power automate",
+     "power pages",
+     "power platform"
+    ],
+    "baglam": [
+     "microsoft",
+     "uygulama",
+     "app",
+     "apps",
+     "yazılım",
+     "rapor",
+     "otomasyon",
+     "danışman",
+     "lisans",
+     "dashboard",
+     "geliştirici"
+    ],
+    "kategori": [
+     "power apps",
+     "power bi",
+     "power automate"
+    ]
+   },
+   {
+    "id": "elektrik",
+    "baslik": "Elektrikçi",
+    "aciklama": "Elektrik arızası, tesisat ve priz/sigorta işleri.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "elektrikci"
+    },
+    "terimler": [
+     "power",
+     "elektrik",
+     "elektrikçi",
+     "electrician",
+     "elektrik ustası",
+     "elektrik arızası",
+     "sigorta attı",
+     "elektrik tesisatı",
+     "electric",
+     "electricity"
+    ],
+    "baglam": [
+     "priz",
+     "kablo",
+     "arıza",
+     "tesisat",
+     "sigorta",
+     "kesinti",
+     "ev"
+    ],
+    "kategori": [
+     "elektrikçi",
+     "elektrik tesisatı"
+    ]
+   },
+   {
+    "id": "jenerator",
+    "baslik": "Jeneratör ve güç sistemleri",
+    "aciklama": "Jeneratör satış, kiralama ve bakım.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "jenerator-guc-sistemleri"
+    },
+    "terimler": [
+     "power",
+     "jeneratör",
+     "generator",
+     "güç ünitesi",
+     "power generator",
+     "jeneratör kiralama"
+    ],
+    "baglam": [
+     "kesinti",
+     "elektrik kesintisi",
+     "dizel",
+     "kiralık",
+     "kiralama",
+     "şantiye",
+     "kva"
+    ],
+    "kategori": [
+     "jeneratör"
+    ]
+   },
+   {
+    "id": "guc_kaynagi",
+    "baslik": "UPS / Güç kaynağı",
+    "aciklama": "Kesintisiz güç kaynağı (UPS) ve güç kaynakları.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "telekomunikasyon-ups-sistemleri"
+    },
+    "terimler": [
+     "power",
+     "ups",
+     "güç kaynağı",
+     "power supply",
+     "kesintisiz güç kaynağı",
+     "psu",
+     "akü"
+    ],
+    "baglam": [
+     "bilgisayar",
+     "sunucu",
+     "kesinti",
+     "batarya"
+    ],
+    "kategori": [
+     "ups"
+    ]
+   },
+   {
+    "id": "gunes_enerjisi",
+    "baslik": "Güneş enerjisi",
+    "aciklama": "Güneş paneli (GES) kurulum ve bakım.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "gunes-enerjisi-sistemleri"
+    },
+    "terimler": [
+     "güneş enerjisi",
+     "güneş paneli",
+     "solar",
+     "solar panel",
+     "ges",
+     "solar power"
+    ],
+    "baglam": [
+     "çatı",
+     "panel",
+     "enerji"
+    ],
+    "kategori": [
+     "güneş enerjisi"
+    ]
+   },
+   {
+    "id": "powerbank",
+    "baslik": "Powerbank (taşınabilir şarj)",
+    "aciklama": "Taşınabilir şarj cihazı; telefon aksesuar mağazaları.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "telefon-mobil-aksesuarlar"
+    },
+    "terimler": [
+     "power",
+     "powerbank",
+     "power bank",
+     "taşınabilir şarj",
+     "harici batarya",
+     "şarj aleti"
+    ],
+    "baglam": [
+     "şarj",
+     "telefon",
+     "mah",
+     "batarya",
+     "kablo"
+    ],
+    "kategori": [
+     "telefon aksesuar"
+    ]
+   },
+   {
+    "id": "tesisat",
+    "baslik": "Tesisatçı",
+    "aciklama": "Su tesisatı, kaçak ve tıkanıklık.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "tesisatci"
+    },
+    "terimler": [
+     "tesisat",
+     "tesisatçı",
+     "su tesisatı",
+     "plumber",
+     "su kaçağı",
+     "tıkanıklık",
+     "musluk"
+    ],
+    "baglam": [
+     "su",
+     "kaçak",
+     "boru",
+     "lavabo"
+    ],
+    "kategori": [
+     "tesisatçı"
+    ]
+   },
+   {
+    "id": "klima",
+    "baslik": "Klima servisi",
+    "aciklama": "Klima montaj, bakım ve arıza.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "klima-servisi"
+    },
+    "terimler": [
+     "klima",
+     "klima servisi",
+     "air conditioner",
+     "ac repair",
+     "klima montajı",
+     "klima bakımı"
+    ],
+    "baglam": [
+     "soğutmuyor",
+     "su akıtıyor",
+     "gaz"
+    ],
+    "kategori": [
+     "klima servisi"
+    ]
+   },
+   {
+    "id": "kombi",
+    "baslik": "Kombi servisi",
+    "aciklama": "Kombi bakım ve arıza.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "kombi-servisi"
+    },
+    "terimler": [
+     "kombi",
+     "kombi servisi",
+     "boiler",
+     "petek temizliği",
+     "kombi bakımı"
+    ],
+    "baglam": [
+     "sıcak su",
+     "ısıtmıyor",
+     "su akıtıyor",
+     "su damlatıyor",
+     "basınç",
+     "petek"
+    ],
+    "kategori": [
+     "kombi"
+    ]
+   },
+   {
+    "id": "beyaz_esya",
+    "baslik": "Beyaz eşya servisi",
+    "aciklama": "Buzdolabı, çamaşır ve bulaşık makinesi servisi.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "beyaz-esya-servisi"
+    },
+    "terimler": [
+     "beyaz eşya",
+     "beyaz eşya servisi",
+     "buzdolabı",
+     "çamaşır makinesi",
+     "bulaşık makinesi",
+     "fırın tamiri",
+     "washing machine",
+     "fridge"
+    ],
+    "baglam": [
+     "soğutmuyor",
+     "su boşaltmıyor"
+    ],
+    "kategori": [
+     "beyaz eşya servisi"
+    ]
+   },
+   {
+    "id": "boya",
+    "baslik": "Boya badana",
+    "aciklama": "İç ve dış cephe boya.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "boya-badana"
+    },
+    "terimler": [
+     "boya",
+     "badana",
+     "boya badana",
+     "boyacı",
+     "painter",
+     "painting"
+    ],
+    "baglam": [
+     "duvar",
+     "oda",
+     "daire"
+    ],
+    "kategori": [
+     "boya badana"
+    ]
+   },
+   {
+    "id": "temizlik",
+    "baslik": "Ev temizliği",
+    "aciklama": "Ev, ofis ve inşaat sonrası temizlik.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "ev-temizligi"
+    },
+    "terimler": [
+     "temizlik",
+     "ev temizliği",
+     "temizlikçi",
+     "cleaning",
+     "cleaner",
+     "ofis temizliği",
+     "koltuk yıkama",
+     "halı yıkama"
+    ],
+    "baglam": [
+     "ev",
+     "ofis",
+     "detaylı"
+    ],
+    "kategori": [
+     "ev temizliği"
+    ]
+   },
+   {
+    "id": "tadilat",
+    "baslik": "Tadilat",
+    "aciklama": "Ev ve işyeri tadilat, renovasyon.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "tadilat-dekorasyon"
+    },
+    "terimler": [
+     "tadilat",
+     "renovasyon",
+     "renovation",
+     "tamirat",
+     "mutfak yenileme",
+     "banyo yenileme"
+    ],
+    "baglam": [
+     "mutfak",
+     "banyo",
+     "daire"
+    ],
+    "kategori": [
+     "tadilat"
+    ]
+   },
+   {
+    "id": "cilingir",
+    "baslik": "Çilingir",
+    "aciklama": "Kapı açma, kilit değişimi.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "cilingir-kilit-sistemleri"
+    },
+    "terimler": [
+     "çilingir",
+     "locksmith",
+     "kapı açma",
+     "kilit değişimi",
+     "anahtar"
+    ],
+    "baglam": [
+     "kapı",
+     "kilit"
+    ],
+    "kategori": [
+     "çilingir"
+    ]
+   },
+   {
+    "id": "kuafor",
+    "baslik": "Kuaför ve berber",
+    "aciklama": "Saç kesimi, boya, bakım.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "kuafor-berber"
+    },
+    "terimler": [
+     "kuaför",
+     "berber",
+     "barber",
+     "hairdresser",
+     "saç kesimi",
+     "saç boyama",
+     "haircut"
+    ],
+    "baglam": [
+     "saç",
+     "sakal",
+     "fön"
+    ],
+    "kategori": [
+     "kuaför"
+    ]
+   },
+   {
+    "id": "dis_hekimi",
+    "baslik": "Diş hekimi",
+    "aciklama": "Diş muayene, tedavi ve estetik.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "dis-hekimi"
+    },
+    "terimler": [
+     "diş hekimi",
+     "dişçi",
+     "dentist",
+     "diş doktoru",
+     "diş ağrısı",
+     "implant",
+     "diş beyazlatma"
+    ],
+    "baglam": [
+     "diş",
+     "ağrı",
+     "dolgu"
+    ],
+    "kategori": [
+     "diş hekimi"
+    ]
+   },
+   {
+    "id": "veteriner",
+    "baslik": "Veteriner",
+    "aciklama": "Evcil hayvan muayene ve aşı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "veteriner"
+    },
+    "terimler": [
+     "veteriner",
+     "vet",
+     "veterinarian",
+     "hayvan doktoru"
+    ],
+    "baglam": [
+     "kedi",
+     "köpek",
+     "aşı"
+    ],
+    "kategori": [
+     "veteriner"
+    ]
+   },
+   {
+    "id": "avukat",
+    "baslik": "Avukat",
+    "aciklama": "Hukuki danışmanlık ve dava takibi.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "avukat"
+    },
+    "terimler": [
+     "avukat",
+     "lawyer",
+     "attorney",
+     "hukuk",
+     "hukuki danışmanlık",
+     "dava"
+    ],
+    "baglam": [
+     "boşanma",
+     "miras",
+     "icra"
+    ],
+    "kategori": [
+     "avukat"
+    ]
+   },
+   {
+    "id": "muhasebe",
+    "baslik": "Mali müşavir / muhasebe",
+    "aciklama": "Muhasebe, vergi ve şirket kuruluşu.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "mali-musavir"
+    },
+    "terimler": [
+     "muhasebe",
+     "muhasebeci",
+     "mali müşavir",
+     "accountant",
+     "accounting",
+     "smmm",
+     "vergi danışmanı"
+    ],
+    "baglam": [
+     "vergi",
+     "beyanname",
+     "şirket"
+    ],
+    "kategori": [
+     "mali müşavir"
+    ]
+   },
+   {
+    "id": "oto_servis",
+    "baslik": "Oto servis",
+    "aciklama": "Araç bakım, tamir ve oto elektrik.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "oto-tamir"
+    },
+    "terimler": [
+     "oto servis",
+     "oto tamir",
+     "araba tamiri",
+     "car repair",
+     "mechanic",
+     "tamirhane",
+     "oto elektrik",
+     "lastik"
+    ],
+    "baglam": [
+     "araba",
+     "araç",
+     "motor",
+     "fren"
+    ],
+    "kategori": [
+     "oto tamir"
+    ]
+   },
+   {
+    "id": "bilgisayar",
+    "baslik": "Bilgisayar ve telefon tamiri",
+    "aciklama": "Bilgisayar, telefon ve tablet onarımı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "bilgisayar-bakim-onarim"
+    },
+    "terimler": [
+     "bilgisayar tamiri",
+     "laptop tamiri",
+     "telefon tamiri",
+     "ekran değişimi",
+     "computer repair",
+     "phone repair",
+     "bilgisayarcı"
+    ],
+    "baglam": [
+     "bilgisayar",
+     "laptop",
+     "telefon",
+     "ekran"
+    ],
+    "kategori": [
+     "bilgisayar"
+    ]
+   },
+   {
+    "id": "yazilim",
+    "baslik": "Yazılım geliştirme",
+    "aciklama": "Web sitesi, mobil uygulama ve yazılım projeleri.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "web-tasarim-gelistirme"
+    },
+    "terimler": [
+     "yazılım",
+     "web sitesi",
+     "mobil uygulama",
+     "software",
+     "website",
+     "app development",
+     "yazılımcı",
+     "developer"
+    ],
+    "baglam": [
+     "site",
+     "uygulama",
+     "e-ticaret"
+    ],
+    "kategori": [
+     "yazılım geliştirme",
+     "web tasarım"
+    ]
+   },
+   {
+    "id": "fotograf",
+    "baslik": "Fotoğrafçı",
+    "aciklama": "Düğün, ürün ve vesikalık fotoğraf.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "fotografci"
+    },
+    "terimler": [
+     "fotoğrafçı",
+     "photographer",
+     "fotoğraf çekimi",
+     "düğün fotoğrafçısı",
+     "vesikalık"
+    ],
+    "baglam": [
+     "düğün",
+     "nişan",
+     "ürün"
+    ],
+    "kategori": [
+     "fotoğrafçı"
+    ]
+   },
+   {
+    "id": "guzellik",
+    "baslik": "Güzellik ve bakım",
+    "aciklama": "Cilt bakımı, manikür, epilasyon.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "guzellik-salonu"
+    },
+    "terimler": [
+     "güzellik salonu",
+     "cilt bakımı",
+     "manikür",
+     "pedikür",
+     "epilasyon",
+     "beauty salon",
+     "nail"
+    ],
+    "baglam": [
+     "cilt",
+     "tırnak",
+     "kaş"
+    ],
+    "kategori": [
+     "güzellik salonu"
+    ]
+   },
+   {
+    "id": "spor",
+    "baslik": "Spor ve fitness",
+    "aciklama": "Spor salonu, pilates ve kişisel antrenör.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "spor-salonlari-fitness"
+    },
+    "terimler": [
+     "spor salonu",
+     "fitness",
+     "gym",
+     "pilates",
+     "yoga",
+     "kişisel antrenör",
+     "personal trainer"
+    ],
+    "baglam": [
+     "kilo",
+     "antrenman"
+    ],
+    "kategori": [
+     "spor salonları",
+     "pilates"
+    ]
+   },
+   {
+    "id": "kiralama",
+    "baslik": "Kiralama",
+    "aciklama": "Araç, ekipman ve eşya kiralama.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "kesif"
+    },
+    "terimler": [
+     "kiralama",
+     "kiralık",
+     "rent",
+     "rental",
+     "araç kiralama",
+     "rent a car"
+    ],
+    "baglam": [
+     "günlük",
+     "haftalık"
+    ],
+    "kategori": [
+     "araç kiralama"
+    ]
+   }
+  ]
+ }
+}
