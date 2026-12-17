@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "01ee980e06471822",
+ "ozet": "2449c5c11a29525b",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -431,7 +431,8 @@
     "kategori": [
      "evden eve nakliyat",
      "nakliyat"
-    ]
+    ],
+    "sablon": "moving"
    },
    {
     "id": "yuk",
@@ -662,7 +663,8 @@
     ],
     "kategori": [
      "özel ders"
-    ]
+    ],
+    "sablon": "tutoring"
    },
    {
     "id": "kariyer",
@@ -801,7 +803,8 @@
      "power apps",
      "power bi",
      "power automate"
-    ]
+    ],
+    "sablon": "power_platform"
    },
    {
     "id": "elektrik",
@@ -835,7 +838,8 @@
     "kategori": [
      "elektrikçi",
      "elektrik tesisatı"
-    ]
+    ],
+    "sablon": "electric"
    },
    {
     "id": "jenerator",
@@ -864,7 +868,8 @@
     ],
     "kategori": [
      "jeneratör"
-    ]
+    ],
+    "sablon": "generator"
    },
    {
     "id": "guc_kaynagi",
@@ -891,7 +896,8 @@
     ],
     "kategori": [
      "ups"
-    ]
+    ],
+    "sablon": "ups"
    },
    {
     "id": "gunes_enerjisi",
@@ -916,7 +922,8 @@
     ],
     "kategori": [
      "güneş enerjisi"
-    ]
+    ],
+    "sablon": "solar"
    },
    {
     "id": "powerbank",
@@ -970,7 +977,8 @@
     ],
     "kategori": [
      "tesisatçı"
-    ]
+    ],
+    "sablon": "plumbing"
    },
    {
     "id": "klima",
@@ -995,7 +1003,8 @@
     ],
     "kategori": [
      "klima servisi"
-    ]
+    ],
+    "sablon": "ac"
    },
    {
     "id": "kombi",
@@ -1022,7 +1031,8 @@
     ],
     "kategori": [
      "kombi"
-    ]
+    ],
+    "sablon": "boiler"
    },
    {
     "id": "beyaz_esya",
@@ -1048,7 +1058,8 @@
     ],
     "kategori": [
      "beyaz eşya servisi"
-    ]
+    ],
+    "sablon": "white_goods"
    },
    {
     "id": "boya",
@@ -1073,7 +1084,8 @@
     ],
     "kategori": [
      "boya badana"
-    ]
+    ],
+    "sablon": "paint"
    },
    {
     "id": "temizlik",
@@ -1100,7 +1112,8 @@
     ],
     "kategori": [
      "ev temizliği"
-    ]
+    ],
+    "sablon": "cleaning"
    },
    {
     "id": "tadilat",
@@ -1125,7 +1138,8 @@
     ],
     "kategori": [
      "tadilat"
-    ]
+    ],
+    "sablon": "renovation"
    },
    {
     "id": "cilingir",
@@ -1148,7 +1162,8 @@
     ],
     "kategori": [
      "çilingir"
-    ]
+    ],
+    "sablon": "locksmith"
    },
    {
     "id": "kuafor",
@@ -1174,7 +1189,8 @@
     ],
     "kategori": [
      "kuaför"
-    ]
+    ],
+    "sablon": "hair"
    },
    {
     "id": "dis_hekimi",
@@ -1200,7 +1216,8 @@
     ],
     "kategori": [
      "diş hekimi"
-    ]
+    ],
+    "sablon": "dentist"
    },
    {
     "id": "veteriner",
@@ -1223,7 +1240,8 @@
     ],
     "kategori": [
      "veteriner"
-    ]
+    ],
+    "sablon": "vet"
    },
    {
     "id": "avukat",
@@ -1248,7 +1266,8 @@
     ],
     "kategori": [
      "avukat"
-    ]
+    ],
+    "sablon": "legal"
    },
    {
     "id": "muhasebe",
@@ -1274,7 +1293,8 @@
     ],
     "kategori": [
      "mali müşavir"
-    ]
+    ],
+    "sablon": "accounting"
    },
    {
     "id": "oto_servis",
@@ -1302,7 +1322,8 @@
     ],
     "kategori": [
      "oto tamir"
-    ]
+    ],
+    "sablon": "auto_repair"
    },
    {
     "id": "bilgisayar",
@@ -1329,7 +1350,8 @@
     ],
     "kategori": [
      "bilgisayar"
-    ]
+    ],
+    "sablon": "device_repair"
    },
    {
     "id": "yazilim",
@@ -1357,7 +1379,8 @@
     "kategori": [
      "yazılım geliştirme",
      "web tasarım"
-    ]
+    ],
+    "sablon": "website"
    },
    {
     "id": "fotograf",
@@ -1381,7 +1404,8 @@
     ],
     "kategori": [
      "fotoğrafçı"
-    ]
+    ],
+    "sablon": "photography"
    },
    {
     "id": "guzellik",

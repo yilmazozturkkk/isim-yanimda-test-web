@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.isimcebimde.isim_cebimde.test",
+      "sha256_cert_fingerprints": [
+        "24:8E:9B:4B:06:08:FC:BE:D2:64:A0:2E:7B:5A:5E:9F:38:E8:E7:49:6C:0A:99:F7:00:8F:06:24:3D:C4:EF:0C"
+      ]
+    }
+  }
+]
