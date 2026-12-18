@@ -25,8 +25,28 @@
   };
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     var yenilendi = false;
-    // Yalnızca kullanıcı "Yenile" dediyse yeniden yüklenir; ilk kurulumdaki
-    // clients.claim() sayfayı kendiliğinden yenilemez.
+    // 2026-12-18: Yeni yayın KULLANICI YENİLEMEDEN uygulanır. Güvenli an:
+    //   * sekme arka plandaysa hemen;
+    //   * öndeyse kullanıcı 15 sn etkileşimsizse VE bir metin alanında
+    //     yazmıyorsa (doldurulan form kaybolmaz).
+    // "Yenile" düğmesi anında geçiş için durur. İlk kurulumdaki
+    // clients.claim() sayfayı yenilemez (guncellemeIstendi yalnızca burada).
+    var sonEtkilesim = Date.now();
+    ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (ad) {
+      window.addEventListener(ad, function () { sonEtkilesim = Date.now(); }, { capture: true, passive: true });
+    });
+    function yaziyor() {
+      var a = document.activeElement;
+      return !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable);
+    }
+    function guvenliyse() {
+      if (!bekleyen || guncellemeIstendi) return;
+      if (document.hidden || (Date.now() - sonEtkilesim > 15000 && !yaziyor())) {
+        window.iyPwa.applyUpdate();
+      }
+    }
+    setInterval(guvenliyse, 5000);
+    document.addEventListener('visibilitychange', guvenliyse);
     navigator.serviceWorker.addEventListener('controllerchange', function () { if (guncellemeIstendi && !yenilendi) { yenilendi = true; location.reload(); } });
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('sw.js').then(function (kayit) {
@@ -39,7 +59,11 @@
         if (kayit.waiting && navigator.serviceWorker.controller) { bekleyen = kayit.waiting; bildir(); }
         izle(kayit.installing);
         kayit.addEventListener('updatefound', function () { izle(kayit.installing); });
-        setInterval(function () { kayit.update().catch(function () {}); }, 30 * 60 * 1000);
+        // Yeni yayın en geç ~1 dk içinde ve sekmeye dönülünce hemen algılanır
+        // (sw.js no-cache; değişmediyse 304, maliyet çok düşük).
+        function ara() { kayit.update().catch(function () {}); }
+        setInterval(ara, 60 * 1000);
+        document.addEventListener('visibilitychange', function () { if (!document.hidden) ara(); });
       }).catch(function () {});
     });
   }

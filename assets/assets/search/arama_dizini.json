@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "2449c5c11a29525b",
+ "ozet": "2b984590edf3d2e1",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -420,7 +420,10 @@
      "eşya taşıma",
      "moving",
      "movers",
-     "kamyonet"
+     "kamyonet",
+     "taşınıyorum",
+     "taşınacağım",
+     "taşınmak"
     ],
     "baglam": [
      "eşya",
@@ -654,7 +657,12 @@
      "özel ders",
      "ders",
      "öğrenmek",
-     "bootcamp"
+     "bootcamp",
+     "lgs",
+     "ygs",
+     "yks",
+     "kpss",
+     "sınav hazırlık"
     ],
     "baglam": [
      "online",
@@ -824,7 +832,14 @@
      "sigorta attı",
      "elektrik tesisatı",
      "electric",
-     "electricity"
+     "electricity",
+     "sigorta atıyor",
+     "sigortalar atıyor",
+     "priz yanmıyor",
+     "priz",
+     "elektrik kesildi",
+     "avize montajı",
+     "avize taktırmak"
     ],
     "baglam": [
      "priz",
@@ -967,7 +982,12 @@
      "plumber",
      "su kaçağı",
      "tıkanıklık",
-     "musluk"
+     "musluk",
+     "lavabo tıkandı",
+     "gider kokuyor",
+     "sifon",
+     "tuvalet sifonu",
+     "rezervuar"
     ],
     "baglam": [
      "su",
@@ -1019,7 +1039,11 @@
      "kombi servisi",
      "boiler",
      "petek temizliği",
-     "kombi bakımı"
+     "kombi bakımı",
+     "petek ısınmıyor",
+     "kalorifer",
+     "kalorifer ısıtmıyor",
+     "petek"
     ],
     "baglam": [
      "sıcak su",
@@ -1101,9 +1125,7 @@
      "temizlikçi",
      "cleaning",
      "cleaner",
-     "ofis temizliği",
-     "koltuk yıkama",
-     "halı yıkama"
+     "ofis temizliği"
     ],
     "baglam": [
      "ev",
@@ -1127,9 +1149,7 @@
      "tadilat",
      "renovasyon",
      "renovation",
-     "tamirat",
-     "mutfak yenileme",
-     "banyo yenileme"
+     "tamirat"
     ],
     "baglam": [
      "mutfak",
@@ -1154,7 +1174,9 @@
      "locksmith",
      "kapı açma",
      "kilit değişimi",
-     "anahtar"
+     "anahtar",
+     "kapı kilidi",
+     "kilit"
     ],
     "baglam": [
      "kapı",
@@ -1180,7 +1202,9 @@
      "hairdresser",
      "saç kesimi",
      "saç boyama",
-     "haircut"
+     "haircut",
+     "sakal tıraşı",
+     "tıraş"
     ],
     "baglam": [
      "saç",
@@ -1207,7 +1231,10 @@
      "diş doktoru",
      "diş ağrısı",
      "implant",
-     "diş beyazlatma"
+     "diş beyazlatma",
+     "dişim ağrıyor",
+     "diş ağrıyor",
+     "diş çekimi"
     ],
     "baglam": [
      "diş",
@@ -1215,7 +1242,8 @@
      "dolgu"
     ],
     "kategori": [
-     "diş hekimi"
+     "diş hekimi",
+     "ağız ve diş sağlığı"
     ],
     "sablon": "dentist"
    },
@@ -1231,7 +1259,12 @@
      "veteriner",
      "vet",
      "veterinarian",
-     "hayvan doktoru"
+     "hayvan doktoru",
+     "kedim hasta",
+     "köpeğim hasta",
+     "kedim kusuyor",
+     "köpeğim kusuyor",
+     "hayvan hastanesi"
     ],
     "baglam": [
      "kedi",
@@ -1257,7 +1290,12 @@
      "attorney",
      "hukuk",
      "hukuki danışmanlık",
-     "dava"
+     "dava",
+     "kira davası",
+     "boşanma",
+     "miras",
+     "itiraz",
+     "icra"
     ],
     "baglam": [
      "boşanma",
@@ -1312,7 +1350,9 @@
      "mechanic",
      "tamirhane",
      "oto elektrik",
-     "lastik"
+     "arabam çalışmıyor",
+     "araba çalışmıyor",
+     "araç arızası"
     ],
     "baglam": [
      "araba",
@@ -1336,11 +1376,13 @@
     "terimler": [
      "bilgisayar tamiri",
      "laptop tamiri",
-     "telefon tamiri",
-     "ekran değişimi",
      "computer repair",
      "phone repair",
-     "bilgisayarcı"
+     "bilgisayarcı",
+     "laptop",
+     "laptop açılmıyor",
+     "bilgisayar açılmıyor",
+     "bilgisayar yavaşladı"
     ],
     "baglam": [
      "bilgisayar",
@@ -1481,6 +1523,496 @@
     ],
     "kategori": [
      "araç kiralama"
+    ]
+   },
+   {
+    "id": "tikaniklik",
+    "baslik": "Tıkanıklık açma",
+    "aciklama": "Lavabo, tuvalet ve gider tıkanıklığı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "su-tesisati-tikaniklik-acma"
+    },
+    "terimler": [
+     "tıkanıklık açma",
+     "kanal açma",
+     "gider açma",
+     "gider tıkandı",
+     "tuvalet tıkandı",
+     "lavabo tıkanıklığı",
+     "pis su gideri"
+    ],
+    "baglam": [
+     "lavabo",
+     "tuvalet",
+     "gider",
+     "banyo"
+    ],
+    "kategori": [
+     "tıkanıklık açma"
+    ]
+   },
+   {
+    "id": "telefon_servis",
+    "baslik": "Telefon tamiri",
+    "aciklama": "Cep telefonu ekran, batarya ve arıza onarımı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "mobil-telefon-teknik-servisi"
+    },
+    "terimler": [
+     "telefon tamiri",
+     "telefon ekranı",
+     "ekran değişimi",
+     "ekranı kırıldı",
+     "iphone tamiri",
+     "telefon servisi",
+     "telefon batarya değişimi"
+    ],
+    "baglam": [
+     "telefon",
+     "ekran",
+     "batarya",
+     "iphone"
+    ],
+    "kategori": [
+     "mobil telefon teknik servisi"
+    ]
+   },
+   {
+    "id": "hali_yikama",
+    "baslik": "Halı ve koltuk yıkama",
+    "aciklama": "Halı, koltuk, yorgan ve perde yıkama.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "hali-koltuk-yikama"
+    },
+    "terimler": [
+     "halı yıkama",
+     "koltuk yıkama",
+     "yorgan yıkama",
+     "halı yıkamacı",
+     "koltuk temizliği",
+     "yatak yıkama"
+    ],
+    "baglam": [
+     "halı",
+     "koltuk",
+     "yorgan"
+    ],
+    "kategori": [
+     "halı koltuk yıkama"
+    ]
+   },
+   {
+    "id": "hasere",
+    "baslik": "Haşere ilaçlama",
+    "aciklama": "Böcek, hamamböceği, fare ve haşere ilaçlama.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "hasere-bocek-ilaclama"
+    },
+    "terimler": [
+     "ilaçlama",
+     "böcek ilaçlama",
+     "hamamböceği",
+     "fare ilaçlama",
+     "haşere",
+     "pire ilaçlama",
+     "tahtakurusu"
+    ],
+    "baglam": [
+     "böcek",
+     "fare",
+     "ev"
+    ],
+    "kategori": [
+     "böcek ilaçlama"
+    ]
+   },
+   {
+    "id": "cati",
+    "baslik": "Çatı işleri",
+    "aciklama": "Çatı aktarma, tamir, izolasyon ve oluk.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "cati-kaplama-yalitim"
+    },
+    "terimler": [
+     "çatı",
+     "çatı aktarma",
+     "çatı tamiri",
+     "çatı akıtıyor",
+     "çatı izolasyonu",
+     "çatı ustası",
+     "oluk"
+    ],
+    "baglam": [
+     "kiremit",
+     "yağmur",
+     "sızıntı"
+    ],
+    "kategori": [
+     "çatı"
+    ]
+   },
+   {
+    "id": "parke",
+    "baslik": "Parke ve zemin",
+    "aciklama": "Parke, laminat ve zemin kaplama.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "parke-zemin-kaplama"
+    },
+    "terimler": [
+     "parke",
+     "laminat",
+     "parke döşeme",
+     "laminat parke",
+     "zemin kaplama",
+     "parkeci"
+    ],
+    "baglam": [
+     "zemin",
+     "oda"
+    ],
+    "kategori": [
+     "parke"
+    ]
+   },
+   {
+    "id": "mobilya_montaj",
+    "baslik": "Mobilya montajı",
+    "aciklama": "Dolap, gardırop ve hazır mobilya kurulumu.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "mobilya-montaji"
+    },
+    "terimler": [
+     "mobilya montajı",
+     "mobilya kurulumu",
+     "dolap kurulumu",
+     "gardırop montajı",
+     "ikea montaj",
+     "ikea dolap"
+    ],
+    "baglam": [
+     "dolap",
+     "gardırop",
+     "yatak"
+    ],
+    "kategori": [
+     "mobilya montajı"
+    ]
+   },
+   {
+    "id": "perde",
+    "baslik": "Perde ve korniş",
+    "aciklama": "Perde, stor ve korniş montajı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "perde-kornis-montaji"
+    },
+    "terimler": [
+     "perde takma",
+     "perde montajı",
+     "korniş",
+     "stor perde",
+     "perdeci"
+    ],
+    "baglam": [
+     "pencere",
+     "salon"
+    ],
+    "kategori": [
+     "perde korniş"
+    ]
+   },
+   {
+    "id": "kepenk",
+    "baslik": "Kepenk ve panjur",
+    "aciklama": "Kepenk, panjur ve stor servis.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "stor-panjur-kepenk-servisi"
+    },
+    "terimler": [
+     "kepenk",
+     "panjur",
+     "kepenk tamiri",
+     "panjur tamiri",
+     "otomatik kepenk"
+    ],
+    "baglam": [
+     "motor",
+     "dükkan"
+    ],
+    "kategori": [
+     "kepenk"
+    ]
+   },
+   {
+    "id": "diyet",
+    "baslik": "Diyet ve beslenme",
+    "aciklama": "Kilo verme, beslenme ve diyet planı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "diyetisyen"
+    },
+    "terimler": [
+     "kilo vermek",
+     "zayıflamak",
+     "kilo almak",
+     "diyet",
+     "beslenme programı"
+    ],
+    "baglam": [
+     "kilo",
+     "sağlıklı"
+    ],
+    "kategori": [
+     "diyetisyen"
+    ]
+   },
+   {
+    "id": "fizik_tedavi",
+    "baslik": "Fizik tedavi",
+    "aciklama": "Bel, boyun ve eklem ağrısı için fizyoterapi.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "fizyoterapist"
+    },
+    "terimler": [
+     "fizik tedavi",
+     "bel fıtığı",
+     "boyun fıtığı",
+     "bel ağrısı",
+     "boyun ağrısı",
+     "sırt ağrısı",
+     "diz ağrısı"
+    ],
+    "baglam": [
+     "ağrı",
+     "fıtık"
+    ],
+    "kategori": [
+     "fizyoterapist"
+    ]
+   },
+   {
+    "id": "evcil_bakim",
+    "baslik": "Evcil hayvan bakımı",
+    "aciklama": "Köpek gezdirme, bakıcı ve pansiyon.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "evcil-hayvan-gezdirme"
+    },
+    "terimler": [
+     "köpek gezdirme",
+     "kedi bakıcısı",
+     "köpek bakıcısı",
+     "evcil hayvan bakıcısı",
+     "pet sitter",
+     "kedi oteli",
+     "köpek oteli",
+     "hayvan pansiyonu"
+    ],
+    "baglam": [
+     "kedi",
+     "köpek"
+    ],
+    "kategori": [
+     "evcil hayvan gezdirme",
+     "evcil hayvan pansiyonu",
+     "evcil hayvan bakımı"
+    ]
+   },
+   {
+    "id": "pasta",
+    "baslik": "Pasta",
+    "aciklama": "Doğum günü, düğün ve butik pasta.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "butik-pastacilik"
+    },
+    "terimler": [
+     "pasta",
+     "doğum günü pastası",
+     "yaş günü pastası",
+     "butik pasta",
+     "düğün pastası",
+     "pastacı"
+    ],
+    "baglam": [
+     "doğum günü",
+     "kutlama"
+    ],
+    "kategori": [
+     "butik pastacılık"
+    ]
+   },
+   {
+    "id": "sigorta",
+    "baslik": "Sigorta",
+    "aciklama": "Kasko, trafik, konut ve sağlık sigortası.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "sigorta-acenteleri"
+    },
+    "terimler": [
+     "kasko",
+     "trafik sigortası",
+     "dask",
+     "konut sigortası",
+     "sağlık sigortası",
+     "sigorta acentesi"
+    ],
+    "baglam": [
+     "araç",
+     "poliçe"
+    ],
+    "kategori": [
+     "sigorta acenteleri"
+    ]
+   },
+   {
+    "id": "fayans",
+    "baslik": "Fayans ve seramik",
+    "aciklama": "Fayans, seramik ve karo döşeme.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "seramik-fayans"
+    },
+    "terimler": [
+     "fayans",
+     "seramik döşeme",
+     "fayans döşeme",
+     "fayansçı",
+     "seramik ustası"
+    ],
+    "baglam": [
+     "banyo",
+     "mutfak",
+     "zemin"
+    ],
+    "kategori": [
+     "seramik fayans"
+    ]
+   },
+   {
+    "id": "optik",
+    "baslik": "Optik ve gözlük",
+    "aciklama": "Gözlük, lens ve optisyen.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "optik-gozluk-magazalari"
+    },
+    "terimler": [
+     "gözlükçü",
+     "optik",
+     "optisyen",
+     "gözlük",
+     "lens"
+    ],
+    "baglam": [
+     "göz",
+     "cam"
+    ],
+    "kategori": [
+     "optik gözlük"
+    ]
+   },
+   {
+    "id": "matbaa",
+    "baslik": "Matbaa ve baskı",
+    "aciklama": "Kartvizit, el ilanı, broşür baskısı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "matbaa-ofset-baski"
+    },
+    "terimler": [
+     "matbaa",
+     "kartvizit",
+     "el ilanı",
+     "broşür",
+     "afiş baskı"
+    ],
+    "baglam": [
+     "baskı",
+     "tasarım"
+    ],
+    "kategori": [
+     "matbaa ofset baskı"
+    ]
+   },
+   {
+    "id": "mutfak_banyo",
+    "baslik": "Mutfak ve banyo yenileme",
+    "aciklama": "Mutfak ve banyo tadilatı, dolap.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "mutfak-banyo-yenileme"
+    },
+    "terimler": [
+     "mutfak yenileme",
+     "banyo yenileme",
+     "banyo tadilatı",
+     "mutfak tadilatı",
+     "mutfak dolabı"
+    ],
+    "baglam": [
+     "mutfak",
+     "banyo"
+    ],
+    "kategori": [
+     "mutfak banyo yenileme"
+    ]
+   },
+   {
+    "id": "lastik",
+    "baslik": "Lastik",
+    "aciklama": "Lastik değişimi, jant ve balans.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "oto-lastik-jant"
+    },
+    "terimler": [
+     "lastik",
+     "lastik değişimi",
+     "kışlık lastik",
+     "yazlık lastik",
+     "lastikçi",
+     "rot balans"
+    ],
+    "baglam": [
+     "araç",
+     "jant"
+    ],
+    "kategori": [
+     "oto lastik"
+    ]
+   },
+   {
+    "id": "yol_yardim",
+    "baslik": "Yol yardım",
+    "aciklama": "Çekici, akü takviyesi ve yolda kalma.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "cekici-yol-yardim"
+    },
+    "terimler": [
+     "yolda kaldım",
+     "yol yardım",
+     "akü bitti",
+     "akü takviyesi",
+     "aracım arızalandı"
+    ],
+    "baglam": [
+     "araç",
+     "otoyol"
+    ],
+    "kategori": [
+     "çekici yol yardım"
     ]
    }
   ]
