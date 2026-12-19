@@ -29,11 +29,20 @@
     //   * sekme arka plandaysa hemen;
     //   * öndeyse kullanıcı 15 sn etkileşimsizse VE bir metin alanında
     //     yazmıyorsa (doldurulan form kaybolmaz).
+    //   * Her iki durumda da son 10 dk içinde bir metin alanına yazılmışsa
+    //     BEKLENİR: Flutter yalnızca odaktaki alan için DOM girişi oluşturur;
+    //     yarım form başka sekmeye geçilince ya da odak alandan çıkınca JS'ten
+    //     görünmez (2026-12-18 tarayıcı denetimi).
     // "Yenile" düğmesi anında geçiş için durur. İlk kurulumdaki
     // clients.claim() sayfayı yenilemez (guncellemeIstendi yalnızca burada).
     var sonEtkilesim = Date.now();
     ['pointerdown', 'keydown', 'wheel', 'touchstart'].forEach(function (ad) {
       window.addEventListener(ad, function () { sonEtkilesim = Date.now(); }, { capture: true, passive: true });
+    });
+    var sonYazma = 0, YAZMA_KORUMASI = 10 * 60 * 1000;
+    function alanMi(a) { return !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.isContentEditable); }
+    ['keydown', 'input', 'paste'].forEach(function (ad) {
+      window.addEventListener(ad, function (e) { if (alanMi(e.target)) sonYazma = Date.now(); }, { capture: true, passive: true });
     });
     function yaziyor() {
       var a = document.activeElement;
@@ -41,6 +50,7 @@
     }
     function guvenliyse() {
       if (!bekleyen || guncellemeIstendi) return;
+      if (Date.now() - sonYazma < YAZMA_KORUMASI) return;
       if (document.hidden || (Date.now() - sonEtkilesim > 15000 && !yaziyor())) {
         window.iyPwa.applyUpdate();
       }
