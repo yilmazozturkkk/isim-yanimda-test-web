@@ -82857,7 +82857,7 @@ q(a){var s,r,q=null,p=A.q(a),o=p.ok.ax
 if(o==null)o=q
 else{s=p.ax
 r=s.rx
-o=o.a0(r==null?s.k3:r)}return new A.G(B.fI,A.b("Derleme 291c6473 \xb7 2026-12-21",B.cit,q,q,q,q,o,B.bl,q,q),q)}}
+o=o.a0(r==null?s.k3:r)}return new A.G(B.fI,A.b("Derleme 94abfa85 \xb7 2026-12-21",B.cit,q,q,q,q,o,B.bl,q,q),q)}}
 A.Z8.prototype={
 D(){return new A.aEq(null,null)}}
 A.aEq.prototype={
@@ -123196,7 +123196,7 @@ break}p=4
 h=a2.gc7().e.a
 m=(h==null?null:h.r).a
 s=7
-return A.f(a2.dO("appointments").eO("id, starts_at, ends_at, status, is_demo, confirmed_at, business_services(name), businesses(display_name)").l9("customer_id",m).kF("starts_at",!1).kC(50).b7(B.aL),$async$W8)
+return A.f(a2.dO("appointments").eO("id, starts_at, ends_at, status, is_demo, confirmed_at, business_services(name), businesses!appointments_business_id_fkey(display_name)").l9("customer_id",m).kF("starts_at",!1).kC(50).b7(B.aL),$async$W8)
 case 7:l=a5
 k=A.a([],t.MW)
 for(a2=J.P(l),h=t.F5;a2.l();){j=a2.gu()
