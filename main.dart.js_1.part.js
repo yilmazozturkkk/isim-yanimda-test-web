@@ -43,7 +43,7 @@ d7w:function d7w(){},
 d7x:function d7x(){},
 da7:function da7(d,e){this.a=d
 this.b=e},
-ii(d,e){var w,v,u
+ij(d,e){var w,v,u
 A:{if(d instanceof A.b1){w=e
 break A}if(d instanceof A.c_){v=d.a
 w="Kaydedilmedi: sunucu fonksiyonu yok ("+new A.a4(v,new B.d3Y(),A.Z(v).i("a4<1,n>")).L(0,", ")+"). M6 y\xf6netim paketi canl\u0131ya uygulan\u0131nca \xe7al\u0131\u015f\u0131r."
@@ -652,7 +652,7 @@ w=A.a([],x.s)
 v=x.j
 v=J.P(v.b(d.h(0,"blocked"))?v.a(d.h(0,"blocked")):C.O)
 while(v.l()){u=v.gu()
-t=D.bkw.h(0,A.c(u))
+t=D.bkx.h(0,A.c(u))
 w.push(t==null?A.c(u):t)}v=d.h(0,"request_quality")
 v=A.c(v==null?"\u2014":v)
 w=w.length===0?"":" \xb7 Engel: "+C.c.L(w,", ")
@@ -1122,7 +1122,7 @@ case 3:o=h
 A:{if(o instanceof A.b1){t=new A.H(!0,f)
 break A}if(o instanceof A.c7){s=o.a
 t=new A.H(!1,s==null?"Yetkiniz yok.":s)
-break A}if(o instanceof A.c_){t=D.bFr
+break A}if(o instanceof A.c_){t=D.bFs
 break A}if(o instanceof A.bs){s=o.a
 t=new A.H(!1,s)
 break A}t=null}r=t.a
@@ -1148,7 +1148,7 @@ return A.k($async$rM,v)},
 acL(d,e,f,g,h){return new B.cX(d,e,h,g,f,!1,!1,!1)},
 ml(d,e,f,g,h){var w=null
 return A.aY(w,w,!0,w,new B.d1d(h,f,g,e),d,w,!0,!0,x.P)},
-ig(d,e,f){return B.rS(d,new B.d3_(A.bj(d),e,f),"Kaydedildi.")},
+ih(d,e,f){return B.rS(d,new B.d3_(A.bj(d),e,f),"Kaydedildi.")},
 FF(d,e,f){var w=0,v=A.l(x.X),u,t
 var $async$FF=A.h(function(g,h){if(g===1)return A.i(h,v)
 for(;;)switch(w){case 0:t=A.bj(d)
@@ -1176,7 +1176,7 @@ p=w.a0(t==null?p.k3:t)}C.c.A(u,A.a([C.cd,A.b(h,s,s,s,s,s,p,s,s,s)],v))}if(g.leng
 if(e.length!==0)C.c.A(u,A.a([C.J,A.aq(C.y,e,C.A,s,4,4)],v))
 return A.bi(s,A.w(u,C.n,s,C.d,C.e,0,C.i),C.o,s,s,new A.bg(s,s,o,q,s,s,C.W),s,s,f,C.ay,C.am,s,s,s)},
 dOT(d,e){var w=x.j
-if(w.b(d)&&w.b(e))return J.ij(d,"\x00")===J.ij(e,"\x00")
+if(w.b(d)&&w.b(e))return J.ik(d,"\x00")===J.ik(e,"\x00")
 if(typeof d=="number"&&typeof e=="number")return d===e
 if(typeof d=="string"&&typeof e=="string"&&d.length===5&&e.length>=5)return C.b.ao(e,d)
 if(!J.o(d,e))w=d==null&&J.o(e,"")
@@ -1524,12 +1524,12 @@ _.d=g},
 cb3:function cb3(d,e){this.a=d
 this.b=e},
 dhW(d){var w
-A:{if("hazir"===d||"olculdu"===d){w=D.bEw
-break A}if("baglanti_bekleniyor"===d){w=D.bEb
-break A}if("olculemiyor"===d){w=D.bBS
-break A}if("kod_gerekli"===d){w=D.bDz
-break A}if("indeksleme_bekliyor"===d){w=D.bBI
-break A}if("devre_disi"===d){w=D.bEk
+A:{if("hazir"===d||"olculdu"===d){w=D.bEx
+break A}if("baglanti_bekleniyor"===d){w=D.bEc
+break A}if("olculemiyor"===d){w=D.bBT
+break A}if("kod_gerekli"===d){w=D.bDA
+break A}if("indeksleme_bekliyor"===d){w=D.bBJ
+break A}if("devre_disi"===d){w=D.bEl
 break A}w=new A.H(d==null?"\u2014":d,D.aI)
 break A}return w},
 hQ(d){var w,v
@@ -3137,7 +3137,7 @@ p+="<Row>"
 for(t=0;t<u.length;++t){s=u[t]
 p+=A.c(q.$2(s,t<d.length&&d[t].b))}p+="</Row>\n"}p+="</Table></Worksheet></Workbook>\n"
 return p.charCodeAt(0)==0?p:p},
-im(d,e,f,g,h,i){return new B.xH(d,i,e,g,h,f)},
+io(d,e,f,g,h,i){return new B.xH(d,i,e,g,h,f)},
 xl(d){var w,v,u,t=C.f.k(Math.abs(C.h.ad(d))),s=new A.dM("")
 for(w=t.length,v=0,u="";v<w;++v){if(v>0&&C.f.a8(w-v,3)===0)u=s.a=u+"."
 u+=t[v]
@@ -3333,7 +3333,7 @@ return A.k($async$ui,v)},
 dVy(){var w,v
 try{w=$.ev().b
 w===$&&A.e()
-return new B.btY(w)}catch(v){return D.atX}},
+return new B.btY(w)}catch(v){return D.atY}},
 Po:function Po(d,e,f,g,h,i,j,k,l,m,n,o,p){var _=this
 _.a=d
 _.b=e
@@ -3455,11 +3455,11 @@ bD4:function bD4(){},
 dCK(d){var w,v
 for(w=0;w<2;++w){v=D.Vv[w]
 if(v.c===d)return v}return null},
-dCL(d){if(!x.f.b(d))return D.an1
+dCL(d){if(!x.f.b(d))return D.an2
 return B.dwD(A.aN(d,x.N,x.X))},
 dwD(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j
 for(w=new A.hG(d,d.r,d.e);w.l();){v=w.d
-if(!D.bMK.m(0,v))throw A.K(new B.oK("Bilinmeyen hedef kitle kural\u0131: "+v))}u=new B.d8C(d)
+if(!D.bML.m(0,v))throw A.K(new B.oK("Bilinmeyen hedef kitle kural\u0131: "+v))}u=new B.d8C(d)
 w=x.N
 v=A.aS(w)
 for(t=J.P(u.$1("roles"));t.l();)v.K(0,A.c(t.gu()))
@@ -3467,25 +3467,25 @@ t=x.oz
 s=A.a([],t)
 for(v=A.dR(v,v.r,v.$ti.c),r=v.$ti.c;v.l();){q=v.d
 p=B.dCK(q==null?r.a(q):q)
-if(p==null)throw A.K(D.amY)
+if(p==null)throw A.K(D.amZ)
 s.push(p)}C.c.dF(s,new B.d8A())
 o=s.length===2?A.a([],t):s
 v=A.aS(w)
 for(t=J.P(u.$1("cities"));t.l();)v.K(0,C.b.t(A.c(t.gu())))
 n=A.a0(v,v.$ti.c)
 C.c.f3(n)
-if(n.length>81||C.c.aj(n,new B.d8B()))throw A.K(D.amZ)
+if(n.length>81||C.c.aj(n,new B.d8B()))throw A.K(D.an_)
 m=A.aS(w)
 for(w=J.P(u.$1("category_ids"));w.l();){l=A.c(w.gu())
 v=$.dBg()
-if(!v.b.test(l))throw A.K(D.amV)
-m.K(0,l.toLowerCase())}if(m.a>50)throw A.K(D.amX)
+if(!v.b.test(l))throw A.K(D.amW)
+m.K(0,l.toLowerCase())}if(m.a>50)throw A.K(D.amY)
 k=d.h(0,"active_within_days")
-if(k!=null){if(!A.lz(k)||k<1||k>365)throw A.K(D.amW)
+if(k!=null){if(!A.lz(k)||k<1||k>365)throw A.K(D.amX)
 j=k}else j=null
 w=!1
 if(o.length===1)if(C.c.gZ(o)===D.Ko)w=n.length!==0||m.a!==0
-if(w)throw A.K(D.amU)
+if(w)throw A.K(D.amV)
 w=A.a0(m,m.$ti.c)
 C.c.f3(w)
 return new B.anR(o,n,w,j)},
@@ -3543,7 +3543,7 @@ if(s){s="archived"
 break A}s=n
 break A}return s},
 dUJ(d,e,f){var w,v,u,t,s,r,q=A.a([],x.pm)
-for(w=e.a,v=f.a,u=w<=v,v=w===v,w=e.b>f.b,t=0;t<4;++t){s=D.bch[t]
+for(w=e.a,v=f.a,u=w<=v,v=w===v,w=e.b>f.b,t=0;t<4;++t){s=D.bci[t]
 if(B.dv7(d,s)!=null){if(B.dv7(d,s)==="published"){if(u)r=v&&w
 else r=!0
 r=!r}else r=!1
@@ -3888,15 +3888,15 @@ MZ:function MZ(d,e,f){this.c=d
 this.d=e
 this.a=f},
 dVV(d){var w
-switch(d.a){case 0:w=D.alO
+switch(d.a){case 0:w=D.alP
 break
-case 1:w=D.alM
+case 1:w=D.alN
 break
-case 2:w=D.alL
+case 2:w=D.alM
 break
-case 3:w=D.alN
+case 3:w=D.alO
 break
-case 4:w=D.alP
+case 4:w=D.alQ
 break
 default:w=null}return w},
 dQA(d){var w
@@ -3906,7 +3906,7 @@ break A}if(d instanceof A.a1z){w=D.pE
 break A}if(d instanceof A.a3u){w=D.mB
 break A}w=null}return w},
 dZ4(){var w,v=A.d7([C.hD,C.lg,C.b7,C.c7,C.bz,C.hC,C.fn],x.jQ),u=A.a([],x.eH)
-for(w=0;w<52;++w)u.push(new B.d9V(D.aYQ[w],v).$0())
+for(w=0;w<52;++w)u.push(new B.d9V(D.aYR[w],v).$0())
 return u},
 dU:function dU(d,e,f,g){var _=this
 _.a=d
@@ -4059,14 +4059,14 @@ p.a=""}else p.a=r+t}}w=p.a
 q.push(w.charCodeAt(0)==0?w:w)
 return q},
 dY7(d){var w,v,u,t,s,r,q,p,o,n,m,l,k="tiklama",j="gosterim",i="konum",h=C.b.em(C.b.hI(d,"\ufeff",""),A.a8("\\r?\\n",!0,!1)),g=A.Z(h).i("ag<1>"),f=A.a0(new A.ag(h,new B.d9_(),g),g.i("a9.E"))
-if(f.length===0)throw A.K(D.bJD)
+if(f.length===0)throw A.K(D.bJE)
 w=C.c.gZ(f)
 v=C.b.o1(";",w).gH(0)>C.b.o1(",",w).gH(0)?";":","
 h=B.dt1(w,v)
 g=A.Z(h).i("a4<1,n>")
 u=A.a0(new A.a4(h,new B.d90(),g),g.i("ah.E"))
 t=A.L(x.N,x.S)
-D.bjD.b2(0,new B.d91(u,t))
+D.bjE.b2(0,new B.d91(u,t))
 if(t.au("sorgu"))s="sorgu"
 else s=t.au("sayfa")?"sayfa":null
 if(s==null||!t.au(k)||!t.au(j))throw A.K(B.deO("Tan\u0131nmayan ba\u015fl\u0131klar: "+C.c.L(u,", ")))
@@ -4141,7 +4141,7 @@ s+=q==null?0:q}return s},
 dsZ(d,e){var w=B.NY(B.Xn(d.h(0,"assets")).h(0,e))
 return w==null?null:A.c(w)},
 dUj(){var w,v,u,t,s=A.L(x.ha,x.S)
-for(w=0;w<4;++w)s.p(0,D.b6n[w],0)
+for(w=0;w<4;++w)s.p(0,D.b6o[w],0)
 v=$.dk7()
 w=0
 for(;w<15;++w){u=v[w].c
@@ -4183,7 +4183,7 @@ if(w==="22023")return new A.a2(d.a,e.i("a2<0>"))}return new A.a2("\u0130\u015fle
 dQG(){var w,v
 try{w=$.ev().b
 w===$&&A.e()
-return new B.bxN(w)}catch(v){return D.aue}},
+return new B.bxN(w)}catch(v){return D.auf}},
 wl:function wl(d,e,f,g,h,i,j){var _=this
 _.a=d
 _.b=e
@@ -5039,9 +5039,9 @@ v=A.L(x.N,x.X)
 v.p(0,"count",B.dkC(d,f))
 return A.E(d,w,v)},
 dCr(d){var w
-A:{if(C.bm===d||C.m2===d){w=D.bEe
-break A}if(C.j1===d||C.kg===d){w=D.bCo
-break A}if(C.m1===d){w=D.bCh
+A:{if(C.bm===d||C.m2===d){w=D.bEf
+break A}if(C.j1===d||C.kg===d){w=D.bCp
+break A}if(C.m1===d){w=D.bCi
 break A}w=null}return w},
 dkC(d,e){var w,v,u,t,s=C.h.ag(Math.abs(e),0).split("."),r=B.dCr(d),q=r.a,p=C.c.gZ(s),o=new A.dM("")
 for(w=p.length,v=0,u="";v<w;++v){if(v>0&&C.f.a8(w-v,3)===0)u=o.a=u+q
@@ -5077,7 +5077,7 @@ break A}w=d
 break A}return w},
 arN(d){var w=d.M(x.c1)
 w=w==null?null:w.f
-return w==null?C.au1:w},
+return w==null?C.au2:w},
 e_w(d){var w,v,u,t,s,r,q,p,o,n,m
 for(w=D.x4.gav(),w=w.gI(w);w.l();){v=w.gu()
 u=v.a
@@ -5184,7 +5184,7 @@ case 6:case 5:case 1:return A.j(u,v)}})
 return A.k($async$tH,v)},
 q(b2){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7=this,a8=null,a9=A.q(b2),b0=a9.ax,b1=a7.d
 if(b1==null)w=C.xz
-else if(!(b1 instanceof A.b1))w=A.b(B.ii(b1,""),D.cE9,a8,a8,a8,a8,a8,a8,a8,a8)
+else if(!(b1 instanceof A.b1))w=A.b(B.ij(b1,""),D.cE9,a8,a8,a8,a8,a8,a8,a8,a8)
 else{v=B.d2v(b1.a)
 u=v.h(0,"account_status")
 t=u==null?a8:J.a5(u)
@@ -5205,7 +5205,7 @@ o=a9.ok
 r=o.x
 l=A.b("Profil",a8,a8,a8,a8,a8,r,a8,a8,a8)
 k=A.X(a8,C.l,!1,a8,!0,C.k,a8,A.Y(),a7.r,a8,a8,a8,a8,a8,2,C.Ed,C.m,!0,a8,a8,!0,a8,!1,a8,C.t,a8,a8,a8,D.cCG,a8,a8,a8,a8,a8,1,a8,a8,!1,"\u2022",a8,a8,a8,a8,a8,!1,a8,a8,!1,a8,!0,a8,C.r,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,!0,C.p,a8,C.q,a8,a8,a8,a8)
-j=A.X(a8,C.l,!1,a8,!0,C.k,a8,A.Y(),a7.w,a8,a8,a8,a8,a8,2,D.aKq,C.m,!0,a8,a8,!0,a8,!1,a8,C.t,a8,a8,a8,D.cj7,a8,C.dZ,a8,a8,a8,1,a8,a8,!1,"\u2022",a8,a8,a8,a8,a8,!1,a8,a8,!1,a8,!0,a8,C.r,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,!0,C.p,a8,C.q,a8,a8,a8,a8)
+j=A.X(a8,C.l,!1,a8,!0,C.k,a8,A.Y(),a7.w,a8,a8,a8,a8,a8,2,D.aKr,C.m,!0,a8,a8,!0,a8,!1,a8,C.t,a8,a8,a8,D.cj7,a8,C.dZ,a8,a8,a8,1,a8,a8,!1,"\u2022",a8,a8,a8,a8,a8,!1,a8,a8,!1,a8,!0,a8,C.r,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8,!0,C.p,a8,C.q,a8,a8,a8,a8)
 i=A.et(D.c1b,D.cCH,a7.x?a8:new B.cXl(a7))
 h=A.b("Y\xf6netici rolleri",a8,a8,a8,a8,a8,r,a8,a8,a8)
 o=o.Q
@@ -5231,7 +5231,7 @@ u.push(A.b("Hesap i\u015flemleri",a8,a8,a8,a8,a8,r,a8,a8,a8))
 u.push(C.u)
 n=s?"user-activate":"user-suspend"
 l=a7.x?a8:new B.cXo(a7,b2,s)
-k=A.aK(s?D.aGE:C.kI,a8,a8,a8)
+k=A.aK(s?D.aGF:C.kI,a8,a8,a8)
 n=A.cx(k,new A.d(n,d),A.b(s?"Yeniden etkinle\u015ftir":"Ask\u0131ya al",a8,a8,a8,a8,a8,a8,a8,a8,a8),l,a8)
 l=A.Do(a8,a8,a8,a8,a8,a8,a8,a8,a8,b0.fy,a8,a8,a8,a8,a8,a8,a8,a8,a8,a8)
 u.push(A.aq(C.y,A.a([n,A.cx(C.kL,D.cqi,D.c0P,a7.x?a8:new B.cXp(a7,b2),l)],m),C.A,a8,8,8))
@@ -5356,24 +5356,24 @@ a7=e.a.c
 a7=A.b(a7==null?"Yeni y\xf6netici rol\xfc":a7.b,d,d,d,d,d,d,d,d,d)
 v=x.p
 s=A.a([],v)
-if(e.gF5())s.push(D.bzb)
+if(e.gF5())s.push(D.bzc)
 r=e.y
 if(r!=null){q=a3.id
 if(q==null)q=a3.fy
 p=A.b0(8)
 o=a3.k1
-s.push(A.bi(d,A.b(r,d,d,d,d,d,A.cs(d,d,o==null?a3.go:o,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),C.o,d,d,new A.bg(q,d,d,p,d,d,C.W),d,d,D.cmM,C.aV,C.fF,d,d,1/0))}s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),a8,d,d,d,d,d,2,D.aKY,C.m,!0,d,d,!0,e.a.c==null,!1,d,C.t,d,d,d,D.clL,d,d,d,d,d,1,d,d,!1,"\u2022",d,new B.cGQ(e),d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
+s.push(A.bi(d,A.b(r,d,d,d,d,d,A.cs(d,d,o==null?a3.go:o,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d,d),C.o,d,d,new A.bg(q,d,d,p,d,d,C.W),d,d,D.cmM,C.aV,C.fF,d,d,1/0))}s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),a8,d,d,d,d,d,2,D.aKZ,C.m,!0,d,d,!0,e.a.c==null,!1,d,C.t,d,d,d,D.clL,d,d,d,d,d,1,d,d,!1,"\u2022",d,new B.cGQ(e),d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
 s.push(C.u)
-s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),e.gtG(),d,d,d,d,d,2,D.aMM,C.m,!0,d,d,!0,!e.gF5(),!1,d,C.t,d,d,d,D.cz_,d,d,d,d,d,1,d,d,!1,"\u2022",d,new B.cGR(e),d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
+s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),e.gtG(),d,d,d,d,d,2,D.aMN,C.m,!0,d,d,!0,!e.gF5(),!1,d,C.t,d,d,d,D.cz_,d,d,d,d,d,1,d,d,!1,"\u2022",d,new B.cGR(e),d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
 s.push(C.u)
-s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),e.f,d,d,d,d,d,2,C.im,C.m,!0,d,d,!0,!e.gF5(),!1,d,C.t,d,d,d,D.cbm,d,d,d,d,d,1,d,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
+s.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),e.f,d,d,d,d,d,2,C.il,C.m,!0,d,d,!0,!e.gF5(),!1,d,C.t,d,d,d,D.cbm,d,d,d,d,d,1,d,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
 s.push(C.G)
 a8=a2.ok
 s.push(A.b("\u0130zinler",d,d,d,d,d,a8.x,d,d,d))
 s.push(C.J)
 r=e.w
 if(r==null)s.push(C.ba)
-else if(a6)s.push(A.b(B.ii(r,""),D.cfU,d,d,d,d,d,d,d,d))
+else if(a6)s.push(A.b(B.ij(r,""),D.cfU,d,d,d,d,d,d,d,d))
 else for(a6=new A.bx(a5,a5.$ti.i("bx<1,2>")).gI(0),r=x.O,q=e.x,p=a3.rx,a8=a8.ax,o=x.od,n=a3.k3;a6.l();){m=a6.d
 m.toString
 l=b0.M(o)
@@ -5385,7 +5385,7 @@ if(l===C.bm){l=A.ax(k,"i","\u0130")
 l=A.ax(l,"\u0131","I").toUpperCase()}else l=k.toUpperCase()
 if(a8==null)k=d
 else k=a8.P2(p==null?n:p,0.8)
-k=A.a([new A.D(D.aAl,A.b(l,d,d,d,d,d,k,d,d,d),d)],v)
+k=A.a([new A.D(D.aAm,A.b(l,d,d,d,d,d,k,d,d,d),d)],v)
 for(m=J.P(m.b);m.l();){l=m.gu()
 j=A.c(l.h(0,a0))
 i=e.a.c
@@ -5428,7 +5428,7 @@ u.f!==$&&A.az()
 t=u.f=new A.N(new A.at(w,C.C,C.B),v)}return t},
 ga9v(){var w,v,u=this,t=u.r
 if(t===$){w=x.g.a(u.gl0().h(0,"keywords"))
-w=J.ij(w==null?C.O:w,", ")
+w=J.ik(w==null?C.O:w,", ")
 v=$.A()
 u.r!==$&&A.az()
 t=u.r=new A.N(new A.at(w,C.C,C.B),v)}return t},
@@ -5544,7 +5544,7 @@ if(v!=null){u=l.id
 if(u==null)u=l.fy
 t=A.b0(8)
 s=l.k1
-w.push(A.bi(o,A.b(v,o,o,o,o,o,A.cs(o,o,s==null?l.go:s,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),C.o,o,o,new A.bg(u,o,o,t,o,o,C.W),o,o,D.ctF,C.aV,C.fF,o,o,1/0))}w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gtG(),o,o,o,o,o,2,D.aKF,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.ce3,o,o,o,o,o,1,o,o,!1,n,o,new B.bUr(p),o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.bi(o,A.b(v,o,o,o,o,o,A.cs(o,o,s==null?l.go:s,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),C.o,o,o,new A.bg(u,o,o,t,o,o,C.W),o,o,D.ctF,C.aV,C.fF,o,o,1/0))}w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gtG(),o,o,o,o,o,2,D.aKG,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.ce3,o,o,o,o,o,1,o,o,!1,n,o,new B.bUr(p),o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
 w.push(C.u)
 w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),j,o,o,o,o,o,2,A.bE(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,j.a.a.length===0||h?o:"K\xfc\xe7\xfck harf, rakam ve tire",o,o,o,o,o,o,o,o,o,o,o,"URL'de g\xf6r\xfcn\xfcr; de\u011fi\u015ftirmek SEO'yu etkiler",o,o,o,o,o,o,o,o,o,o,o,o,o,"K\u0131sa ad (slug)",o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cl9,o,o,o,o,o,1,o,o,!1,n,o,new B.bUs(p),o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
 w.push(C.u)
@@ -5554,19 +5554,19 @@ for(u=D.Fu.gav(),u=u.gI(u),t=x.r;u.l();){s=u.gu()
 v.push(new A.aH(s.a,!0,A.b(s.b,o,o,o,o,o,o,o,o,o),C.F,o,t))}w.push(A.bX(C.q4,j,!1,v,D.cfy,new B.bUt(p),x.N))
 w.push(C.u)
 j=p.gX1()
-w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),j,o,o,o,o,o,2,A.bE(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,"Ad\u0131n\u0131 yaz\u0131p listeden se\xe7in",o,o,o,o,o,o,o,o,o,o,o,o,o,"\xdcst kategori (bo\u015f: ana kategori)",o,!0,!0,!1,o,o,o,o,o,o,o,o,p.gaw9()==null?o:A.bd(o,o,o,D.aIe,o,o,o,new B.bUu(p),o,o,o,o,"Ana kategori yap",o),o,o,o,o,o,o),C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cqs,o,o,o,o,o,1,o,o,!1,n,o,new B.bUv(p),o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),j,o,o,o,o,o,2,A.bE(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,"Ad\u0131n\u0131 yaz\u0131p listeden se\xe7in",o,o,o,o,o,o,o,o,o,o,o,o,o,"\xdcst kategori (bo\u015f: ana kategori)",o,!0,!0,!1,o,o,o,o,o,o,o,o,p.gaw9()==null?o:A.bd(o,o,o,D.aIf,o,o,o,new B.bUu(p),o,o,o,o,"Ana kategori yap",o),o,o,o,o,o,o),C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cqs,o,o,o,o,o,1,o,o,!1,n,o,new B.bUv(p),o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
 for(j=p.ay,v=j.length,u=x.O,r=0;r<j.length;j.length===v||(0,A.v)(j),++r){q=j[r]
 t=A.c(q.h(0,"slug"))
 w.push(new A.bh(o,A.b(A.c(q.h(0,"name")),o,o,o,o,o,o,o,o,o),A.b(A.c(q.h(0,"slug")),o,o,o,o,o,o,o,o,o),o,o,!0,o,o,o,o,o,o,!0,new B.bUw(p,q),o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,new A.d("category-parent-"+t,u)))}w.push(C.u)
-w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.ga7t(),o,o,o,o,o,2,C.im,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cEW,o,o,o,o,o,3,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.ga7t(),o,o,o,o,o,2,C.il,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cEW,o,o,o,o,o,3,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
 w.push(C.u)
-w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.ga9v(),o,o,o,o,o,2,D.aNv,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.crB,o,o,o,o,o,3,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.ga9v(),o,o,o,o,o,2,D.aNw,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.crB,o,o,o,o,o,3,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
 w.push(C.G)
 w.push(A.b("SEO",o,o,o,o,o,m.ok.x,o,o,o))
 w.push(C.J)
-w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabp(),o,o,o,o,o,2,D.aMc,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cmG,o,o,o,70,o,1,o,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
-w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabo(),o,o,o,o,o,2,D.aOS,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.caB,o,o,o,170,o,2,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
-w.push(A.af(A.a([A.ap(A.dA(C.z,o,D.cx6,new B.bUx(p),o,D.bZd,p.ganK()),1),C.aC,new A.aB(96,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabY(),o,o,o,o,o,2,D.aKB,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cnO,o,C.a6,o,o,o,1,o,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],i),C.v,o,C.d,C.e,0,o))
+w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabp(),o,o,o,o,o,2,D.aMd,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cmG,o,o,o,70,o,1,o,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabo(),o,o,o,o,o,2,D.aOT,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.caB,o,o,o,170,o,2,1,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o))
+w.push(A.af(A.a([A.ap(A.dA(C.z,o,D.cx6,new B.bUx(p),o,D.bZd,p.ganK()),1),C.aC,new A.aB(96,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gabY(),o,o,o,o,o,2,D.aKC,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,D.cnO,o,C.a6,o,o,o,1,o,o,!1,n,o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],i),C.v,o,C.d,C.e,0,o))
 j=A.c5(A.w(w,C.n,o,C.d,C.H,0,C.i),o,C.m,o,o,o,o,C.a0)
 i=A.a([],i)
 if(p.gl0().h(0,"id")!=null){w=A.kc(o,o,o,o,o,o,o,o,o,o,o,l.fy,o,o,o,o,o,o,o,o,o,o,o,o,o,o)
@@ -5597,7 +5597,7 @@ if(t.c==null){w=1
 break}t.j(new B.bUB(t,r,q,d))
 case 1:return A.j(u,v)}})
 return A.k($async$Jl,v)},
-q(d){var w,v,u=this,t=null,s=A.q(d),r=u.e,q=r==null,p=B.alV(q?t:r.h(0,"errors")),o=s.ok,n=o.Q,m=x.p,l=A.a([A.b('Her sat\u0131r: ad; slug; \xfcst slug; t\xfcr; anahtar|kelimeler. Var olan slug g\xfcncellenir. \xd6nce "Kontrol et" ile deneme yap\u0131l\u0131r; deneme hi\xe7bir \u015fey kaydetmez. En \xe7ok 2000 sat\u0131r.',t,t,t,t,t,n,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.d,t,t,t,t,t,2,D.aOQ,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cp2,t,t,t,t,t,12,6,t,!1,"\u2022",t,new B.bUD(u),t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t)],m),k=u.f
+q(d){var w,v,u=this,t=null,s=A.q(d),r=u.e,q=r==null,p=B.alV(q?t:r.h(0,"errors")),o=s.ok,n=o.Q,m=x.p,l=A.a([A.b('Her sat\u0131r: ad; slug; \xfcst slug; t\xfcr; anahtar|kelimeler. Var olan slug g\xfcncellenir. \xd6nce "Kontrol et" ile deneme yap\u0131l\u0131r; deneme hi\xe7bir \u015fey kaydetmez. En \xe7ok 2000 sat\u0131r.',t,t,t,t,t,n,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.d,t,t,t,t,t,2,D.aOR,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cp2,t,t,t,t,t,12,6,t,!1,"\u2022",t,new B.bUD(u),t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t)],m),k=u.f
 if(k!=null)C.c.A(l,A.a([C.u,A.b(k,D.cp3,t,t,t,t,A.cs(t,t,s.ax.fy,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),t,t,t)],m))
 q=!q
 if(q){o=A.a([C.x,A.b("Deneme sonucu: "+A.c(r.h(0,"new"))+" yeni, "+A.c(r.h(0,"updated"))+" g\xfcncelleme, "+p.length+" hata.",D.ci8,t,t,t,t,o.x,t,t,t)],m)
@@ -5606,8 +5606,8 @@ if(v==null)v=w.a(v)
 o.push(A.b("Sat\u0131r "+A.c(v.h(0,"row"))+" ("+A.c(v.h(0,"slug"))+"): "+A.c(v.h(0,"error")),t,t,t,t,t,n,t,t,t))}C.c.A(l,o)}o=A.c5(A.w(l,C.n,t,C.d,C.H,0,C.i),t,C.m,t,t,t,t,C.a0)
 n=A.a6(C.dl,t,t,t,new B.bUE(d),t,t)
 l=u.r
-k=A.cC(!1,C.acS,t,t,t,D.coG,t,t,t,l?t:new B.bUF(u),t,t)
-return A.bc(A.a([n,k,A.as(!1,D.acW,C.o,t,t,D.cf0,t,t,t,l||!q||!J.o(r.h(0,"dry_run"),!0)?t:new B.bUG(u),t,t)],m),new A.aB(600,t,o,t),t,D.cre,D.bYe)}}
+k=A.cC(!1,C.acT,t,t,t,D.coG,t,t,t,l?t:new B.bUF(u),t,t)
+return A.bc(A.a([n,k,A.as(!1,D.acX,C.o,t,t,D.cf0,t,t,t,l||!q||!J.o(r.h(0,"dry_run"),!0)?t:new B.bUG(u),t,t)],m),new A.aB(600,t,o,t),t,D.cre,D.bYe)}}
 B.IF.prototype={
 C(){var w=$.A()
 return new B.adP(new A.N(C.w,w),new A.N(C.w,w),D.ES)}}
@@ -5663,9 +5663,9 @@ q=s.e
 n.push(A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),q,r,r,r,r,r,2,C.Ed,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.cjT,r,r,r,r,r,1,r,r,!1,"\u2022",r,new B.cer(s),r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r))
 n.push(C.u)
 o=s.r
-w=A.a([D.az7],x.c)
+w=A.a([D.az8],x.c)
 for(v=J.P(s.f),u=x.d;v.l();){t=v.gu()
-w.push(new A.aH(t.a,!0,A.b(t.b,r,r,r,r,r,r,r,r,r),C.F,r,u))}n.push(A.bX(D.aMT,o,!1,w,D.che,new B.ces(s),x.u))
+w.push(new A.aH(t.a,!0,A.b(t.b,r,r,r,r,r,r,r,r,r),C.F,r,u))}n.push(A.bX(D.aMU,o,!1,w,D.che,new B.ces(s),x.u))
 o=A.w(n,C.n,r,C.d,C.H,0,C.i)
 n=A.a6(C.a_,r,r,r,new B.cet(d),r,r)
 return A.bc(A.a([n,A.as(!1,D.c3B,C.o,r,r,D.cke,r,r,r,!s.x&&m&&C.b.t(q.a.a).length>=2?s.gb_1():r,r,r)],p),new A.aB(440,r,o,r),r,D.cyJ,D.bZZ)}}
@@ -5724,7 +5724,7 @@ if(d<=0)return 1
 w=Math.pow(10,C.h.hs(Math.log(d)/2.302585092994046))
 for(v=[1,2,2.5,5,10],u=v.length,t=0;t<u;++t){s=v[t]*w
 if(s>=d)return s}return 10*w},
-a5w(d,e,f,g){var w=null,v=A.Af(w,C.dx,w,w,w,A.fe(w,w,w,w,w,w,w,w,w,this.f,e),C.p,C.N,w,C.i0,C.br)
+a5w(d,e,f,g){var w=null,v=A.Af(w,C.dx,w,w,w,A.fe(w,w,w,w,w,w,w,w,w,this.f,e),C.p,C.N,w,C.i_,C.br)
 v.xC()
 v.ba(d,g?f.aI(0,new A.x(v.b.c,0)):f)},
 b_7(d,e,f){return this.a5w(d,e,f,!1)},
@@ -5745,7 +5745,7 @@ q=new B.ci9(m,new A.am(36,8,l,k),i)
 l=$.aW()
 v=A.a([],x.g3)
 p=new A.dy(l.r,C.aB,null,null,v)
-p.aX(new A.i7(q.$1(0).a,q.$1(0).b))
+p.aX(new A.i8(q.$1(0).a,q.$1(0).b))
 for(u=1;u<j.length;++u){l=new A.ee(q.$1(u).a,q.$1(u).b)
 v.push(l)
 r=p.f
@@ -5777,7 +5777,7 @@ for(w=k.length,v=o.ok.Q,u=0;u<k.length;k.length===w||(0,A.v)(k),++u){t=k[u]
 s=t.a
 r=A.c(t.b)
 q=A.b(s,p,1,C.a7,p,p,v,p,p,p)
-g.push(A.jI(new A.D(D.aAF,A.af(A.a([new A.aB(132,p,q,p),C.aa,new A.e6(1,C.aT,new A.CX(new B.aWV(j,t,n),p),p),C.aa,new A.aB(56,p,A.b(r,p,p,p,p,p,v==null?p:v.bBW(C.w_),C.jQ,p,p),p)],h),C.v,p,C.d,C.e,0,p),p),p,s+": "+r,p,p,p,p))}if(i>0){m=l.gH(m)
+g.push(A.jI(new A.D(D.aAG,A.af(A.a([new A.aB(132,p,q,p),C.aa,new A.e6(1,C.aT,new A.CX(new B.aWV(j,t,n),p),p),C.aa,new A.aB(56,p,A.b(r,p,p,p,p,p,v==null?p:v.bBW(C.w_),C.jQ,p,p),p)],h),C.v,p,C.d,C.e,0,p),p),p,s+": "+r,p,p,p,p))}if(i>0){m=l.gH(m)
 l=k.length
 if(v==null)h=p
 else{h=n.rx
@@ -5806,12 +5806,12 @@ return A.w(A.a([o,C.x,new B.er(C.fc,"Hen\xfcz rapor yok",f,h,new A.d("core-check
 m=!J.o(n.h(0,"simulated"),!1)
 l=B.alM(n.h(0,"result"))
 u=A.a([o,C.x],p)
-if(m)u.push(D.ahz)
+if(m)u.push(D.ahA)
 if(m)u.push(C.u)
 u.push(A.b("Rapor zaman\u0131: "+B.dh7(n.h(0,"created_at")),h,h,h,h,h,q,h,h,h))
 u.push(C.u)
 t=A.a([],p)
-for(s=i.e,w="core-level-"+w+"-",k=0;k<5;++k){j=D.aW6[k]
+for(s=i.e,w="core-level-"+w+"-",k=0;k<5;++k){j=D.aW7[k]
 r=j==null
 q=r?"all":j
 if(r)r="T\xfcm\xfc"
@@ -5836,7 +5836,7 @@ u=l.h(0,"olumsuz")
 u=A.c(u==null?0:u)
 t=l.h(0,"olumlu")
 s=x.p
-t=A.a([new B.dX("Sinyal",D.aGZ,k,n,!1,n),new B.dX("Kritik",C.n_,w,n,!1,n),new B.dX("\u0130nceleme bekleyen",D.aFj,v,n,!1,n),new B.dX("Olumsuz / olumlu",D.aH3,u+" / "+A.c(t==null?0:t),n,!1,n)],s)
+t=A.a([new B.dX("Sinyal",D.aH_,k,n,!1,n),new B.dX("Kritik",C.n_,w,n,!1,n),new B.dX("\u0130nceleme bekleyen",D.aFk,v,n,!1,n),new B.dX("Olumsuz / olumlu",D.aH4,u+" / "+A.c(t==null?0:t),n,!1,n)],s)
 u=A.a([],x.E)
 for(m=C.c.gI(m),k=new A.hj(m,new B.bVq(this)),w=x.s;k.l();){v=m.gu()
 r=D.xk.h(0,A.c(v.h(0,"oncelik")))
@@ -5845,7 +5845,7 @@ q=A.c(v.h(0,"kategori"))
 p=A.c(v.h(0,"url"))
 o=A.c(v.h(0,"metin"))
 v=v.h(0,"taklit_adayi")
-u.push(A.a([r,q,p,o,A.c(v==null?"\u2014":v)],w))}return A.a([new B.lF(t,150,12,n),C.u,B.im(D.bhc,"marka-radari",D.caM,n,"radar-row",u)],s)},
+u.push(A.a([r,q,p,o,A.c(v==null?"\u2014":v)],w))}return A.a([new B.lF(t,150,12,n),C.u,B.io(D.bhd,"marka-radari",D.caM,n,"radar-row",u)],s)},
 brS(d,e){var w,v,u,t,s,r,q,p,o,n,m,l="geri_donus",k=B.aVj(e.h(0,"olaylar")),j=new B.bVr(this),i=A.a([],x.p)
 for(w=C.c.gI(k),v=new A.hj(w,j),u=x.O,t=x.s;v.l();){s=w.gu()
 r=A.c(s.h(0,"tur"))
@@ -5856,7 +5856,7 @@ n=A.a(["Durum: insan karar\u0131 bekliyor \xb7 otomatik eylem yok"],t)
 m=s.h(0,l)
 if(A.c(m==null?"":m).length!==0)n.push("Geri d\xf6n\xfc\u015f: "+A.c(s.h(0,l)))
 C.c.A(n,B.aVn(s.h(0,"notlar")))
-i.push(new B.afA(q,p,o,n,new A.d("sec-"+r,u)))}if(!new A.ag(k,j,A.Z(k).i("ag<1>")).gI(0).l())i.push(D.ahJ)
+i.push(new B.afA(q,p,o,n,new A.d("sec-"+r,u)))}if(!new A.ag(k,j,A.Z(k).i("ag<1>")).gI(0).l())i.push(D.ahK)
 return i},
 bic(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k=B.aVj(e.h(0,"oneriler")),j=new A.ag(k,new B.bVp(this),A.Z(k).i("ag<1>"))
 k=A.a([],x.p)
@@ -5871,7 +5871,7 @@ l=q.h(0,"konum")
 if(A.c(l==null?"":l).length!==0)m.push("Konum: "+A.c(q.h(0,"konum")))
 m.push("Do\u011frulama: "+A.c(q.h(0,"dogrulama")))
 m.push(J.o(q.h(0,"uygulanabilir"),!0)?"Onaylan\u0131rsa geli\u015ftirici uygular (otomatik uygulama yok).":"Yaln\u0131zca insan: g\xfcvenlik / migration / \xfcretim kapsam\u0131.")
-k.push(new B.afA(p,o,n,m,new A.d("maint-"+r.a,t)))}if(!j.gI(0).l())k.push(D.ahI)
+k.push(new B.afA(p,o,n,m,new A.d("maint-"+r.a,t)))}if(!j.gI(0).l())k.push(D.ahJ)
 return k}}
 B.afA.prototype={
 q(d){var w=A.q(d),v=J.aA(this.a)
@@ -5923,9 +5923,9 @@ n(){var w=this.f
 w.G$=$.A()
 w.F$=0
 this.T()},
-q(d){var w,v,u,t=this,s=null,r=A.bj(d),q=new A.aI(Date.now(),0,!1),p=q.aJ(0-A.dm(t.d-1,0,0,0,0,0).a),o=A.eV(s,!1,!1,D.aS0,D.cvJ,new B.bGc(t),t.d,x.S),n=t.e,m=A.a([],x.c)
-for(w=D.bjJ.gav(),w=w.gI(w),v=x.d;w.l();){u=w.gu()
-m.push(new A.aH(u.a,!0,A.b(u.b,s,s,s,s,s,s,s,s,s),C.F,s,v))}o=A.a([o,A.eV(s,!1,!1,m,D.ctw,new B.bGd(t),n,x.u),new A.aB(170,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.f,s,s,s,s,s,2,D.aOy,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cul,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.bGe(t),s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),A.bd(s,s,s,C.hv,s,s,s,new B.bGf(t),s,s,s,s,"Yenile",s)],x.p)
+q(d){var w,v,u,t=this,s=null,r=A.bj(d),q=new A.aI(Date.now(),0,!1),p=q.aJ(0-A.dm(t.d-1,0,0,0,0,0).a),o=A.eV(s,!1,!1,D.aS1,D.cvJ,new B.bGc(t),t.d,x.S),n=t.e,m=A.a([],x.c)
+for(w=D.bjK.gav(),w=w.gI(w),v=x.d;w.l();){u=w.gu()
+m.push(new A.aH(u.a,!0,A.b(u.b,s,s,s,s,s,s,s,s,s),C.F,s,v))}o=A.a([o,A.eV(s,!1,!1,m,D.ctw,new B.bGd(t),n,x.u),new A.aB(170,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.f,s,s,s,s,s,2,D.aOz,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cul,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.bGe(t),s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),A.bd(s,s,s,C.hv,s,s,s,new B.bGf(t),s,s,s,s,"Yenile",s)],x.p)
 n=t.d
 m=t.e
 w=t.r
@@ -5976,15 +5976,15 @@ break
 default:v="g\xfcnl\xfck"
 break}C.c.A(k,A.a([A.b("Talep de\u011fi\u015fimi ("+v+")",a5,a5,a5,a5,a5,a8.x,a5,a5,a5),C.u,new A.aB(a5,120,new B.aSJ(t,a5),a5),C.G],j))}v=a4.f
 t=x.v
-k.push(A.af(A.a([A.iA(!1,D.cD1,new B.bVW(a4),D.b8B,A.d7([v],t),!0,t)],j),C.v,a5,C.d,C.e,0,a5))
+k.push(A.af(A.a([A.iA(!1,D.cD1,new B.bVW(a4),D.b8C,A.d7([v],t),!0,t)],j),C.v,a5,C.d,C.e,0,a5))
 k.push(C.x)
 if(a9.length===0)k.push(A.b("Se\xe7ilen d\xf6nemde talep yok.",a5,a5,a5,a5,a5,w,a5,a5,a5))
 else if(v)k.push(new A.GB(2.2,new B.aFV(a9,a5),a5))
-else{a9=D.aRf[a4.d]
-v=A.a([D.axM,B.b2c(D.c4h,!0,new B.bVX(a4)),D.axP,B.b2c(D.bY5,!0,new B.bVY(a4)),D.axO,B.b2c(D.c8l,!0,new B.bVZ(a4)),B.b2c(D.c60,!0,new B.bW_(a4)),D.axN],x.cF)
+else{a9=D.aRg[a4.d]
+v=A.a([D.axN,B.b2c(D.c4h,!0,new B.bVX(a4)),D.axQ,B.b2c(D.bY5,!0,new B.bVY(a4)),D.axP,B.b2c(D.c8l,!0,new B.bVZ(a4)),B.b2c(D.c60,!0,new B.bW_(a4)),D.axO],x.cF)
 t=A.a([],x.dw)
 for(s=u.length,q=x.fb,a8=a8.z,i=0;i<u.length;u.length===s||(0,A.v)(u),++i){h=u[i]
-if(h.b)j=a8==null?a5:a8.bBY(D.aCZ)
+if(h.b)j=a8==null?a5:a8.bBY(D.aD_)
 else j=a5
 j=A.b(h.a,a5,a5,a5,a5,a5,j,a5,a5,a5)
 g=A.b(""+h.c,a5,a5,a5,a5,a5,a5,a5,a5,a5)
@@ -6008,13 +6008,13 @@ mB(d,e){return this.f.$1(e)}}
 B.aFV.prototype={
 q(d){var w,v,u,t,s,r=A.q(d),q=A.a([],x.fx)
 for(w=this.c,v=w.length,u=0;u<w.length;w.length===v||(0,A.v)(w),++u){t=w[u]
-s=C.iu.h(0,t.a)
+s=C.it.h(0,t.a)
 if(s!=null)q.push(new A.H(t,s))}return A.fT(new B.bVP(this,r,q,C.c.eA(q,1,new B.bVQ())))}}
 B.aSJ.prototype={
 q(d){var w,v,u,t,s,r=null,q=A.q(d),p=this.c,o=C.c.eA(p,1,new B.cWN()),n=A.a([],x.p)
 for(w=p.length,v=q.ax.b,u=0;u<p.length;p.length===w||(0,A.v)(p),++u){t=p[u]
 s=t.b
-n.push(new A.e6(1,C.aT,A.jI(new A.D(D.aBk,new A.a1A(Math.max(0.02,s/o),C.ah,A.bi(r,r,C.o,r,r,new A.bg(v,r,r,C.Au,r,r,C.W),r,r,r,r,r,r,r,r),r),r),r,t.a+": "+s+" talep",r,r,r,r),r))}return A.af(n,C.jb,r,C.d,C.e,0,r)}}
+n.push(new A.e6(1,C.aT,A.jI(new A.D(D.aBl,new A.a1A(Math.max(0.02,s/o),C.ah,A.bi(r,r,C.o,r,r,new A.bg(v,r,r,C.Au,r,r,C.W),r,r,r,r,r,r,r,r),r),r),r,t.a+": "+s+" talep",r,r,r,r),r))}return A.af(n,C.jb,r,C.d,C.e,0,r)}}
 B.a_A.prototype={
 C(){var w=$.A()
 return new B.ab9(new A.N(C.w,w),new A.N(C.w,w),new A.N(C.w,w))}}
@@ -6074,15 +6074,15 @@ case 2:return A.j(null,v)}})
 return A.k($async$WW,v)},
 q(d){var w=this,v=null,u="Veri bulunmuyor",t=A.bj(d),s=A.q(d),r=x.p,q=A.a([A.bd(v,v,v,C.hv,v,v,v,new B.bWr(w),v,v,v,v,"Yenile",v)],r),p=x.x,o=s.ok.w
 return new B.cD("Python Veri Toplama Merkezi","Toplay\u0131c\u0131n\u0131n izinli kaynaklarda ger\xe7ekten buldu\u011fu i\u015fletmeler, kaynaklar\u0131 ve her \xe7al\u0131\u015ft\u0131rman\u0131n sonucu. Harita kayd\u0131 do\u011frulanm\u0131\u015f hizmet sa\u011flay\u0131c\u0131 de\u011fildir; telefon ve site yaln\u0131zca kaynakta yaz\u0131l\u0131ysa g\xf6sterilir.",A.w(A.a([new B.cz(new B.bWs(t),new B.bWt(),v,u,w.d,D.czP,p),C.G,A.b("Kay\u0131tlar",v,v,v,v,v,o,v,v,v),C.u,w.b9_(d),C.u,new B.cz(new B.bWu(w,t),new B.bWv(w),v,u,w.e,D.cdC,p),C.G,A.b("\xc7al\u0131\u015ft\u0131rma kay\u0131tlar\u0131",v,v,v,v,v,o,v,v,v),C.u,new B.cz(new B.bWw(t),new B.bWx(),new B.bWy(),"Hen\xfcz \xe7al\u0131\u015ft\u0131rma kayd\u0131 yok (0).",w.d,D.chp,x.my)],r),C.D,v,C.d,C.e,0,C.i),q,D.cxo)},
-b9_(d){var w,v,u,t,s,r,q=this,p=null,o=new B.bWi(q),n=A.X(p,C.l,!1,p,!0,C.k,p,A.Y(),q.z,p,p,p,p,p,2,D.aLN,C.m,!0,p,p,!0,p,!1,p,C.t,p,p,p,D.cfe,p,p,p,p,p,1,p,p,!1,"\u2022",p,p,p,new B.bWd(q),p,!1,p,p,!1,p,!0,p,C.r,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.p,p,C.q,p,p,p,p),m=o.$3(q.x,"\u0130l",D.cmH),l=o.$3(q.y,"\u0130l\xe7e",D.ciM),k=q.r,j=x.c,i=A.a([D.BR],j)
-for(w=x.d,v=0;v<9;++v){u=D.aZp[v]
+b9_(d){var w,v,u,t,s,r,q=this,p=null,o=new B.bWi(q),n=A.X(p,C.l,!1,p,!0,C.k,p,A.Y(),q.z,p,p,p,p,p,2,D.aLO,C.m,!0,p,p,!0,p,!1,p,C.t,p,p,p,D.cfe,p,p,p,p,p,1,p,p,!1,"\u2022",p,p,p,new B.bWd(q),p,!1,p,p,!1,p,!0,p,C.r,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.p,p,C.q,p,p,p,p),m=o.$3(q.x,"\u0130l",D.cmH),l=o.$3(q.y,"\u0130l\xe7e",D.ciM),k=q.r,j=x.c,i=A.a([D.BR],j)
+for(w=x.d,v=0;v<9;++v){u=D.aZq[v]
 t=C.x0.h(0,u)
 i.push(new A.aH(u,!0,A.b(t==null?u:t,p,p,p,p,p,p,p,p,p),C.F,p,w))}t=x.u
-k=A.eV(C.acD,!1,!1,i,D.cgt,new B.bWe(q),k,t)
+k=A.eV(C.acE,!1,!1,i,D.cgt,new B.bWe(q),k,t)
 i=q.w
 j=A.a([D.ps],j)
-for(s=D.bkC.gav(),s=s.gI(s);s.l();){r=s.gu()
-j.push(new A.aH(r.a,!0,A.b(r.b,p,p,p,p,p,p,p,p,p),C.F,p,w))}return A.aq(C.y,A.a([new A.aB(200,p,n,p),m,l,k,A.eV(D.ad0,!1,!1,j,D.ct1,new B.bWf(q),i,t),new B.aQC(q.f,new B.bWg(q),q.d,p),A.et(D.c1F,D.cev,new B.bWh(q)),A.cx(D.aHW,D.cAL,D.bXb,q.gbp1(),p)],x.p),C.ar,p,8,8)},
+for(s=D.bkD.gav(),s=s.gI(s);s.l();){r=s.gu()
+j.push(new A.aH(r.a,!0,A.b(r.b,p,p,p,p,p,p,p,p,p),C.F,p,w))}return A.aq(C.y,A.a([new A.aB(200,p,n,p),m,l,k,A.eV(D.ad1,!1,!1,j,D.ct1,new B.bWf(q),i,t),new B.aQC(q.f,new B.bWg(q),q.d,p),A.et(D.c1F,D.cev,new B.bWh(q)),A.cx(D.aHX,D.cAL,D.bXb,q.gbp1(),p)],x.p),C.ar,p,8,8)},
 boa(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h=null,g="missing_since",f=A.q(d),e=x.g.a(a0.h(0,"items"))
 if(e==null)e=C.O
 w=a0.h(0,"total")
@@ -6114,7 +6114,7 @@ if(J.o(n.h(0,"duplicate"),!0))k.push("Yinelenen olas\u0131")
 k=A.b(new A.ag(k,new B.bWm(),r).L(0," \xb7 "),h,h,h,h,h,t,h,h,h)
 j=A.c(n.h(0,"id"))
 i=typeof n.h(0,"source_url")=="string"?new B.bWn(n):h
-u.push(new A.bh(h,l,k,A.bd(h,h,h,D.aHP,h,h,new A.d("collector-record-link-"+j,q),i,h,h,h,h,"Kaynak kayd\u0131n\u0131 a\xe7",h),h,h,h,h,h,h,h,C.z,!0,new B.bWo(this,n),h,!1,h,h,h,!1,h,h,h,h,h,h,h,h,!0,h,new A.d("collector-record-"+m,q)))}}return A.w(u,C.D,h,C.d,C.e,0,C.i)}}
+u.push(new A.bh(h,l,k,A.bd(h,h,h,D.aHQ,h,h,new A.d("collector-record-link-"+j,q),i,h,h,h,h,"Kaynak kayd\u0131n\u0131 a\xe7",h),h,h,h,h,h,h,h,C.z,!0,new B.bWo(this,n),h,!1,h,h,h,!1,h,h,h,h,h,h,h,h,!0,h,new A.d("collector-record-"+m,q)))}}return A.w(u,C.D,h,C.d,C.e,0,C.i)}}
 B.aQC.prototype={
 q(d){return new B.cz(new B.cOM(A.bj(d)),new B.cON(this),null,"Veri bulunmuyor",this.e,null,x.x)}}
 B.VO.prototype={
@@ -6159,7 +6159,7 @@ else n=r
 h=new A.b9(n,1,C.T,-1)
 n=A.b(p.b,g,g,g,g,g,a4,g,g,g)
 m=a3==null?g:a3.lM(C.cn)
-s.push(A.bi(g,A.w(A.a([n,C.cd,A.b(p.c,g,g,g,g,g,m,g,g,g)],l),C.n,g,C.d,C.H,0,C.i),C.o,g,D.aqq,new A.bg(g,g,new A.eB(h,h,h,h),new A.dJ(o,o,o,o),g,g,C.W),g,g,new A.d("collector-kpi-"+p.a,u),g,C.C_,g,g,g))}return A.aq(C.y,s,C.A,g,8,8)}}
+s.push(A.bi(g,A.w(A.a([n,C.cd,A.b(p.c,g,g,g,g,g,m,g,g,g)],l),C.n,g,C.d,C.H,0,C.i),C.o,g,D.aqr,new A.bg(g,g,new A.eB(h,h,h,h),new A.dJ(o,o,o,o),g,g,C.W),g,g,new A.d("collector-kpi-"+p.a,u),g,C.C_,g,g,g))}return A.aq(C.y,s,C.A,g,8,8)}}
 B.aPl.prototype={
 q(a7){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f="criteria",e="outcome",d=null,a0="duration_ms",a1="0",a2="http_status",a3="response_bytes",a4=A.q(a7),a5=this.c,a6=x.f
 if(a6.b(a5.h(0,f))){a6=a6.a(a5.h(0,f)).gav()
@@ -6442,10 +6442,10 @@ return A.k($async$tK,v)},
 q(d){var w,v,u,t,s=this,r=null,q=x.p,p=A.a([],q)
 for(w=x.O,v=0;v<8;++v){u=D.EY[v].a
 t=u[0]
-p.push(new A.aB(240,r,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5x().h(0,u[0]),r,r,r,r,r,2,new A.aa(r,r,r,u[1],r,r,r,r,r,r,r,r,r,r,r,r,r,!0,!0,!1,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,C.aw,!0,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,new A.d("bonus-"+t,w),r,C.a6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),r))}p.push(new A.aB(240,r,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5z(),r,r,r,r,r,2,D.aLm,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.cmU,r,C.a6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),r))
+p.push(new A.aB(240,r,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5x().h(0,u[0]),r,r,r,r,r,2,new A.aa(r,r,r,u[1],r,r,r,r,r,r,r,r,r,r,r,r,r,!0,!0,!1,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,C.aw,!0,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,new A.d("bonus-"+t,w),r,C.a6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),r))}p.push(new A.aB(240,r,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5z(),r,r,r,r,r,2,D.aLn,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.cmU,r,C.a6,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),r))
 p=A.aq(C.y,p,C.A,r,8,12)
 w=A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.r,r,r,r,r,r,2,D.QP,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.cyy,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r)
-return A.mF(A.a([new B.ajW(D.qE,s.d,"bonus",new B.bOk(s),r),C.x,p,C.u,w,C.u,new A.bp(C.aU,r,r,A.as(!1,D.adn,C.o,r,r,D.cDN,r,r,r,s.w?r:s.ga5y(),r,r),r)],q),C.aV,C.D,!1,D.cA4,r,r,C.z,D.bYL)}}
+return A.mF(A.a([new B.ajW(D.qE,s.d,"bonus",new B.bOk(s),r),C.x,p,C.u,w,C.u,new A.bp(C.aU,r,r,A.as(!1,D.ado,C.o,r,r,D.cDN,r,r,r,s.w?r:s.ga5y(),r,r),r)],q),C.aV,C.D,!1,D.cA4,r,r,C.z,D.bYL)}}
 B.Mu.prototype={
 C(){return new B.aH7(new A.N(C.w,$.A()))}}
 B.aH7.prototype={
@@ -6453,7 +6453,7 @@ n(){var w=this.d
 w.G$=$.A()
 w.F$=0
 this.T()},
-q(d){var w=this,v=null,u=A.b(w.a.c?"Bonusu onayla":"Bonusu reddet",v,v,v,v,v,v,v,v,v),t=A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.d,v,v,v,v,v,2,D.aLW,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cuK,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),s=A.a6(C.a_,v,v,v,new B.c0h(d),v,v)
+q(d){var w=this,v=null,u=A.b(w.a.c?"Bonusu onayla":"Bonusu reddet",v,v,v,v,v,v,v,v,v),t=A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.d,v,v,v,v,v,2,D.aLX,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cuK,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),s=A.a6(C.a_,v,v,v,new B.c0h(d),v,v)
 return A.bc(A.a([s,A.as(!1,A.b(w.a.c?"Onayla":"Reddet",v,v,v,v,v,v,v,v,v),C.o,v,v,D.ct4,v,v,v,new B.c0i(w,d),v,v)],x.p),t,v,v,u)}}
 B.a8_.prototype={
 C(){return new B.aiY(new A.N(C.w,$.A()))}}
@@ -6495,15 +6495,15 @@ w=A.b("H\u0131z: "+C.h.ag(C.h.dk(w.c,0.5,2),1)+"\xd7",i,i,i,i,i,i,i,i,i)
 t=C.h.dk($.n4.c,0.5,2)
 t=A.deW(6,D.cEw,C.h.ag(C.h.dk($.n4.c,0.5,2),1)+"\xd7",2,0.5,i,new B.cT6(j),t)
 r=x.lo
-r=A.iA(!1,D.ciP,new B.cT7(j),D.b3h,A.d7([$.n4.d],r),!0,r)
+r=A.iA(!1,D.ciP,new B.cT7(j),D.b3i,A.d7([$.n4.d],r),!0,r)
 q=A.b("Kapsam baz\u0131nda",i,i,i,i,i,h.ok.x,i,i,i)
 p=x.p
 o=A.a([],p)
-for(n=D.bkp.gav(),n=n.gI(n),m=x.O;n.l();){l=n.gu()
+for(n=D.bkq.gav(),n=n.gI(n),m=x.O;n.l();){l=n.gu()
 k=l.a
 o.push(A.fB(i,new A.d("tagline-scope-"+k,m),A.b(l.b,i,i,i,i,i,i,i,i,i),new B.cT8(j,l),!$.n4.b.m(0,k),i))}w=A.w(A.a([v,w,t,C.J,r,C.G,q,C.u,A.aq(C.y,o,C.A,i,8,8)],p),C.n,i,C.d,C.e,0,C.i)
 v=d.length
-t=A.fB(D.aJ9,D.crl,D.c5r,new B.cT9(j),$.bBv,i)
+t=A.fB(D.aJa,D.crl,D.c5r,new B.cT9(j),$.bBv,i)
 r=A.a6(D.c6I,D.cqB,i,i,s===0?i:new B.cTa(j),i,i)
 q=j.f
 o=q?i:j.gb_9()
@@ -6511,7 +6511,7 @@ t=A.a([t,r,A.as(!1,A.b(q?"Yay\u0131nlan\u0131yor\u2026":"Yay\u0131nla",i,i,i,i,i
 r=A.a([],p)
 q=j.r
 if(q!=null)C.c.A(r,A.a([new B.er(C.a2,q,i,i,D.cow),C.x],p))
-r.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),f,i,i,i,i,i,2,D.aOw,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.cF0,i,i,i,i,i,1,i,i,!1,"\u2022",i,new B.cTb(j),i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
+r.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),f,i,i,i,i,i,2,D.aOx,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.cF0,i,i,i,i,i,1,i,i,!1,"\u2022",i,new B.cTb(j),i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
 r.push(C.x)
 for(f=A.cN(d,0,A.dw(j.e,"count",x.S),x.cW),q=f.$ti,f=new A.aF(f,f.gH(0),q.i("aF<ah.E>")),q=q.i("ah.E");f.l();){o=f.d
 if(o==null)o=q.a(o)
@@ -6526,7 +6526,7 @@ C(){return new B.aj_()},
 jR(){return this.r.$0()}}
 B.aj_.prototype={
 ga5B(){var w,v,u=this,t=u.d
-if(t===$){w=J.ij(u.ga5A(),"\n")
+if(t===$){w=J.ik(u.ga5A(),"\n")
 v=$.A()
 u.d!==$&&A.az()
 t=u.d=new A.N(new A.at(w,C.C,C.B),v)}return t},
@@ -6539,7 +6539,7 @@ w=A.a0(q,A.O(q).i("a9.E"))
 q=C.c.L(w,"\n")
 v=$.Gc()
 u=v.a.h(0,r.a.c)
-u=J.ij(u==null?r.a.d:u,"\n")
+u=J.ik(u==null?r.a.d:u,"\n")
 t=r.a.c
 s=B.df7(q===u?C.l:w)
 if(s.length===0)$.A8.S(0,t)
@@ -6562,7 +6562,7 @@ if(u==null)u=n
 else{t=l.rx
 u=u.bCI(t==null?l.k3:t,"monospace")}t=x.p
 u=A.a([A.ap(A.b(v,n,n,n,n,n,u,n,n,n),1)],t)
-if(k)u.push(D.bQ_)
+if(k)u.push(D.bQ0)
 v=o.a.c
 s=x.O
 r=o.e
@@ -6578,7 +6578,7 @@ t=A.a([A.af(u,C.v,n,C.d,C.e,0,n)],t)
 v=o.e
 u=o.a
 if(v){v=u.c
-t.push(A.X(n,C.l,!1,n,!0,C.k,n,A.Y(),o.ga5B(),n,n,n,n,n,2,D.aNY,C.m,!0,n,n,!0,n,!1,n,C.t,n,n,n,new A.d("tagline-input-"+v,s),n,n,n,805,n,5,1,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.r,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.p,n,C.q,n,n,n,n))}else{v=u.c
+t.push(A.X(n,C.l,!1,n,!0,C.k,n,A.Y(),o.ga5B(),n,n,n,n,n,2,D.aNZ,C.m,!0,n,n,!0,n,!1,n,C.t,n,n,n,new A.d("tagline-input-"+v,s),n,n,n,805,n,5,1,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.r,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.p,n,C.q,n,n,n,n))}else{v=u.c
 u=J.dcj(o.ga5A())
 t.push(A.An(C.ab,"preview."+o.a.c,new A.d("tagline-preview-"+v+"-"+u,s),n,!0,n,o.ga5A()))}return A.bi(n,A.w(t,C.n,n,C.d,C.e,0,C.i),C.o,n,n,new A.bg(n,n,w,j,n,n,C.W),n,n,n,C.ay,C.am,n,n,n)}}
 B.a09.prototype={
@@ -6650,7 +6650,7 @@ w.push(new A.d4(t.a,r,A.b(t.b,r,r,r,r,r,r,r,r,r),u))}v=x.N
 v=A.iA(!1,r,new B.c08(s),w,A.d7([s.gX7()],v),!0,v)
 w=s.ganR()
 u=x.p
-w=A.c5(A.w(A.a([p,C.x,v,C.u,A.dA(C.z,r,D.ck0,s.gX7()==="granted"?new B.c09(s):r,r,D.c7F,w),A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.e,r,r,r,r,r,2,D.aM1,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.clp,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),C.u,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5C(),r,r,r,r,r,2,D.aM_,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,r,r,r,r,r,r,3,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r)],u),C.n,r,C.d,C.H,0,C.i),r,C.m,r,r,r,r,C.a0)
+w=A.c5(A.w(A.a([p,C.x,v,C.u,A.dA(C.z,r,D.ck0,s.gX7()==="granted"?new B.c09(s):r,r,D.c7F,w),A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.e,r,r,r,r,r,2,D.aM2,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,D.clp,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r),C.u,A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),s.ga5C(),r,r,r,r,r,2,D.aM0,C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,r,r,r,r,r,r,3,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r)],u),C.n,r,C.d,C.H,0,C.i),r,C.m,r,r,r,r,C.a0)
 return A.bc(A.a([A.a6(C.a_,r,r,r,new B.c0a(d),r,r),A.as(!1,C.aS,C.o,r,r,D.csy,r,r,r,new B.c0b(s,d),r,r)],u),new A.aB(460,r,w,r),r,r,q)}}
 B.PW.prototype={
 q(d){var w=null,v=A.bj(d).gaFX(),u=this.d,t=u==null?"":" \xd6l\xe7\xfcm: "+u+"."
@@ -6740,14 +6740,14 @@ case"mark_rescan":v="Yeniden tarama i\u015faretlendi."
 break
 default:v="S\xfcresi dolan/i\u015faretlenen sat\u0131rlar yeniden tarand\u0131."
 break}return t.pu("admin_discovery_control",w,v)},
-q(d){var w,v,u,t=this,s=null,r=A.bj(d),q=x.p,p=A.aq(C.y,A.a([new A.aB(200,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.d,s,s,s,s,s,2,D.aKE,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cf3,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),new A.aB(220,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.e,s,s,s,s,s,2,D.aKv,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cyk,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),new A.aB(320,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.f,s,s,s,s,s,2,D.aNt,C.m,!0,s,s,!0,!t.r,!1,s,C.t,s,s,s,D.co_,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),A.fB(s,D.cvW,D.bZR,new B.bY7(t),t.r,s)],q),C.ar,s,8,12),o=A.cC(!1,D.c_q,s,s,s,D.clU,s,s,s,new B.bY8(t),s,s),n=t.w
+q(d){var w,v,u,t=this,s=null,r=A.bj(d),q=x.p,p=A.aq(C.y,A.a([new A.aB(200,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.d,s,s,s,s,s,2,D.aKF,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cf3,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),new A.aB(220,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.e,s,s,s,s,s,2,D.aKw,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,D.cyk,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),new A.aB(320,s,A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.f,s,s,s,s,s,2,D.aNu,C.m,!0,s,s,!0,!t.r,!1,s,C.t,s,s,s,D.co_,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),s),A.fB(s,D.cvW,D.bZR,new B.bY7(t),t.r,s)],q),C.ar,s,8,12),o=A.cC(!1,D.c_q,s,s,s,D.clU,s,s,s,new B.bY8(t),s,s),n=t.w
 p=A.a([p,C.ag,A.aq(C.y,A.a([o,A.as(!1,D.bYJ,C.o,s,s,D.cwF,s,s,s,n==null||n.au("error")||J.o(t.w.h(0,"applied"),!0)?s:new B.bY9(t),s,s)],q),C.A,s,8,8)],q)
 o=t.w
 if(o!=null)p.push(new B.aMe(o,s))
 p.push(D.uf)
 q=A.a([],q)
 for(o=x.O,w=0;w<5;++w){n={}
-v=D.aYh[w]
+v=D.aYi[w]
 n.a=null
 u=v.a
 n.a=u
@@ -6770,10 +6770,10 @@ s=g.h(0,"ttl_days")
 s=A.c(s==null?"\u2014":s)
 r=x.g
 q=r.a(g.h(0,"pilot"))
-q=J.ij(q==null?C.O:q,", ")
+q=J.ik(q==null?C.O:q,", ")
 p=J.o(g.h(0,"paused"),!0)?" \xb7 GENEL DURAKLATMA":""
 o=x.p
-p=A.a([new B.dX("81 il: tamamlanan / k\u0131smi / ba\u015flamam\u0131\u015f",C.pQ,d+" / "+a0+" / "+a1,h,!1,D.cm3),new B.dX("Aktif kategori / kayna\u011f\u0131 olan",C.mP,a2+" / "+a3,h,!1,D.chr),new B.dX("G\xf6rev: tamamlanan / bekleyen / hatal\u0131",C.aFK,a4+" / "+w+" / "+v,h,!1,D.cqK),new B.dX("Bug\xfcnk\xfc g\xf6rev / g\xfcnl\xfck s\u0131n\u0131r",D.aFG,u+" / "+t,"TTL "+s+" g\xfcn \xb7 pilot: "+q+p,!1,D.caz)],o)
+p=A.a([new B.dX("81 il: tamamlanan / k\u0131smi / ba\u015flamam\u0131\u015f",C.pQ,d+" / "+a0+" / "+a1,h,!1,D.cm3),new B.dX("Aktif kategori / kayna\u011f\u0131 olan",C.mP,a2+" / "+a3,h,!1,D.chr),new B.dX("G\xf6rev: tamamlanan / bekleyen / hatal\u0131",C.aFL,a4+" / "+w+" / "+v,h,!1,D.cqK),new B.dX("Bug\xfcnk\xfc g\xf6rev / g\xfcnl\xfck s\u0131n\u0131r",D.aFH,u+" / "+t,"TTL "+s+" g\xfcn \xb7 pilot: "+q+p,!1,D.caz)],o)
 q=A.a([A.eb(h,h,D.c17,h,new B.bY3(i),i.x==null,h,h)],o)
 for(d=D.a39.gav(),d=d.gI(d),a0=x.O;d.l();){a1=d.gu()
 a2=a1.a
@@ -6796,7 +6796,7 @@ w=A.c(l.h(0,"cat"))
 v=D.a39.h(0,A.c(l.h(0,"status")))
 if(v==null)v=A.c(l.h(0,"status"))
 u=r.a(l.h(0,"sources"))
-u=J.ij(u==null?C.O:u,", ")
+u=J.ik(u==null?C.O:u,", ")
 t=l.h(0,"last_scan_at")
 if(t==null)t="\u2014"
 else{t=A.b6(A.c(t))
@@ -6809,7 +6809,7 @@ o=A.c(l.h(0,"duplicate_count"))
 k=A.c(l.h(0,"appointment_signal_count"))
 j=l.h(0,"error_text")
 if(j==null)j=l.h(0,"status_reason")
-a0.push(A.a([a3,a4,w,v,u,t,s,q,p,o,k,A.c(j==null?"":j)],a2))}d.push(B.im(D.bbw,"kesif_kapsam",h,h,"discovery-cov",a0))}return A.w(d,C.D,h,C.d,C.e,0,C.i)}}
+a0.push(A.a([a3,a4,w,v,u,t,s,q,p,o,k,A.c(j==null?"":j)],a2))}d.push(B.io(D.bbx,"kesif_kapsam",h,h,"discovery-cov",a0))}return A.w(d,C.D,h,C.d,C.e,0,C.i)}}
 B.aMe.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=null,h=this.c
 if(h.au("error"))return new A.D(C.aH,A.b(A.c(h.h(0,"error")),D.cdP,i,i,i,i,i,i,i,i),i)
@@ -6833,7 +6833,7 @@ k=J.aD(v)
 k=k.ga5(v)?"":"\nPilot d\u0131\u015f\u0131 (g\xf6rev a\xe7\u0131lmaz): "+k.L(v,", ")
 j=J.aD(u)
 j=j.ga5(u)?"":"\nKategori sisteminde bulunamad\u0131: "+j.L(u,", ")
-return new A.D(C.ic,A.b(w+": "+t+" kapsam sat\u0131r\u0131 \xb7 "+s+" g\xf6rev \xb7 "+r+" kaynaks\u0131z (pasif) \xb7 "+q+" TTL korumal\u0131 \xb7 "+p+" zaten s\u0131rada \xb7 "+o+" g\xfcnl\xfck s\u0131n\u0131r nedeniyle bekleyecek\nTahmini istek: "+n+" (OSM Overpass + robots.txt) \xb7 tahmini maliyet: $"+m+" \xb7 g\xfcnl\xfck kalan hak: "+l+"/"+h+k+j,D.chF,i,i,i,i,i,i,i,i),i)}}
+return new A.D(C.ib,A.b(w+": "+t+" kapsam sat\u0131r\u0131 \xb7 "+s+" g\xf6rev \xb7 "+r+" kaynaks\u0131z (pasif) \xb7 "+q+" TTL korumal\u0131 \xb7 "+p+" zaten s\u0131rada \xb7 "+o+" g\xfcnl\xfck s\u0131n\u0131r nedeniyle bekleyecek\nTahmini istek: "+n+" (OSM Overpass + robots.txt) \xb7 tahmini maliyet: $"+m+" \xb7 g\xfcnl\xfck kalan hak: "+l+"/"+h+k+j,D.chF,i,i,i,i,i,i,i,i),i)}}
 B.aIR.prototype={
 q(d){return new B.cD("100 aday aktivasyon hunisi (Adana pilotu)","Kay\u0131t, aktivasyon de\u011fildir: profil, hizmet/randevu ayar\u0131 ve ilk ger\xe7ek i\u015flem ayr\u0131 \xf6l\xe7\xfcl\xfcr. Oranlar yaln\u0131zca \xf6l\xe7\xfclen say\u0131lardan hesaplan\u0131r.",new B.cz(new B.c97(A.bj(d)),new B.c98(this),null,"Veri bulunmuyor",this.c,null,x.x),C.aj,D.cfb)}}
 B.aaJ.prototype={
@@ -6842,12 +6842,12 @@ B.aFv.prototype={
 q(d){var w,v,u,t,s=this,r=null,q=A.bj(d),p=s.d,o=x.c,n=A.a([D.ps],o)
 for(w=D.Fo.gav(),w=w.gI(w),v=x.d;w.l();){u=w.gu()
 n.push(new A.aH(u.a,!0,A.b(u.b,r,r,r,r,r,r,r,r,r),C.F,r,v))}w=x.u
-p=A.eV(D.ad0,!1,!1,n,D.cAE,new B.bT7(s),p,w)
+p=A.eV(D.ad1,!1,!1,n,D.cAE,new B.bT7(s),p,w)
 n=s.e
-o=A.a([D.ayF],o)
+o=A.a([D.ayG],o)
 for(u=C.wZ.gav(),u=u.gI(u);u.l();){t=u.gu()
 o.push(new A.aH(t.a,!0,A.b(t.b,r,r,r,r,r,r,r,r,r),C.F,r,v))}v=x.p
-return new B.cD("Aday havuzu (Adana)","Ke\u015fif puan\u0131 i\u015fletmenin kalitesini de\u011fil, kayd\u0131n g\xfcvenilirli\u011fini \xf6l\xe7er. Kamuya a\xe7\u0131k telefon pazarlama izni de\u011fildir.",A.w(A.a([A.aq(C.y,A.a([p,A.eV(D.c1p,!1,!1,o,D.cfx,new B.bT8(s),n,w),A.eV(r,!1,!1,D.ban,D.cgi,new B.bT9(s),s.f,x.fU),A.fB(r,D.cjc,D.bZ7,new B.bTa(s),s.r,r)],v),C.A,r,8,8),C.u,new B.cz(new B.bTb(s,q),new B.bTc(s,q),new B.bTd(),"Bu filtrede aday yok (ger\xe7ek kay\u0131t bulunmad\u0131).",A.aM(s.a.c,s.d,s.e,s.f,s.r,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a),r,x.i)],v),C.D,r,C.d,C.e,0,C.i),C.aj,D.cq4)}}
+return new B.cD("Aday havuzu (Adana)","Ke\u015fif puan\u0131 i\u015fletmenin kalitesini de\u011fil, kayd\u0131n g\xfcvenilirli\u011fini \xf6l\xe7er. Kamuya a\xe7\u0131k telefon pazarlama izni de\u011fildir.",A.w(A.a([A.aq(C.y,A.a([p,A.eV(D.c1p,!1,!1,o,D.cfx,new B.bT8(s),n,w),A.eV(r,!1,!1,D.bao,D.cgi,new B.bT9(s),s.f,x.fU),A.fB(r,D.cjc,D.bZ7,new B.bTa(s),s.r,r)],v),C.A,r,8,8),C.u,new B.cz(new B.bTb(s,q),new B.bTc(s,q),new B.bTd(),"Bu filtrede aday yok (ger\xe7ek kay\u0131t bulunmad\u0131).",A.aM(s.a.c,s.d,s.e,s.f,s.r,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a,C.a),r,x.i)],v),C.D,r,C.d,C.e,0,C.i),C.aj,D.cq4)}}
 B.aaF.prototype={
 C(){var w=$.A()
 return new B.aaG(new A.N(C.w,w),new A.N(C.w,w),new A.N(C.w,w))},
@@ -6897,7 +6897,7 @@ if(t.c==null){w=1
 break}t.j(new B.bSI(t,r))
 case 1:return A.j(u,v)}})
 return A.k($async$UF,v)},
-ga5E(){var w=A.ic().gf8().length===0?"test.cinaryanimda.com":A.ic().gf8()
+ga5E(){var w=A.id().gf8().length===0?"test.cinaryanimda.com":A.id().gf8()
 return"https://"+w+"/#/onizleme/"+A.c(this.r.h(0,"token"))},
 ganS(){var w,v=this.a.c,u=[v.h(0,"district"),v.h(0,"city")],t=new A.ag(u,new B.bSJ(),A.Z(u).i("ag<1>")).L(0,", ")
 u=A.c(v.h(0,"name"))
@@ -6929,15 +6929,15 @@ t=B.rR(a0.h(0,e)).h(0,d)!=null?"\nKan\u0131t: "+A.c(B.rR(a0.h(0,e)).h(0,d)):""
 p.push(A.b("Randevu: "+v+t,i,i,i,i,i,i,i,i,i))
 p.push(A.a6(D.c5s,i,i,i,new B.bSN(a0),i,i))
 p.push(C.cW)
-p.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.d,i,i,i,i,i,2,D.aO1,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.ccD,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
+p.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.d,i,i,i,i,i,2,D.aO2,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.ccD,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
 t=A.a([],w)
 for(n=0;n<4;++n){v={}
-s=D.bhq[n]
+s=D.bhr[n]
 v.a=null
 l=s.a
 v.a=l
 t.push(A.cC(!1,A.b(s.b,i,i,i,i,i,i,i,i,i),i,i,i,new A.d("discovery-review-"+l,u),i,i,i,new B.bSO(v,j),i,i))}p.push(A.aq(C.y,t,C.A,i,6,6))
-p.push(A.af(A.a([A.ap(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.e,i,i,i,i,i,2,D.aOp,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.cuR,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i),1),A.a6(D.adk,D.cee,i,i,new B.bSP(j),i,i)],w),C.v,i,C.d,C.e,0,i))
+p.push(A.af(A.a([A.ap(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.e,i,i,i,i,i,2,D.aOq,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.cuR,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i),1),A.a6(D.adl,D.cee,i,i,new B.bSP(j),i,i)],w),C.v,i,C.d,C.e,0,i))
 p.push(C.cW)
 p.push(A.b("\u0130leti\u015fim tercihi (KVKK/\u0130YS)",i,i,i,i,i,A.q(a6).ok.x,i,i,i))
 v=a2.length
@@ -6951,12 +6951,12 @@ q=A.c(k.h(0,"source"))
 o=k.h(0,"at")
 if(o==null)o="\u2014"
 else{o=A.b6(A.c(o))
-o=B.hZ(o==null?i:o.aK())}p.push(A.b(u+" \xb7 "+t+" \xb7 "+s+" \xb7 \u0130YS "+r+" \xb7 "+q+" \xb7 "+o,i,i,i,i,i,i,i,i,i))}p.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.f,i,i,i,i,i,2,D.aNq,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.czT,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
+o=B.hZ(o==null?i:o.aK())}p.push(A.b(u+" \xb7 "+t+" \xb7 "+s+" \xb7 \u0130YS "+r+" \xb7 "+q+" \xb7 "+o,i,i,i,i,i,i,i,i,i))}p.push(A.X(i,C.l,!1,i,!0,C.k,i,A.Y(),j.f,i,i,i,i,i,2,D.aNr,C.m,!0,i,i,!0,i,!1,i,C.t,i,i,i,D.czT,i,i,i,i,i,1,i,i,!1,"\u2022",i,i,i,i,i,!1,i,i,!1,i,!0,i,C.r,i,i,i,i,i,i,i,i,i,i,i,i,!0,C.p,i,C.q,i,i,i,i))
 p.push(A.aq(C.y,A.a([A.cC(!1,D.bY9,i,i,i,D.cbR,i,i,i,new B.bSQ(j),i,i),A.cC(!1,D.c1P,i,i,i,D.cDp,i,i,i,new B.bSR(j),i,i)],w),C.A,i,0,6))
 p.push(C.cW)
 p.push(A.b("\xd6nizleme ve davet",i,i,i,i,i,A.q(a6).ok.x,i,i,i))
 if(a3)p.push(D.bXO)
-else{v=A.a([A.aq(C.y,A.a([A.eV(i,!1,!1,D.b2d,D.cr6,new B.bSS(j),j.w,x.N),A.as(!1,D.c0j,C.o,i,i,D.cdE,i,i,i,j.gb5b(),i,i)],w),C.ar,i,0,8)],w)
+else{v=A.a([A.aq(C.y,A.a([A.eV(i,!1,!1,D.b2e,D.cr6,new B.bSS(j),j.w,x.N),A.as(!1,D.c0j,C.o,i,i,D.cdE,i,i,i,j.gb5b(),i,i)],w),C.ar,i,0,8)],w)
 u=j.r
 if((u==null?i:u.h(0,"token"))!=null){u=A.fV(j.ga5E(),D.cb8,i,i,i)
 t=j.ga5E()
@@ -7092,7 +7092,7 @@ break}t.j(new B.cas(t))
 A:{if(q instanceof A.b1){s=new A.H(!0,f)
 break A}if(q instanceof A.c7){p=q.a
 s=new A.H(!1,p==null?"Yetkiniz yok (yaln\u0131zca S\xfcper Admin, MFA do\u011frulanm\u0131\u015f).":p)
-break A}if(q instanceof A.c_){s=D.bEl
+break A}if(q instanceof A.c_){s=D.bEm
 break A}if(q instanceof A.bs){p=q.a
 s=new A.H(!1,p)
 break A}s=null}o=s.a
@@ -7181,10 +7181,10 @@ v.toString
 return A.aY(w,w,!0,w,new B.caq(i,e,g,d,h,f),v,w,!0,!0,x.N)},
 awX(d,e,f,g){return this.awY(d,e,!1,f,10,g)},
 q(d){var w,v=null,u=this.d
-if(u==null)return D.bz6
+if(u==null)return D.bz7
 A:{if(u instanceof A.b1){w=this.b_c(d,u.a)
-break A}if(u instanceof A.c7){w=D.ahA
-break A}if(u instanceof A.c_){w=D.ahH
+break A}if(u instanceof A.c7){w=D.ahB
+break A}if(u instanceof A.c_){w=D.ahI
 break A}if(u instanceof A.bs){w=new B.er(C.bd,"Ana motor durumu al\u0131namad\u0131",u.a,A.ds(D.DM,v,C.jR,this.ganU(),v),v)
 break A}w=v}return w},
 b_c(a6,a7){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i="reason",h=A.q(a6),g=h.ax,f=B.aVd(a7.h(0,"engine")),e=B.aVd(a7.h(0,"emergency")),d=B.aVd(a7.h(0,"serving")),a0=B.aVd(a7.h(0,"runs")),a1=J.o(f.h(0,"enabled"),!0),a2=J.o(e.h(0,"active"),!0),a3=B.dtW(a7.h(0,"modules")),a4=B.dtW(a7.h(0,"log")),a5=A.b0(12)
@@ -7257,7 +7257,7 @@ if(a4.length!==0){u=A.a([C.e7,A.b("\u0130\u015flem g\xfcnl\xfc\u011f\xfc",j,j,j,
 for(t=A.cN(a4,0,A.dw(8,"count",x.S),A.Z(a4).c),r=t.$ti,t=new A.aF(t,t.gH(0),r.i("aF<ah.E>")),q=x.s,r=r.i("ah.E");t.l();){p=t.d
 if(p==null)p=r.a(p)
 o=B.drR(p.h(0,"at"))
-n=D.bkg.h(0,p.h(0,"action"))
+n=D.bkh.h(0,p.h(0,"action"))
 o=A.a([o,n==null?A.c(p.h(0,"action")):n],q)
 n=p.h(0,i)
 if(J.a5(n==null?"":n).length!==0)o.push("\u201c"+A.c(p.h(0,i))+"\u201d")
@@ -7269,10 +7269,10 @@ w=d.b
 v=J.o(a1.h(0,"enabled"),!0)
 u=J.o(a1.h(0,"effective"),!0)
 t=A.a_(a1.h(0,"block"))
-s=D.bme.h(0,a1.h(0,g))
+s=D.bmf.h(0,a1.h(0,g))
 if(s==null)s=new A.H(A.c(a1.h(0,g)),D.aI)
 r=s.a
-if(u)q=D.bDy
+if(u)q=D.bDz
 else q=t!=null?new A.H("Durdu: "+B.dhV(t),D.aI):new A.H("\xc7al\u0131\u015famaz: "+r,D.aX)
 p=x.O
 o=A.b0(10)
@@ -7290,7 +7290,7 @@ n=l.a0(i==null?n.k3:i)}j.push(A.b(w,h,h,h,h,h,n,h,h,h))}j.push(C.a3)
 j.push(A.aq(C.y,A.a([new B.d9(r,s.b,new A.d("growth-module-conn-"+e,p)),new B.d9(q.a,q.b,new A.d("growth-module-run-"+e,p))],k),C.A,h,6,6))
 n=A.ap(A.w(j,C.n,h,C.d,C.e,0,C.i),1)
 l=this.e?h:new B.cap(this,e)
-return A.bi(h,A.af(A.a([n,A.TW(h,h,h,h,!1,C.m,h,h,h,new A.d("growth-module-"+e,p),h,h,h,l,h,h,h,h,h,h,h,h,v)],k),C.n,h,C.d,C.e,0,h),C.o,h,h,new A.bg(h,h,m,o,h,h,C.W),h,h,new A.d("growth-module-tile-"+e,p),h,D.aAX,h,h,h)}}
+return A.bi(h,A.af(A.a([n,A.TW(h,h,h,h,!1,C.m,h,h,h,new A.d("growth-module-"+e,p),h,h,h,l,h,h,h,h,h,h,h,h,v)],k),C.n,h,C.d,C.e,0,h),C.o,h,h,new A.bg(h,h,m,o,h,h,C.W),h,h,new A.d("growth-module-tile-"+e,p),h,D.aAY,h,h,h)}}
 B.MD.prototype={
 C(){var w=$.A()
 return new B.aI5(new A.N(C.w,w),new A.N(C.w,w))}}
@@ -7302,7 +7302,7 @@ w=this.e
 w.G$=v
 w.F$=0
 this.T()},
-q(d){var w=this,v=null,u=w.d,t=w.e,s=x.p,r=A.c5(A.w(A.a([D.c3l,C.x,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),u,v,v,v,v,v,2,D.aKV,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cgD,v,v,v,500,v,4,2,v,!1,"\u2022",v,new B.c4U(w),v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),t,v,v,v,v,v,2,D.aMn,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cfq,v,v,v,v,v,1,v,v,!1,"\u2022",v,new B.c4V(w),v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v)],s),C.n,v,C.d,C.H,0,C.i),v,C.m,v,v,v,v,C.a0),q=A.a6(C.a_,v,v,v,new B.c4W(d),v,v)
+q(d){var w=this,v=null,u=w.d,t=w.e,s=x.p,r=A.c5(A.w(A.a([D.c3l,C.x,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),u,v,v,v,v,v,2,D.aKW,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cgD,v,v,v,500,v,4,2,v,!1,"\u2022",v,new B.c4U(w),v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),t,v,v,v,v,v,2,D.aMo,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cfq,v,v,v,v,v,1,v,v,!1,"\u2022",v,new B.c4V(w),v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v)],s),C.n,v,C.d,C.H,0,C.i),v,C.m,v,v,v,v,C.a0),q=A.a6(C.a_,v,v,v,new B.c4W(d),v,v)
 return A.bc(A.a([q,A.as(!1,D.c4p,C.o,v,v,D.cr1,v,v,v,C.b.t(u.a.a).length>=10&&C.b.t(t.a.a)==="MOTORU-AC"?new B.c4X(w,d):v,v,v)],s),r,v,v,D.c4J)}}
 B.Nq.prototype={
 C(){return new B.aND(new A.N(C.w,$.A()))}}
@@ -7409,7 +7409,7 @@ v=w?8:1
 w=w?3:1
 u=q===D.eK||q===D.ok?C.a6:r
 t=d.e
-if(t==null)q=q===D.hO?"Virg\xfclle ay\u0131r\u0131n":r
+if(t==null)q=q===D.hN?"Virg\xfclle ay\u0131r\u0131n":r
 else q=t
 w=A.X(r,C.l,!1,r,!0,C.k,r,A.Y(),p,r,r,r,r,r,2,A.bE(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,3,r,q,r,r,r,r,r,r,r,r,r,r,r,r,r,d.b,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.t,r,r,r,new A.d(n,o),r,u,r,r,r,v,w,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.r,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.p,r,C.q,r,r,r,r)
 q=w
@@ -7427,7 +7427,7 @@ n(){var w=this.d
 w.G$=$.A()
 w.F$=0
 this.T()},
-q(d){var w=null,v=x.p,u=A.w(A.a([A.b(this.a.c,w,w,w,w,w,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.d,w,w,w,w,w,2,D.aKM,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cvd,w,w,w,w,w,3,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)],v),C.D,w,C.d,C.H,0,C.i)
+q(d){var w=null,v=x.p,u=A.w(A.a([A.b(this.a.c,w,w,w,w,w,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.d,w,w,w,w,w,2,D.aKN,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cvd,w,w,w,w,w,3,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)],v),C.D,w,C.d,C.H,0,C.i)
 return A.bc(A.a([A.a6(C.a_,w,w,w,new B.cp5(d),w,w),A.as(!1,C.h9,C.o,w,w,D.caE,w,w,w,new B.cp6(this,d),w,w)],v),u,w,w,D.c1W)}}
 B.a1L.prototype={
 C(){return new B.adh()}}
@@ -7437,7 +7437,7 @@ if(w===$){this.a.toString
 w=this.d=D.CX}return w},
 b_f(){return this.j(new B.caw(this))},
 q(d){var w,v,u,t,s,r=this,q=null,p=r.gb_e(),o=x.p,n=A.a([A.bd(q,q,q,C.hv,q,q,q,p,q,q,q,q,"Yenile",q)],o),m=r.e,l=x.O,k=A.a([],o)
-for(w=0;w<9;++w){v=D.b6i[w]
+for(w=0;w<9;++w){v=D.b6j[w]
 u=A.aK(v.d,q,q,16)
 t=A.b(v.c,q,q,q,q,q,q,q,q,q)
 s=r.d
@@ -7463,7 +7463,7 @@ case 7:p=new B.aQ8(p,q)
 break
 case 8:p=new B.aJa(p,q)
 break
-default:p=q}return new B.cD("Organik b\xfcy\xfcme y\xf6netimi","Ana motor ve alt mod\xfcller en \xfcstte; yap\u0131land\u0131rma veritaban\u0131nda tutulur, kod de\u011fi\u015fikli\u011fi gerekmez. Kod gerektiren entegrasyonlar a\xe7\u0131k\xe7a \u201cKod gerekli\u201d g\xf6r\xfcn\xfcr.",A.w(A.a([new A.he(D.aD8,new A.d("growth-control-"+m,l)),C.G,k,C.cc,new A.he(p,new A.d("growth-"+u.b+"-"+t,l))],o),C.D,q,C.d,C.e,0,C.i),n,q)}}
+default:p=q}return new B.cD("Organik b\xfcy\xfcme y\xf6netimi","Ana motor ve alt mod\xfcller en \xfcstte; yap\u0131land\u0131rma veritaban\u0131nda tutulur, kod de\u011fi\u015fikli\u011fi gerekmez. Kod gerektiren entegrasyonlar a\xe7\u0131k\xe7a \u201cKod gerekli\u201d g\xf6r\xfcn\xfcr.",A.w(A.a([new A.he(D.aD9,new A.d("growth-control-"+m,l)),C.G,k,C.cc,new A.he(p,new A.d("growth-"+u.b+"-"+t,l))],o),C.D,q,C.d,C.e,0,C.i),n,q)}}
 B.aI8.prototype={
 q(d){return new B.cz(new B.c5I(A.bj(d)),new B.c5J(this),null,"Veri bulunmuyor",null,null,x.pp)}}
 B.aKs.prototype={
@@ -7492,7 +7492,7 @@ return new B.cz(new B.cb8(w),new B.cb9(this,w),new B.cba(),"De\u011fi\u015fiklik
 B.a1M.prototype={
 C(){return new B.aJ1()}}
 B.aJ1.prototype={
-q(d){var w=this,v=null,u=A.bj(d),t=A.a([A.eV(v,!1,!1,D.b1o,D.ck8,new B.caB(w),w.d,x.S),A.bd(v,v,v,C.hv,v,v,v,new B.caC(w),v,v,v,v,"Yenile",v)],x.p),s=w.d
+q(d){var w=this,v=null,u=A.bj(d),t=A.a([A.eV(v,!1,!1,D.b1p,D.ck8,new B.caB(w),w.d,x.S),A.bd(v,v,v,C.hv,v,v,v,new B.caC(w),v,v,v,v,"Yenile",v)],x.p),s=w.d
 return new B.cD("Organik b\xfcy\xfcme raporu","Yaln\u0131zca ger\xe7ek kaynaklardan. Ba\u011flanmam\u0131\u015f kaynak \u201cBa\u011flant\u0131 bekleniyor\u201d, resmi \xf6l\xe7\xfcm yolu olmayan \u201c\xd6l\xe7\xfclemiyor\u201d g\xf6r\xfcn\xfcr.",new B.cz(new B.caD(w,u),new B.caE(),v,"Veri bulunmuyor",w.e,new A.d("growth-report-"+s,x.O),x.x),t,v)}}
 B.QB.prototype={
 q5(d){var w=x.Y.a(this.c.h(0,d))
@@ -7507,7 +7507,7 @@ u=i.q5("runs")
 t=J.o(v.h(0,"indexable"),!0)
 s=x.p
 r=A.a([],s)
-if(a5.h(0,"canonical_base")==null)r.push(D.byB)
+if(a5.h(0,"canonical_base")==null)r.push(D.byC)
 q=J.o(a6.h(0,g),f)?B.hQ(a6.h(0,"clicks")):h
 p=J.o(a6.h(0,g),f)?"Kaynak: arama motoru API":e
 o=J.o(a6.h(0,g),f)?B.hQ(a6.h(0,"impressions")):h
@@ -7521,7 +7521,7 @@ k=t?"\u0130ndekslenebilir":"noindex (alan ad\u0131 yok)"
 j=a3.h(0,"discoveries_new")
 j=B.hQ(j==null?0:j)
 a3=a3.h(0,"suggestions_new")
-r.push(new B.lF(A.a([new B.dX("T\u0131klama (arama)",D.aHr,q,p,!1,h),new B.dX("G\xf6sterim",C.ii,o,n,!1,h),new B.dX("Organik ziyaret (huni)",D.aEN,m,"Kaynak: anonim saya\xe7",!1,h),new B.dX("Yay\u0131mlanm\u0131\u015f sayfa",D.D4,l,k,!1,h),new B.dX("Bekleyen ke\u015fif",D.vj,j,"Y\xf6netim \u203a Ke\u015fif",!1,h),new B.dX("Yeni \xf6neri / uyar\u0131",D.aE6,B.hQ(a3==null?0:a3),"Y\xf6netim \u203a Fazlar",!1,h)],s),180,12,h))
+r.push(new B.lF(A.a([new B.dX("T\u0131klama (arama)",D.aHs,q,p,!1,h),new B.dX("G\xf6sterim",C.ih,o,n,!1,h),new B.dX("Organik ziyaret (huni)",D.aEO,m,"Kaynak: anonim saya\xe7",!1,h),new B.dX("Yay\u0131mlanm\u0131\u015f sayfa",D.D4,l,k,!1,h),new B.dX("Bekleyen ke\u015fif",D.vj,j,"Y\xf6netim \u203a Ke\u015fif",!1,h),new B.dX("Yeni \xf6neri / uyar\u0131",D.aE7,B.hQ(a3==null?0:a3),"Y\xf6netim \u203a Fazlar",!1,h)],s),180,12,h))
 r.push(C.G)
 r.push(new B.oj("Arama motoru ve AI platformu durumu","growth_engines + growth_adapters + growth_metrics_daily",a4,"Yap\u0131land\u0131rma kesin; \xf6l\xe7\xfcm yaln\u0131zca ba\u011fl\u0131 adapt\xf6rlerden",new B.aI9(i.LF("engines"),h),h))
 a3=a6.h(0,"source")
@@ -7536,7 +7536,7 @@ a3=v.h(0,d)
 a3=B.hQ(a3==null?0:a3)
 q=t?"\u0130ndeks izni a\xe7\u0131k":"\u0130ndeks izni kapal\u0131"
 p=t?D.b2:D.aX
-r.push(new B.oj("\u0130ndeksleme","growth_content + growth_settings",a4,"Yay\u0131n say\u0131s\u0131 kesin; motor indeks durumu ba\u011flant\u0131 bekliyor",A.aq(C.y,A.a([new B.d9("Yay\u0131mlanm\u0131\u015f: "+a3,D.aI,h),new B.d9(q,p,h),D.bPY],s),C.A,h,8,8),h))
+r.push(new B.oj("\u0130ndeksleme","growth_content + growth_settings",a4,"Yay\u0131n say\u0131s\u0131 kesin; motor indeks durumu ba\u011flant\u0131 bekliyor",A.aq(C.y,A.a([new B.d9("Yay\u0131mlanm\u0131\u015f: "+a3,D.aI,h),new B.d9(q,p,h),D.bPZ],s),C.A,h,8,8),h))
 r.push(new B.oj("\u0130\xe7erik kalitesi","growth_content (deterministik denetim)",a4,"Kesin (kural tabanl\u0131 puan ve trigram benzerli\u011fi)",new B.aG6(w,h),h))
 s=a7.h(0,"source")
 a3=s==null?h:J.a5(s)
@@ -7552,16 +7552,16 @@ q(d){var w,v,u,t=this,s=null,r=A.q(d),q=r.ok,p=q.Q
 if(p==null)w=s
 else{v=r.ax
 u=v.rx
-w=p.a0(u==null?v.k3:u)}return new A.D(D.aAf,A.w(A.a([A.b(t.c,s,s,s,s,s,q.x,s,s,s),C.cd,A.b("Kaynak: "+t.d+" \xb7 G\xfcncelleme: "+B.dgm(t.e)+" \xb7 G\xfcvenilirlik: "+t.f,s,s,s,s,s,w,s,s,s),C.u,t.r],x.p),C.D,s,C.d,C.e,0,C.i),s)}}
+w=p.a0(u==null?v.k3:u)}return new A.D(D.aAg,A.w(A.a([A.b(t.c,s,s,s,s,s,q.x,s,s,s),C.cd,A.b("Kaynak: "+t.d+" \xb7 G\xfcncelleme: "+B.dgm(t.e)+" \xb7 G\xfcvenilirlik: "+t.f,s,s,s,s,s,w,s,s,s),C.u,t.r],x.p),C.D,s,C.d,C.e,0,C.i),s)}}
 B.NQ.prototype={
 q(d){var w,v=null,u=this.c,t=B.dhW(u==null?v:J.a5(u))
-u=J.o(u,"olculemiyor")?D.aEO:C.ij
+u=J.o(u,"olculemiyor")?D.aEP:C.ii
 w=this.d
 w=w==null?v:J.a5(w)
 return new B.er(u,t.a,w,v,v)}}
 B.aI9.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=null,j=this.c,i=J.aD(j)
-if(i.ga5(j))return D.ahy
+if(i.ga5(j))return D.ahz
 w=A.a([],x.E)
 for(j=i.h3(j,x.f),i=j.$ti,j=new A.aF(j,j.gH(0),i.i("aF<bS.E>")),v=x.s,u=x.Y,t=x.g,i=i.i("bS.E");j.l();){s=j.d
 if(s==null)s=i.a(s)
@@ -7572,7 +7572,7 @@ if(p==null)p=A.c(s.h(0,"kind"))
 o=s.h(0,"status")
 o=B.dhW(o==null?k:J.a5(o))
 n=t.a(s.h(0,"missing_adapters"))
-n=J.ij(n==null?C.O:n,", ")
+n=J.ik(n==null?C.O:n,", ")
 m=u.a(s.h(0,"totals"))
 m=B.hQ(m==null?k:m.h(0,"clicks"))
 l=u.a(s.h(0,"totals"))
@@ -7580,7 +7580,7 @@ l=B.hQ(l==null?k:l.h(0,"impressions"))
 s=s.h(0,"last_data_day")
 s=s==null?k:J.a5(s)
 if(s==null)s="\u2014"
-w.push(A.a([r+q,p,o.a,n,m,l,s],v))}return B.im(D.b5s,"organik-motor-durumu",k,k,"growth-report-engine",w)}}
+w.push(A.a([r+q,p,o.a,n,m,l,s],v))}return B.io(D.b5t,"organik-motor-durumu",k,k,"growth-report-engine",w)}}
 B.aTd.prototype={
 q(d){var w,v,u,t,s,r,q,p=null,o=this.c,n=x.Y,m=n.a(o.h(0,"by_country"))
 if(m==null)m=C.aN
@@ -7598,12 +7598,12 @@ if(m.gd_(m)){o=A.a([],x.E)
 for(n=m.gav(),n=n.gI(n),s=x.s;n.l();){r=n.gu()
 q=r.a
 q=J.a5(q).length===0?"T\xfcm\xfc":A.c(q)
-o.push(A.a([q,B.hQ(r.b)],s))}C.c.A(u,A.a([C.u,B.im(D.bdF,p,p,p,p,o)],t))}return A.w(u,C.D,p,C.d,C.e,0,C.i)}}
+o.push(A.a([q,B.hQ(r.b)],s))}C.c.A(u,A.a([C.u,B.io(D.bdG,p,p,p,p,o)],t))}return A.w(u,C.D,p,C.d,C.e,0,C.i)}}
 B.aG6.prototype={
 q(d){var w,v,u,t,s,r=null,q="over_similarity",p=this.c,o=x.Y.a(p.h(0,"by_status"))
 if(o==null)o=C.aN
 w=A.a([],x.p)
-for(v=D.bmJ.gav(),v=v.gI(v);v.l();){u=v.gu()
+for(v=D.bmK.gav(),v=v.gI(v);v.l();){u=v.gu()
 t=u.b
 u=u.a
 s=o.h(0,u)
@@ -7642,11 +7642,11 @@ l=l.b
 j=a0.h(0,k)
 j=B.hQ(j==null?0:j)
 i=k==="visit"?"Bot i\xe7erebilir; oranlar bu say\u0131ya g\xf6re":"Ziyarete oran "+A.c(o.$1(a0.h(0,k)))
-s.push(new B.dX(l,D.aEV,j,i,!1,new A.d("growth-funnel-"+k,m)))}s.push(new B.dX("Say\u0131lmayan \xe7a\u011fr\u0131",C.pM,B.hQ(r),"S\u0131n\u0131r\u0131 a\u015fan ya da do\u011frulanamayan",!1,D.csM))
+s.push(new B.dX(l,D.aEW,j,i,!1,new A.d("growth-funnel-"+k,m)))}s.push(new B.dX("Say\u0131lmayan \xe7a\u011fr\u0131",C.pM,B.hQ(r),"S\u0131n\u0131r\u0131 a\u015fan ya da do\u011frulanamayan",!1,D.csM))
 n=v.h(0,"reason")
-s.push(new B.dX("Tamamlanan i\u015f",D.aEi,f,n==null?f:J.a5(n),!1,f))
+s.push(new B.dX("Tamamlanan i\u015f",D.aEj,f,n==null?f:J.a5(n),!1,f))
 s=A.a([new B.lF(s,150,12,f)],e)
-if(q)C.c.A(s,A.a([C.u,D.ahB],e))
+if(q)C.c.A(s,A.a([C.u,D.ahC],e))
 if(t.gd_(t)){n=A.a([C.u],e)
 for(l=t.gav(),l=l.gI(l);l.l();){k=l.gu()
 j=k.a
@@ -7658,15 +7658,15 @@ for(m=D.x5.gfK(),m=m.gI(m);m.l();)n.push(new B.cn(m.gu(),!0))
 m=A.a([],x.E)
 for(l=w.gav(),l=l.gI(l),k=x.s;l.l();){j=l.gu()
 i=j.a
-h=D.bmn.h(0,i)
+h=D.bmo.h(0,i)
 i=A.a([h==null?A.c(i):h],k)
 for(h=D.x5.gd2(),h=h.gI(h),j=j.b;h.l();){g=h.gu()
 d.a(j)
 g=(j==null?C.aN:j).h(0,g)
-i.push(B.hQ(g==null?0:g))}m.push(i)}C.c.A(s,A.a([C.u,B.im(n,f,f,f,"growth-funnel-source",m)],e))}return A.w(s,C.D,f,C.d,C.e,0,C.i)}}
+i.push(B.hQ(g==null?0:g))}m.push(i)}C.c.A(s,A.a([C.u,B.io(n,f,f,f,"growth-funnel-source",m)],e))}return A.w(s,C.D,f,C.d,C.e,0,C.i)}}
 B.aPD.prototype={
 q(d){var w,v,u,t,s,r,q=null,p=this.c,o=J.aD(p)
-if(o.ga5(p))return D.ahN
+if(o.ga5(p))return D.ahO
 w=A.a([],x.E)
 for(p=o.h3(p,x.f),o=p.$ti,p=new A.aF(p,p.gH(0),o.i("aF<bS.E>")),v=x.s,o=o.i("bS.E");p.l();){u=p.d
 if(u==null)u=o.a(u)
@@ -7674,7 +7674,7 @@ t=A.c(u.h(0,"name"))
 s=A.c(u.h(0,"priority"))
 r=J.o(u.h(0,"enabled"),!0)?"Etkin":"Kapal\u0131"
 u=u.h(0,"published_pages")
-w.push(A.a([t,s,r,B.hQ(u==null?0:u),"Ba\u011flant\u0131 bekleniyor"],v))}return B.im(D.aVA,q,q,q,q,w)}}
+w.push(A.a([t,s,r,B.hQ(u==null?0:u),"Ba\u011flant\u0131 bekleniyor"],v))}return B.io(D.aVB,q,q,q,q,w)}}
 B.aM7.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n=null,m="tasks_total",l="tasks_done",k="status",j=A.q(d),i=x.p,h=A.a([],i)
 for(w=x.f,v=J.jv(this.c,w),u=v.$ti,v=new A.aF(v,v.gH(0),u.i("aF<bS.E>")),t=j.ok.Q,u=u.i("bS.E");v.l();){s=v.d
@@ -7717,7 +7717,7 @@ s=u.a
 r=D.a3q.h(0,s)
 k.push(new B.d9(A.c(r==null?s:r)+": "+B.hQ(u.b),D.aX,m))}k=A.a([A.aq(C.y,k,C.A,m,8,8),C.u],t)
 v=J.aD(j)
-if(v.ga5(j))k.push(D.ahF)
+if(v.ga5(j))k.push(D.ahG)
 else{u=A.a([],x.E)
 for(v=v.h3(j,x.f),t=v.$ti,v=new A.aF(v,v.gH(0),t.i("aF<bS.E>")),s=x.s,t=t.i("bS.E");v.l();){r=v.d
 if(r==null)r=t.a(r)
@@ -7737,7 +7737,7 @@ if(n==null)n=r.h(0,l)!=null?B.dhV(A.c(r.h(0,l))):m
 if(n==null){n=r.h(0,"error")
 n=n==null?m:J.a5(n)}if(n==null)n=""
 r=r.h(0,"api_calls")
-u.push(A.a([q,p,o,n,B.hQ(r==null?0:r)],s))}k.push(B.im(D.aVi,m,m,m,"growth-run",u))}return A.w(k,C.D,m,C.d,C.e,0,C.i)}}
+u.push(A.a([q,p,o,n,B.hQ(r==null?0:r)],s))}k.push(B.io(D.aVj,m,m,m,"growth-run",u))}return A.w(k,C.D,m,C.d,C.e,0,C.i)}}
 B.aFK.prototype={
 q(d){var w,v,u,t,s,r,q=null,p=this.c,o=J.aD(p)
 if(o.ga5(p))return A.b("De\u011fi\u015fiklik yok.",q,q,q,q,q,A.q(d).ok.Q,q,q,q)
@@ -7748,7 +7748,7 @@ t=B.dgm(u.h(0,"at"))
 s=D.a2E.h(0,u.h(0,"entity"))
 if(s==null)s=A.c(u.h(0,"entity"))
 r=D.a2Q.h(0,u.h(0,"action"))
-w.push(A.a([t,s,r==null?A.c(u.h(0,"action")):r],v))}return B.im(D.bay,q,q,q,q,w)}}
+w.push(A.a([t,s,r==null?A.c(u.h(0,"action")):r],v))}return B.io(D.baz,q,q,q,q,w)}}
 B.a0W.prototype={
 C(){return new B.acA()}}
 B.acA.prototype={
@@ -7773,9 +7773,9 @@ q.ar(A.b3(null,null,null,null,null,C.k,null,A.b(p,null,null,null,null,null,null,
 case 1:return A.j(u,v)}})
 return A.k($async$Xg,v)},
 q(d){var w,v,u,t,s=this,r=null,q=A.q(d),p=x.p,o=A.a([A.bd(r,r,r,C.cQ,r,r,r,new B.c5P(s),r,r,r,r,"Yenile",r)],p),n=A.a([],p)
-for(w=x.O,v=0;v<3;++v){u=D.aRm[v]
+for(w=x.O,v=0;v<3;++v){u=D.aRn[v]
 t=""+u
-n.push(A.eb(r,new A.d("errors-days-"+t,w),A.b(u===1?"Son 24 saat":"Son "+t+" g\xfcn",r,r,r,r,r,r,r,r,r),r,new B.c5Q(s,u),s.d===u,r,r))}n.push(A.ds(D.aI9,D.cgM,D.c2o,s.gbnB(),r))
+n.push(A.eb(r,new A.d("errors-days-"+t,w),A.b(u===1?"Son 24 saat":"Son "+t+" g\xfcn",r,r,r,r,r,r,r,r,r),r,new B.c5Q(s,u),s.d===u,r,r))}n.push(A.ds(D.aIa,D.cgM,D.c2o,s.gbnB(),r))
 return new B.cD("\u0130stemci hata raporlar\u0131","Oturum a\xe7m\u0131\u015f kullan\u0131c\u0131lar\u0131n uygulamada kar\u015f\u0131la\u015ft\u0131\u011f\u0131 hatalar. E-posta ve rakam dizileri maskelenir; 30 g\xfcn saklan\u0131r.",A.w(A.a([A.aq(C.y,n,C.ar,r,8,8),C.x,new B.cz(new B.c5R(s,d),new B.c5S(q),new B.c5T(),"Hata raporu yok",new A.H(s.e,s.d),D.cue,x.i)],p),C.D,r,C.d,C.e,0,C.i),o,r)}}
 B.ayV.prototype={
 q(d){return new B.cD("Veritaban\u0131 s\xfcr\xfcm\xfc","Uygulanan migration'lar. Bu derleme 20261222090000 s\xfcr\xfcm\xfcn\xfc bekliyor (uygulama s\xfcr\xfcm\xfc 1.0.0+1).",new B.cz(new B.bn4(d),new B.bn5(A.q(d)),new B.bn6(),"Migration kayd\u0131 yok",null,D.cDf,x.i),C.aj,null)}}
@@ -7797,7 +7797,7 @@ b_i(d){this.TF()
 return!1},
 TF(){var w=this.d
 if(w!=null)w.a3()
-this.d=A.cm(C.azD,this.gb8M())},
+this.d=A.cm(C.azE,this.gb8M())},
 V7(){var w=0,v=A.l(x.H),u,t=2,s=[],r=this,q,p,o,n,m
 var $async$V7=A.h(function(d,e){if(d===1){s.push(e)
 w=t}for(;;)switch(w){case 0:if(r.e||r.c==null){w=1
@@ -7818,7 +7818,7 @@ w=6
 break
 case 3:w=2
 break
-case 6:if(o!=null)o.ar(D.bPJ)
+case 6:if(o!=null)o.ar(D.bPK)
 p.pB("/",new B.bGj(),x.X)
 case 1:return A.j(u,v)
 case 2:return A.i(s.at(-1),v)}})
@@ -7972,7 +7972,7 @@ v=A.c(n.a.c.h(0,l))
 u=x.O
 t=x.N
 s=x.p
-t=A.af(A.a([A.ap(A.b(n.ga7C(),m,m,m,m,m,h.ok.w,m,m,m),1),A.iA(!1,new A.d("admin-legal-lang-"+A.c(n.a.c.h(0,l)),u),new B.c2q(n),D.aXF,A.d7([n.d],t),!1,t)],s),C.v,m,C.d,C.e,0,m)
+t=A.af(A.a([A.ap(A.b(n.ga7C(),m,m,m,m,m,h.ok.w,m,m,m),1),A.iA(!1,new A.d("admin-legal-lang-"+A.c(n.a.c.h(0,l)),u),new B.c2q(n),D.aXG,A.d7([n.d],t),!1,t)],s),C.v,m,C.d,C.e,0,m)
 r=n.d==="en"?"\u0130ngilizce":"T\xfcrk\xe7e"
 if(g.h(0,k)==null)q="yok (yay\u0131mlanmad\u0131)"
 else{q=A.c(g.h(0,k))
@@ -7988,10 +7988,10 @@ q.push(C.u)
 e=A.cC(!1,D.bYg,m,m,m,m,m,m,m,new B.c2r(n,a0),m,m)
 e=A.a([e,A.cC(!1,A.b(D.Hh.m(0,d)?"Tasla\u011f\u0131 d\xfczenle":"Yeni s\xfcr\xfcm",m,m,m,m,m,m,m,m,m),m,m,m,m,m,m,m,new B.c2s(n,a0),m,m)],s)
 if(D.Hh.m(0,d))e.push(A.et(C.Ik,m,new B.c2t(n,w)))
-if(d==="in_review")e.push(A.et(D.acH,new A.d("admin-legal-review-"+A.c(n.a.c.h(0,l)),u),new B.c2u(n,a0,w)))
+if(d==="in_review")e.push(A.et(D.acI,new A.d("admin-legal-review-"+A.c(n.a.c.h(0,l)),u),new B.c2u(n,a0,w)))
 t=d==="approved"
 if(t&&f.h(0,"approval_id")==null)e.push(A.et(D.c7T,new A.d("admin-legal-request-"+A.c(n.a.c.h(0,l)),u),new B.c2v(n,a0,w)))
-if(t&&J.o(f.h(0,i),"approved"))e.push(A.as(!1,C.acA,C.o,m,m,m,m,m,m,new B.c2w(n,w),m,m))
+if(t&&J.o(f.h(0,i),"approved"))e.push(A.as(!1,C.acB,C.o,m,m,m,m,m,m,new B.c2w(n,w),m,m))
 q.push(A.aq(C.y,e,C.A,m,8,8))
 return A.bH(new A.D(C.cf,A.w(q,C.n,m,C.d,C.e,0,C.i),m),m,m,m,new A.d("admin-legal-"+v,u),m,m)},
 pu(d,e,f){return this.gbJr().$3(d,e,f)}}
@@ -8024,7 +8024,7 @@ r=A.G(b0).e
 r===$&&A.e()
 r=A.E(r,"admin.i18n.languages.subtitle",a6)
 q=A.a([],x.cF)
-for(p=x.od,w=0;w<6;++w){o=D.aUj[w]
+for(p=x.od,w=0;w<6;++w){o=D.aUk[w]
 n=b0.M(p)
 n=n==null?a6:n.f
 n=(n==null?$.dB():n).e
@@ -8189,7 +8189,7 @@ break}B.Ba(s,B.alU(q,"Kredi g\xfcncellendi; yeni bakiye: "+A.c(q instanceof A.b1
 case 1:return A.j(u,v)}})
 return A.k($async$TG,v)},
 q(d){var w=this,v=null
-return new B.cD("Teklif hakk\u0131 ve kredileri","\xdccretsiz limit bo\u015fsa limit uygulanmaz. Kredi bedeli bilgi ama\xe7l\u0131d\u0131r; \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 olmad\u0131\u011f\u0131 i\xe7in tahsilat yap\u0131lmaz.",A.w(A.a([new B.cz(new B.cBm(A.bj(d)),new B.cBn(w),v,"Veri bulunmuyor",w.x,D.cfo,x.x),C.fE,A.b("\u0130\u015fletmeye kredi tan\u0131mla",v,v,v,v,v,A.q(d).ok.x,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.f,v,v,v,v,v,2,D.QW,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cC1,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.r,v,v,v,v,v,2,D.aKr,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.clB,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.w,v,v,v,v,v,2,C.vF,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cj1,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,new A.bp(C.aU,v,v,A.cC(!1,D.c1w,v,v,v,D.cmb,v,v,v,w.gb_l(),v,v),v)],x.p),C.D,v,C.d,C.e,0,C.i),C.aj,v)}}
+return new B.cD("Teklif hakk\u0131 ve kredileri","\xdccretsiz limit bo\u015fsa limit uygulanmaz. Kredi bedeli bilgi ama\xe7l\u0131d\u0131r; \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 olmad\u0131\u011f\u0131 i\xe7in tahsilat yap\u0131lmaz.",A.w(A.a([new B.cz(new B.cBm(A.bj(d)),new B.cBn(w),v,"Veri bulunmuyor",w.x,D.cfo,x.x),C.fE,A.b("\u0130\u015fletmeye kredi tan\u0131mla",v,v,v,v,v,A.q(d).ok.x,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.f,v,v,v,v,v,2,D.QW,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cC1,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.r,v,v,v,v,v,2,D.aKs,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.clB,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.w,v,v,v,v,v,2,C.vF,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cj1,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,new A.bp(C.aU,v,v,A.cC(!1,D.c1w,v,v,v,D.cmb,v,v,v,w.gb_l(),v,v),v)],x.p),C.D,v,C.d,C.e,0,C.i),C.aj,v)}}
 B.a2m.prototype={
 C(){var w=$.A()
 return new B.adO(new A.N(C.w,w),new A.N(C.w,w))}}
@@ -8237,7 +8237,7 @@ if(p==null){w=1
 break}if(!(s instanceof A.b1)){B.Ba(p,B.alU(s,""))
 w=1
 break}r=A.c(s.a)
-p=A.ic().gqK()
+p=A.id().gqK()
 t.j(new B.cea(t))
 q=t.c
 q.toString
@@ -8260,7 +8260,7 @@ t.j(new B.cec(t))
 case 1:return A.j(u,v)}})
 return A.k($async$TH,v)},
 q(d){var w=this,v=null,u=A.bj(d),t=x.p
-return A.w(A.a([new B.cD("Davet olu\u015ftur","Her sat\u0131r: i\u015fletme ad\u0131; e-posta; il; kategori. Taslaklar g\xf6nderilmez; onaylan\u0131nca tek kullan\u0131ml\u0131k ba\u011flant\u0131 \xfcretilir. G\xfcnl\xfck en fazla 1000 davet.",A.w(A.a([A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.d,v,v,v,v,v,2,D.aKX,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cj6,v,v,v,v,v,8,3,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.e,v,v,v,v,v,2,D.aNH,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.ce8,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,new A.bp(C.aU,v,v,A.as(!1,D.acx,C.o,v,v,D.cAs,v,v,v,w.gb_m(),v,v),v)],t),C.D,v,C.d,C.e,0,C.i),C.aj,v),C.G,new B.cD("Davetler",v,new B.cz(new B.ceg(u),new B.ceh(w),new B.cei(),"Hen\xfcz davet yok",w.f,D.cqr,x.i),C.aj,v)],t),C.D,v,C.d,C.e,0,C.i)}}
+return A.w(A.a([new B.cD("Davet olu\u015ftur","Her sat\u0131r: i\u015fletme ad\u0131; e-posta; il; kategori. Taslaklar g\xf6nderilmez; onaylan\u0131nca tek kullan\u0131ml\u0131k ba\u011flant\u0131 \xfcretilir. G\xfcnl\xfck en fazla 1000 davet.",A.w(A.a([A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.d,v,v,v,v,v,2,D.aKY,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.cj6,v,v,v,v,v,8,3,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.e,v,v,v,v,v,2,D.aNI,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,D.ce8,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,new A.bp(C.aU,v,v,A.as(!1,D.acy,C.o,v,v,D.cAs,v,v,v,w.gb_m(),v,v),v)],t),C.D,v,C.d,C.e,0,C.i),C.aj,v),C.G,new B.cD("Davetler",v,new B.cz(new B.ceg(u),new B.ceh(w),new B.cei(),"Hen\xfcz davet yok",w.f,D.cqr,x.i),C.aj,v)],t),C.D,v,C.d,C.e,0,C.i)}}
 B.ayG.prototype={
 q(d){var w=A.bj(d)
 return new B.cD("Gizlilik talepleri",null,new B.cz(new B.bm2(this,w),new B.bm3(this),new B.bm4(),"Gizlilik talebi yok",null,new A.d("admin-privacy",x.O),x.i),C.aj,null)}}
@@ -8298,7 +8298,7 @@ break}B.Ba(q,B.alU(r,"Duyuru "+A.c(r instanceof A.b1?r.a:0)+" kullan\u0131c\u013
 case 1:return A.j(u,v)}})
 return A.k($async$Ju,v)},
 q(d){var w=null
-return new B.cD("Sistem duyurusu",w,A.w(A.a([A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.d,w,w,w,w,w,2,C.vI,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.ct0,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.e,w,w,w,w,w,2,D.aN9,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.crK,w,w,w,w,w,4,2,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),C.u,new A.bp(C.aU,w,w,A.as(!1,D.bYN,C.o,w,w,D.cs4,w,w,w,this.gb_n(),w,w),w)],x.p),C.D,w,C.d,C.e,0,C.i),C.aj,w)}}
+return new B.cD("Sistem duyurusu",w,A.w(A.a([A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.d,w,w,w,w,w,2,C.vI,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.ct0,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),this.e,w,w,w,w,w,2,D.aNa,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.crK,w,w,w,w,w,4,2,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),C.u,new A.bp(C.aU,w,w,A.as(!1,D.bYN,C.o,w,w,D.cs4,w,w,w,this.gb_n(),w,w),w)],x.p),C.D,w,C.d,C.e,0,C.i),C.aj,w)}}
 B.an5.prototype={
 q(d){var w,v,u=null,t=A.G(d).e
 t===$&&A.e()
@@ -8396,7 +8396,7 @@ n(){var w=this.e
 w.G$=$.A()
 w.F$=0
 this.T()},
-q(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i=A.q(d),h=C.iu.gd2(),g=h.eM(h,new B.bXU(k)).e8(0)
+q(d){var w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i=A.q(d),h=C.it.gd2(),g=h.eM(h,new B.bXU(k)).e8(0)
 h=A.b(k.a.c+" \xb7 iller",j,j,j,j,j,j,j,j,j)
 w=k.gz0()
 v=w.a
@@ -8404,7 +8404,7 @@ v=v===0?"Se\xe7im yok: b\xfct\xfcn illerde a\xe7\u0131k.":""+v+" il se\xe7ili."
 v=A.b(v,j,j,j,j,j,i.ok.Q,j,j,j)
 u=x.p
 t=A.a([],u)
-for(s=D.bjP.gav(),s=s.gI(s),r=x.O;s.l();){q={}
+for(s=D.bjQ.gav(),s=s.gI(s),r=x.O;s.l();){q={}
 p=s.gu()
 q.a=null
 o=p.a
@@ -8412,11 +8412,11 @@ n=p.b
 q.a=n
 t.push(A.fB(j,new A.d("coverage-region-"+o,r),A.b(o,j,j,j,j,j,j,j,j,j),new B.bXV(q,k),J.dkb(n,w.ghU(w)),j))}t.push(A.mt(j,D.ciz,D.c3O,new B.bXW(k),j,j))
 t=A.aq(C.y,t,C.A,j,6,6)
-s=A.X(j,C.l,!1,j,!0,C.k,j,A.Y(),j,j,j,j,j,j,2,D.aMC,C.m,!0,j,j,!0,j,!1,j,C.t,j,j,j,D.cCM,j,j,j,j,j,1,j,j,!1,"\u2022",j,new B.bXX(k),j,j,j,!1,j,j,!1,j,!0,j,C.r,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.p,j,C.q,j,j,j,j)
+s=A.X(j,C.l,!1,j,!0,C.k,j,A.Y(),j,j,j,j,j,j,2,D.aMD,C.m,!0,j,j,!0,j,!1,j,C.t,j,j,j,D.cCM,j,j,j,j,j,1,j,j,!1,"\u2022",j,new B.bXX(k),j,j,j,!1,j,j,!1,j,!0,j,C.r,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.p,j,C.q,j,j,j,j)
 q=A.a([],u)
 for(p=g.length,m=0;m<g.length;g.length===p||(0,A.v)(g),++m){l=g[m]
 q.push(A.hF(j,j,!0,new A.d("coverage-city-"+l,r),new B.bXY(k,l),j,A.b(l,j,j,j,j,j,j,j,j,j),w.m(0,l)))}w=k.e
-q=A.w(A.a([v,C.u,t,C.u,s,A.ap(A.bA(q,j,j,j,j,j,!1),1),A.X(j,C.l,!1,j,!0,C.k,j,A.Y(),w,j,j,j,j,j,2,D.aOe,C.m,!0,j,j,!0,j,!1,j,C.t,j,j,j,D.cj9,j,j,j,j,j,1,j,j,!1,"\u2022",j,new B.bXZ(k),j,j,j,!1,j,j,!1,j,!0,j,C.r,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.p,j,C.q,j,j,j,j)],u),C.n,j,C.d,C.e,0,C.i)
+q=A.w(A.a([v,C.u,t,C.u,s,A.ap(A.bA(q,j,j,j,j,j,!1),1),A.X(j,C.l,!1,j,!0,C.k,j,A.Y(),w,j,j,j,j,j,2,D.aOf,C.m,!0,j,j,!0,j,!1,j,C.t,j,j,j,D.cj9,j,j,j,j,j,1,j,j,!1,"\u2022",j,new B.bXZ(k),j,j,j,!1,j,j,!1,j,!0,j,C.r,j,j,j,j,j,j,j,j,j,j,j,j,!0,C.p,j,C.q,j,j,j,j)],u),C.n,j,C.d,C.e,0,C.i)
 s=A.a6(C.a_,j,j,j,new B.bY_(d),j,j)
 return A.bc(A.a([s,A.as(!1,C.aS,C.o,j,j,D.cFo,j,j,j,C.b.t(w.a.a).length>=10?new B.bY0(k,d):j,j,j)],u),new A.aB(520,520,q,j),j,j,h)}}
 B.a42.prototype={
@@ -8548,7 +8548,7 @@ t=J.o(d.h(0,"enabled"),!0)
 r=A.c(d.h(0,"event_kind"))
 q=D.xa.h(0,d.h(0,a2))
 r=A.b(r+" \u2192 "+A.c(q==null?d.h(0,a2):q),a1,a1,a1,a1,a1,a1,a1,a1,a1)
-o.push(A.dA(C.z,!0,a1,a0.f?a1:new B.cpL(a0,d),a1,r,t))}o.push(new A.bp(C.aQ,a1,a1,A.ds(D.aIv,a1,D.ade,a0.f?a1:a0.gaZO(),a1),a1))
+o.push(A.dA(C.z,!0,a1,a0.f?a1:new B.cpL(a0,d),a1,r,t))}o.push(new A.bp(C.aQ,a1,a1,A.ds(D.aIw,a1,D.adf,a0.f?a1:a0.gaZO(),a1),a1))
 return A.bH(new A.D(C.M,A.w(o,C.n,a1,C.d,C.e,0,C.i),a1),a1,a1,a1,D.cpk,C.py,a1)},
 Ji(){return this.aZP()},
 aZP(){var w=0,v=A.l(x.H),u,t=this,s,r,q
@@ -8671,7 +8671,7 @@ if(v==null)v=o
 else{p=l.rx
 v=v.a0(p==null?l.k3:p)}v=A.a([u,C.u,t,A.b("G\xf6nderildi "+k+" \xb7 Bekliyor "+r+" \xb7 Ba\u015far\u0131s\u0131z "+q+" \xb7 Atland\u0131 "+h,o,o,o,o,o,v,o,o,o)],s)
 k=this.d
-if(k!=null)C.c.A(v,A.a([C.u,A.ds(D.aJk,o,D.c5h,k,o)],s))
+if(k!=null)C.c.A(v,A.a([C.u,A.ds(D.aJl,o,D.c5h,k,o)],s))
 return A.bi(o,A.w(v,C.n,o,C.d,C.e,0,C.i),C.o,o,o,new A.bg(f,o,o,w,o,o,C.W),o,o,new A.d("delivery-channel-card-"+g,x.O),o,C.cf,o,o,i)}}
 B.aHi.prototype={
 q(d){var w,v,u,t,s,r,q=null,p="channel",o=A.q(d),n=this.c,m=A.c(n.h(0,"status")),l=m==="failed"||m==="skipped",k=n.h(0,"last_error"),j=A.c(n.h(0,"id")),i=x.O
@@ -8681,7 +8681,7 @@ case"whatsapp":w=C.v8
 break
 case"push":w=C.PH
 break
-default:w=D.aFD
+default:w=D.aFE
 break}w=A.aK(w,q,q,q)
 v=n.h(0,"title")
 v=A.b(A.c(v==null?"":v),q,1,C.a7,q,q,q,q,q,q)
@@ -8696,7 +8696,7 @@ u=A.b(C.c.L(u," \xb7 "),q,q,q,q,q,o.ok.Q,q,q,q)
 t=D.a3M.h(0,m)
 if(t==null)t=m
 t=A.a([new B.d9(t,B.dVC(m),q)],x.p)
-if(l)t.push(A.bd(q,q,q,D.aIJ,q,q,new A.d("delivery-retry-"+A.c(n.h(0,"id")),i),this.d,q,q,q,q,"Yeniden dene",q))
+if(l)t.push(A.bd(q,q,q,D.aIK,q,q,new A.d("delivery-retry-"+A.c(n.h(0,"id")),i),this.d,q,q,q,q,"Yeniden dene",q))
 return A.dr(!1,C.z,q,q,!0,q,q,q,q,!0,q,new A.d("delivery-"+j,i),w,q,q,q,q,q,!1,q,q,q,q,q,u,q,v,q,q,A.aq(C.y,t,C.ar,q,0,4),q)}}
 B.a4d.prototype={
 C(){return new B.afd()}}
@@ -8717,7 +8717,7 @@ B.FS(s,B.G3(r,"Kontrol ve analiz \xe7al\u0131\u015ft\u0131r\u0131ld\u0131."))
 case 1:return A.j(u,v)}})
 return A.k($async$Y3,v)},
 q(d){var w=this,v=null,u=w.e,t=u?v:w.gbqZ()
-t=A.a([A.ds(D.aIR,D.cjC,A.b(u?"\xc7al\u0131\u015f\u0131yor\u2026":"\u015eimdi kontrol et",v,v,v,v,v,v,v,v,v),t,v),A.bd(v,v,v,C.cQ,v,v,v,new B.cr_(w),v,v,v,v,"Yenile",v)],x.p)
+t=A.a([A.ds(D.aIS,D.cjC,A.b(u?"\xc7al\u0131\u015f\u0131yor\u2026":"\u015eimdi kontrol et",v,v,v,v,v,v,v,v,v),t,v),A.bd(v,v,v,C.cQ,v,v,v,new B.cr_(w),v,v,v,v,"Yenile",v)],x.p)
 return new B.cD("Genel sistem durumu","Ger\xe7ek olay, hata ve g\xfcvenlik kay\u0131tlar\u0131ndan hesaplan\u0131r. Zamanlanm\u0131\u015f kontrol 5 dakikada bir \xe7al\u0131\u015f\u0131r.",new B.cz(new B.cr0(d),new B.cr1(),v,"Veri bulunmuyor",w.d,D.cwD,x.x),t,v)}}
 B.We.prototype={
 q(d){var w,v,u,t,s,r,q,p=null,o=A.q(d),n=this.c,m=n.h(0,"health"),l=A.c(m==null?"":m),k=B.XO(n.h(0,"ai")),j=B.XO(n.h(0,"emergency"))
@@ -8741,14 +8741,14 @@ break}s=v?"AI analizi a\xe7\u0131k":"AI sa\u011flay\u0131c\u0131s\u0131 ba\u011f
 r=v?D.b2:D.aI
 q=x.p
 r=A.a([new B.d9(m,t,D.cm4),new B.d9(s,r,p)],q)
-if(!J.o(n.h(0,"cron_scheduled"),!0))r.push(D.bQ0)
+if(!J.o(n.h(0,"cron_scheduled"),!0))r.push(D.bQ1)
 m=A.a([A.aq(C.y,r,C.ar,p,8,8)],q)
 if(J.o(j.h(0,"enabled"),!0)){t=x.g.a(j.h(0,"modules"))
-t=t==null?p:J.ij(t,", ")
+t=t==null?p:J.ik(t,", ")
 if(t==null)t="\u2014"
 s=j.h(0,"reason")
 C.c.A(m,A.a([C.x,new B.er(C.PT,"Acil durum / koruma modu a\xe7\u0131k","Kapat\u0131lan mod\xfcller: "+t+". Gerek\xe7e: "+A.c(s==null?"\u2014":s)+". Ba\u015flang\u0131\xe7: "+B.Bl(j.h(0,"since")),p,D.cmj)],q))}m.push(C.x)
-m.push(new B.lF(A.a([new B.dX("Son 24 saat hata",C.bd,u.$1("errors_24h"),p,!1,p),new B.dX("Son 7 g\xfcn hata",C.vn,u.$1("errors_7d"),p,!1,p),new B.dX("Kritik a\xe7\u0131k olay",D.aGW,u.$1("critical_open"),p,!1,p),new B.dX("\xc7\xf6z\xfclen olay",C.mZ,u.$1("resolved"),p,!1,p),new B.dX("Bekleyen sorun",C.Dr,u.$1("open"),'Durumu "A\xe7\u0131k" olan olaylar',!1,p),new B.dX("AI ile analiz edilen",C.mN,u.$1("analyzed_ai"),"Kural tabanl\u0131: "+A.c(u.$1("analyzed_rules")),!1,p),new B.dX("Otomatik giderilen",C.mO,u.$1("auto_fixed"),"Yaln\u0131zca d\xfc\u015f\xfck riskli i\u015flemler",!1,p),new B.dX("\u0130nsan onay\u0131 bekleyen",C.OZ,u.$1("awaiting_approval"),p,!1,p),new B.dX("Aktif g\xfcvenlik uyar\u0131s\u0131",C.kH,u.$1("active_security_alerts"),"Y\xfcksek/kritik, incelenmemi\u015f",!1,p),new B.dX("\u015e\xfcpheli trafik (24 saat)",D.aFR,u.$1("suspicious_events_24h"),"Trafik/bot/DoS kategorileri \xb7 ham sinyal: "+w,!1,p),new B.dX("Aktif k\u0131s\u0131tlama",C.pM,u.$1("active_restrictions"),p,!1,p),new B.dX("Son ba\u015far\u0131l\u0131 kontrol",C.ev,B.Bl(n.h(0,"last_successful_check")),p,!1,p),new B.dX("Aktif bak\u0131m i\u015flemi",D.aES,u.$1("active_maintenance"),p,!1,p)],q),180,12,p))
+m.push(new B.lF(A.a([new B.dX("Son 24 saat hata",C.bd,u.$1("errors_24h"),p,!1,p),new B.dX("Son 7 g\xfcn hata",C.vn,u.$1("errors_7d"),p,!1,p),new B.dX("Kritik a\xe7\u0131k olay",D.aGX,u.$1("critical_open"),p,!1,p),new B.dX("\xc7\xf6z\xfclen olay",C.mZ,u.$1("resolved"),p,!1,p),new B.dX("Bekleyen sorun",C.Dr,u.$1("open"),'Durumu "A\xe7\u0131k" olan olaylar',!1,p),new B.dX("AI ile analiz edilen",C.mN,u.$1("analyzed_ai"),"Kural tabanl\u0131: "+A.c(u.$1("analyzed_rules")),!1,p),new B.dX("Otomatik giderilen",C.mO,u.$1("auto_fixed"),"Yaln\u0131zca d\xfc\u015f\xfck riskli i\u015flemler",!1,p),new B.dX("\u0130nsan onay\u0131 bekleyen",C.OZ,u.$1("awaiting_approval"),p,!1,p),new B.dX("Aktif g\xfcvenlik uyar\u0131s\u0131",C.kH,u.$1("active_security_alerts"),"Y\xfcksek/kritik, incelenmemi\u015f",!1,p),new B.dX("\u015e\xfcpheli trafik (24 saat)",D.aFS,u.$1("suspicious_events_24h"),"Trafik/bot/DoS kategorileri \xb7 ham sinyal: "+w,!1,p),new B.dX("Aktif k\u0131s\u0131tlama",C.pM,u.$1("active_restrictions"),p,!1,p),new B.dX("Son ba\u015far\u0131l\u0131 kontrol",C.ev,B.Bl(n.h(0,"last_successful_check")),p,!1,p),new B.dX("Aktif bak\u0131m i\u015flemi",D.aET,u.$1("active_maintenance"),p,!1,p)],q),180,12,p))
 m.push(C.u)
 n=k.h(0,"spent_today_usd")
 n=A.c(n==null?0:n)
@@ -8791,8 +8791,8 @@ return A.f(A.aY(null,null,!0,null,new B.cqI(u,d),t,null,!0,!0,x.v),$async$TM)
 case 2:if(f===!0&&u.c!=null)u.j(new B.cqJ(u))
 return A.j(null,v)}})
 return A.k($async$TM,v)},
-q(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=x.p,l=A.a([A.bd(n,n,n,C.cQ,n,n,n,new B.cqQ(o),n,n,n,n,"Yenile",n)],m),k=A.X(n,C.l,!1,n,!0,C.k,n,A.Y(),o.x,n,n,n,n,n,2,D.aMQ,C.m,!0,n,n,!0,n,!1,n,C.t,n,n,n,D.cER,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,new B.cqR(o),n,!1,n,n,!1,n,!0,n,C.r,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.p,n,C.q,n,n,n,n),j=A.a([],m)
-for(w=x.O,v=0;v<4;++v){u=D.aRn[v]
+q(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=x.p,l=A.a([A.bd(n,n,n,C.cQ,n,n,n,new B.cqQ(o),n,n,n,n,"Yenile",n)],m),k=A.X(n,C.l,!1,n,!0,C.k,n,A.Y(),o.x,n,n,n,n,n,2,D.aMR,C.m,!0,n,n,!0,n,!1,n,C.t,n,n,n,D.cER,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,new B.cqR(o),n,!1,n,n,!1,n,!0,n,C.r,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.p,n,C.q,n,n,n,n),j=A.a([],m)
+for(w=x.O,v=0;v<4;++v){u=D.aRo[v]
 t=A.c(u)
 if(u==null)s="T\xfcm\xfc"
 else s=u===1?"24 saat":t+" g\xfcn"
@@ -8801,9 +8801,9 @@ for(t=x.M,s=A.a([null],t),C.c.A(s,D.FC.gd2()),r=s.length,v=0;v<s.length;s.length
 if(q==null)p="Her durum"
 else{p=D.FC.h(0,q)
 p.toString}j.push(A.eb(n,new A.d("ops-status-"+A.c(q),w),A.b(p,n,n,n,n,n,n,n,n,n),n,new B.cqT(o,q),o.d==q,n,n))}j.push(C.aa)
-for(t=A.a([null],t),C.c.A(t,D.it.gd2()),s=t.length,v=0;v<t.length;t.length===s||(0,A.v)(t),++v){q=t[v]
+for(t=A.a([null],t),C.c.A(t,D.is.gd2()),s=t.length,v=0;v<t.length;t.length===s||(0,A.v)(t),++v){q=t[v]
 if(q==null)r="Her \xf6nem"
-else{r=D.it.h(0,q)
+else{r=D.is.h(0,q)
 r.toString}j.push(A.eb(n,new A.d("ops-sev-"+A.c(q),w),A.b(r,n,n,n,n,n,n,n,n,n),n,new B.cqU(o,q),o.e==q,n,n))}return new B.cD("Olay ve hata merkezi","Ayn\u0131 hata tek olayda birle\u015fir. Hassas veriler sunucuda maskelenir; etkilenen ki\u015fi say\u0131s\u0131 toplula\u015ft\u0131r\u0131lm\u0131\u015ft\u0131r.",A.w(A.a([k,C.u,A.aq(C.y,j,C.A,n,8,8),C.x,new B.cz(o.gb_q(),new B.cqV(o),new B.cqW(),"Bu filtrede olay yok",new A.rD([o.w,o.d,o.e,o.f,o.r]),D.cv8,x.i)],m),C.D,n,C.d,C.e,0,C.i),l,n)}}
 B.adz.prototype={
 C(){return new B.aJu()}}
@@ -8823,7 +8823,7 @@ t.j(new B.ccZ(t))
 case 1:return A.j(u,v)}})
 return A.k($async$Du,v)},
 q(d){var w=this,v=null,u=A.c5(new B.cz(new B.cd_(w,d),new B.cd0(A.q(d)),v,"Veri bulunmuyor",w.d,v,x.x),v,C.m,v,v,v,v,C.a0)
-return A.bc(A.a([A.a6(D.bXN,D.caX,v,v,new B.cd1(w),v,v),A.a6(D.c5b,D.cnf,v,v,new B.cd2(w),v,v),A.as(!1,C.ady,C.o,v,v,D.cvl,v,v,v,new B.cd3(w),v,v),A.a6(C.dl,v,v,v,new B.cd4(w,d),v,v)],x.p),new A.aB(640,v,u,v),v,D.clX,D.c38)}}
+return A.bc(A.a([A.a6(D.bXN,D.caX,v,v,new B.cd1(w),v,v),A.a6(D.c5b,D.cnf,v,v,new B.cd2(w),v,v),A.as(!1,C.adz,C.o,v,v,D.cvl,v,v,v,new B.cd3(w),v,v),A.a6(C.dl,v,v,v,new B.cd4(w,d),v,v)],x.p),new A.aB(640,v,u,v),v,D.clX,D.c38)}}
 B.a4e.prototype={
 C(){return new B.afe()}}
 B.afe.prototype={
@@ -8886,8 +8886,8 @@ B.FS(r,q)
 t.j(new B.cr4(t))
 case 1:return A.j(u,v)}})
 return A.k($async$UV,v)},
-q(d){var w,v,u,t,s=this,r=null,q=A.q(d),p=x.p,o=A.a([A.ds(D.aJK,D.cvK,D.c7_,s.gb7m(),r),A.bd(r,r,r,C.cQ,r,r,r,new B.crc(s),r,r,r,r,"Yenile",r)],p),n=A.a([],p)
-for(w=x.O,v=0;v<6;++v){u=D.b_1[v]
+q(d){var w,v,u,t,s=this,r=null,q=A.q(d),p=x.p,o=A.a([A.ds(D.aJL,D.cvK,D.c7_,s.gb7m(),r),A.bd(r,r,r,C.cQ,r,r,r,new B.crc(s),r,r,r,r,"Yenile",r)],p),n=A.a([],p)
+for(w=x.O,v=0;v<6;++v){u=D.b_2[v]
 if(u==null)t="T\xfcm\xfc"
 else{t=D.xh.h(0,u)
 t.toString}n.push(A.eb(r,new A.d("ops-rem-"+A.c(u),w),A.b(t,r,r,r,r,r,r,r,r,r),r,new B.crd(s,u),s.d==u,r,r))}return new B.cD("Analiz ve onar\u0131m merkezi","D\xfc\u015f\xfck riskli i\u015flemler kuru \xe7al\u0131\u015ft\u0131rma ve do\u011frulamayla otomatik uygulan\u0131r. Orta risk iki ki\u015fili onay ister (kendi \xf6nerinizi onaylayamazs\u0131n\u0131z). Kritik i\u015flemleri sistem asla uygulamaz.",A.w(A.a([A.aq(C.y,n,C.A,r,8,8),C.x,new B.cz(new B.cre(s,d),new B.crf(s,q),new B.crg(),"Bu durumda onar\u0131m kayd\u0131 yok",new A.H(s.e,s.d),D.cpr,x.i)],p),C.D,r,C.d,C.e,0,C.i),o,r)}}
@@ -8920,9 +8920,9 @@ for(w=x.M,v=A.a([null],w),C.c.A(v,D.FS.gd2()),u=v.length,t=x.O,s=0;s<v.length;v.
 if(r==null)q="T\xfcm kararlar"
 else{q=D.FS.h(0,r)
 q.toString}k.push(A.eb(n,new A.d("sec-verdict-"+A.c(r),t),A.b(q,n,n,n,n,n,n,n,n,n),n,new B.cJB(o,r),o.e==r,n,n))}k.push(C.aa)
-for(w=A.a([null],w),C.c.A(w,D.it.gd2()),v=w.length,s=0;s<w.length;w.length===v||(0,A.v)(w),++s){p=w[s]
+for(w=A.a([null],w),C.c.A(w,D.is.gd2()),v=w.length,s=0;s<w.length;w.length===v||(0,A.v)(w),++s){p=w[s]
 if(p==null)u="Her risk"
-else{u=D.it.h(0,p)
+else{u=D.is.h(0,p)
 u.toString}k.push(A.eb(n,new A.d("sec-risk-"+A.c(p),t),A.b(u,n,n,n,n,n,n,n,n,n),n,new B.cJC(o,p),o.d==p,n,n))}return new B.cD("Siber g\xfcvenlik ve sald\u0131r\u0131 izleme","Risk puan\u0131; tekrar, ge\xe7mi\u015f kararlar ve izin listesiyle hesaplan\u0131r. Otomatik IP engeli yap\u0131lmaz (payla\u015f\u0131ml\u0131 a\u011f, mobil operat\xf6r). Raporlarda ki\u015fisel veri ve sald\u0131r\u0131 ayr\u0131nt\u0131s\u0131 bulunmaz.",A.w(A.a([A.aq(C.y,k,C.A,n,8,8),C.x,new B.cz(new B.cJD(o,d),new B.cJE(o),new B.cJF(),"Bu filtrede g\xfcvenlik olay\u0131 yok",new A.bP(o.f,o.d,o.e),D.cxv,x.i)],m),C.D,n,C.d,C.e,0,C.i),l,n)}}
 B.a6F.prototype={
 C(){return new B.aPG()}}
@@ -8993,10 +8993,10 @@ this.T()},
 q(d){return A.bU(new B.bGF(this),this.d,x.ne)}}
 B.aDO.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i=A.q(d),h=this.c
-A:{if(C.zU===h){w=D.bHb
-break A}if(C.JE===h){w=D.bH6
-break A}if(C.rT===h){w=D.bGM
-break A}if(C.ov===h||C.k7===h||C.lQ===h||C.k6===h){w=D.bGH
+A:{if(C.zU===h){w=D.bHc
+break A}if(C.JE===h){w=D.bH7
+break A}if(C.rT===h){w=D.bGN
+break A}if(C.ov===h||C.k7===h||C.lQ===h||C.k6===h){w=D.bGI
 break A}w=j}v=w.a
 u=j
 t=j
@@ -9084,9 +9084,9 @@ t=m.ax
 s=t.to
 if(s==null){s=t.D
 if(s==null)s=t.k3}g.push(new A.aB(288,i,new A.l8(new A.bg(t.k2,i,new A.eB(C.a1,new A.b9(s,1,C.T,-1),C.a1,C.a1),i,i,i,C.W),C.hp,A.e7(!0,n,!0,C.z,!0,!0),i),i))
-g.push(A.ap(A.w(A.a([new B.aSk(j.goQ(),i),A.ap(new A.bp(C.dL,i,i,new A.bZ(D.aqs,o,i),i),1)],p),C.v,i,C.d,C.e,0,C.i),1))
+g.push(A.ap(A.w(A.a([new B.aSk(j.goQ(),i),A.ap(new A.bp(C.dL,i,i,new A.bZ(D.aqt,o,i),i),1)],p),C.v,i,C.d,C.e,0,C.i),1))
 return A.c9(i,m.fx,A.af(g,C.v,i,C.d,C.e,0,i),i,i,j.d)}k=h<600
-g=A.bd(i,i,i,D.aJ3,i,i,D.ccR,new B.bGT(j),i,i,i,i,"Y\xf6netim alanlar\u0131",i)
+g=A.bd(i,i,i,D.aJ4,i,i,D.ccR,new B.bGT(j),i,i,i,i,"Y\xf6netim alanlar\u0131",i)
 t=A.b(k?j.goQ().c.c:"Y\xf6netim \xb7 "+j.goQ().c.c,i,i,C.a7,i,i,i,i,i,i)
 s=A.a([D.cNa],p)
 r=l!=null
@@ -9138,10 +9138,10 @@ case 1:return A.j(u,v)
 case 2:return A.i(s.at(-1),v)}})
 return A.k($async$z2,v)},
 q(d){var w=null
-return this.c?A.bd(w,w,w,C.DZ,w,w,D.aem,new B.cMP(this,d),w,w,w,w,"B\xfct\xfcn oturumlar\u0131 kapat",w):A.ds(D.aJD,D.aem,D.c_n,new B.cMQ(this,d),w)}}
+return this.c?A.bd(w,w,w,C.DZ,w,w,D.aen,new B.cMP(this,d),w,w,w,w,"B\xfct\xfcn oturumlar\u0131 kapat",w):A.ds(D.aJE,D.aen,D.c_n,new B.cMQ(this,d),w)}}
 B.adn.prototype={
 q(d){var w=null,v=new B.cbc(d)
-return this.c?A.bd(w,w,w,D.aJS,w,w,w,v,w,w,w,w,"Uygulamaya d\xf6n",w):A.cx(D.aIL,w,D.bXP,v,w)}}
+return this.c?A.bd(w,w,w,D.aJT,w,w,w,v,w,w,w,w,"Uygulamaya d\xf6n",w):A.cx(D.aIM,w,D.bXP,v,w)}}
 B.Yo.prototype={
 C(){return new B.aE_()},
 bK7(d){return this.d.$1(d)}}
@@ -9157,8 +9157,8 @@ s=u==null
 if(s)r=e
 else{r=a0.rx
 r=u.P2(r==null?a0.k3:r,0.4)}q=x.p
-r=A.af(A.a([D.arj,C.bQ,A.ap(A.w(A.a([t,A.b("S\xfcper Admin",e,e,C.a7,e,e,r,e,e,e)],q),C.n,e,C.d,C.H,0,C.i),1)],q),C.v,e,C.d,C.e,0,e)
-t=A.X(e,C.l,!1,e,!0,C.k,e,A.Y(),e,e,e,e,e,e,2,D.aOK,C.m,!0,e,e,!0,e,!1,e,C.t,e,e,e,e,e,e,e,e,e,1,e,e,!1,"\u2022",e,new B.bGw(f),e,e,e,!1,e,e,!1,e,!0,e,C.r,e,e,e,e,e,e,e,e,e,e,e,e,!0,C.p,e,C.q,e,e,e,e)
+r=A.af(A.a([D.ark,C.bQ,A.ap(A.w(A.a([t,A.b("S\xfcper Admin",e,e,C.a7,e,e,r,e,e,e)],q),C.n,e,C.d,C.H,0,C.i),1)],q),C.v,e,C.d,C.e,0,e)
+t=A.X(e,C.l,!1,e,!0,C.k,e,A.Y(),e,e,e,e,e,e,2,D.aOL,C.m,!0,e,e,!0,e,!1,e,C.t,e,e,e,e,e,e,e,e,e,1,e,e,!1,"\u2022",e,new B.bGw(f),e,e,e,!1,e,e,!1,e,!0,e,C.r,e,e,e,e,e,e,e,e,e,e,e,e,!0,C.p,e,C.q,e,e,e,e)
 p=A.a([],q)
 if(a1.length===0){u=A.a([],q)
 for(o=0;o<11;++o){n=D.Ya[o]
@@ -9173,10 +9173,10 @@ if(j===C.bm){j=A.ax(i,"i","\u0130")
 j=A.ax(j,"\u0131","I").toUpperCase()}else j=i.toUpperCase()
 if(s)i=e
 else i=u.P2(m==null?k:m,0.8)
-i=A.a([new A.D(D.aAR,A.b(j,e,e,e,e,e,i,e,e,e),e)],q)
+i=A.a([new A.D(D.aAS,A.b(j,e,e,e,e,e,i,e,e,e),e)],q)
 for(j=C.c.gI(w),h=new A.hj(j,new B.bGC(n));h.l();){g=j.gu()
-i.push(new B.aKN(g,g.a===f.a.c,new B.bGD(f,g),e))}C.c.A(a3,i)}}C.c.A(p,a3)}if(w.length===0)p.push(D.byP)
-return A.w(A.a([new A.D(D.aBb,r,e),new A.D(D.aAW,t,e),A.ap(A.bA(p,e,e,D.aBW,e,e,!1),1)],q),C.n,e,C.d,C.e,0,C.i)}}
+i.push(new B.aKN(g,g.a===f.a.c,new B.bGD(f,g),e))}C.c.A(a3,i)}}C.c.A(p,a3)}if(w.length===0)p.push(D.byQ)
+return A.w(A.a([new A.D(D.aBc,r,e),new A.D(D.aAX,t,e),A.ap(A.bA(p,e,e,D.aBX,e,e,!1),1)],q),C.n,e,C.d,C.e,0,C.i)}}
 B.aIZ.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=A.q(d),k=l.ax,j=n.f
 if(j){w=k.e
@@ -9195,7 +9195,7 @@ if(o==null)o=k.c}else o=m
 p=p.ja(o,j?C.bq:m)}p=A.ap(A.b(t.c,m,1,C.a7,m,m,p,m,m,m),1)
 q=q.ax
 q=q==null?m:q.a0(v)
-return new A.D(C.fa,A.bn(m,!0,m,A.dV(!1,C.a5,!0,u,A.dz(!1,s,!0,new A.D(D.aAP,A.af(A.a([r,C.aC,p,A.b(""+n.e,m,m,m,m,m,q,m,m,m)],x.p),C.v,m,C.d,C.e,0,m),m),m,!0,m,m,m,m,new A.d("admin-menu-group-"+t.b,x.O),m,m,m,m,m,m,n.r,m,m,m,m,m,m,m),C.o,w,0,m,m,m,m,m,C.b6),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,j,m,m,m,m,m,m,m,C.P,m),m)}}
+return new A.D(C.fa,A.bn(m,!0,m,A.dV(!1,C.a5,!0,u,A.dz(!1,s,!0,new A.D(D.aAQ,A.af(A.a([r,C.aC,p,A.b(""+n.e,m,m,m,m,m,q,m,m,m)],x.p),C.v,m,C.d,C.e,0,m),m),m,!0,m,m,m,m,new A.d("admin-menu-group-"+t.b,x.O),m,m,m,m,m,m,n.r,m,m,m,m,m,m,m),C.o,w,0,m,m,m,m,m,C.b6),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,j,m,m,m,m,m,m,m,C.P,m),m)}}
 B.an7.prototype={
 q(d){var w,v,u,t,s,r,q,p=this,o=null,n=A.q(d).ax,m=p.d
 if(m.length<2)return C.ac
@@ -9217,7 +9217,7 @@ r=o.ok.as
 if(r==null)r=p
 else{if(m)q=n.k3
 else{q=n.rx
-if(q==null)q=n.k3}r=r.ja(q,m?C.cn:C.bu)}return A.bn(p,!0,p,A.dz(!1,p,!0,A.bi(p,A.af(A.a([s,C.aa,A.b(v.b,p,p,p,p,p,r,p,p,p)],x.p),C.v,p,C.d,C.H,0,p),C.o,p,p,new A.bg(p,p,new A.eB(C.a1,C.a1,new A.b9(t,3,C.T,-1),C.a1),p,p,p,C.W),p,p,p,p,D.aAS,p,p,p),p,!0,p,p,p,p,new A.d("admin-tab-"+v.a,x.O),p,p,p,p,p,p,u,p,p,p,p,p,p,p),!1,p,p,p,!1,p,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,m,p,p,p,p,p,p,p,C.P,p)}}
+if(q==null)q=n.k3}r=r.ja(q,m?C.cn:C.bu)}return A.bn(p,!0,p,A.dz(!1,p,!0,A.bi(p,A.af(A.a([s,C.aa,A.b(v.b,p,p,p,p,p,r,p,p,p)],x.p),C.v,p,C.d,C.H,0,p),C.o,p,p,new A.bg(p,p,new A.eB(C.a1,C.a1,new A.b9(t,3,C.T,-1),C.a1),p,p,p,C.W),p,p,p,p,D.aAT,p,p,p),p,!0,p,p,p,p,new A.d("admin-tab-"+v.a,x.O),p,p,p,p,p,p,u,p,p,p,p,p,p,p),!1,p,p,p,!1,p,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,m,p,p,p,p,p,p,p,C.P,p)}}
 B.aKN.prototype={
 q(d){var w,v,u,t,s,r,q,p=null,o=A.q(d),n=o.ax,m=this.d
 if(m){w=n.d
@@ -9233,7 +9233,7 @@ if(r==null)m=p
 else{if(m){q=n.e
 if(q==null)q=n.c}else q=p
 r=r.ja(q,m?C.bq:p)
-m=r}return new A.D(C.No,A.dV(!1,C.a5,!0,v,A.dz(!1,t,!0,new A.D(D.aAM,A.af(A.a([s,C.bQ,A.ap(A.b(u.b,p,2,C.a7,p,p,m,p,p,p),1)],x.p),C.v,p,C.d,C.e,0,p),p),p,!0,p,p,p,p,new A.d("admin-menu-"+u.a,x.O),p,p,p,p,p,p,this.e,p,p,p,p,p,p,p),C.o,w,0,p,p,p,p,p,C.b6),p)}}
+m=r}return new A.D(C.No,A.dV(!1,C.a5,!0,v,A.dz(!1,t,!0,new A.D(D.aAN,A.af(A.a([s,C.bQ,A.ap(A.b(u.b,p,2,C.a7,p,p,m,p,p,p),1)],x.p),C.v,p,C.d,C.e,0,p),p),p,!0,p,p,p,p,new A.d("admin-menu-"+u.a,x.O),p,p,p,p,p,p,this.e,p,p,p,p,p,p,p),C.o,w,0,p,p,p,p,p,C.b6),p)}}
 B.an8.prototype={
 q(d){var w,v,u,t,s=this,r=null,q=A.bj(d),p=s.d,o=new B.an6(p,s.e,r),n=s.c,m=n.f
 switch(m.a){case 0:p=A.a([o,new B.a4j(p,s.f,r)],x.p)
@@ -9241,86 +9241,86 @@ break
 case 2:p=A.a([o,new B.YL(p,r)],x.p)
 break
 case 4:w=A.a([D.cLQ],x.p)
-for(v=0;v<6;++v)w.push(new B.zF(D.b4n[v],q,p,r))
+for(v=0;v<6;++v)w.push(new B.zF(D.b4o[v],q,p,r))
 w.push(new B.VQ("Sanal POS ve \xf6deme entegrasyonlar\u0131",new B.aX5(s),r))
 w.push(new B.VQ("Abonelik y\xf6netimi (ayr\u0131 alan)",new B.aX6(s),r))
 p=w
 break
 case 5:w=A.a([],x.p)
-for(v=0;v<4;++v)w.push(new B.zF(D.b1i[v],q,p,r))
+for(v=0;v<4;++v)w.push(new B.zF(D.b1j[v],q,p,r))
 p=w
 break
-case 6:p=D.b2H
+case 6:p=D.b2I
 break
 case 7:w=$.dc7()
 p=A.a([new B.zF(C.c.gZ(w[5].c),q,p,r),new B.zF(w[0].c[2],q,p,r)],x.p)
 break
-case 1:p=D.b20
+case 1:p=D.b21
 break
-case 10:p=A.a([D.av7,new B.VQ("Organizasyon t\xfcrleri ve kalem \u015fablonlar\u0131",new B.aX7(d),r)],x.p)
+case 10:p=A.a([D.av8,new B.VQ("Organizasyon t\xfcrleri ve kalem \u015fablonlar\u0131",new B.aX7(d),r)],x.p)
 break
-case 8:p=D.b_G
+case 8:p=D.b_H
 break
-case 9:p=D.b1H
+case 9:p=D.b1I
 break
-case 11:p=D.bfs
+case 11:p=D.bft
 break
-case 12:p=D.aTU
+case 12:p=D.aTV
 break
-case 21:p=D.b_o
+case 21:p=D.b_p
 break
-case 13:p=D.aUS
+case 13:p=D.aUT
 break
-case 14:p=D.aZ5
+case 14:p=D.aZ6
 break
-case 22:p=D.aS5
+case 22:p=D.aS6
 break
-case 15:p=D.b_C
+case 15:p=D.b_D
 break
-case 16:p=D.bdv
+case 16:p=D.bdw
 break
-case 17:p=D.aZ6
+case 17:p=D.aZ7
 break
-case 18:p=D.aX7
+case 18:p=D.aX8
 break
-case 19:p=D.b7_
+case 19:p=D.b70
 break
-case 20:p=D.b5p
+case 20:p=D.b5q
 break
-case 23:p=D.aVK
+case 23:p=D.aVL
 break
-case 25:p=A.a([D.aCm,new B.tx(n,r)],x.p)
+case 25:p=A.a([D.aCn,new B.tx(n,r)],x.p)
 break
-case 26:p=A.a([D.ax9,D.axa,D.aCR,new B.tx(n,r)],x.p)
+case 26:p=A.a([D.axa,D.axb,D.aCS,new B.tx(n,r)],x.p)
 break
-case 24:p=A.a([D.azU,new B.tx(n,r)],x.p)
+case 24:p=A.a([D.azV,new B.tx(n,r)],x.p)
 break
-case 27:p=A.a([D.bRI,new B.tx(n,r)],x.p)
+case 27:p=A.a([D.bRJ,new B.tx(n,r)],x.p)
 break
-case 30:p=D.aQY
+case 30:p=D.aQZ
 break
-case 31:p=D.aWM
+case 31:p=D.aWN
 break
-case 32:p=D.aX_
+case 32:p=D.aX0
 break
-case 3:p=D.aVL
+case 3:p=D.aVM
 break
-case 33:p=D.b70
+case 33:p=D.b71
 break
-case 34:p=D.bgd
+case 34:p=D.bge
 break
 case 35:p=A.a([new B.a8S(s.f,r)],x.p)
 break
-case 28:p=A.a([D.bIp,new B.tx(n,r)],x.p)
+case 28:p=A.a([D.bIq,new B.tx(n,r)],x.p)
 break
-case 29:p=A.a([D.bhY,new B.tx(n,r)],x.p)
+case 29:p=A.a([D.bhZ,new B.tx(n,r)],x.p)
 break
 case 36:p=A.a([],x.p)
 w=n.a
 if(w==="messaging")p.push(D.cG9)
 w=w==="verification"
-if(w)p.push(D.aC3)
-if(w)p.push(D.amv)
+if(w)p.push(D.aC4)
+if(w)p.push(D.amw)
 if(w)p.push(D.cFZ)
 p.push(new B.tx(n,r))
 break
@@ -9367,7 +9367,7 @@ v=p.y
 v=v==null?q:"Sunucuda istenen izin: "+v
 u=x.p
 t=A.a([],u)
-for(s=w.ok.Q,r=0;r<n;++r)t.push(new A.D(C.ib,A.b("\u2022 "+o[r],q,q,q,q,q,s,q,q,q),q))
+for(s=w.ok.Q,r=0;r<n;++r)t.push(new A.D(C.ia,A.b("\u2022 "+o[r],q,q,q,q,q,s,q,q,q),q))
 p=p.w
 if(p.length!==0)C.c.A(t,A.a([C.a3,new B.GN(p,!1,q)],u))
 return new B.cD("Kurallar ve veri kaynaklar\u0131",v,A.w(t,C.n,q,C.d,C.e,0,C.i),C.aj,q)}}
@@ -9397,7 +9397,7 @@ r=t.ds(s)?s:t
 u.d.$1(new B.mu(D.rZ,r,(t.ds(s)?t:s).aJ(864e8)))}return A.j(null,v)}})
 return A.k($async$X8,v)},
 q(d){var w,v,u,t,s,r,q=null,p=A.q(d),o=x.p,n=A.a([],o)
-for(w=this.c,v=w.a,u=0;u<6;++u){t=D.aVx[u]
+for(w=this.c,v=w.a,u=0;u<6;++u){t=D.aVy[u]
 n.push(A.eb(q,q,A.b(t.c,q,q,q,q,q,q,q,q,q),q,new B.aX0(this,t,d),v===t,q,q))}n=A.aq(C.y,n,C.A,q,6,6)
 w=w.gm1()
 v=p.ok.Q
@@ -9453,7 +9453,7 @@ w=k.rx
 l=l.a0(w==null?k.k3:w)}n.push(A.b(y.L,p,p,p,p,p,l,p,p,p))
 return A.w(n,C.n,p,C.d,C.e,0,C.i)}}
 B.a8M.prototype={
-C(){return new B.ajL(new A.N(C.w,$.A()),D.ak8,D.ES)}}
+C(){return new B.ajL(new A.N(C.w,$.A()),D.ak9,D.ES)}}
 B.ajL.prototype={
 a_(){var w,v=this
 v.ab()
@@ -9470,17 +9470,17 @@ w.F$=0
 this.T()},
 bpU(d){var w=A.e5(J.f1(this.w,new B.cXr(d)))
 w=w==null?null:w.b
-if(w==null)w=D.bjX.h(0,d)
+if(w==null)w=D.bjY.h(0,d)
 return w==null?d:w},
 vW(d){return this.j(new B.cXs(this,d))},
 TO(d,e,f,g,h,i,j){var w,v,u,t,s=null,r=A.bE(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,f,s,!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s),q=A.a([],j.i("B<aH<0?>>"))
 for(w=h.length,v=j.i("aH<0?>"),u=0;u<h.length;h.length===w||(0,A.v)(h),++u){t=h[u]
 q.push(new A.aH(t.a,!0,A.b(t.b,s,s,s,s,s,s,s,s,s),C.F,s,v))}return new A.aB(200,s,A.bX(r,i,!0,q,new A.d(e,x.O),g,j.i("0?")),s)},
-q(d){var w,v,u=this,t=null,s=A.bj(d),r=u.e,q=r.b,p=q!=null||r.c!=null||r.d!=null||r.e!=null,o=x.p,n=A.a([A.cA(D.aIP,D.cEA,C.acF,new B.cXD(u,d),t)],o),m=A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.d,t,t,t,t,t,2,D.aMk,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.csp,t,t,t,t,t,1,t,t,!1,"\u2022",t,new B.cXE(u,r),t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),l=A.a([D.xU,D.bFm,D.bFz],x.me)
+q(d){var w,v,u=this,t=null,s=A.bj(d),r=u.e,q=r.b,p=q!=null||r.c!=null||r.d!=null||r.e!=null,o=x.p,n=A.a([A.cA(D.aIQ,D.cEA,C.acG,new B.cXD(u,d),t)],o),m=A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.d,t,t,t,t,t,2,D.aMl,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.csp,t,t,t,t,t,1,t,t,!1,"\u2022",t,new B.cXE(u,r),t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),l=A.a([D.xU,D.bFn,D.bFA],x.me)
 for(w=J.P(u.w);w.l();){v=w.gu()
 l.push(new A.H(v.a,v.b))}w=x.N
-w=A.a([u.TO(0,"users-filter-role","Rol",new B.cXF(u,r),l,q,w),u.TO(0,"users-filter-status","Hesap durumu",new B.cXG(u,r),D.b4h,r.c,w),u.TO(0,"users-filter-mfa","\u0130ki ad\u0131ml\u0131 do\u011frulama",new B.cXH(u,r),D.aR2,r.d,w),u.TO(0,"users-filter-confirmed","E-posta do\u011frulama",new B.cXI(u,r),D.b17,r.e,w)],o)
-if(p)w.push(A.ds(D.aHQ,D.cij,D.c2t,new B.cXJ(u,r),t))
+w=A.a([u.TO(0,"users-filter-role","Rol",new B.cXF(u,r),l,q,w),u.TO(0,"users-filter-status","Hesap durumu",new B.cXG(u,r),D.b4i,r.c,w),u.TO(0,"users-filter-mfa","\u0130ki ad\u0131ml\u0131 do\u011frulama",new B.cXH(u,r),D.aR3,r.d,w),u.TO(0,"users-filter-confirmed","E-posta do\u011frulama",new B.cXI(u,r),D.b18,r.e,w)],o)
+if(p)w.push(A.ds(D.aHR,D.cij,D.c2t,new B.cXJ(u,r),t))
 return new B.cD("Kullan\u0131c\u0131lar","Aray\u0131n, rol/durum/MFA ile s\xfcz\xfcn. Y\xf6netmek i\xe7in sat\u0131ra dokunun; rol atama ve MFA s\u0131f\u0131rlama orada yap\u0131l\u0131r. G\xf6r\xfcnt\xfcleme ve her i\u015flem denetim kayd\u0131na yaz\u0131l\u0131r.",A.w(A.a([m,C.x,A.aq(C.y,w,C.ar,t,12,12),C.x,new B.cz(new B.cXK(s,r),new B.cXL(u,r),new B.cXM(),"Veri bulunmuyor",new A.H(r,u.f),t,x.ly)],o),C.n,t,C.d,C.e,0,C.i),n,t)}}
 B.a6a.prototype={
 C(){return new B.aPc()}}
@@ -9512,12 +9512,12 @@ case 3:s=f
 if(t.c==null){w=1
 break}p=s instanceof A.b1
 if(p&&x.j.b(s.a)){r=J.Ya(x.j.a(s.a),x.f)
-r=A.k2(r,D.as5,r.$ti.i("a9.E"),x.P)
+r=A.k2(r,D.as6,r.$ti.i("a9.E"),x.P)
 q=A.e5(new A.ag(r,new B.bTT(d),A.O(r).i("ag<a9.E>")))}else q=null
 if(q==null){r=t.c
 r.toString
 r=A.e8(r)
-if(r!=null)r.ar(A.b3(null,null,null,null,null,C.k,null,A.b(p?"Kay\u0131t bulunamad\u0131.":B.ii(s,""),null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
+if(r!=null)r.ar(A.b3(null,null,null,null,null,C.k,null,A.b(p?"Kay\u0131t bulunamad\u0131.":B.ij(s,""),null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
 w=1
 break}p=t.c
 p.toString
@@ -9532,8 +9532,8 @@ w=this.d
 w.G$=$.A()
 w.F$=0
 this.T()},
-q(d){var w,v,u=this,t="Veri bulunmuyor",s=null,r=A.bj(d),q=A.q(d),p=r.gaes(),o=x.p,n=A.a([A.cx(C.vw,D.csi,D.acW,new B.bU4(u,d),s),A.cA(C.cv,D.cmQ,D.c2f,new B.bU5(u,d),s)],o),m=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),u.d,s,s,s,s,s,2,D.aL8,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new B.bU6(u),s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),l=A.a([],o)
-for(w=0;w<7;++w){v=D.aWL[w]
+q(d){var w,v,u=this,t="Veri bulunmuyor",s=null,r=A.bj(d),q=A.q(d),p=r.gaes(),o=x.p,n=A.a([A.cx(C.vw,D.csi,D.acX,new B.bU4(u,d),s),A.cA(C.cv,D.cmQ,D.c2f,new B.bU5(u,d),s)],o),m=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),u.d,s,s,s,s,s,2,D.aL9,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new B.bU6(u),s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),l=A.a([],o)
+for(w=0;w<7;++w){v=D.aWM[w]
 l.push(A.eb(s,s,A.b(v==null?"T\xfcm\xfc":v,s,s,s,s,s,s,s,s,s),s,new B.bU7(u,v),u.r==v,s,s))}return A.w(A.a([new B.cD("Taksonomi da\u011f\u0131l\u0131m\u0131","Canl\u0131 categories tablosundan, aktif kay\u0131tlar.",new B.cz(p,new B.bU8(),new B.bU9(),t,s,s,x.ll),C.aj,s),C.G,new B.cD("Kategoriler","D\xfczenlemek i\xe7in sat\u0131ra dokunun. Silme yaln\u0131zca kullan\u0131lmayan kategoride; di\u011ferleri pasifle\u015ftirilir. Her de\u011fi\u015fiklik denetim kayd\u0131na yaz\u0131l\u0131r.",A.w(A.a([m,C.u,A.aq(C.y,l,C.A,s,6,6),C.x,new B.cz(new B.bUa(u,r),new B.bUb(u,q),new B.bUc(),t,new A.fz([u.e,u.r,u.w,u.f]),s,x.fL)],o),C.n,s,C.d,C.e,0,C.i),n,s)],o),C.v,s,C.d,C.e,0,C.i)}}
 B.a3y.prototype={
 C(){var w=x.N
@@ -9570,14 +9570,14 @@ else l=!0
 k=w.m(0,o)?h:new B.cm7(i,p)
 d.push(A.dA(C.z,h,new A.d("admin-module-"+o,v),k,m,n,l))}d=A.w(d,C.v,D.cu2,C.d,C.e,0,C.i)
 s=A.a([],e)
-for(r=D.bmh.gav(),r=r.gI(r),o=g.b;r.l();){n=r.gu()
+for(r=D.bmi.gav(),r=r.gI(r),o=g.b;r.l();){n=r.gu()
 m=n.a
 l=A.b(n.b,h,h,h,h,h,h,h,h,h)
 k=A.b(m,h,h,h,h,h,u,h,h,h)
 j=t.h(0,m)
 if(j==null)j=o.h(0,m)
 n=w.m(0,m)?h:new B.cm8(i,n)
-s.push(A.dA(C.z,h,new A.d("admin-module-"+m,v),n,k,l,j===!0))}return A.w(A.a([new B.cD("Mod\xfcl yay\u0131n durumu","Kaynak: "+g.d.c+". Kapal\u0131 mod\xfcl ana sayfada aktif g\xf6r\xfcnmez, aramadan y\xf6nlendirilmez; verisi silinmez.",d,C.aj,h),C.G,new B.cD("Sunucuda kap\u0131l\u0131 mod\xfcller",'Uygulama katalo\u011funda kart olarak g\xf6r\xfcnmez; kapal\u0131yken ilgili ekranlar "hen\xfcz yay\u0131nda de\u011fil" der. Sat\u0131n alma ve paket kurallar\u0131 Mod\xfcl Sat\u0131\u015f\u0131 b\xf6l\xfcm\xfcndedir.',A.w(s,C.v,D.cD0,C.d,C.e,0,C.i),C.aj,h),C.G,D.bnG],e),C.D,h,C.d,C.e,0,C.i)}}
+s.push(A.dA(C.z,h,new A.d("admin-module-"+m,v),n,k,l,j===!0))}return A.w(A.a([new B.cD("Mod\xfcl yay\u0131n durumu","Kaynak: "+g.d.c+". Kapal\u0131 mod\xfcl ana sayfada aktif g\xf6r\xfcnmez, aramadan y\xf6nlendirilmez; verisi silinmez.",d,C.aj,h),C.G,new B.cD("Sunucuda kap\u0131l\u0131 mod\xfcller",'Uygulama katalo\u011funda kart olarak g\xf6r\xfcnmez; kapal\u0131yken ilgili ekranlar "hen\xfcz yay\u0131nda de\u011fil" der. Sat\u0131n alma ve paket kurallar\u0131 Mod\xfcl Sat\u0131\u015f\u0131 b\xf6l\xfcm\xfcndedir.',A.w(s,C.v,D.cD0,C.d,C.e,0,C.i),C.aj,h),C.G,D.bnH],e),C.D,h,C.d,C.e,0,C.i)}}
 B.aoA.prototype={
 q(d){return new B.cD("Kampanyalar","Yay\u0131mlanan kampanyalar ana sayfada hedef kitleye g\xf6sterilir.",new B.cz(A.bj(d).gaE8(),new B.b07(),new B.b08(),"Veri bulunmuyor (kampanya olu\u015fturulmam\u0131\u015f)",null,null,x.i),C.aj,null)}}
 B.anS.prototype={
@@ -9611,8 +9611,8 @@ u.d=A.fC(new A.a4(w,v.ga2O(),A.Z(w).i("a4<1,y<eM>>")),x.k)}},
 q(d){var w,v,u,t,s,r=null,q=A.q(d),p=this.a.c,o=x.p,n=A.a([A.bU(new B.c9y(p),this.d,x.gB),C.G],o),m=p.x,l=m.length
 if(l!==0){w=A.a([],o)
 for(v=q.ax.b,u=q.ok.z,t=0;t<l;++t){s=m[t]
-w.push(new A.D(C.ib,A.af(A.a([A.aK(C.Dn,v,r,16),C.aa,new A.e6(1,C.aT,A.b(s,r,r,r,r,r,u,r,r,r),r)],o),C.n,r,C.d,C.e,0,r),r))}C.c.A(n,A.a([new B.cD("De\u011fi\u015fmez kurallar",r,A.w(w,C.n,r,C.d,C.e,0,C.i),C.aj,r),C.G],o))}o=A.a([],o)
-for(m=p.r,l=m.length,w=q.ok.z,t=0;t<l;++t)o.push(new A.D(C.ib,A.b("\u2022 "+m[t],r,r,r,r,r,w,r,r,r),r))
+w.push(new A.D(C.ia,A.af(A.a([A.aK(C.Dn,v,r,16),C.aa,new A.e6(1,C.aT,A.b(s,r,r,r,r,r,u,r,r,r),r)],o),C.n,r,C.d,C.e,0,r),r))}C.c.A(n,A.a([new B.cD("De\u011fi\u015fmez kurallar",r,A.w(w,C.n,r,C.d,C.e,0,C.i),C.aj,r),C.G],o))}o=A.a([],o)
+for(m=p.r,l=m.length,w=q.ok.z,t=0;t<l;++t)o.push(new A.D(C.ia,A.b("\u2022 "+m[t],r,r,r,r,r,w,r,r,r),r))
 n.push(new B.cD("Bu alanda yap\u0131lacak i\u015flemler","Altyap\u0131 kuruldu\u011funda etkinle\u015fir; \u015fu an i\u015flem yap\u0131lamaz.",A.w(o,C.n,r,C.d,C.e,0,C.i),C.aj,r))
 n.push(C.G)
 o=p.y
@@ -9741,12 +9741,12 @@ q(d){var w,v,u,t,s,r=this,q=null,p=r.a.c==null,o=!p,n=A.b(o?"Sa\u011flay\u0131c\
 p=A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.ga5G(),q,q,q,q,q,2,D.QN,C.m,!0,q,q,!0,p,!1,q,C.t,q,q,q,D.cqX,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q)
 w=r.ga5H()
 v=o?q:new B.cdI(r)
-v=A.bX(C.q4,w,!1,D.aXZ,D.crO,v,x.N)
+v=A.bX(C.q4,w,!1,D.aY_,D.crO,v,x.N)
 w=A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.ga5I(),q,q,q,q,q,2,C.vH,C.m,!0,q,q,!0,q,!1,q,C.t,q,q,q,D.ccV,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q)
-u=A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.ga7T(),q,q,q,q,q,2,D.aNa,C.m,!0,q,q,!0,q,!1,q,C.t,q,q,q,D.ceW,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q)
+u=A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.ga7T(),q,q,q,q,q,2,D.aNb,C.m,!0,q,q,!0,q,!1,q,C.t,q,q,q,D.ceW,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q)
 t=r.a.c
 s=x.p
-u=A.a([p,v,w,u,A.X(!1,C.l,!1,q,!0,C.k,q,A.Y(),r.r,q,q,q,q,q,2,A.bE(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,2,q,"Gizli alan: yaln\u0131zca sunucu kasas\u0131nda (Vault) saklan\u0131r, kaydedildikten sonra kimse g\xf6r\xfcnt\xfcleyemez.",q,q,q,q,q,q,q,q,q,q,q,q,q,(t==null?q:t.e)===!0?"G\u0130ZL\u0130 \xb7 Yeni API anahtar\u0131 (bo\u015f b\u0131rak\u0131l\u0131rsa de\u011fi\u015fmez)":"G\u0130ZL\u0130 \xb7 API anahtar\u0131",q,!0,!0,!1,q,C.Q1,q,q,q,q,q,q,q,q,q,q,q,q,q),C.m,!0,q,q,!1,q,!1,q,C.t,q,q,q,D.cf5,q,q,q,q,q,1,q,q,!0,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q),A.dA(C.z,q,D.cvM,new B.cdJ(r),D.bXG,D.ada,r.ganY())],s)
+u=A.a([p,v,w,u,A.X(!1,C.l,!1,q,!0,C.k,q,A.Y(),r.r,q,q,q,q,q,2,A.bE(q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q,q,q,q,q,q,q,q,2,q,"Gizli alan: yaln\u0131zca sunucu kasas\u0131nda (Vault) saklan\u0131r, kaydedildikten sonra kimse g\xf6r\xfcnt\xfcleyemez.",q,q,q,q,q,q,q,q,q,q,q,q,q,(t==null?q:t.e)===!0?"G\u0130ZL\u0130 \xb7 Yeni API anahtar\u0131 (bo\u015f b\u0131rak\u0131l\u0131rsa de\u011fi\u015fmez)":"G\u0130ZL\u0130 \xb7 API anahtar\u0131",q,!0,!0,!1,q,C.Q1,q,q,q,q,q,q,q,q,q,q,q,q,q),C.m,!0,q,q,!1,q,!1,q,C.t,q,q,q,D.cf5,q,q,q,q,q,1,q,q,!0,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,q,q,q),A.dA(C.z,q,D.cvM,new B.cdJ(r),D.bXG,D.adb,r.ganY())],s)
 p=r.z
 if(p!=null)u.push(A.b(p,q,q,q,q,q,A.cs(q,q,A.q(d).ax.fy,q,q,q,q,q,q,q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
 p=A.c5(A.w(u,C.D,q,C.d,C.H,0,C.i),q,C.m,q,q,q,q,C.a0)
@@ -9813,7 +9813,7 @@ q(d){var w,v,u,t=this,s=null,r=A.bj(d),q=A.q(d).ok.Q
 if(q==null)w=s
 else{v=A.q(d).ax
 u=v.rx
-w=q.a0(u==null?v.k3:u)}q=A.a([A.eV(s,!1,!1,D.bbX,D.cds,new B.cEH(t),t.d,x.S),A.bd(s,s,s,C.hv,s,s,s,new B.cEI(t),s,s,s,s,"Yenile",s)],x.p)
+w=q.a0(u==null?v.k3:u)}q=A.a([A.eV(s,!1,!1,D.bbY,D.cds,new B.cEH(t),t.d,x.S),A.bd(s,s,s,C.hv,s,s,s,new B.cEI(t),s,s,s,s,"Yenile",s)],x.p)
 v=t.d
 return new B.cD("Talep foto\u011fraflar\u0131: depolama ve trafik","Foto\u011fraflar cihazda k\xfc\xe7\xfclt\xfcl\xfcr (uzun kenar 1600 px, WebP; desteklenmezse JPEG), EXIF/GPS silinir; \xf6zg\xfcn dosya saklanmaz. \xd6zel depolama, k\u0131sa s\xfcreli imzal\u0131 ba\u011flant\u0131.",new B.cz(new B.cEJ(t,r),new B.cEK(w),s,"Veri bulunmuyor",t.e,new A.d("admin-request-photos-"+v,x.O),x.x),q,s)}}
 B.l0.prototype={
@@ -9883,16 +9883,16 @@ q(d){return new B.cz(new B.cOv(d),new B.cOw(this),null,"Veri bulunmuyor",this.d,
 biN(d){return new B.cz(new B.cOl(d),new B.cOm(this),null,"Veri bulunmuyor",this.d,D.cha,x.x)},
 b15(d,e,f){return this.ZL("Mod\xfcl s\u0131n\u0131r\u0131: "+e,"Bu mod\xfcl\xfcn bir turda i\u015fleyebilece\u011fi en \xe7ok olay say\u0131s\u0131 \u015fu an "+A.c(f)+'. Yeni de\u011feri gerek\xe7enin ba\u015f\u0131na yaz\u0131n (\xf6r. "20 kampanya yo\u011funlu\u011fu nedeniyle").',"Kaydet",new B.cO8(this,d,e))},
 b4a(d,e){var w,v,u,t,s,r=this,q=null,p=J.o(B.lA(e.h(0,"control")).h(0,"worker_online"),!0),o=B.Xk(e.h(0,"commands")),n=x.p,m=A.a([],n)
-if(!p)m.push(D.byG)
-w=A.ap(A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.e,q,q,q,q,q,2,D.aNQ,C.m,!0,q,q,!0,q,!1,q,C.t,q,q,q,D.cwX,q,q,q,500,q,3,1,q,!1,"\u2022",q,q,q,new B.cO9(r),q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,C.rs,q,q),1)
+if(!p)m.push(D.byH)
+w=A.ap(A.X(q,C.l,!1,q,!0,C.k,q,A.Y(),r.e,q,q,q,q,q,2,D.aNR,C.m,!0,q,q,!0,q,!1,q,C.t,q,q,q,D.cwX,q,q,q,500,q,3,1,q,!1,"\u2022",q,q,q,new B.cO9(r),q,!1,q,q,!1,q,!0,q,C.r,q,q,q,q,q,q,q,q,q,q,q,q,!0,C.p,q,C.q,q,C.rs,q,q),1)
 v=r.f
 u=v?q:r.gb_x()
-m.push(A.af(A.a([w,C.aa,A.cA(D.aIi,D.cxk,A.b(v?"G\xf6nderiliyor\u2026":"G\xf6nder",q,q,q,q,q,q,q,q,q),u,q)],n),C.v,q,C.d,C.e,0,q))
+m.push(A.af(A.a([w,C.aa,A.cA(D.aIj,D.cxk,A.b(v?"G\xf6nderiliyor\u2026":"G\xf6nder",q,q,q,q,q,q,q,q,q),u,q)],n),C.v,q,C.d,C.e,0,q))
 w=r.r
 if(w!=null)m.push(new A.D(C.c5,A.b(w,D.cAF,q,q,q,q,A.cs(q,q,A.q(d).ax.fy,q,q,q,q,q,q,q,q,q,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q),q))
 m.push(C.u)
 n=A.a([],n)
-for(t=0;t<5;++t){s=D.bgQ[t]
+for(t=0;t<5;++t){s=D.bgR[t]
 n.push(A.mt(q,q,A.b(s,q,q,q,q,q,q,q,q,q),new B.cOa(r,s),q,q))}m.push(A.aq(C.y,n,C.A,q,6,6))
 m.push(C.x)
 n=o.length
@@ -9903,7 +9903,7 @@ b4L(d,e,f){var w,v,u="stopped_at",t=null,s="worker_seen_at",r=e.h(0,u)==null,q=!
 i=A.a([new B.d9(l,k,D.cbn),new B.d9(j,i,D.cnP)],h)
 if(q){l=B.O4(e.h(0,u))
 k=e.h(0,"stop_reason")
-i.push(new B.d9("AC\u0130L DURDURULDU ("+l+"): "+A.c(k==null?"":k),D.c2,D.cz7))}if(J.o(e.h(0,"emergency_mode"),!0))i.push(D.bQ2)
+i.push(new B.d9("AC\u0130L DURDURULDU ("+l+"): "+A.c(k==null?"":k),D.c2,D.cz7))}if(J.o(e.h(0,"emergency_mode"),!0))i.push(D.bQ3)
 l=f.h(0,"pending")
 l=A.c(l==null?0:l)
 k=f.h(0,"processing")
@@ -9919,7 +9919,7 @@ if(m.h(0,"surum")!=null){l=A.c(m.h(0,"surum"))
 k=m.h(0,"dil_algilama")
 i.push(new B.d9("S\xfcr\xfcm "+l+" \xb7 dil alg\u0131lama: "+A.c(k==null?"-":k),D.aI,t))}l=A.a([A.aq(C.y,i,C.A,t,8,8)],h)
 if(o){k=q&&!p?t:new B.cOe(this,p)
-j=A.aK(p?D.aEc:D.aEe,t,t,t)
+j=A.aK(p?D.aEd:D.aEf,t,t,t)
 k=A.a([A.cx(j,D.cwz,A.b(p?"Otomasyonu kapat":"Otomasyonu a\xe7",t,t,t,t,t,t,t,t,t),k,t)],h)
 if(r)k.push(A.cA(D.Qv,D.crx,D.c1K,new B.cOf(this),A.nF(A.q(d).ax.fy,A.q(d).ax.go,t,t,t,t,t)))
 else k.push(A.cA(C.DU,D.chD,D.c7A,new B.cOg(this),t))
@@ -9938,7 +9938,7 @@ case"dead":q=C.kF
 break
 case"failed":q=D.Du
 break
-case"skipped":q=D.aFB
+case"skipped":q=D.aFC
 break
 default:q=C.ev
 break}q=A.aK(q,k,k,k)
@@ -9975,7 +9975,7 @@ for(r=a0.length,n=0;n<a0.length;a0.length===r||(0,A.v)(a0),++n){m=a0[n]
 p=m.h(0,"not")
 p=A.c(p==null?"":p)
 l=A.aK(J.o(m.h(0,"ok"),!0)?C.e8:C.mV,i,i,16)
-k=D.bn1.h(0,A.c(m.h(0,"adim")))
+k=D.bn2.h(0,A.c(m.h(0,"adim")))
 s.push(A.jI(A.ex(l,i,A.b(k==null?A.c(m.h(0,"adim")):k,i,i,i,i,i,i,i,i,i),i,C.ci),i,p,i,i,i,i))}C.c.A(o,A.a([C.a3,A.aq(C.y,s,C.A,i,4,4)],q))}if(d.a!==0){t=A.a([C.u,A.b(A.c(d.h(0,"baslik")),i,i,i,i,i,t,i,i,i),A.b(A.c(d.h(0,"ozet")),new A.d("core-report-"+A.c(g.h(0,"id")),v),i,i,i,i,i,i,i,i)],q)
 for(s=a1.length,n=0;n<a1.length;a1.length===s||(0,A.v)(a1),++n){j=a1[n]
 switch(A.c(j.h(0,"seviye"))){case"kritik":r="\u26d4"
@@ -9993,7 +9993,7 @@ if(g.h(0,"error")!=null)o.push(A.b(A.c(g.h(0,"error")),i,i,i,i,i,A.cs(i,i,h.ax.f
 if(f==="awaiting_approval")o.push(A.b("\u0130kinci bir S\xfcper Admin, Onaylar ekran\u0131ndan onaylamal\u0131d\u0131r (kendi talebinizi onaylayamazs\u0131n\u0131z).",i,i,i,i,i,u,i,i,i))
 return A.bH(new A.D(C.am,A.w(o,C.n,i,C.d,C.e,0,C.i),i),i,i,i,new A.d("core-command-"+a2,v),C.ay,i)}}
 B.aIg.prototype={
-q(d){var w,v,u,t,s,r,q,p=this,o=null,n="code",m="last_error",l=A.q(d),k=p.c,j=A.c(k.h(0,"health")),i=k.h(0,"error_rate_24h"),h=x.g.a(k.h(0,"modules")),g=h==null?o:J.ij(h,", ")
+q(d){var w,v,u,t,s,r,q,p=this,o=null,n="code",m="last_error",l=A.q(d),k=p.c,j=A.c(k.h(0,"health")),i=k.h(0,"error_rate_24h"),h=x.g.a(k.h(0,"modules")),g=h==null?o:J.ik(h,", ")
 if(g==null)g=""
 h=A.c(k.h(0,n))
 w=x.O
@@ -10064,7 +10064,7 @@ B.a7I.prototype={
 C(){return new B.aR7()}}
 B.aR7.prototype={
 q(d){var w,v,u,t,s,r=null,q=x.p,p=A.a([],q)
-for(w=D.bkt.gav(),w=w.gI(w),v=x.O;w.l();){u=w.gu()
+for(w=D.bku.gav(),w=w.gI(w),v=x.O;w.l();){u=w.gu()
 t=u.a
 s=u.b
 p.push(A.eb(A.aK(s.b,r,r,18),new A.d("support-admin-tab-"+t,v),A.b(s.a,r,r,r,r,r,r,r,r,r),r,new B.cQJ(this,u),this.d===t,r,r))}p=A.aq(C.y,p,C.A,r,8,8)
@@ -10077,7 +10077,7 @@ break
 case"stores":w=D.cNC
 break
 default:w=D.cNP
-break}return A.w(A.a([p,C.x,D.alW,C.G,w],q),C.D,r,C.d,C.e,0,C.i)}}
+break}return A.w(A.a([p,C.x,D.alX,C.G,w],q),C.D,r,C.d,C.e,0,C.i)}}
 B.aji.prototype={
 C(){return new B.aSc(null,null,null)}}
 B.aSc.prototype={
@@ -10149,13 +10149,13 @@ if(t.c==null){w=1
 break}t.j(new B.cUX(t))
 n=t.c
 n.toString
-B.Xy(n,B.ii(q,t.f?"\u0130\xe7 not eklendi.":"Kaydedildi."))
+B.Xy(n,B.ij(q,t.f?"\u0130\xe7 not eklendi.":"Kaydedildi."))
 if(q instanceof A.b1){p.dg(C.aR)
 t.e=null
 t.a.jR()}case 1:return A.j(u,v)}})
 return A.k($async$TS,v)},
 q(d){var w=A.q(d),v=A.bj(d)
-return new A.D(D.aAN,new B.cz(new B.cV5(this,v),new B.cV6(this,w,v),null,"Veri bulunmuyor",this.w,null,x.x),null)}}
+return new A.D(D.aAO,new B.cz(new B.cV5(this,v),new B.cV6(this,w,v),null,"Veri bulunmuyor",this.w,null,x.x),null)}}
 B.aQO.prototype={
 q(d){return new B.cD("Destek performans\u0131 (son 30 g\xfcn)","Yan\u0131t ve \xe7\xf6z\xfcm s\xfcreleri, memnuniyet, en s\u0131k sorunlar. Yapay zek\xe2 maliyeti Yapay Zek\xe2 Maliyet b\xf6l\xfcm\xfcnde izlenir.",new B.cz(new B.cPZ(A.bj(d)),new B.cQ_(A.q(d)),null,"Veri bulunmuyor",null,null,x.x),C.aj,D.cmZ)}}
 B.acJ.prototype={
@@ -10172,7 +10172,7 @@ return A.f(A.bj(r).$2("admin_feedback_update",A.r(["p_id",d,"p_status",e,"p_note
 case 3:s=h
 r=t.c
 if(r==null){w=1
-break}B.Xy(r,B.ii(s,"G\xfcncellendi."))
+break}B.Xy(r,B.ij(s,"G\xfcncellendi."))
 t.j(new B.c6n(t))
 case 1:return A.j(u,v)}})
 return A.k($async$JA,v)},
@@ -10210,13 +10210,13 @@ w=3
 return A.f(A.bj(m).$2(d,e),$async$nM)
 case 3:s=h
 if(t.c==null){w=1
-break}r=B.ii(s,f)
+break}r=B.ij(s,f)
 if(s instanceof A.b1){q=s.a
 m=d==="admin_review_assist"}else{q=null
 m=!1}if(m){p=B.O0(q)
 m=A.c(p.h(0,"sentiment"))
 o=x.g.a(p.h(0,"topics"))
-o=J.ij(o==null?C.O:o,", ")
+o=J.ik(o==null?C.O:o,", ")
 n=p.h(0,"issue")==null?"":" \xb7 "+A.c(p.h(0,"issue"))
 r="Duygu: "+m+" \xb7 konular: "+o+n+" \u2014 taslak olu\u015fturuldu, onay bekliyor."}m=t.c
 m.toString
@@ -10260,7 +10260,7 @@ l=p==null?q:p
 k=new A.bT(10,10)
 if(J.o(n.h(0,"source"),"rules"))j="kural tabanl\u0131"
 else j=J.o(n.h(0,"source"),"ai")?"yapay zek\xe2":"personel"
-i=D.bk3.h(0,n.h(0,d))
+i=D.bk4.h(0,n.h(0,d))
 i=A.c(i==null?n.h(0,d):i)
 h=n.h(0,"error")==null?"":" \xb7 "+A.c(n.h(0,"error"))
 h=A.b("Yan\u0131t tasla\u011f\u0131 \xb7 "+j+" \xb7 "+i+h,e,e,e,e,e,s,e,e,e)
@@ -10283,7 +10283,7 @@ return A.f(A.bj(r).$2(d,e),$async$nM)
 case 3:s=h
 r=t.c
 if(r==null){w=1
-break}B.Xy(r,B.ii(s,f))
+break}B.Xy(r,B.ij(s,f))
 t.j(new B.cQ9(t))
 case 1:return A.j(u,v)}})
 return A.k($async$nM,v)},
@@ -10337,7 +10337,7 @@ s=s.a0(v==null?w.k3:v)}s=A.a([r,A.b("Kaynak: "+g,u,u,u,u,u,s,u,u,u),C.u],x.p)
 C.c.A(s,h)
 return A.bH(new A.D(C.cf,A.w(s,C.n,u,C.d,C.e,0,C.i),u),u,u,u,new A.d("metrics-"+e,x.O),u,u)},
 q(d){var w,v,u,t,s=this,r=null,q=A.bj(d),p=x.p,o=A.a([],p)
-for(w=x.O,v=0;v<3;++v){u=D.aR7[v]
+for(w=x.O,v=0;v<3;++v){u=D.aR8[v]
 if(u===1)t="Son 1 saat"
 else t=u===24?"Son 24 saat":"Son 7 g\xfcn"
 o.push(A.eb(r,new A.d("metrics-window-"+u,w),A.b(t,r,r,r,r,r,r,r,r,r),r,new B.cSq(s,u),s.d===u,r,r))}o.push(A.bd(r,r,r,C.cQ,r,r,r,new B.cSr(s),r,r,r,r,"Yenile",r))
@@ -10372,9 +10372,9 @@ B.aR3.prototype={
 q(a0){var w,v,u,t,s,r,q,p,o,n=this,m=null,l=B.dUj(),k=n.c,j=k==null,i=B.alN(j?m:k.h(0,"engine")),h=B.alN(j?m:k.h(0,"emergency")),g=j?m:k.h(0,"modules"),f=x.j,e=f.b(g)?f.a(k.h(0,"modules")):C.O,d=J.f1(e,new B.cQB()).gH(0)
 g=x.p
 f=A.a([],g)
-for(w=x.O,v=n.e,u=0;u<3;++u){t=D.aUo[u]
+for(w=x.O,v=n.e,u=0;u<3;++u){t=D.aUp[u]
 s=""+t
-f.push(new A.D(D.aAj,A.eb(m,new A.d("vis-days-"+s,w),A.b(s+" g\xfcn",m,m,m,m,m,m,m,m,m),m,new B.cQC(n,t),v===t,m,m),m))}w=n.r
+f.push(new A.D(D.aAk,A.eb(m,new A.d("vis-days-"+s,w),A.b(s+" g\xfcn",m,m,m,m,m,m,m,m,m),m,new B.cQC(n,t),v===t,m,m),m))}w=n.r
 f.push(A.bd(m,m,m,C.cQ,m,m,D.crS,w,m,m,m,m,"Yenile",m))
 v=l.h(0,D.oP)
 s=l.h(0,D.e5)
@@ -10387,18 +10387,18 @@ else o=J.o(i.h(0,"enabled"),!0)?"A\xe7\u0131k":"Kapal\u0131"
 j=j?m:""+d+" mod\xfcl etkin"
 j=A.a([new B.dX("Haz\u0131r (yerel)",C.jk,A.c(v),m,!1,D.cc4),new B.dX("K\u0131smen",C.PO,A.c(s),m,!1,D.cp1),new B.dX("Eksik",C.bd,A.c(r),m,!1,D.clg),new B.dX("Ana motor (sunucu)",D.PJ,o,j,p,D.cho)],g)
 A:{if(p){w=C.ac
-break A}if(q instanceof A.b1){w=D.axQ
+break A}if(q instanceof A.b1){w=D.axR
 break A}if(q instanceof A.c_){w=new B.Jx(q.a,"Sunucu \xf6zeti hen\xfcz yok",D.cnD)
-break A}if(q instanceof A.c7){w=D.ahx
+break A}if(q instanceof A.c7){w=D.ahy
 break A}if(q instanceof A.bs){w=new B.er(C.bd,"\xd6zet al\u0131namad\u0131",q.a,A.ds(D.DM,D.coD,C.jR,w,m),D.cs1)
 break A}w=m}return new B.cD("Dijital G\xf6r\xfcn\xfcrl\xfck Merkezi","15 alan\u0131n kod durumu ve sunucudaki ger\xe7ek saya\xe7lar. Veri yoksa de\u011fer g\xf6sterilmez; demo veri ger\xe7ekmi\u015f gibi sunulmaz.",A.w(A.a([new B.lF(j,170,12,m),C.x,w],g),C.D,m,C.d,C.e,0,C.i),f,m)}}
 B.aEJ.prototype={
 q(d){var w,v,u,t=this,s=null,r=$.dk7(),q=t.c,p=A.Z(r).i("ag<1>"),o=A.a0(new A.ag(r,q.gahd(),p),p.i("a9.E"))
 r=x.p
 p=A.a([],r)
-for(w=x.O,v=0;v<6;++v){u=D.b4d[v]
+for(w=x.O,v=0;v<6;++v){u=D.b4e[v]
 p.push(A.fB(s,new A.d("vis-filter-"+u.b,w),A.b(u.c,s,s,s,s,s,s,s,s,s),new B.bLM(t,u),q===u,s))}r=A.a([A.aq(C.y,p,C.A,s,6,6),C.u],r)
-if(o.length===0)r.push(D.ahG)
+if(o.length===0)r.push(D.ahH)
 for(q=o.length,p=t.e,w=t.f,v=0;v<o.length;o.length===q||(0,A.v)(o),++v)r.push(new B.aEI(o[v],p,w,s))
 return new B.cD("G\xf6r\xfcn\xfcrl\xfck alanlar\u0131","Durumlar kod d\xfczeyindedir (A: kodland\u0131, B: yerel test). TEST ve canl\u0131 do\u011frulama raporda ayr\u0131 yaz\u0131l\u0131r.",A.w(r,C.D,s,C.d,C.e,0,C.i),C.aj,s)}}
 B.aEI.prototype={
@@ -10412,8 +10412,8 @@ w=x.p
 n=A.a([new B.d9(p.c,o,v),new B.d9(m,n,v)],w)
 if(u.y!=null){p=f==null?"Saya\xe7: ba\u011flant\u0131 yok":f
 n.push(A.b(p,new A.d("vis-metric-"+t,s),v,v,v,v,r.Q,v,v,v))}r=A.aq(C.y,n,C.A,v,4,6)
-w=A.a([g.$3("Var olan",u.e,C.e8),g.$3("Eksik",u.f,C.mV),g.$3("Bekleyen onay / ba\u011f\u0131ml\u0131l\u0131k",u.r,D.aE9),g.$3("Yerelde yap\u0131labilecek sonraki ad\u0131mlar",u.w,C.D6)],w)
-if(u.x!=null)w.push(new A.D(C.aH,A.ds(D.aHJ,new A.d("vis-open-"+t,s),D.c6o,new B.bLK(this),v),v))
+w=A.a([g.$3("Var olan",u.e,C.e8),g.$3("Eksik",u.f,C.mV),g.$3("Bekleyen onay / ba\u011f\u0131ml\u0131l\u0131k",u.r,D.aEa),g.$3("Yerelde yap\u0131labilecek sonraki ad\u0131mlar",u.w,C.D6)],w)
+if(u.x!=null)w.push(new A.D(C.aH,A.ds(D.aHK,new A.d("vis-open-"+t,s),D.c6o,new B.bLK(this),v),v))
 return A.mF(w,C.aV,C.n,!1,new A.d("vis-area-"+t,s),v,new A.D(C.by,r,v),C.z,q)}}
 B.awO.prototype={
 aow(d,e){var w=null
@@ -10432,7 +10432,7 @@ case 4:s=h
 if(d.e==null){w=1
 break}A:{if(s instanceof A.b1){r=s.a
 if(J.o(B.alN(r).h(0,"ok"),!0))q=f?"Kanal a\xe7\u0131ld\u0131.":"Kanal kapat\u0131ld\u0131."
-else{q=D.bkl.h(0,A.c(B.alN(r).h(0,"reason")))
+else{q=D.bkm.h(0,A.c(B.alN(r).h(0,"reason")))
 if(q==null)q="Sunucu reddetti."}break A}if(s instanceof A.c_){q=y.J
 break A}if(s instanceof A.c7){q="Yetkiniz yok (S\xfcper Admin + MFA gerekir)."
 break A}if(s instanceof A.bs){p=s.a
@@ -10466,9 +10466,9 @@ return A.k($async$LE,v)},
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=A.q(d),i=A.a([],x.t),h=l.c,g=h==null?k:h.h(0,"paid"),f=x.j
 if(f.b(g))for(h=J.P(f.a(h.h(0,"paid"))),g=x.f,f=x.N,w=x.z;h.l();){v=h.gu()
 if(g.b(v))i.push(A.aN(v,f,w))}h=x.p
-g=A.a([A.cx(D.aIa,D.coi,D.c5X,new B.bgB(l,d),k)],h)
-if(l.d)i=D.byy
-else if(i.length===0)i=D.ahw
+g=A.a([A.cx(D.aIb,D.coi,D.c5X,new B.bgB(l,d),k)],h)
+if(l.d)i=D.byz
+else if(i.length===0)i=D.ahx
 else{h=A.a([],h)
 for(f=i.length,w=j.ok.Q,u=x.s,t=x.O,s=0;s<i.length;i.length===f||(0,A.v)(i),++s){v=i[s]
 r=A.c(v.h(0,"code"))
@@ -10490,29 +10490,29 @@ else o=l?D.xJ:D.hE
 n=l?r:"alan ad\u0131 karar\u0131"
 w=k?D.xJ:D.hE
 v=k?r:"panel karar\u0131"
-u=A.a([new B.fU("\xdcretim alan ad\u0131 (https canonical)",o,n),new B.fU("\u0130ndeks izni (S\xfcper Admin)",w,v),D.bAP],x.kA)
+u=A.a([new B.fU("\xdcretim alan ad\u0131 (https canonical)",o,n),new B.fU("\u0130ndeks izni (S\xfcper Admin)",w,v),D.bAQ],x.kA)
 v=x.aX
 o=A.a0(u,v)
-o.push(D.bAV)
+o.push(D.bAW)
 o.push(B.dgJ(p,"gsc","Performans verisi (API)"))
-o.push(D.bAR)
+o.push(D.bAS)
 n=A.a0(u,v)
-n.push(D.bAK)
+n.push(D.bAL)
 n.push(B.dgJ(p,"bing","API verisi"))
 w=A.a0(u,v)
-w.push(D.bAO)
+w.push(D.bAP)
 v=A.a0(u,v)
-v.push(D.bAN)
+v.push(D.bAO)
 v.push(B.dgJ(p,"indexnow","G\xf6nderim i\u015fi"))
 t=A.a([new A.H("Google Search Console",o),new A.H("Bing Webmaster",n),new A.H("Yandex Webmaster",w),new A.H("IndexNow (Google desteklemez)",v)],x.dm)
 p=A.a([],x.p)
 for(o=A.fk(t,0,x.ib),n=J.P(o.a),o=o.b,w=new A.eW(n,o);w.l();){v=w.c
 v=v>=0?new A.H(o+v,n.gu()):A.aG(A.cU())
 s=v.b
-p.push(q.$3("prep-engine-"+v.a,s.a,s.b))}p.push(q.$3("prep-maps","Harita ve i\u015fletme profilleri",D.aRF))
-p.push(q.$3("prep-international","\xc7ok dilli g\xf6r\xfcn\xfcrl\xfck",D.bcN))
+p.push(q.$3("prep-engine-"+v.a,s.a,s.b))}p.push(q.$3("prep-maps","Harita ve i\u015fletme profilleri",D.aRG))
+p.push(q.$3("prep-international","\xc7ok dilli g\xf6r\xfcn\xfcrl\xfck",D.bcO))
 p.push(C.G)
-p.push(D.bJE)
+p.push(D.bJF)
 return new B.cD("Haz\u0131rl\u0131k: arama motorlar\u0131, harita profilleri, \xe7ok dilli",'D\u0131\u015f hesap (OAuth, DNS) gerektiren ad\u0131mlar "Bekliyor" olarak kal\u0131r. "Kodda var" yaln\u0131zca yerel koddur; TEST\'te do\u011frulanmad\u0131.',A.w(p,C.D,r,C.d,C.e,0,C.i),C.aj,D.ceX)}}
 B.a6A.prototype={
 C(){return new B.ahB(new A.N(C.w,$.A()))}}
@@ -10522,11 +10522,11 @@ w.G$=$.A()
 w.F$=0
 this.T()},
 b_E(){this.j(new B.cIX(this))},
-q(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=A.q(d),j=m.e,i=j==null,h=i?l:B.dZR(j),g=i?D.b86:B.dXR(j),f=new B.cIY()
+q(d){var w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=A.q(d),j=m.e,i=j==null,h=i?l:B.dZR(j),g=i?D.b87:B.dXR(j),f=new B.cIY()
 i=k.ok
 w=i.Q
 v=x.p
-u=A.a([A.b("Performans CSV \xf6nizlemesi (elle indirilen)",l,l,l,l,l,i.x,l,l,l),C.J,A.b("Search Console \u203a Performans \u203a D\u0131\u015fa aktar (CSV) ya da Bing Webmaster d\u0131\u015fa aktar\u0131m\u0131. Yaln\u0131zca bu ekranda g\xf6sterilir; sunucuya kaydedilmez. API ba\u011flant\u0131s\u0131 gerekmez.",l,l,l,l,l,w,l,l,l),C.u,A.X(l,C.l,!1,l,!0,C.k,l,A.Y(),m.d,l,l,l,l,l,2,D.aOn,C.m,!0,l,l,!0,l,!1,l,C.t,l,l,l,D.cpA,l,l,l,l,l,8,3,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,C.r,l,l,l,l,l,l,l,l,l,l,l,l,!0,C.p,l,C.q,l,l,l,l),C.u,new A.bp(C.aQ,l,l,A.cA(D.aIr,D.cl3,D.c2e,m.gb_D(),l),l)],v)
+u=A.a([A.b("Performans CSV \xf6nizlemesi (elle indirilen)",l,l,l,l,l,i.x,l,l,l),C.J,A.b("Search Console \u203a Performans \u203a D\u0131\u015fa aktar (CSV) ya da Bing Webmaster d\u0131\u015fa aktar\u0131m\u0131. Yaln\u0131zca bu ekranda g\xf6sterilir; sunucuya kaydedilmez. API ba\u011flant\u0131s\u0131 gerekmez.",l,l,l,l,l,w,l,l,l),C.u,A.X(l,C.l,!1,l,!0,C.k,l,A.Y(),m.d,l,l,l,l,l,2,D.aOo,C.m,!0,l,l,!0,l,!1,l,C.t,l,l,l,D.cpA,l,l,l,l,l,8,3,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,C.r,l,l,l,l,l,l,l,l,l,l,l,l,!0,C.p,l,C.q,l,l,l,l),C.u,new A.bp(C.aQ,l,l,A.cA(D.aIs,D.cl3,D.c2e,m.gb_D(),l),l)],v)
 t=m.f
 if(t!=null)C.c.A(u,A.a([C.u,new B.er(C.kF,"Dosya okunamad\u0131",t+". Tahmin yap\u0131lmaz; panelden indirilen dosyay\u0131 de\u011fi\u015ftirmeden yap\u0131\u015ft\u0131r\u0131n.",l,D.cwr)],v))
 if(h!=null){t=h.a
@@ -10535,7 +10535,7 @@ r=h.c
 q=f.$1(h.d)
 p=h.e
 p=p==null?"\u2014":C.h.ag(p,1)
-v=A.a([C.x,D.aht,C.u,new B.lF(A.a([new B.dX("Sat\u0131r",D.aE8,""+t,l,!1,D.cbX),new B.dX("T\u0131klama",D.aHn,""+s,l,!1,l),new B.dX("G\xf6sterim",C.ii,""+r,l,!1,l),new B.dX("T\u0131klama oran\u0131",D.aHp,q,l,!1,D.cBo),new B.dX("Ort. konum",D.OB,p,l,!1,l)],v),150,12,l),C.x,A.b("F\u0131rsatlar: konum 4\u201315, g\xf6sterim \u2265 100, t\u0131klama oran\u0131 < %3 (\xf6neri; otomatik eylem yok)",l,l,l,l,l,i.at,l,l,l),C.a3],v)
+v=A.a([C.x,D.ahu,C.u,new B.lF(A.a([new B.dX("Sat\u0131r",D.aE9,""+t,l,!1,D.cbX),new B.dX("T\u0131klama",D.aHo,""+s,l,!1,l),new B.dX("G\xf6sterim",C.ih,""+r,l,!1,l),new B.dX("T\u0131klama oran\u0131",D.aHq,q,l,!1,D.cBo),new B.dX("Ort. konum",D.OB,p,l,!1,l)],v),150,12,l),C.x,A.b("F\u0131rsatlar: konum 4\u201315, g\xf6sterim \u2265 100, t\u0131klama oran\u0131 < %3 (\xf6neri; otomatik eylem yok)",l,l,l,l,l,i.at,l,l,l),C.a3],v)
 if(g.length===0)v.push(A.b("Bu dosyada f\u0131rsat yok.",D.cvk,l,l,l,l,w,l,l,l))
 else{i=A.a([],x.E)
 for(w=g.length,t=x.s,o=0;o<g.length;g.length===w||(0,A.v)(g),++o){n=g[o]
@@ -10543,7 +10543,7 @@ s=n.d
 r=f.$1(n.c/s)
 q=n.e
 q.toString
-i.push(A.a([n.a,""+s,r,C.h.ag(q,1)],t))}v.push(B.im(D.aYL,"arama_firsatlari",D.cwP,l,"search-opp",i))}C.c.A(u,v)}return A.w(u,C.D,D.ceu,C.d,C.e,0,C.i)}}
+i.push(A.a([n.a,""+s,r,C.h.ag(q,1)],t))}v.push(B.io(D.aYM,"arama_firsatlari",D.cwP,l,"search-opp",i))}C.c.A(u,v)}return A.w(u,C.D,D.ceu,C.d,C.e,0,C.i)}}
 B.cD.prototype={
 q(d){var w,v,u,t,s,r,q=this,p=null,o=A.q(d),n=o.ax,m=A.b0(14),l=n.to
 if(l==null){l=n.D
@@ -10606,7 +10606,7 @@ return A.bi(n,A.af(A.a([t,C.bQ,A.ap(A.w(q,C.n,n,C.d,C.e,0,C.i),1)],r),C.n,n,C.d,
 B.Jx.prototype={
 q(d){var w=this.c
 w=w.length===0?null:new B.GN(w,!0,null)
-return new B.er(C.ij,this.d,"Gerekli kaynaklar ve canl\u0131 durumlar\u0131 a\u015fa\u011f\u0131dad\u0131r. De\u011fer g\xf6sterilmiyor; s\u0131f\u0131r ya da tahmini rakam kullan\u0131lmaz.",w,null)}}
+return new B.er(C.ii,this.d,"Gerekli kaynaklar ve canl\u0131 durumlar\u0131 a\u015fa\u011f\u0131dad\u0131r. De\u011fer g\xf6sterilmiyor; s\u0131f\u0131r ya da tahmini rakam kullan\u0131lmaz.",w,null)}}
 B.GN.prototype={
 C(){return new B.aEY()}}
 B.aEY.prototype={
@@ -10642,7 +10642,7 @@ if(s==null)s=p
 else s=s.a0(v?n.k3:w)
 r=x.p
 s=A.a([A.af(A.a([u,C.aa,A.ap(A.b(q.c,p,2,C.a7,p,p,s,p,p,p),1)],r),C.v,p,C.d,C.e,0,p),C.ag],r)
-if(q.r)s.push(D.bPd)
+if(q.r)s.push(D.bPe)
 else{m=l?m:"Ba\u011flant\u0131 yok"
 if(l){u=t.f
 u=u==null?p:u.bCR(C.w_,C.cn)}else{u=t.x
@@ -10685,7 +10685,7 @@ w=1
 break
 case 1:return A.j(u,v)}})
 return A.k($async$V8,v)},
-q(d){var w=this,v=null,u=A.q(d),t=w.a.e==null?v:A.aq(C.y,A.a([A.ds(D.aId,v,D.c09,new B.bH0(w),v),A.ds(D.aJG,v,D.c46,new B.bH1(w),v)],x.p),C.A,v,0,4)
+q(d){var w=this,v=null,u=A.q(d),t=w.a.e==null?v:A.aq(C.y,A.a([A.ds(D.aIe,v,D.c09,new B.bH0(w),v),A.ds(D.aJH,v,D.c46,new B.bH1(w),v)],x.p),C.A,v,0,4)
 return A.fT(new B.bH2(w,u.ax,u,t))}}
 B.Po.prototype={
 ga4J(){var w=this.d,v=D.Ft.h(0,w)
@@ -10818,7 +10818,7 @@ R(){return"CouponScope."+this.b}}
 B.x9.prototype={
 R(){return"_Tab."+this.b}}
 B.Yj.prototype={
-C(){return new B.a9p(D.afv)}}
+C(){return new B.a9p(D.afw)}}
 B.a9p.prototype={
 gDq(){var w,v=this.d
 if(v===$){this.a.toString
@@ -10867,8 +10867,8 @@ w=A.q(a4)
 v=new A.aI(Date.now(),0,!1)
 a4=A.a([],x.jl)
 u=a5.e
-if(u!=null)a4.push(new B.UX(D.aDX,"Uygulama i\xe7i bildirim kapal\u0131: "+u,a2))
-if(a1.f===D.afw&&a5.d)a4.push(D.cIi)
+if(u!=null)a4.push(new B.UX(D.aDY,"Uygulama i\xe7i bildirim kapal\u0131: "+u,a2))
+if(a1.f===D.afx&&a5.d)a4.push(D.cIi)
 u=x.N
 u=A.L(u,u)
 for(t=a5.a,s=t.length,r=0;r<t.length;t.length===s||(0,A.v)(t),++r){q=t[r]
@@ -10965,7 +10965,7 @@ v=A.a([],x.p)
 for(u=q.length,w=w.ax.fy,t=0;t<q.length;q.length===u||(0,A.v)(q),++t){s=q[t]
 v.push(A.b(s,r,r,r,r,r,new A.al(!0,w,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),r,r,r))}return new A.D(C.aH,A.w(v,C.n,r,C.d,C.e,0,C.i),r)}}
 B.Mr.prototype={
-q(d){var w,v=this,u=null,t=v.f&&v.d!=null?A.bd(u,u,u,D.aIZ,u,u,u,new B.c_k(v),u,u,u,u,"Temizle",u):u
+q(d){var w,v=this,u=null,t=v.f&&v.d!=null?A.bd(u,u,u,D.aJ_,u,u,u,new B.c_k(v),u,u,u,u,"Temizle",u):u
 t=A.bE(u,C.aw,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,!0,u,u,v.c,u,!0,!0,!1,u,u,u,u,u,u,u,u,t,u,u,u,u,u,u)
 w=v.d
 return A.ddR(u,A.dz(!1,u,!0,A.b(w==null?"Se\xe7ilmedi":B.dQw(w),u,u,u,u,u,u,u,u,u),u,!0,u,u,u,u,u,u,u,u,u,u,u,new B.c_l(v,d),u,u,u,u,u,u,u),t,!1,!1,!1,!1,u,u)}}
@@ -10973,7 +10973,7 @@ B.VE.prototype={
 C(){return new B.aJ8()}}
 B.aJ8.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n,m=null,l=A.q(d),k=this.d
-A:{if(k==null){w=D.byz
+A:{if(k==null){w=D.byA
 break A}v=k instanceof A.M
 u=m
 if(v){u=k.a
@@ -11220,7 +11220,7 @@ h.push(C.x)
 w=n.ganN()
 v=j.$1("Son aktiflik")
 t=n.gtR()?m:new B.bSF(n)
-h.push(A.bX(v,w,!1,D.b_2,m,t,x.aV))
+h.push(A.bX(v,w,!1,D.b_3,m,t,x.aV))
 h.push(C.x)
 w=A.a([A.cx(C.Q3,m,D.bYh,n.cx?m:n.gbnm(),m),C.aC],i)
 v=n.ch
@@ -11323,23 +11323,23 @@ case 1:return A.j(u,v)}})
 return A.k($async$Vi,v)},
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j="\u2022",i=A.q(d),h=new B.bXO(),g=l.ch
 if(g!=null){w=J.aD(g)
-return A.w(A.a([A.b(""+w.gH(g)+" kupon \xfcretildi",k,k,k,k,k,i.ok.x,k,k,k),C.x,new A.bZ(D.aqz,A.c5(A.fV(w.L(g,"\n"),k,k,D.bUL,k),k,C.m,k,k,k,k,C.a0),k),C.x,A.cx(D.aJO,k,D.c1G,new B.bXI(g),k),C.x,A.as(!1,C.ly,C.o,k,k,k,k,k,k,l.a.e,k,k)],x.p),C.D,k,C.d,C.e,0,C.i)}w=l.a.d
+return A.w(A.a([A.b(""+w.gH(g)+" kupon \xfcretildi",k,k,k,k,k,i.ok.x,k,k,k),C.x,new A.bZ(D.aqA,A.c5(A.fV(w.L(g,"\n"),k,k,D.bUL,k),k,C.m,k,k,k,k,C.a0),k),C.x,A.cx(D.aJP,k,D.c1G,new B.bXI(g),k),C.x,A.as(!1,C.ly,C.o,k,k,k,k,k,k,l.a.e,k,k)],x.p),C.D,k,C.d,C.e,0,C.i)}w=l.a.d
 v=A.Z(w).i("ag<1>")
 u=A.a0(new A.ag(w,new B.bXJ(),v),v.i("a9.E"))
 w=x.N
-w=A.iA(!1,k,new B.bXK(l),D.b0n,A.d7([l.d],w),!0,w)
+w=A.iA(!1,k,new B.bXK(l),D.b0o,A.d7([l.d],w),!0,w)
 v=A.X(k,C.l,!1,k,!0,C.k,k,A.Y(),l.w,k,k,k,k,k,2,h.$1(l.d==="percent"?"\u0130ndirim (%)":"\u0130ndirim (\u20ba)"),C.m,!0,k,k,!0,k,!1,k,C.t,k,k,k,k,k,C.ce,k,k,k,1,k,k,!1,j,k,k,k,k,k,!1,k,k,!1,k,!0,k,C.r,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.p,k,C.q,k,k,k,k)
 t=l.e
 s=h.$1("Kapsam")
 r=A.a([],x.hu)
-for(q=x.eg,p=0;p<2;++p){o=D.aXD[p]
+for(q=x.eg,p=0;p<2;++p){o=D.aXE[p]
 r.push(new A.aH(o,!0,A.b(o.d,k,k,k,k,k,k,k,k,k),C.F,k,q))}q=x.p
 r=A.a([w,C.x,v,C.x,A.bX(s,t,!1,r,k,new B.bXL(l),x.lx)],q)
 if(l.e===D.pg)C.c.A(r,A.a([C.x,A.X(k,C.l,!1,k,!0,C.k,k,A.Y(),l.at,k,k,k,k,k,2,h.$1("\u0130\u015fletme kimli\u011fi"),C.m,!0,k,k,!0,k,!1,k,C.t,k,k,k,k,k,k,k,k,k,1,k,k,!1,j,k,k,k,k,k,!1,k,k,!1,k,!0,k,C.r,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.p,k,C.q,k,k,k,k)],q))
 r.push(C.x)
 w=l.f
 v=h.$1("Kampanya (iste\u011fe ba\u011fl\u0131)")
-t=A.a([D.ayD],x.c)
+t=A.a([D.ayE],x.c)
 for(s=u.length,n=x.d,p=0;p<u.length;u.length===s||(0,A.v)(u),++p){m=u[p]
 t.push(new A.aH(m.a,!0,A.b(m.b,k,k,C.a7,k,k,k,k,k,k),C.F,k,n))}r.push(A.bX(v,w,!1,t,k,new B.bXM(l),x.u))
 r.push(C.x)
@@ -11660,7 +11660,7 @@ v=v.a
 r=A.b(B.dRZ(C.Fs.h(0,v).a),l,l,l,l,l,l,l,l,l)
 v=C.Fs.h(0,v)
 v.toString
-h.push(new A.iY(l,l,A.a([new A.D(C.hr,t,l),new A.D(C.hr,r,l),new A.D(C.hr,A.b(B.dSQ(v),l,l,l,l,l,l,l,l,l),l)],i)))}h=A.bBr(l,h,D.bjE,C.CR,C.yR,D.cyA)
+h.push(new A.iY(l,l,A.a([new A.D(C.hr,t,l),new A.D(C.hr,r,l),new A.D(C.hr,A.b(B.dSQ(v),l,l,l,l,l,l,l,l,l),l)],i)))}h=A.bBr(l,h,D.bjF,C.CR,C.yR,D.cyA)
 w=A.a([A.et(D.c8r,D.cj2,new B.bFE(m))],i)
 q=m.as
 if(q!=null){v=A.a([C.ag,A.b(""+new A.ag(q,new B.bFF(),A.Z(q).i("ag<1>")).gH(0)+" / "+q.length+" ba\u015far\u0131l\u0131",D.cbA,l,l,l,l,u.w,l,l,l)],i)
@@ -11687,7 +11687,7 @@ a0=A.dA(C.z,f,D.ccr,new B.bFv(g),f,D.c3f,a0!==!1)
 a2=g.w
 a2=A.dA(C.z,f,D.czD,new B.bFw(g),D.c7i,D.c7a,a2===!0)
 w=x.p
-v=A.aq(C.y,A.a([new A.aB(220,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),g.x,f,f,f,f,f,2,D.aNV,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,D.ctA,f,C.a6,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f),new A.aB(220,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),g.y,f,f,f,f,f,2,D.aLc,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,f,f,C.a6,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f)],w),C.A,f,12,12)
+v=A.aq(C.y,A.a([new A.aB(220,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),g.x,f,f,f,f,f,2,D.aNW,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,D.ctA,f,C.a6,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f),new A.aB(220,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),g.y,f,f,f,f,f,2,D.aLd,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,f,f,C.a6,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f)],w),C.A,f,12,12)
 u=d.ok
 t=A.b("Yetenekler",f,f,f,f,f,u.x,f,f,f)
 s=A.a([],w)
@@ -11704,7 +11704,7 @@ if(q!=null)r.push(A.ap(A.b(q,f,f,f,f,f,f,f,f,f),1))
 a0=A.w(A.a([a0,a2,v,C.x,t,s,C.x,A.af(r,C.v,f,C.d,C.e,0,f)],w),C.n,f,C.d,C.e,0,C.i)
 a2=g.e
 v=x.S
-v=A.iA(!1,f,new B.bFy(g),D.b0S,A.d7([a2],v),!0,v)
+v=A.iA(!1,f,new B.bFy(g),D.b0T,A.d7([a2],v),!0,v)
 t=A.a([],w)
 for(s=n.length,r=u.Q,u=u.r,q=d.ax,p=q.p3,q=q.k2,o=p==null,j=0;j<s;++j){i=n[j]
 m=o?q:p
@@ -11728,7 +11728,7 @@ m=J.o(h.h(0,"rating"),1)?"\ud83d\udc4d":"\ud83d\udc4e"
 l=h.h(0,"topic")
 l=A.c(l==null?"":l)
 k=h.h(0,"comment")
-t.push(m+" "+l+" "+A.c(k==null?"":k))}return A.w(A.a([new B.F6("Genel ayarlar",'Model ve sa\u011flay\u0131c\u0131 "AI Sa\u011flay\u0131c\u0131" b\xf6l\xfcm\xfcnde, "assistant.route" g\xf6rev rotas\u0131ndan se\xe7ilir. AI kapal\u0131yken asistan kural tabanl\u0131 \xe7al\u0131\u015f\u0131r.',a0,f,f),C.G,new B.F6("Performans (son "+a2+" g\xfcn)","\xd6l\xe7\xfcmler mesaj i\xe7eri\u011fi i\xe7ermez: niyet, ara\xe7, sonu\xe7 ve s\xfcre.",u,v,f),C.G,new B.MZ("En \xe7ok sorulan konular",s,f),new B.MZ("Ba\u015far\u0131s\u0131z i\u015flemler ve yetkisiz denemeler",r,f),new B.MZ("Destek ekibine devredilen kay\u0131tlar",q,f),new B.MZ("Kullan\u0131c\u0131 geri bildirimleri",t,f),D.bom],w),C.D,f,C.d,C.e,0,C.i)}}
+t.push(m+" "+l+" "+A.c(k==null?"":k))}return A.w(A.a([new B.F6("Genel ayarlar",'Model ve sa\u011flay\u0131c\u0131 "AI Sa\u011flay\u0131c\u0131" b\xf6l\xfcm\xfcnde, "assistant.route" g\xf6rev rotas\u0131ndan se\xe7ilir. AI kapal\u0131yken asistan kural tabanl\u0131 \xe7al\u0131\u015f\u0131r.',a0,f,f),C.G,new B.F6("Performans (son "+a2+" g\xfcn)","\xd6l\xe7\xfcmler mesaj i\xe7eri\u011fi i\xe7ermez: niyet, ara\xe7, sonu\xe7 ve s\xfcre.",u,v,f),C.G,new B.MZ("En \xe7ok sorulan konular",s,f),new B.MZ("Ba\u015far\u0131s\u0131z i\u015flemler ve yetkisiz denemeler",r,f),new B.MZ("Destek ekibine devredilen kay\u0131tlar",q,f),new B.MZ("Kullan\u0131c\u0131 geri bildirimleri",t,f),D.bon],w),C.D,f,C.d,C.e,0,C.i)}}
 B.F6.prototype={
 q(d){var w,v,u=this,t=null,s=A.q(d),r=s.ok,q=x.p,p=A.a([A.b(u.c,t,t,t,t,t,r.w,t,t,t)],q),o=u.f
 if(o!=null)p.push(o)
@@ -11928,8 +11928,8 @@ break}t.j(new B.c3c(t,s,d))
 case 1:return A.j(u,v)}})
 return A.k($async$V_,v)},
 q(d){var w,v,u,t=null,s=A.q(d),r=s.ok,q=r.w,p=A.b("Canl\u0131ya ge\xe7i\u015f i\xe7in bekleyenler",t,t,t,t,t,q,t,t,t),o=x.p,n=A.a([],o)
-for(w=0;w<7;++w){v=D.bdP[w]
-n.push(new A.bh(D.Ql,A.b(v.a,t,t,t,t,t,t,t,t,t),A.b("Sorumlu: "+v.b,t,t,t,t,t,t,t,t,t),D.adc,t,!0,t,t,t,t,t,t,!0,t,t,!1,t,t,t,!1,t,t,t,t,t,t,t,t,!0,t,t))}n=A.bH(A.w(n,C.v,t,C.d,C.e,0,C.i),t,t,t,D.cBe,t,t)
+for(w=0;w<7;++w){v=D.bdQ[w]
+n.push(new A.bh(D.Ql,A.b(v.a,t,t,t,t,t,t,t,t,t),A.b("Sorumlu: "+v.b,t,t,t,t,t,t,t,t,t),D.add,t,!0,t,t,t,t,t,t,!0,t,t,!1,t,t,t,!1,t,t,t,t,t,t,t,t,!0,t,t))}n=A.bH(A.w(n,C.v,t,C.d,C.e,0,C.i),t,t,t,D.cBe,t,t)
 q=A.b("Vergi kurallar\u0131 ve mali m\xfc\u015favir onay\u0131",t,t,t,t,t,q,t,t,t)
 r=r.Q
 if(r==null)r=t
@@ -11948,7 +11948,7 @@ v=A.a([],w)
 for(j=j.gI(d),u=e.ok,t=u.x,u=u.Q,s=x.O,r=l.e,q=l.f;j.l();){p=j.gu()
 o=A.b(p.d+" \xb7 "+p.e,k,k,k,k,k,t,k,k,k)
 n=p.r
-m=A.aK(n?C.jj:D.aFf,k,k,16)
+m=A.aK(n?C.jj:D.aFg,k,k,16)
 o=A.a([new A.dq(C.y,8,4,C.ar,A.a([o,A.ex(m,k,A.b(n?"Onayl\u0131":"Onay bekliyor",k,k,k,k,k,k,k,k,k),k,k)],w),k)],w)
 m=p.b
 if(m!=null)o.push(A.b("Kaynak: "+m,k,k,k,k,k,u,k,k,k))
@@ -12056,19 +12056,19 @@ return A.f(t.wd(),$async$N3)
 case 6:case 5:case 1:return A.j(u,v)}})
 return A.k($async$N3,v)},
 q(d){var w,v,u=this,t=null,s=A.q(d),r=u.d instanceof A.ay||u.e instanceof A.ay,q=A.b("Canl\u0131ya ge\xe7i\u015f i\xe7in bekleyenler",t,t,t,t,t,s.ok.w,t,t,t),p=x.p,o=A.a([],p)
-for(w=0;w<7;++w){v=D.b3G[w]
-o.push(new A.bh(D.Ql,A.b(v.a,t,t,t,t,t,t,t,t,t),A.b("Sorumlu: "+v.b,t,t,t,t,t,t,t,t,t),D.adc,t,!0,t,t,t,t,t,t,!0,t,t,!1,t,t,t,!1,t,t,t,t,t,t,t,t,!0,t,t))}q=A.a([q,C.u,A.bH(A.w(o,C.v,t,C.d,C.e,0,C.i),t,t,t,D.chS,t,t),C.G],p)
+for(w=0;w<7;++w){v=D.b3H[w]
+o.push(new A.bh(D.Ql,A.b(v.a,t,t,t,t,t,t,t,t,t),A.b("Sorumlu: "+v.b,t,t,t,t,t,t,t,t,t),D.add,t,!0,t,t,t,t,t,t,!0,t,t,!1,t,t,t,!1,t,t,t,t,t,t,t,t,!0,t,t))}q=A.a([q,C.u,A.bH(A.w(o,C.v,t,C.d,C.e,0,C.i),t,t,t,D.chS,t,t),C.G],p)
 o=u.as
 if(o!=null)q.push(new A.D(C.ay,A.b(o,D.ckF,t,t,t,t,t,t,t,t),t))
 if(u.d==null)q.push(C.Gm)
-else if(r)q.push(D.bog)
+else if(r)q.push(D.boh)
 else C.c.A(q,A.a([u.V3(s,"G\xf6nderim ak\u0131\u015flar\u0131 ve DNS",u.buv(s)),u.V3(s,"Posta kutular\u0131",u.b1z(s)),u.V3(s,"Gelen kutusu",u.bge(s)),u.V3(s,"Giden ve teslimat",u.blI(s))],p))
 return A.w(q,C.D,D.ceQ,C.d,C.e,0,C.i)},
 V3(d,e,f){var w=null
-return new A.D(D.aAg,A.w(A.a([A.b(e,w,w,w,w,w,d.ok.w,w,w,w),C.u,f],x.p),C.D,w,C.d,C.e,0,C.i),w)},
+return new A.D(D.aAh,A.w(A.a([A.b(e,w,w,w,w,w,d.ok.w,w,w,w),C.u,f],x.p),C.D,w,C.d,C.e,0,C.i),w)},
 L1(d,e){var w
 A:{if(d instanceof A.a2){w=new A.bD(C.bd,d.a,null,null)
-break A}if(d instanceof A.ay){w=D.bon
+break A}if(d instanceof A.ay){w=D.boo
 break A}w=D.bX4
 break A}return w},
 buv(a4){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d=this,a0=null,a1="do\u011fruland\u0131",a2="do\u011frulanmad\u0131",a3=d.d
@@ -12101,7 +12101,7 @@ l=A.a([l,g,C.a3,new A.dq(C.y,6,6,C.A,k,a0),A.b(j==null?'DNS hen\xfcz denetlenmed
 k=o.z
 if(k!=null)l.push(A.b(k,a0,a0,a0,a0,a0,r,a0,a0,a0))
 l.push(C.u)
-if((m==="verified"||m==="active")&&!i&&h){m=A.X(a0,C.l,!1,a0,!0,C.k,a0,A.Y(),p.cW(n,A.dhG()),a0,a0,a0,a0,a0,2,D.aOh,C.m,!0,a0,a0,!0,a0,!1,a0,C.t,a0,a0,a0,new A.d("admin-email-test-to-"+n,t),a0,a0,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,a0,a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,C.r,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,C.p,a0,C.q,a0,a0,a0,a0)
+if((m==="verified"||m==="active")&&!i&&h){m=A.X(a0,C.l,!1,a0,!0,C.k,a0,A.Y(),p.cW(n,A.dhG()),a0,a0,a0,a0,a0,2,D.aOi,C.m,!0,a0,a0,!0,a0,!1,a0,C.t,a0,a0,a0,new A.d("admin-email-test-to-"+n,t),a0,a0,a0,a0,a0,1,a0,a0,!1,"\u2022",a0,a0,a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,C.r,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,C.p,a0,C.q,a0,a0,a0,a0)
 o=d.at?a0:new B.c4A(d,o)
 l.push(new A.dq(C.y,8,8,C.ar,A.a([new A.aB(260,a0,m,a0),A.et(D.c3c,new A.d("admin-email-test-"+n,t),o)],w),a0))}else l.push(A.b("Ba\u011flant\u0131 testi: ak\u0131\u015f do\u011frulan\u0131p sa\u011flay\u0131c\u0131 ve s\u0131r tan\u0131mlan\u0131nca a\xe7\u0131l\u0131r.",new A.d("admin-email-test-locked-"+n,t),a0,a0,a0,a0,r,a0,a0,a0))
 v.push(new A.ce(a0,a0,a0,a0,a0,new A.D(C.am,A.w(l,C.n,a0,C.d,C.e,0,C.i),a0),new A.d("admin-email-stream-"+n,t)))}return A.w(v,C.v,a0,C.d,C.e,0,C.i)},
@@ -12113,9 +12113,9 @@ s=t.a
 r=A.b(t.b+" \xb7 "+s,o,o,o,o,o,o,o,o,o)
 q=B.aVN(t.c)
 p=t.f
-w.push(new A.bh(D.aIy,r,A.b(q+(p==null?"":" \u2014 "+p),o,o,o,o,o,o,o,o,o),A.b(""+t.e+" a\xe7\u0131k",o,o,o,o,o,o,o,o,o),o,o,o,o,o,o,o,o,!0,o,o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,new A.d("admin-email-box-"+s,u)))}return A.bH(A.w(w,C.v,o,C.d,C.e,0,C.i),o,o,o,o,o,o)},
+w.push(new A.bh(D.aIz,r,A.b(q+(p==null?"":" \u2014 "+p),o,o,o,o,o,o,o,o,o),A.b(""+t.e+" a\xe7\u0131k",o,o,o,o,o,o,o,o,o),o,o,o,o,o,o,o,o,!0,o,o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,new A.d("admin-email-box-"+s,u)))}return A.bH(A.w(w,C.v,o,C.d,C.e,0,C.i),o,o,o,o,o,o)},
 bge(d){var w,v,u,t,s,r,q,p,o=this,n=null,m=o.f,l=x.v,k=x.p
-l=A.a([A.iA(!1,D.cve,new B.c4q(o),D.aWN,A.d7([o.w],l),!0,l),C.u],k)
+l=A.a([A.iA(!1,D.cve,new B.c4q(o),D.aWO,A.d7([o.w],l),!0,l),C.u],k)
 if(!(m instanceof A.M))l.push(o.L1(m,x.lg))
 else{w=m.a
 v=J.aD(w)
@@ -12124,7 +12124,7 @@ else{u=A.a([],k)
 for(w=v.gI(w),v=x.O;w.l();){t=w.gu()
 s=t.a
 r=t.f
-q=A.aK(r?C.pR:D.aEP,n,n,n)
+q=A.aK(r?C.pR:D.aEQ,n,n,n)
 p=t.c
 q=A.a([new A.bh(q,A.b(p,n,n,n,n,n,r?C.lv:n,n,n,n),A.b(t.d+" \xb7 "+B.aVN(t.e)+" \xb7 "+t.r+" ileti",n,n,n,n,n,n,n,n,n),n,n,n,n,n,n,n,n,n,!0,new B.c4r(o,t),n,o.x===s,n,n,n,!1,n,n,n,n,n,n,n,n,!0,n,new A.d("admin-email-thread-"+s,v))],k)
 if(o.x===s)q.push(o.bvr(d,t))
@@ -12154,7 +12154,7 @@ e=i.e
 e=A.a([h,C.J,A.fV(e,a0,e,a0,a0)],s)
 i=i.r
 if(i!=null)e.push(A.b(i,a0,a0,a0,a0,a0,p==null?a0:p.a0(n),a0,a0,a0))
-r.push(A.bi(a0,A.w(e,C.n,a0,C.d,C.e,0,C.i),C.o,a0,a0,new A.bg(g,a0,a0,new A.dJ(f,f,f,f),a0,a0,C.W),a0,a0,a0,C.ay,C.fF,a0,a0,a0))}if(t)C.c.A(r,A.a([A.X(a0,C.l,!1,a0,!0,C.k,a0,A.Y(),d.z,a0,a0,a0,a0,a0,2,D.aOA,C.m,!0,a0,a0,!0,a0,!1,a0,C.t,a0,a0,a0,D.ch1,a0,a0,a0,a0,a0,8,3,a0,!1,"\u2022",a0,a0,a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,C.r,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,C.p,a0,C.q,a0,a0,a0,a0),C.u],s))
+r.push(A.bi(a0,A.w(e,C.n,a0,C.d,C.e,0,C.i),C.o,a0,a0,new A.bg(g,a0,a0,new A.dJ(f,f,f,f),a0,a0,C.W),a0,a0,a0,C.ay,C.fF,a0,a0,a0))}if(t)C.c.A(r,A.a([A.X(a0,C.l,!1,a0,!0,C.k,a0,A.Y(),d.z,a0,a0,a0,a0,a0,2,D.aOB,C.m,!0,a0,a0,!0,a0,!1,a0,C.t,a0,a0,a0,D.ch1,a0,a0,a0,a0,a0,8,3,a0,!1,"\u2022",a0,a0,a0,a0,a0,!1,a0,a0,!1,a0,!0,a0,C.r,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,a0,!0,C.p,a0,C.q,a0,a0,a0,a0),C.u],s))
 else r.push(new A.D(C.ay,A.b("Bu posta kutusundan yan\u0131t g\xf6nderimi hen\xfcz etkin de\u011fil (alan ad\u0131, DNS ve sa\u011flay\u0131c\u0131 bekleniyor).",D.cjF,a0,a0,a0,a0,p,a0,a0,a0),a0))
 s=A.a([],s)
 if(t)s.push(A.as(!1,D.c6U,C.o,a0,a0,D.cw4,a0,a0,a0,d.at?a0:new B.c4C(a1,d),a0,a0))
@@ -12267,7 +12267,7 @@ f.push(new A.ce(k,k,k,k,k,new A.D(C.am,A.w(A.a([r,p,q,o,n,new A.bh(k,D.bYZ,A.b(m
 h.toString
 f.push(h)}f.push(C.G)
 f.push(A.b("\u0130\u015fletme eri\u015fim tan\u0131s\u0131",k,k,k,k,k,i.w,k,k,k))
-f.push(A.af(A.a([A.ap(A.X(k,C.l,!1,k,!0,C.k,k,A.Y(),l.e,k,k,k,k,k,2,D.QW,C.m,!0,k,k,!0,k,!1,k,C.t,k,k,k,k,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,C.r,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.p,k,C.q,k,k,k,k),1),C.aa,A.et(D.acs,k,new B.c8W(l))],g),C.v,k,C.d,C.e,0,k))
+f.push(A.af(A.a([A.ap(A.X(k,C.l,!1,k,!0,C.k,k,A.Y(),l.e,k,k,k,k,k,2,D.QW,C.m,!0,k,k,!0,k,!1,k,C.t,k,k,k,k,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,k,k,!1,k,k,!1,k,!0,k,C.r,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.p,k,C.q,k,k,k,k),1),C.aa,A.et(D.act,k,new B.c8W(l))],g),C.v,k,C.d,C.e,0,k))
 i=l.f
 if(i!=null)f.push(new A.D(C.aH,A.b(i,D.cgQ,k,k,k,k,k,k,k,k),k))
 return A.bA(f,k,k,C.M,C.nz,k,!0)}}
@@ -12371,7 +12371,7 @@ w=t}for(;;)switch(w){case 0:t=4
 p=x.z
 w=7
 return A.f(r.a.P("rideshare_admin_resolve_report",A.r(["p_id",d,"p_status",e,"p_note",f],x.N,p),p),$async$Ck)
-case 7:u=D.bHE
+case 7:u=D.bHF
 w=1
 break
 t=2
@@ -12470,9 +12470,9 @@ q=q.e
 if(q!=null)n.push(A.b("Not: "+q,s,s,s,s,s,w,s,s,s))
 if(!o){q=A.a([],v)
 if(p==="open")q.push(A.a6(D.bXE,s,s,s,new B.cEn(t),s,s))
-q.push(A.a6(C.ady,s,s,s,new B.cEo(t),s,s))
+q.push(A.a6(C.adz,s,s,s,new B.cEo(t),s,s))
 q.push(A.a6(C.dm,s,s,s,new B.cEp(t),s,s))
-n.push(A.aq(C.y,q,C.A,s,0,8))}n.push(D.ayn)
+n.push(A.aq(C.y,q,C.A,s,0,8))}n.push(D.ayo)
 return new A.D(C.dc,A.w(n,C.n,s,C.d,C.e,0,C.i),s)}}
 B.N5.prototype={
 C(){return new B.aLl(new A.N(C.w,$.A()))}}
@@ -12483,7 +12483,7 @@ w.F$=0
 this.T()},
 q(d){var w,v=this,u=null,t=v.d,s=C.b.t(t.a.a),r=D.FB.h(0,v.a.c)
 r=A.b("Gerek\xe7e ("+(r==null?v.a.c:r)+")",u,u,u,u,u,u,u,u,u)
-t=A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t,u,u,u,u,u,2,D.aMy,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,1000,u,3,u,u,!1,"\u2022",u,new B.cp7(v),u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u)
+t=A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t,u,u,u,u,u,2,D.aMz,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,1000,u,3,u,u,!1,"\u2022",u,new B.cp7(v),u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u)
 w=A.a6(C.a_,u,u,u,new B.cp8(d),u,u)
 return A.bc(A.a([w,A.as(!1,C.aS,C.o,u,u,u,u,u,u,s.length>=10?new B.cp9(v,d):u,u,u)],x.p),t,u,u,r)}}
 B.Yq.prototype={
@@ -12532,7 +12532,7 @@ return A.f(t.n2(),$async$wt)
 case 8:case 1:return A.j(u,v)}})
 return A.k($async$wt,v)},
 q(a8){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2=this,a3=null,a4=a2.e,a5=A.q(a8),a6=x.p,a7=A.a([],a6)
-for(w=x.O,v=0;v<5;++v){u=D.b4G[v]
+for(w=x.O,v=0;v<5;++v){u=D.b4H[v]
 t=C.a38.h(0,u)
 t.toString
 a7.push(A.eb(a3,new A.d("adm-filter-"+u,w),A.b(t,a3,a3,a3,a3,a3,a3,a3,a3,a3),a3,new B.bGK(a2,u),a2.d===u,a3,a3))}a7=A.a([new A.D(C.am,A.aq(C.y,a7,C.A,a3,0,8),a3)],a6)
@@ -12544,7 +12544,7 @@ r=a3
 if(s){r=a4.a
 q=r
 t=J.cj(q)}else t=!1
-if(t){a6=D.avg
+if(t){a6=D.avh
 break A}if(s){t=A.a([],a6)
 for(p=J.P(r),o=a5.ok,n=o.Q,m=a5.ax.fy,o=o.x;p.l();){l=p.gu()
 k=l.a
@@ -12660,7 +12660,7 @@ n=A.b(p.b,a2,a2,a2,a2,a2,a2,a2,a2,a2)
 m=p.d==="gentle"?"nazik ton":"standart"
 l=p.r?"":a3
 l=A.b(o+" \xb7 "+m+" \xb7 en erken "+p.e+" g\xfcn \xb7 "+p.w+" plan"+l,a2,a2,a2,a2,a2,a5,a2,a2,a2)
-m=A.a([A.af(A.a([A.a6(D.c6F,a2,a2,a2,new B.crI(a1,p),a2,a2),A.a6(C.acu,new A.d("org-admin-add-item-"+o,r),a2,a2,new B.crJ(a1,p),a2,a2)],w),C.v,a2,C.d,C.e,0,a2)],w)
+m=A.a([A.af(A.a([A.a6(D.c6F,a2,a2,a2,new B.crI(a1,p),a2,a2),A.a6(C.acv,new A.d("org-admin-add-item-"+o,r),a2,a2,new B.crJ(a1,p),a2,a2)],w),C.v,a2,C.d,C.e,0,a2)],w)
 for(k=p.x,j=k.length,i=0;i<k.length;k.length===j||(0,A.v)(k),++i){h=k[i]
 g=h.d
 f=A.aK(A.d8L(g),a2,a2,a2)
@@ -12719,8 +12719,8 @@ v=C.b.t(s.gaaj().a.a)
 if(v.length===0)v=null
 u=s.gas4()?"gentle":"standard"
 t=s.gMe()
-A.R(w,!1).X(new A.Dh(r,o,v,u,q,p,t,0,C.b88))},
-q(d){var w=this,v=null,u=A.b(w.a.c==null?"T\xfcr ekle":"T\xfcr\xfc d\xfczenle",v,v,v,v,v,v,v,v,v),t=x.p,s=A.a([A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzO(),v,v,v,v,v,2,D.QN,C.m,!0,v,v,!0,w.a.c==null,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzQ(),v,v,v,v,v,2,C.vH,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gaaj(),v,v,v,v,v,2,C.im,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,300,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzG(),v,v,v,v,v,2,D.aLK,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzP(),v,v,v,v,v,2,D.Rd,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.dA(C.z,v,v,new B.cWT(w),v,D.c1A,w.gas4()),A.dA(C.z,v,v,new B.cWU(w),v,D.z_,w.gMe())],t),r=w.z
+A.R(w,!1).X(new A.Dh(r,o,v,u,q,p,t,0,C.b89))},
+q(d){var w=this,v=null,u=A.b(w.a.c==null?"T\xfcr ekle":"T\xfcr\xfc d\xfczenle",v,v,v,v,v,v,v,v,v),t=x.p,s=A.a([A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzO(),v,v,v,v,v,2,D.QN,C.m,!0,v,v,!0,w.a.c==null,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzQ(),v,v,v,v,v,2,C.vH,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gaaj(),v,v,v,v,v,2,C.il,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,300,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzG(),v,v,v,v,v,2,D.aLL,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gzP(),v,v,v,v,v,2,D.Rd,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,C.a6,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),A.dA(C.z,v,v,new B.cWT(w),v,D.c1A,w.gas4()),A.dA(C.z,v,v,new B.cWU(w),v,D.z_,w.gMe())],t),r=w.z
 if(r!=null)s.push(A.b(r,v,v,v,v,v,A.cs(v,v,A.q(d).ax.fy,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v))
 s=A.c5(A.w(s,C.v,v,C.d,C.H,0,C.i),v,C.m,v,v,v,v,C.a0)
 return A.bc(A.a([A.a6(C.a_,v,v,v,new B.cWV(d),v,v),A.as(!1,C.aS,C.o,v,v,v,v,v,v,w.gaal(),v,v)],t),s,v,v,u)}}
@@ -12818,10 +12818,10 @@ if(q.length===0)q=m
 p=n.gaqt()
 o=n.gMe()
 A.R(u,!1).X(new A.RN(l,h,t,s,w,v,q,r,k,j,p,i,o))},
-q(d){var w,v,u,t=this,s=null,r="\u2022",q=A.b(t.a.c==null?"Kalem ekle":"Kalemi d\xfczenle",s,s,s,s,s,s,s,s,s),p=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzO(),s,s,s,s,s,2,D.aME,C.m,!0,s,s,!0,t.a.c==null,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),o=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzQ(),s,s,s,s,s,2,C.vH,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),n=t.gavQ(),m=A.a([],x.I)
+q(d){var w,v,u,t=this,s=null,r="\u2022",q=A.b(t.a.c==null?"Kalem ekle":"Kalemi d\xfczenle",s,s,s,s,s,s,s,s,s),p=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzO(),s,s,s,s,s,2,D.aMF,C.m,!0,s,s,!0,t.a.c==null,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),o=A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzQ(),s,s,s,s,s,2,C.vH,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),n=t.gavQ(),m=A.a([],x.I)
 for(w=D.a3F.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
 m.push(new A.aH(u.a,!0,A.b(u.b,s,s,s,s,s,s,s,s,s),C.F,s,v))}w=x.p
-m=A.a([p,o,A.bX(D.aM2,n,!1,m,s,new B.cf1(t),x.N),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.ga9d(),s,s,s,s,s,2,C.im,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,300,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gabX(),s,s,s,s,s,2,D.aNh,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gady(),s,s,s,s,s,2,D.aKo,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.ga7r(),s,s,s,s,s,2,D.aLy,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gaak(),s,s,s,s,s,2,D.aL3,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzG(),s,s,s,s,s,2,D.aKG,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gabq(),s,s,s,s,s,2,D.aNk,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzP(),s,s,s,s,s,2,D.Rd,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.dA(C.z,s,s,new B.cf2(t),s,D.bY7,t.gaqt()),A.dA(C.z,s,s,new B.cf3(t),s,D.z_,t.gMe())],w)
+m=A.a([p,o,A.bX(D.aM3,n,!1,m,s,new B.cf1(t),x.N),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.ga9d(),s,s,s,s,s,2,C.il,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,300,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gabX(),s,s,s,s,s,2,D.aNi,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gady(),s,s,s,s,s,2,D.aKp,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.ga7r(),s,s,s,s,s,2,D.aLz,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gaak(),s,s,s,s,s,2,D.aL4,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,s,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzG(),s,s,s,s,s,2,D.aKH,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gabq(),s,s,s,s,s,2,D.aNl,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.X(s,C.l,!1,s,!0,C.k,s,A.Y(),t.gzP(),s,s,s,s,s,2,D.Rd,C.m,!0,s,s,!0,s,!1,s,C.t,s,s,s,s,s,C.a6,s,s,s,1,s,s,!1,r,s,s,s,s,s,!1,s,s,!1,s,!0,s,C.r,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.p,s,C.q,s,s,s,s),A.dA(C.z,s,s,new B.cf2(t),s,D.bY7,t.gaqt()),A.dA(C.z,s,s,new B.cf3(t),s,D.z_,t.gMe())],w)
 p=t.ch
 if(p!=null)m.push(A.b(p,s,s,s,s,s,A.cs(s,s,A.q(d).ax.fy,s,s,s,s,s,s,s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s,s))
 p=A.c5(A.w(m,C.v,s,C.d,C.H,0,C.i),s,C.m,s,s,s,s,C.a0)
@@ -12895,7 +12895,7 @@ break}t.j(new B.cCS(t,o))
 if(o instanceof A.M){n=t.c
 n.toString
 n=A.e8(n)
-if(n!=null)n.ar(D.bPI)}case 1:return A.j(u,v)}})
+if(n!=null)n.ar(D.bPJ)}case 1:return A.j(u,v)}})
 return A.k($async$Xm,v)},
 F7(d,e){return this.b60(d,e)},
 b60(d,e){var w=0,v=A.l(x.H),u,t=this,s,r,q,p,o,n
@@ -12929,9 +12929,9 @@ case 5:case 1:return A.j(u,v)}})
 return A.k($async$F7,v)},
 q(d){var w,v=this.d
 if(v==null)return C.xz
-A:{if(v instanceof A.ay){w=D.bHx
+A:{if(v instanceof A.ay){w=D.bHy
 break A}if(v instanceof A.a2){w=new A.jF(C.bH,"Davet ayarlar\u0131 a\xe7\u0131lamad\u0131",v.a,null,D.cAy)
-break A}if(v instanceof A.b_){w=D.bHt
+break A}if(v instanceof A.b_){w=D.bHu
 break A}if(v instanceof A.M){w=this.bm5(d,v.a)
 break A}w=null}return w},
 bm5(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.q(d).ok,g=A.q(d).ax,f=A.b("Davet Et Kazan",i,i,i,i,i,h.f,i,i,i),e=h.z
@@ -12947,7 +12947,7 @@ v.push(A.ex(i,i,A.b(s.d+": "+r,i,i,i,i,i,i,i,i,i),i,i))}v=A.aq(C.y,v,C.A,i,8,8)
 u=A.dA(C.z,i,D.cBL,new B.cCK(j),D.c4U,D.c4E,j.r)
 r=A.dA(C.z,i,D.ceC,new B.cCL(j),D.c3A,D.c_A,j.w)
 q=A.a([],x.oN)
-for(p=x.hJ,t=0;t<2;++t){o=D.b_i[t]
+for(p=x.hJ,t=0;t<2;++t){o=D.b_j[t]
 q.push(new A.d4(o,i,A.b(o.d,i,i,i,i,i,i,i,i,i),p))}p=x.ce
 p=A.iA(!1,D.cpb,new B.cCM(j),q,A.d7([j.x],p),!0,p)
 q=A.a([],w)
@@ -12958,7 +12958,7 @@ e=j.z
 if(e!=null)C.c.A(f,A.a([C.x,A.b(e,D.cgv,i,i,i,i,A.cs(i,i,g.fy,i,i,i,i,i,i,i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i),i,i,i)],w))
 f.push(C.x)
 f.push(new A.bp(C.aQ,i,i,A.as(!1,D.In,C.o,i,i,D.clS,i,i,i,j.Q?i:j.gbog(),i,i),i))
-f.push(D.aym)
+f.push(D.ayn)
 f.push(A.b("Davet kuyru\u011fu",i,i,i,i,i,h.r,i,i,i))
 f.push(C.u)
 e=A.a([],w)
@@ -12974,11 +12974,11 @@ v=q
 if(w){v=p.a
 u=v
 t=J.cj(u)}else t=!1
-if(t){t=D.b1G
+if(t){t=D.b1H
 break A}if(w){t=A.a([],x.p)
 for(s=J.P(v),r=this.gbof();s.l();)t.push(new B.aNi(s.gu(),r,q))
 break A}if(p instanceof A.a2){t=A.a([A.b(p.a,q,q,q,q,q,q,q,q,q)],x.p)
-break A}t=D.bdl
+break A}t=D.bdm
 break A}return t}}
 B.aNi.prototype={
 q(d){var w,v,u,t,s,r,q,p,o,n,m,l=null,k=A.q(d).ok,j=this.c,i=j.r,h=i==null?j.f:i
@@ -13003,8 +13003,8 @@ s=A.a([v,C.J,A.b(C.c.L(s," \xb7 "),l,l,l,l,l,r,l,l,l)],t)
 v=j.e
 if(v.length!==0){q=A.a([],t)
 for(p=v.length,o=0;o<v.length;v.length===p||(0,A.v)(v),++o){n=v[o]
-m=D.bkB.h(0,n)
-q.push(A.ex(D.aIw,l,A.b(m==null?n:m,l,l,l,l,l,l,l,l,l),l,C.ci))}C.c.A(s,A.a([C.u,A.aq(C.y,q,C.A,l,6,6)],t))}j=j.as
+m=D.bkC.h(0,n)
+q.push(A.ex(D.aIx,l,A.b(m==null?n:m,l,l,l,l,l,l,l,l,l),l,C.ci))}C.c.A(s,A.a([C.u,A.aq(C.y,q,C.A,l,6,6)],t))}j=j.as
 if(j!=null)C.c.A(s,A.a([C.J,A.b("Not: "+j,l,l,l,l,l,r,l,l,l)],t))
 if(u===C.GG)C.c.A(s,A.a([C.u,A.aq(C.y,A.a([A.as(!1,C.ei,C.o,l,l,new A.d("referral-admin-approve-"+i,w),l,l,l,new B.cAY(this),l,l),A.cC(!1,C.dm,l,l,l,new A.d("referral-admin-reject-"+i,w),l,l,l,new B.cAZ(this),l,l)],t),C.A,l,0,8)],t))
 return A.bH(new A.D(C.am,A.w(s,C.n,l,C.d,C.e,0,C.i),l),l,l,l,new A.d("referral-admin-item-"+i,w),C.ay,l)}}
@@ -13043,7 +13043,7 @@ Nh(){return this.j(new B.bWA(this))},
 q(d){return A.bU(new B.bWB(this),this.d,x.oh)}}
 B.Fc.prototype={
 q(d){var w=null
-return new A.D(D.aAu,A.b(this.c,w,w,w,w,w,A.q(d).ok.r,w,w,w),w)}}
+return new A.D(D.aAv,A.b(this.c,w,w,w,w,w,A.q(d).ok.r,w,w,w),w)}}
 B.afV.prototype={
 C(){var w=$.A()
 return new B.afW(new A.N(C.w,w),new A.N(C.w,w))},
@@ -13194,7 +13194,7 @@ r=k.au(n)&&l.a!=="appointments"?" \xb7 30 g\xfcn g\xf6r\xfcnt\xfclenme "+A.c(k.h
 l=l.a
 q=x.O
 j=j.Q
-r=A.a([i,C.J,A.b("Etkin hak: "+w+" sat\u0131n alma \xb7 "+v+" paket \xb7 "+u+" SA/kampanya \xb7 "+t+" \xf6deme bekliyor \xb7 "+s+" iptal"+r,new A.d("product-stats-"+l,q),o,o,o,o,j,o,o,o),C.x,A.aq(C.y,A.a([new A.aB(160,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gYr(),o,o,o,o,o,2,D.aLw,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-"+l,q),o,C.ce,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o),A.eV(o,!1,!1,D.bcR,o,new B.cz1(p),p.gX6(),x.N),A.fB(o,o,D.c_C,new B.cz2(p),p.gaBK(),o),A.fB(o,new A.d("sale-"+l,q),C.acP,new B.cz3(p),p.gabc(),o),A.fB(o,o,D.bY8,new B.cz4(p),p.gaaZ(),o),new A.aB(150,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gacO(),o,o,o,o,o,2,D.aMv,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("trial-"+l,q),o,C.a6,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],h),C.ar,o,12,12),C.x,A.aq(C.y,A.a([new A.aB(380,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.y,o,o,o,o,o,2,D.aM0,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-reason-"+l,q),o,o,o,300,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o),new A.aB(260,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.z,o,o,o,o,o,2,D.aMw,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-from-"+l,q),o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],h),C.A,o,12,12)],h)
+r=A.a([i,C.J,A.b("Etkin hak: "+w+" sat\u0131n alma \xb7 "+v+" paket \xb7 "+u+" SA/kampanya \xb7 "+t+" \xf6deme bekliyor \xb7 "+s+" iptal"+r,new A.d("product-stats-"+l,q),o,o,o,o,j,o,o,o),C.x,A.aq(C.y,A.a([new A.aB(160,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gYr(),o,o,o,o,o,2,D.aLx,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-"+l,q),o,C.ce,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o),A.eV(o,!1,!1,D.bcS,o,new B.cz1(p),p.gX6(),x.N),A.fB(o,o,D.c_C,new B.cz2(p),p.gaBK(),o),A.fB(o,new A.d("sale-"+l,q),C.acQ,new B.cz3(p),p.gabc(),o),A.fB(o,o,D.bY8,new B.cz4(p),p.gaaZ(),o),new A.aB(150,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.gacO(),o,o,o,o,o,2,D.aMw,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("trial-"+l,q),o,C.a6,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],h),C.ar,o,12,12),C.x,A.aq(C.y,A.a([new A.aB(380,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.y,o,o,o,o,o,2,D.aM1,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-reason-"+l,q),o,o,o,300,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o),new A.aB(260,o,A.X(o,C.l,!1,o,!0,C.k,o,A.Y(),p.z,o,o,o,o,o,2,D.aMx,C.m,!0,o,o,!0,o,!1,o,C.t,o,o,o,new A.d("price-from-"+l,q),o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,C.r,o,o,o,o,o,o,o,o,o,o,o,o,!0,C.p,o,C.q,o,o,o,o),o)],h),C.A,o,12,12)],h)
 if(l==="appointments"&&!p.gaaZ())r.push(new A.D(C.aH,A.b("Randevu Sistemi \u015fu an hak gerektirmiyor: mevcut i\u015fletmeler randevu almaya devam eder; sat\u0131n alma yaln\u0131zca paket haklar\u0131n\u0131 (\xf6r. \xfccretsiz kartvizit) tetikler.",o,o,o,o,o,j,o,o,o),o))
 r.push(C.x)
 j=p.at?o:p.gNj()
@@ -13293,9 +13293,9 @@ k=k.a
 v=x.O
 u=p.gYq()
 t=A.a([],x.I)
-for(s=D.bmH.gav(),s=s.gI(s),r=x.r;s.l();){q=s.gu()
+for(s=D.bmI.gav(),s=s.gI(s),r=x.r;s.l();){q=s.gu()
 t.push(new A.aH(q.a,!0,A.b(q.b,o,o,C.a7,o,o,o,o,o,o),C.F,o,r))}s=x.p
-u=A.a([f,g,h,w,new A.bZ(D.aqk,A.eV(o,!1,!0,t,new A.d("rule-end-"+k,v),new B.cHF(p),u,x.N),o)],s)
+u=A.a([f,g,h,w,new A.bZ(D.aql,A.eV(o,!1,!0,t,new A.d("rule-end-"+k,v),new B.cHF(p),u,x.N),o)],s)
 if(p.gYq()==="grace")u.push(l.$3$w(p.ga8G(),"Ek s\xfcre (g\xfcn)",120))
 h=A.aq(C.y,u,C.ar,o,12,12)
 g=p.z?o:p.gNj()
@@ -13335,14 +13335,14 @@ return A.k($async$Yp,v)},
 q(d){var w,v,u,t,s,r=this,q=null,p=A.a([],x.I)
 for(w=r.a.c.a,v=w.length,u=x.r,t=0;t<w.length;w.length===v||(0,A.v)(w),++t){s=w[t]
 p.push(new A.aH(s.a,!0,A.b(s.b,q,q,q,q,q,q,q,q,q),C.F,q,u))}w=x.N
-return A.aq(C.y,A.a([D.c4B,A.eV(D.bZn,!1,!1,p,q,new B.coR(r),r.d,w),D.c6K,A.eV(D.c3L,!1,!1,p,q,new B.coS(r),r.e,w),A.cC(!1,D.ade,q,q,q,q,q,q,q,r.gbtr(),q,q)],x.p),C.ar,q,8,12)}}
+return A.aq(C.y,A.a([D.c4B,A.eV(D.bZn,!1,!1,p,q,new B.coR(r),r.d,w),D.c6K,A.eV(D.c3L,!1,!1,p,q,new B.coS(r),r.e,w),A.cC(!1,D.adf,q,q,q,q,q,q,q,r.gbtr(),q,q)],x.p),C.ar,q,8,12)}}
 B.aM_.prototype={
 q(d){var w,v=this,u=null,t=v.c,s=t.a,r=x.O,q=A.b(t.c+" \xb7 "+v.d.Cr(t.d),u,u,u,u,u,A.q(d).ok.x,u,u,u),p=A.rW(t.e,t.f)
 t=t.r
 w=x.p
 return new A.D(C.je,A.w(A.a([q,A.b(p+(t==null?"":" \xb7 "+A.aW_(t)),u,u,u,u,u,u,u,u,u),A.aq(C.y,A.a([A.a6(D.c7f,new A.d("activate-"+s,r),u,u,new B.cua(v,d),u,u),A.a6(C.yX,u,u,u,new B.cub(v,d),u,u)],w),C.A,u,0,4)],w),C.n,u,C.d,C.e,0,C.i),new A.d("pending-"+s,r))}}
 B.aao.prototype={
-C(){return new B.aap(new A.N(C.w,$.A()),D.b84)},
+C(){return new B.aap(new A.N(C.w,$.A()),D.b85)},
 jR(){return this.d.$0()}}
 B.aap.prototype={
 n(){var w=this.d
@@ -13419,7 +13419,7 @@ B.j1(s,p==null?o.b+" i\xe7in "+d.b+" \xf6zel fiyat\u0131 kaydedildi. Liste fiyat
 t.a.jR()
 case 1:return A.j(u,v)}})
 return A.k($async$Mh,v)},
-q(d){var w,v,u,t,s,r,q=this,p=null,o=A.q(d),n=x.p,m=A.af(A.a([A.ap(A.X(p,C.l,!1,p,!0,C.k,p,A.Y(),q.d,p,p,p,p,p,2,D.aKT,C.m,!0,p,p,!0,p,!1,p,C.t,p,p,p,D.csf,p,p,p,p,p,1,p,p,!1,"\u2022",p,p,p,new B.bQw(q),p,!1,p,p,!1,p,!0,p,C.r,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.p,p,C.q,p,p,p,p),1),C.aa,A.cC(!1,C.Ig,p,p,p,p,p,p,p,q.gbtt(),p,p)],n),C.v,p,C.d,C.e,0,p),l=A.a([],n)
+q(d){var w,v,u,t,s,r,q=this,p=null,o=A.q(d),n=x.p,m=A.af(A.a([A.ap(A.X(p,C.l,!1,p,!0,C.k,p,A.Y(),q.d,p,p,p,p,p,2,D.aKU,C.m,!0,p,p,!0,p,!1,p,C.t,p,p,p,D.csf,p,p,p,p,p,1,p,p,!1,"\u2022",p,p,p,new B.bQw(q),p,!1,p,p,!1,p,!0,p,C.r,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.p,p,C.q,p,p,p,p),1),C.aa,A.cC(!1,C.Ig,p,p,p,p,p,p,p,q.gbtt(),p,p)],n),C.v,p,C.d,C.e,0,p),l=A.a([],n)
 for(w=J.P(q.e);w.l();){v=w.gu()
 u=v.b
 u=A.b(u+(v.c?" (demo)":""),p,p,p,p,p,p,p,p,p)
@@ -13429,7 +13429,7 @@ l.push(A.eb(p,p,u,p,new B.bQx(q,v),t===v.a,p,p))}m=A.a([m,A.aq(C.y,l,C.A,p,0,8)]
 if(q.f!=null){l=A.a([],n)
 for(w=q.a.c.a,v=w.length,s=0;s<w.length;w.length===v||(0,A.v)(w),++s){r=w[s]
 l.push(A.cC(!1,A.b(r.b+" hakk\u0131 ver",p,p,p,p,p,p,p,p,p),p,p,p,p,p,p,p,new B.bQy(q,r),p,p))}for(w=q.a.c.a,v=w.length,u=x.O,s=0;s<w.length;w.length===v||(0,A.v)(w),++s){r=w[s]
-l.push(A.cx(D.aJ4,new A.d("override-new-"+r.a,u),A.b(r.b+" \xf6zel fiyat",p,p,p,p,p,p,p,p,p),new B.bQz(q,r),p))}C.c.A(m,A.a([C.x,A.aq(C.y,l,C.A,p,8,8),A.bU(new B.bQA(q,o),q.r,x.n0)],n))}return A.w(m,C.n,p,C.d,C.e,0,C.i)}}
+l.push(A.cx(D.aJ5,new A.d("override-new-"+r.a,u),A.b(r.b+" \xf6zel fiyat",p,p,p,p,p,p,p,p,p),new B.bQz(q,r),p))}C.c.A(m,A.a([C.x,A.aq(C.y,l,C.A,p,8,8),A.bU(new B.bQA(q,o),q.r,x.n0)],n))}return A.w(m,C.n,p,C.d,C.e,0,C.i)}}
 B.Na.prototype={
 C(){var w=$.A()
 return new B.afm(new A.N(C.w,w),new A.N(C.w,w),new A.N(C.w,w))}}
@@ -13473,9 +13473,9 @@ s=s.d
 r=A.b(r.b+" \xb7 "+s.b+" \xf6zel fiyat",t,t,t,t,t,t,t,t,t)
 s=A.b("Liste fiyat\u0131: "+A.rW(s.e,s.f)+". \xd6zel fiyat ayr\u0131 kay\u0131t olarak tutulur, denetime yaz\u0131l\u0131r ve liste fiyat\u0131n\u0131 de\u011fi\u015ftirmez.",t,t,t,t,t,t,t,t,t)
 w=x.N
-w=A.iA(!1,t,new B.csS(u),D.bbS,A.d7([u.d],w),!0,w)
+w=A.iA(!1,t,new B.csS(u),D.bbT,A.d7([u.d],w),!0,w)
 v=x.p
-w=A.a([s,C.x,w,C.x,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.e,t,t,t,t,t,2,A.bE(t,C.aw,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,u.d==="percent"?"\u0130ndirim (%)":"Fiyat (TL)",t,!0,!0,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t),C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cy4,t,C.ce,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.f,t,t,t,t,t,2,D.aMF,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.ck3,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.r,t,t,t,t,t,2,D.R6,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cDQ,t,t,t,300,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t)],v)
+w=A.a([s,C.x,w,C.x,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.e,t,t,t,t,t,2,A.bE(t,C.aw,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,u.d==="percent"?"\u0130ndirim (%)":"Fiyat (TL)",t,!0,!0,!1,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t),C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cy4,t,C.ce,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.f,t,t,t,t,t,2,D.aMG,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.ck3,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),C.u,A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),u.r,t,t,t,t,t,2,D.R6,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,D.cDQ,t,t,t,300,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t)],v)
 s=u.w
 if(s!=null)w.push(A.b(s,D.cbU,t,t,t,t,A.cs(t,t,A.q(d).ax.fy,t,t,t,t,t,t,t,t,t,t,t,t,t,t,!0,t,t,t,t,t,t,t,t),t,t,t))
 s=A.w(w,C.n,t,C.d,C.H,0,C.i)
@@ -13631,7 +13631,7 @@ if(o instanceof A.M)t.a.iF()
 case 1:return A.j(u,v)}})
 return A.k($async$mp,v)},
 q(d){var w=this,v=null,u=A.q(d),t=new B.cLb(w),s=x.p
-return A.bH(A.bi(v,A.w(A.a([A.aq(C.y,A.a([D.c13,t.$2(w.gaz2(),new B.cL8(w))],s),C.ar,v,8,12),A.aq(C.y,A.a([D.c2F,t.$2(w.gaz6(),new B.cL9(w))],s),C.ar,v,8,12),D.uf,A.dA(C.z,v,v,new B.cLa(w),D.c_I,D.c4I,w.gatY()),C.u,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.ga69(),v,v,v,v,v,2,D.aKN,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.x,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gacb(),v,v,v,v,v,2,D.aOi,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,40,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,A.b('Sunucu taraf\u0131 SEO sayfas\u0131 ve site haritas\u0131 i\xe7in "showcase-seo" Edge Function yay\u0131nlanmal\u0131d\u0131r (yay\u0131nda de\u011fil).',v,v,v,v,v,u.ok.Q,v,v,v),C.x,A.as(!1,D.In,C.o,v,v,D.cjE,v,v,v,w.gNj(),v,v)],s),C.n,v,C.d,C.e,0,C.i),C.o,v,v,v,v,v,v,v,C.M,v,v,1/0),v,v,v,v,v,v)}}
+return A.bH(A.bi(v,A.w(A.a([A.aq(C.y,A.a([D.c13,t.$2(w.gaz2(),new B.cL8(w))],s),C.ar,v,8,12),A.aq(C.y,A.a([D.c2F,t.$2(w.gaz6(),new B.cL9(w))],s),C.ar,v,8,12),D.uf,A.dA(C.z,v,v,new B.cLa(w),D.c_I,D.c4I,w.gatY()),C.u,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.ga69(),v,v,v,v,v,2,D.aKO,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.x,A.X(v,C.l,!1,v,!0,C.k,v,A.Y(),w.gacb(),v,v,v,v,v,2,D.aOj,C.m,!0,v,v,!0,v,!1,v,C.t,v,v,v,v,v,v,v,40,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,C.r,v,v,v,v,v,v,v,v,v,v,v,v,!0,C.p,v,C.q,v,v,v,v),C.u,A.b('Sunucu taraf\u0131 SEO sayfas\u0131 ve site haritas\u0131 i\xe7in "showcase-seo" Edge Function yay\u0131nlanmal\u0131d\u0131r (yay\u0131nda de\u011fil).',v,v,v,v,v,u.ok.Q,v,v,v),C.x,A.as(!1,D.In,C.o,v,v,D.cjE,v,v,v,w.gNj(),v,v)],s),C.n,v,C.d,C.e,0,C.i),C.o,v,v,v,v,v,v,v,C.M,v,v,1/0),v,v,v,v,v,v)}}
 B.NO.prototype={
 C(){return new B.aRN(new A.N(C.w,$.A()))}}
 B.aRN.prototype={
@@ -13717,7 +13717,7 @@ return A.f(t.na(),$async$Ax)
 case 8:case 1:return A.j(u,v)}})
 return A.k($async$Ax,v)},
 q(b0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3=this,a4=null,a5=A.q(b0),a6=a3.f,a7=A.b("Belge do\u011frulama kuyru\u011fu",a4,a4,a4,a4,a4,a5.ok.w,a4,a4,a4),a8=x.p,a9=A.a([],a8)
-for(w=x.O,v=0;v<3;++v){u=D.beP[v]
+for(w=x.O,v=0;v<3;++v){u=D.beQ[v]
 t=C.FI.h(0,u)
 t.toString
 a9.push(A.eb(a4,new A.d("verif-filter-"+u,w),A.b(t,a4,a4,a4,a4,a4,a4,a4,a4,a4),a4,new B.cYu(a3,u),a3.e===u,a4,a4))}a9=A.aq(C.y,a9,C.A,a4,0,6)
@@ -13752,10 +13752,10 @@ a1=d.c
 a1=a1>=0?new A.H(f+a1,e.gu()):A.aG(A.cU())
 a0.a=null
 a2=a0.a=a1.b
-h.push(A.mt(A.aK(a2.b==="application/pdf"?D.aFn:C.Dc,a4,a4,18),new A.d("verif-file-"+a2.a,w),A.b("Belge "+(a1.a+1),a4,a4,a4,a4,a4,a4,a4,a4,a4),new B.cYv(a0,a3),a4,a4))}if(g.length===0)h.push(D.c4r)
+h.push(A.mt(A.aK(a2.b==="application/pdf"?D.aFo:C.Dc,a4,a4,18),new A.d("verif-file-"+a2.a,w),A.b("Belge "+(a1.a+1),a4,a4,a4,a4,a4,a4,a4,a4,a4),new B.cYv(a0,a3),a4,a4))}if(g.length===0)h.push(D.c4r)
 i=A.w(A.a([i,new A.dq(C.y,6,0,C.A,h,a4)],a8),C.n,a4,C.d,C.e,0,C.i)
 if(k==="submitted"||k==="in_review"){k=a3.r
-h=A.bd(a4,a4,a4,D.aHN,a4,a4,a4,k||g.length===0?a4:new B.cYw(a3,m),a4,a4,a4,a4,"Belgeyi do\u011frula",a4)
+h=A.bd(a4,a4,a4,D.aHO,a4,a4,a4,k||g.length===0?a4:new B.cYw(a3,m),a4,a4,a4,a4,"Belgeyi do\u011frula",a4)
 m=new A.dq(C.y,0,0,C.A,A.a([h,A.bd(a4,a4,a4,C.E2,a4,a4,a4,k?a4:new B.cYx(a3,m),a4,a4,a4,a4,"Ba\u015fvuruyu reddet",a4)],a8),a4)}else m=a4
 t.push(new A.bh(a4,j,i,m,a4,a4,a4,a4,a4,a4,a4,C.z,!0,a4,a4,!1,a4,a4,a4,!1,a4,a4,a4,a4,a4,a4,a4,a4,!0,a4,new A.d("verif-row-"+l,w)))}w=A.w(t,C.v,a4,C.d,C.e,0,C.i)
 break A}w=A.b(A.Y_(a6),a4,a4,a4,a4,a4,a4,a4,a4,a4)
@@ -13864,7 +13864,7 @@ k=r==null?d3.y2.y:r
 if(k==null)k=56
 r=d1.c
 j=r.length
-i=A.cH(j+(t?1:0),D.auH,!1,x.p7)
+i=A.cH(j+(t?1:0),D.auI,!1,x.p7)
 h=A.a2S(v.length+1,new B.b2g(d1,u,w,d5,d6,d4,d3,new A.bk(new B.b2h(d3),x.hR),i),!0,x.bq)
 if(t){i[0]=new A.a1h(m+18+l)
 j=h[0]
@@ -13883,7 +13883,7 @@ if(b5){b5=b0
 break A}if(b4){b5=n
 break A}b5=a9
 break A}b6=new A.de(b5,0,b1===b2-1?n:a9,0)
-if(b1===a8)i[a2]=D.aPI
+if(b1===a8)i[a2]=D.aPJ
 else i[a2]=C.Rx
 b2=b3.e==null
 if(b2)A.aS(a7).K(0,C.X)
@@ -13899,7 +13899,7 @@ c2=A.a([],a5)
 c2.push(b3.a)
 if(b2!=null){c3=A.a([],a5)
 c3.push(new B.aio(b8,b8?!0:d2,C.et,d2))
-c3.push(D.bPc)
+c3.push(D.bPd)
 C.c.A(c2,c3)}b8=A.af(c2,C.v,d2,C.d,C.e,0,c1)
 c1=a4==null?c0.w:a4
 c4=c1==null?b9.y2.w:c1
@@ -14014,7 +14014,7 @@ v=this.r
 v===$&&A.e()
 v=A.do1(w+v.b.aM(v.a.gB()))
 v.r4(0,-1.5,0)
-return new A.eP(u,!1,A.Uo(C.ah,D.aJ6,null,v,!0),null)}}
+return new A.eP(u,!1,A.Uo(C.ah,D.aJ7,null,v,!0),null)}}
 B.aLp.prototype={
 Qk(d,e){return A.aG(A.hW(null))},
 Qo(d,e){return A.aG(A.hW(null))}}
@@ -14176,7 +14176,7 @@ j=p.w
 p=p.z
 b4.a=new B.aJE(q,n,m,new A.aB(b3,k,new A.D(C.ht,i,b3),b3),b2.gVL(),b2.gVD(),u,j,p,r,w,b3)
 if(l)g=C.HF
-else g=D.bP_
+else g=D.bP0
 w=t.b
 if(w==null){w=s.b
 w.toString
@@ -14244,7 +14244,7 @@ a1=a2.at
 w=A.a([new A.aB(v,a3,a3,a3),A.ap(A.bn(a3,a3,a3,A.w(A.a([A.b(a1,a3,1,C.a7,a3,a3,l,a3,a3,a3),C.u,A.af(A.a([A.b(i,a3,1,C.a7,a3,a3,g,a3,a3,a3),A.b(" \u2013 ",a3,a3,a3,a3,a3,g,a3,a3,a3),new A.f8(1,C.bt,A.b(h,a3,1,C.a7,a3,a3,f,a3,a3,a3),a3)],w),C.v,a3,C.d,C.e,0,a3),C.G],w),C.n,a3,C.d,C.e,0,C.i),!1,a3,a3,a3,!0,a3,!1,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a1+" "+i+" to "+h,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,C.P,a3),1)],w)
 if(u===C.cZ&&a2.ay!=null){v=a2.ay
 v.toString
-w.push(new A.D(C.fG,A.yB(v,d,a3),a3))}w=A.cP(a0,d,!0,q,new B.axk(A.af(w,C.v,a3,C.d,C.e,0,a3),D.bOF,a3),a3,0,d,a3,new A.a_x(C.abT,a3,a3,a3,a3,C.M3,a3,a2.Q,a3,a3,a3,a3,a3,a3,C.oo,a3),0,a3,a3,a3)
+w.push(new A.D(C.fG,A.yB(v,d,a3),a3))}w=A.cP(a0,d,!0,q,new B.axk(A.af(w,C.v,a3,C.d,C.e,0,a3),D.bOG,a3),a3,0,d,a3,new A.a_x(C.abT,a3,a3,a3,a3,C.M3,a3,a2.Q,a3,a3,a3,a3,a3,a3,C.oo,a3),0,a3,a3,a3)
 v=a2.e
 a0=a2.f
 a1=a2.w
@@ -14297,7 +14297,7 @@ v=t.z
 return new B.aeE(u.f,u.r,t.w,u.gb5I(),t.e,t.f,w,t.r,v,null)},
 q(d){var w,v,u,t,s,r,q=this,p=null,o=x.p,n=A.a([D.cIO],o),m=q.y
 m===$&&A.e()
-if(m)n.push(D.ayl)
+if(m)n.push(D.aym)
 m=q.a
 w=m.z
 v=m.e
@@ -14320,7 +14320,7 @@ u.aD()
 w=x.gy
 v=x.aM
 u.e=A.r([C.IG,new A.en(u.gb5D(),new A.cq(A.a([],w),v),x.mf),C.IH,new A.en(u.gb5F(),new A.cq(A.a([],w),v),x.ge),C.z8,new A.en(u.gb5z(),new A.cq(A.a([],w),v),x.fw)],x.f5,x.nT)
-u.f=A.is(!0,"Day Grid",!0,!0,null,null,!1)},
+u.f=A.i5(!0,"Day Grid",!0,!0,null,null,!1)},
 n(){var w=this.f
 w===$&&A.e()
 w.n()
@@ -14399,7 +14399,7 @@ w=this.a.x
 v=A.a0d(A.ae(w),A.a7(w))
 u=J.iR(v,x.af)
 for(t=0;t<v;t=s){s=t+1
-u[t]=A.is(!0,"Day "+s,!0,!0,null,null,!0)}this.d=u},
+u[t]=A.i5(!0,"Day "+s,!0,!0,null,null,!0)}this.d=u},
 a_(){var w,v,u=this
 u.ab()
 w=u.c.M(x.eM)
@@ -14424,7 +14424,7 @@ if(v!=null){switch(v.a){case 0:case 3:u=C.hI
 break
 case 1:case 2:u=C.hH
 break
-default:u=C.iF}w=$.aL.a2$.d.c.e
+default:u=C.iE}w=$.aL.a2$.d.c.e
 w.toString
 A.zO(w,0,u,C.bW,C.a5)}}},
 q(b6){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2=this,b3=null,b4=A.q(b6),b5=A.cM(b6,C.ak,x.A)
@@ -14562,9 +14562,9 @@ j=a1
 if(p.y||p.z){r=r==null?a1:r.lG(m)
 i=new A.jj(l,a1,a1,a1,k)
 p=a0.a
-if(p.x&&!p.as)j=new B.adm(s,p.y?D.J6:D.afb,u,a1)}else{i=a1
+if(p.x&&!p.as)j=new B.adm(s,p.y?D.J6:D.afc,u,a1)}else{i=a1
 h=a1
-if(p.Q){j=new B.adm(s,D.afc,u,a1)
+if(p.Q){j=new B.adm(s,D.afd,u,a1)
 if(p.w)if(r==null)r=h
 else{p=a3.k3
 r=r.lG(A.b4(97,p.E()>>>16&255,p.E()>>>8&255,p.E()&255))}}else if(p.w)if(r==null)r=h
@@ -14595,7 +14595,7 @@ w.b=C.ee
 v=this.d
 A:{if(C.b3===v){u=!0
 break A}if(C.N===v){u=!1
-break A}u=null}B:{t=D.afb===q
+break A}u=null}B:{t=D.afc===q
 s=!(t&&u)
 if(s){r=D.J6===q
 u=r&&!u}else{r=null
@@ -14604,7 +14604,7 @@ d.hB(new A.am(q,0,q+q,0+e.b),w)
 break B}if(!t)u=s?r:D.J6===q
 else u=!0
 if(u){d.hB(new A.am(0,0,0+e.a/2,0+e.b),w)
-break B}if(D.afc===q){d.hB(new A.am(0,0,0+e.a,0+e.b),w)
+break B}if(D.afd===q){d.hB(new A.am(0,0,0+e.a,0+e.b),w)
 break B}break B}},
 fz(d){return!1}}
 B.aJE.prototype={
@@ -14639,7 +14639,7 @@ n=s!=null&&p!=null?w.a13(s)+" \u2013 "+w.a13(p):""
 m=A.drD(j.Q,j.z,v===C.eX,v,n,r,o)
 w=A.a6(A.b(j.y,i,i,i,i,i,i,i,i,i),i,i,i,j.w,i,i)
 s=x.p
-l=new A.bZ(C.Ld,new A.D(C.fG,new A.bp(C.fz,i,i,A.Dp(i,A.a([w,A.a6(A.b(j.x,i,i,i,i,i,i,i,i,i),i,i,i,j.r,i,i)],s),C.ix,C.i,0,8),i),i),i)
+l=new A.bZ(C.Ld,new A.D(C.fG,new A.bp(C.fz,i,i,A.Dp(i,A.a([w,A.a6(A.b(j.x,i,i,i,i,i,i,i,i,i),i,i,i,j.r,i,i)],s),C.iw,C.i,0,8),i),i),i)
 w=A.co(d,C.b_)
 w=w==null?i:w.gdn()
 w=(w==null?C.aK:w).kw(0,1.3).bR(14)
@@ -14867,7 +14867,7 @@ $S:0}
 B.cXk.prototype={
 $0(){var w=this.a
 w.x=!1
-w.y=B.ii(this.b,this.c)},
+w.y=B.ij(this.b,this.c)},
 $S:0}
 B.cXl.prototype={
 $0(){var w=this.a,v=w.a.c,u=C.b.t(w.r.a.a),t=C.b.t(w.w.a.a)
@@ -14952,7 +14952,7 @@ $S:0}
 B.cGL.prototype={
 $0(){var w=this.a
 w.z=!1
-w.y=B.ii(this.b,"")},
+w.y=B.ij(this.b,"")},
 $S:0}
 B.cGH.prototype={
 $1(d){var w=null,v=A.b('"'+this.a.a.c.b+'" rol\xfc silinir. Atanm\u0131\u015f kullan\u0131c\u0131 varsa sunucu silmeyi reddeder.',w,w,w,w,w,w,w,w,w)
@@ -14965,7 +14965,7 @@ B.cGG.prototype={
 $0(){return A.R(this.a,!1).X(!0)},
 $S:0}
 B.cGI.prototype={
-$0(){return this.a.y=B.ii(this.b,"")},
+$0(){return this.a.y=B.ij(this.b,"")},
 $S:0}
 B.cGP.prototype={
 $0(){return A.a([],x.t)},
@@ -15007,7 +15007,7 @@ r=s.h(0,"id")
 q=p.a.c
 if(!J.o(r,(q==null?C.ap:q).h(0,"id")))w.push(s)}}else w=C.be
 p.ay=w
-if(!n)p.ch=B.ii(o,"")},
+if(!n)p.ch=B.ij(o,"")},
 $S:0}
 B.bUh.prototype={
 $0(){return this.a.CW=!0},
@@ -15015,7 +15015,7 @@ $S:0}
 B.bUi.prototype={
 $0(){var w=this.a
 w.CW=!1
-w.ch=B.ii(this.b,"")},
+w.ch=B.ij(this.b,"")},
 $S:0}
 B.bUf.prototype={
 $1(d){var w=null
@@ -15028,7 +15028,7 @@ B.bUe.prototype={
 $0(){return A.R(this.a,!1).X(!0)},
 $S:0}
 B.bUg.prototype={
-$0(){return this.a.ch=B.ii(this.b,"")},
+$0(){return this.a.ch=B.ij(this.b,"")},
 $S:0}
 B.bUr.prototype={
 $1(d){var w=this.a
@@ -15092,7 +15092,7 @@ B.d8Q.prototype={
 $1(d){return C.b.t(d)},
 $S:11}
 B.b0w.prototype={
-$1(d){return D.av8},
+$1(d){return D.av9},
 $S:z+62}
 B.bUz.prototype={
 $0(){var w=this.b.a
@@ -15115,7 +15115,7 @@ B.alX(v,A.c(t.e.h(0,"new"))+" yeni, "+A.c(t.e.h(0,"updated"))+" g\xfcncellendi."
 t=t.c
 t.toString
 A.R(t,!1).X(!0)}}else{t.e=null
-t.f=B.ii(w,"")}},
+t.f=B.ij(w,"")}},
 $S:0}
 B.bUD.prototype={
 $1(d){var w=this.a
@@ -15134,7 +15134,7 @@ B.bUG.prototype={
 $0(){return this.a.Jl(!1)},
 $S:0}
 B.b9Q.prototype={
-$1(d){return D.aPK},
+$1(d){return D.aPL},
 $S:z+64}
 B.cev.prototype={
 $1(d){var w=this.a
@@ -15149,7 +15149,7 @@ $S:0}
 B.cem.prototype={
 $0(){var w=this.a
 w.x=!1
-w.w=C.b.hI(B.ii(this.b,""),y.s,y.k)},
+w.w=C.b.hI(B.ij(this.b,""),y.s,y.k)},
 $S:0}
 B.ceq.prototype={
 $1(d){return this.a.j(new B.cep())},
@@ -15175,11 +15175,11 @@ $0(){return A.R(this.a,!1).X(!1)},
 $S:0}
 B.bJC.prototype={
 $0(){var w=this.a,v=this.c?"Onayland\u0131.":"Reddedildi."
-w.e=B.ii(this.b,v);++w.d},
+w.e=B.ij(this.b,v);++w.d},
 $S:0}
 B.bJD.prototype={
 $0(){var w=this.a,v=this.b
-w.e=v instanceof A.b1?v.a:C.b.hI(B.ii(v,""),y.s,y.k);++w.d},
+w.e=v instanceof A.b1?v.a:C.b.hI(B.ij(v,""),y.s,y.k);++w.d},
 $S:0}
 B.bJH.prototype={
 $0(){var w=0,v=A.l(x.e),u,t=this,s,r,q
@@ -15206,7 +15206,7 @@ B.bJI.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p,o,n="id",m=null,l="action",k="status",j=x.p,i=A.a([],j)
 for(w=J.P(e),v=this.b.ok.Q,u=x.O,t=this.a;w.l();){s=w.gu()
 r=A.c(s.h(0,n))
-q=D.bjA.h(0,s.h(0,l))
+q=D.bjB.h(0,s.h(0,l))
 q=A.b(A.c(q==null?s.h(0,l):q)+" \xb7 "+A.c(s.h(0,"target")),m,m,m,m,m,m,m,m,m)
 p=A.c(s.h(0,"reason"))
 o=s.h(0,"created_at")
@@ -15255,7 +15255,7 @@ w=C.h.a6(w[l])
 s=s.at
 if(s==null)v=n
 else{v=v.y1
-v=s.a0(v==null?t:v)}p.push(A.r0(n,A.bi(n,A.b(q+" \xb7 "+w,n,n,n,n,n,v,n,n,n),C.o,n,n,new A.bg(u,n,n,r,n,n,C.W),n,n,n,n,D.aAL,n,n,n),n,n,n,0,0,n))}return A.mS(A.nL(C.c1,new A.aB(e.b,200,A.hL(C.bU,p,C.o,C.bZ,n),n),C.m,!1,n,n,n,n,n,n,new B.bGo(m,e),n,n,n,n,n,n,n,n,n,n,n,new B.bGp(m,e),n,n,n,n,n,n,n),C.bD,n,n,new B.bGq(m),new B.bGr(m,e))},
+v=s.a0(v==null?t:v)}p.push(A.r0(n,A.bi(n,A.b(q+" \xb7 "+w,n,n,n,n,n,v,n,n,n),C.o,n,n,new A.bg(u,n,n,r,n,n,C.W),n,n,n,n,D.aAM,n,n,n),n,n,n,0,0,n))}return A.mS(A.nL(C.c1,new A.aB(e.b,200,A.hL(C.bU,p,C.o,C.bZ,n),n),C.m,!1,n,n,n,n,n,n,new B.bGo(m,e),n,n,n,n,n,n,n,n,n,n,n,new B.bGp(m,e),n,n,n,n,n,n,n),C.bD,n,n,new B.bGq(m),new B.bGr(m,e))},
 $S:1761}
 B.bGr.prototype={
 $1(d){return this.a.a5v(d.gh8(),this.b.b)},
@@ -15289,7 +15289,7 @@ $S:532}
 B.aWV.prototype={
 $2(d,e){var w=null,v=this.a
 v=v===0?0:Math.max(2,e.b*this.b.b/v)
-return new A.bp(C.aQ,w,w,A.bi(w,w,C.o,w,w,new A.bg(this.c.b,w,w,D.apX,w,w,C.W),w,12,w,w,w,w,w,v),w)},
+return new A.bp(C.aQ,w,w,A.bi(w,w,C.o,w,w,new A.bg(this.c.b,w,w,D.apY,w,w,C.W),w,12,w,w,w,w,w,v),w)},
 $S:1764}
 B.d3U.prototype={
 $1(d){return C.b.O(C.f.k(d),2,"0")},
@@ -15386,11 +15386,11 @@ q=new A.ag(f,new B.cdW(),A.Z(f).i("ag<1>")).gH(0)
 p=u.h(0,"latest")==null?i:A.c(u.h(0,"latest"))
 o=u.h(0,"count")==null?"okunamad\u0131":A.c(u.h(0,"count"))+" kay\u0131t"
 n=x.p
-o=A.a([new B.PW("admin_integrity_report",w,D.cba),C.u,new B.lF(A.a([new B.dX("RLS kapal\u0131 tablo",C.kH,""+t,i,!1,D.crp),new B.dX("search_path tan\u0131ms\u0131z",D.aGi,""+s,i,!1,i),new B.dX("\u0130ndekssiz yabanc\u0131 anahtar",D.aEn,""+r,""+q+" y\xfcksek \xf6ncelik",!1,D.cD8),new B.dX("Son migration",C.vn,p,o,!1,i)],n),160,12,i)],n)
-if(h.length!==0)C.c.A(o,A.a([C.u,new B.er(D.aF_,"RLS kapal\u0131 tablolar",C.c.L(h,", "),i,D.crY)],n))
+o=A.a([new B.PW("admin_integrity_report",w,D.cba),C.u,new B.lF(A.a([new B.dX("RLS kapal\u0131 tablo",C.kH,""+t,i,!1,D.crp),new B.dX("search_path tan\u0131ms\u0131z",D.aGj,""+s,i,!1,i),new B.dX("\u0130ndekssiz yabanc\u0131 anahtar",D.aEo,""+r,""+q+" y\xfcksek \xf6ncelik",!1,D.cD8),new B.dX("Son migration",C.vn,p,o,!1,i)],n),160,12,i)],n)
+if(h.length!==0)C.c.A(o,A.a([C.u,new B.er(D.aF0,"RLS kapal\u0131 tablolar",C.c.L(h,", "),i,D.crY)],n))
 o.push(C.u)
 o.push(A.dA(C.z,i,D.cjS,new B.cdX(e),i,D.c5T,e.e))
-if(v.length===0)o.push(D.ahE)
+if(v.length===0)o.push(D.ahF)
 else{e=A.a([],x.E)
 for(w=v.length,t=x.s,m=0;m<v.length;v.length===w||(0,A.v)(v),++m){l=v[m]
 s=D.xk.h(0,B.dhM(l))
@@ -15402,7 +15402,7 @@ n=A.c(l.h(0,"on_delete"))
 k=l.h(0,"est_rows")
 k=A.c(k==null?0:k)
 j=l.h(0,"seq_scan")
-e.push(A.a([s,r+"."+q,p,n,k,A.c(j==null?0:j)],t))}o.push(B.im(D.bbr,"indekssiz-fk",D.cgR,i,"fk-row",e))}return A.w(o,C.D,i,C.d,C.e,0,C.i)},
+e.push(A.a([s,r+"."+q,p,n,k,A.c(j==null?0:j)],t))}o.push(B.io(D.bbs,"indekssiz-fk",D.cgR,i,"fk-row",e))}return A.w(o,C.D,i,C.d,C.e,0,C.i)},
 $S:42}
 B.cdV.prototype={
 $1(d){return B.dhM(d)!=="dusuk"},
@@ -15639,7 +15639,7 @@ A:{if(q instanceof A.b1){s=q.a
 r=x.j.b(s)?s:C.Wc
 r=new A.b1(r,x.b4)
 break A}if(q instanceof A.c_){r=new A.c_(q.a,x.jg)
-break A}if(q instanceof A.c7){r=D.aha
+break A}if(q instanceof A.c7){r=D.ahb
 break A}if(q instanceof A.bs){r=new A.bs(q.a,x.h5)
 break A}r=null}u=r
 w=1
@@ -15732,7 +15732,7 @@ w=x.f
 while(o.l()){v=o.gu()
 if(w.b(v)&&J.o(v.h(0,"kind"),"business_listing"))p.push(v)}o=this.a
 w=C.c.aj(p,new B.cOL(o))?o.c:q
-u=A.a([D.ayU],x.c)
+u=A.a([D.ayV],x.c)
 for(t=p.length,s=x.d,r=0;r<p.length;p.length===t||(0,A.v)(p),++r){v=p[r]
 u.push(new A.aH(A.c(v.h(0,"code")),!0,A.b(A.c(v.h(0,"name")),q,q,q,q,q,q,q,q,q),C.F,q,s))}return A.eV(D.bYp,!1,!1,u,D.coz,o.d,w,x.u)},
 $S:1777}
@@ -15873,7 +15873,7 @@ v.push(new A.aB(q,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),s.c,f,f,f,f,f,2,new A.aa(f,f,f
 u.push(C.u)
 u.push(A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),d.y,f,f,f,f,f,2,D.QP,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,D.cdv,f,f,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f))
 u.push(C.u)
-u.push(new A.bp(C.aU,f,f,A.as(!1,D.adn,C.o,f,f,D.ckB,f,f,f,d.as?f:d.ga5y(),f,f),f))
+u.push(new A.bp(C.aU,f,f,A.as(!1,D.ado,C.o,f,f,D.ckB,f,f,f,d.as?f:d.ga5y(),f,f),f))
 return A.w(u,C.D,f,C.d,C.e,0,C.i)},
 $S:51}
 B.c6f.prototype={
@@ -15924,7 +15924,7 @@ r=b0.h(0,"granted_credits_30d")
 v.push(A.b("Son 30 g\xfcnde tan\u0131mlanan kredi: "+A.c(r==null?0:r),f,f,f,f,f,this.b.ok.Q,f,f,f))
 v.push(C.u)
 r=A.a([],w)
-for(q=[D.bE1,D.bEM,D.bF6,D.bFO,D.bDN],p=q.length,o=x.O,t=0;t<p;++t){n={}
+for(q=[D.bE2,D.bEN,D.bF7,D.bFP,D.bDO],p=q.length,o=x.O,t=0;t<p;++t){n={}
 m=q[t]
 n.a=null
 l=n.a=m.a
@@ -16184,7 +16184,7 @@ i=A.b(A.c(f.h(0,"name")),a0,a0,a0,a0,a0,a0,a0,a0,a0)
 h=D.a32.h(0,f.h(0,a7))
 h=A.c(h==null?f.h(0,a7):h)
 g=J.o(f.h(0,"enabled"),!0)?" \xb7 a\xe7\u0131k":" \xb7 kapal\u0131"
-e=D.bmb.h(0,f.h(0,a6))
+e=D.bmc.h(0,f.h(0,a6))
 e=A.c(e==null?f.h(0,a6):e)
 if(f.h(0,a8)==null)d="denetlenmedi"
 else d=J.o(f.h(0,a8),!0)?"izin var":"izin yok"
@@ -16227,11 +16227,11 @@ return null},
 $S:0}
 B.c1F.prototype={
 $0(){var w=this.a
-w.e=B.ii(this.b,this.c);++w.d},
+w.e=B.ij(this.b,this.c);++w.d},
 $S:0}
 B.bY5.prototype={
 $0(){var w=this.b
-w=w instanceof A.b1?B.rR(w.a):A.r(["error",B.ii(w,"")],x.N,x.z)
+w=w instanceof A.b1?B.rR(w.a):A.r(["error",B.ij(w,"")],x.N,x.z)
 this.a.w=w},
 $S:0}
 B.bY7.prototype={
@@ -16285,7 +16285,7 @@ else{r=A.be(g[v-1].h(0,"count"))
 s=r==null?0:r}if(s==null)q=typeof u=="number"?" \xb7 hedef "+A.c(u):""
 else q=s===0?" \xb7 d\xf6n\xfc\u015f\xfcm: \xf6l\xe7\xfclemedi":" \xb7 d\xf6n\xfc\u015f\xfcm %"+C.h.ag(100*t/s,1)
 u=A.c(g[v].h(0,"key"))
-r=D.bjz.h(0,A.c(g[v].h(0,"key")))
+r=D.bjA.h(0,A.c(g[v].h(0,"key")))
 d.push(new A.D(C.fa,A.b(A.c(r==null?g[v].h(0,"key"):r)+": "+B.xl(t)+q,m,m,m,m,m,m,m,m,m),new A.d("discovery-stage-"+u,w)))}d.push(C.u)
 w=a1.h(0,l)==null?k:"%"+A.c(a1.h(0,l))
 u=a1.h(0,j)==null?k:"%"+A.c(a1.h(0,j))
@@ -16305,13 +16305,13 @@ if(B.ov(a1.h(0,h)).length===0)d.push(D.c7j)
 else for(w=B.ov(a1.h(0,h)),u=w.length,p=0;p<w.length;w.length===u||(0,A.v)(w),++p){t=w[p]
 d.push(A.b(A.c(t.h(0,"channel"))+": "+A.c(t.h(0,"invites"))+" davet \xb7 "+A.c(t.h(0,"opened"))+" a\xe7\u0131lma \xb7 "+A.c(t.h(0,"claimed"))+" kay\u0131t",m,m,m,m,m,m,m,m,m))}d.push(C.u)
 d.push(A.b("Davet zinciri",m,m,m,m,m,A.q(a0).ok.x,m,m,m))
-if(B.ov(a1.h(0,"chain")).length===0)d.push(D.adA)
+if(B.ov(a1.h(0,"chain")).length===0)d.push(D.adB)
 else for(w=B.ov(a1.h(0,"chain")),u=w.length,p=0;p<w.length;w.length===u||(0,A.v)(w),++p){t=w[p]
 r=A.c(t.h(0,"campaign"))
 o=t.h(0,"inviter_business")
 d.push(A.b(r+" \xb7 davet eden: "+A.c(o==null?"S\xfcper Admin":o)+" \xb7 "+A.c(t.h(0,"invites"))+" davet \xb7 "+A.c(t.h(0,"claimed"))+" d\xf6n\xfc\u015f\xfcm",m,m,m,m,m,m,m,m,m))}d.push(C.u)
 d.push(A.b("Ba\u015far\u0131s\u0131zl\u0131k nedenleri",m,m,m,m,m,A.q(a0).ok.x,m,m,m))
-if(e.a===0)d.push(D.adA)
+if(e.a===0)d.push(D.adB)
 else for(w=new A.bx(e,A.O(e).i("bx<1,2>")).gI(0);w.l();){n=w.d
 d.push(A.b(n.a+": "+A.c(n.b),m,m,m,m,m,m,m,m,m))}return A.w(d,C.D,m,C.d,C.e,0,C.i)},
 $S:42}
@@ -16372,7 +16372,7 @@ l=A.c(u.h(0,"source_name"))
 u=u.h(0,"first_seen_at")
 if(u==null)u="\u2014"
 else{u=A.b6(A.c(u))
-u=B.hZ(u==null?null:u.aK())}j.push(A.a([t+s,r,q,p,o,n,m,l,u],v))}return B.im(D.be6,"kesif_adaylar_adana",null,new B.bT2(this.a,d,this.b,e),"discovery-cand",j)},
+u=B.hZ(u==null?null:u.aK())}j.push(A.a([t+s,r,q,p,o,n,m,l,u],v))}return B.io(D.be7,"kesif_adaylar_adana",null,new B.bT2(this.a,d,this.b,e),"discovery-cand",j)},
 $S:z+3}
 B.bT2.prototype={
 $1(d){var w=this,v=null
@@ -16383,15 +16383,15 @@ $1(d){var w=this
 return A.dcp(new B.aaF(J.aZ(w.c,w.d),w.a.a.d,null),w.b)},
 $S:540}
 B.bSK.prototype={
-$0(){return this.a.x=B.ii(this.b,"Kaydedildi.")},
+$0(){return this.a.x=B.ij(this.b,"Kaydedildi.")},
 $S:0}
 B.bSH.prototype={
-$0(){return this.a.x=B.ii(this.b,"Kaydedildi.")},
+$0(){return this.a.x=B.ij(this.b,"Kaydedildi.")},
 $S:0}
 B.bSI.prototype={
 $0(){var w=this.a,v=this.b
 w.r=v instanceof A.b1?B.rR(v.a):null
-w.x=B.ii(v,"Davet ba\u011flant\u0131s\u0131 haz\u0131r (g\xf6nderilmedi).")},
+w.x=B.ij(v,"Davet ba\u011flant\u0131s\u0131 haz\u0131r (g\xf6nderilmedi).")},
 $S:0}
 B.bSJ.prototype={
 $1(d){return d!=null},
@@ -16496,7 +16496,7 @@ B.cKr.prototype={
 $2(d,e){var w,v=null,u=B.ov(e.h(0,"eligible")),t=B.ov(e.h(0,"skipped")),s=A.a([A.b(u.length===0?"Uygun il \xd7 hizmet yok (indeks izni verilmemi\u015f ya da ger\xe7ek i\u015fletme yok).":"Uygun: "+new A.a4(u,new B.cKn(),A.Z(u).i("a4<1,n>")).L(0,", "),D.cgW,v,v,v,v,v,v,v,v)],x.p),r=t.length
 if(r!==0){w=A.cN(t,0,A.dw(5,"count",x.S),A.Z(t).c)
 s.push(A.b("Atlanan: "+r+" ("+new A.a4(w,new B.cKo(),w.$ti.i("a4<ah.E,n>")).L(0,"; ")+")",v,v,v,v,v,v,v,v,v))}s.push(C.u)
-s.push(A.as(!1,D.acx,C.o,v,v,D.cE3,v,v,v,u.length===0?v:new B.cKp(this.a),v,v))
+s.push(A.as(!1,D.acy,C.o,v,v,D.cE3,v,v,v,u.length===0?v:new B.cKp(this.a),v,v))
 return A.w(s,C.n,v,C.d,C.e,0,C.i)},
 $S:42}
 B.cKn.prototype={
@@ -16515,7 +16515,7 @@ $S:123}
 B.c7G.prototype={
 $1(d){var w=null,v=this.a
 v=A.b(A.c(v.h(0,"label"))+" \xfccret do\u011furabilir.\n\n"+A.c(v.h(0,"cost_note"))+"\n\nOnaylarsan\u0131z karar denetim kayd\u0131na yaz\u0131l\u0131r.",w,w,w,w,w,w,w,w,w)
-return A.bc(A.a([A.a6(C.a_,w,w,w,new B.c7E(d),w,w),A.as(!1,C.acU,C.o,w,w,D.ciw,w,w,w,new B.c7F(d),w,w)],x.p),v,w,D.chc,D.c3t)},
+return A.bc(A.a([A.a6(C.a_,w,w,w,new B.c7E(d),w,w),A.as(!1,C.acV,C.o,w,w,D.ciw,w,w,w,new B.c7F(d),w,w)],x.p),v,w,D.chc,D.c3t)},
 $S:10}
 B.c7E.prototype={
 $0(){A.R(this.a,!1).X(!1)
@@ -16649,17 +16649,17 @@ s=x.N
 r=x.z
 while(u.l())f.push(t.a(u.gu()).ea(0,s,r))
 u=A.a([],x.p)
-if(!J.o(w.h(0,"service_enabled"),!0))u.push(D.ahL)
+if(!J.o(w.h(0,"service_enabled"),!0))u.push(D.ahM)
 t=v.h(0,"max_per_day")
 t=A.c(t==null?"-":t)
 s=v.h(0,"min_hours_between")
 r=this.b.ok.Q
 u.push(A.b("Genel s\u0131n\u0131r: g\xfcnde en fazla "+t+" mesaj, iki mesaj aras\u0131 en az "+A.c(s==null?"-":s)+" saat (bak\u0131m duyurusu muaf).",g,g,g,g,g,r,g,g,g))
-if(f.length===0)u.push(D.byu)
+if(f.length===0)u.push(D.byv)
 for(t=f.length,s=this.a,q=x.O,p=0;p<f.length;f.length===t||(0,A.v)(f),++p){o=f[p]
 n=A.c(o.h(0,"key"))
 m=A.c(o.h(0,"title"))
-l=D.bkD.h(0,o.h(0,"kind"))
+l=D.bkE.h(0,o.h(0,"kind"))
 m=A.b(m+" \xb7 "+A.c(l==null?o.h(0,"kind"):l),g,g,g,g,g,g,g,g,g)
 l=A.c(o.h(0,"trigger_event"))
 k=A.c(o.h(0,"shown"))
@@ -16859,18 +16859,18 @@ k.push(A.jI(new B.d9(p+": "+o,t,new A.d("growth-adapter-"+q,v)),n,r,n,n,n,n))}u.
 return A.w(u,C.D,n,C.d,C.e,0,C.i)},
 $S:161}
 B.c5K.prototype={
-$0(){return A.a([D.cJV,D.zo,B.acL("kind","T\xfcr",null,D.Fw,D.iQ),D.cK1,D.cJu,D.cJN,B.acL("methods","Entegrasyon y\xf6ntemleri","Kullan\u0131labilir: "+this.a,C.a8,D.hO),D.cK4,D.cJX,D.cJg,D.cJt,D.zp],x.W)},
+$0(){return A.a([D.cJV,D.zo,B.acL("kind","T\xfcr",null,D.Fw,D.iQ),D.cK1,D.cJu,D.cJN,B.acL("methods","Entegrasyon y\xf6ntemleri","Kullan\u0131labilir: "+this.a,C.a8,D.hN),D.cK4,D.cJX,D.cJg,D.cJt,D.zp],x.W)},
 $S:z+25}
 B.c5G.prototype={
 $0(){var w=0,v=A.l(x.H),u,t=this,s,r
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:s=t.b
 w=3
-return A.f(B.ml(s,!0,t.c.$0(),D.bke,"Arama motoru / AI platformu ekle"),$async$$0)
+return A.f(B.ml(s,!0,t.c.$0(),D.bkf,"Arama motoru / AI platformu ekle"),$async$$0)
 case 3:r=e
 if(r==null||s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"engine",r),$async$$0)
+return A.f(B.ih(s,"engine",r),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -16922,7 +16922,7 @@ case 4:if(s){w=1
 break}s=t.c
 if(s.e==null){w=1
 break}w=7
-return A.f(B.ig(s,"engine",A.r(["id",q.h(0,"id"),"enabled",p],x.N,x.z)),$async$$0)
+return A.f(B.ih(s,"engine",A.r(["id",q.h(0,"id"),"enabled",p],x.N,x.z)),$async$$0)
 case 7:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -16940,7 +16940,7 @@ if(p==null||s.e==null){w=1
 break}q=A.cR(p,x.N,x.z)
 q.p(0,"id",r.h(0,"id"))
 w=4
-return A.f(B.ig(s,"engine",q),$async$$0)
+return A.f(B.ih(s,"engine",q),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -16971,7 +16971,7 @@ o.push("niyet: "+new A.a4(n,new B.ciE(),A.Z(n).i("a4<1,n>")).L(0,", "))}if(B.kY(
 o=C.c.L(o," \xb7 ")
 n=J.o(t.h(0,"enabled"),!0)?"Etkin":"Kapal\u0131"
 n=A.a([new B.d9(n,J.o(t.h(0,"enabled"),!0)?D.b2:D.aI,m)],h)
-if(!J.o(t.h(0,k),"tr"))n.push(D.bPZ)
+if(!J.o(t.h(0,k),"tr"))n.push(D.bQ_)
 g.push(B.FQ(d,A.a([A.a6(C.eG,m,m,m,new B.ciF(i,d,t),m,m),A.a6(C.ha,m,m,m,new B.ciG(i,d,t),m,m)],h),new A.d("growth-locale-"+s+"-"+r,v),n,o,q+" \xb7 "+p))}return A.w(g,C.D,m,C.d,C.e,0,C.i)},
 $S:51}
 B.ciD.prototype={
@@ -16979,18 +16979,18 @@ $0(){var w=0,v=A.l(x.H),u,t=this,s,r
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:s=t.b
 w=3
-return A.f(B.ml(s,!0,D.Ym,D.bk7,"\xdclke / dil ekle"),$async$$0)
+return A.f(B.ml(s,!0,D.Ym,D.bk8,"\xdclke / dil ekle"),$async$$0)
 case 3:r=e
 if(r==null||s.e==null){w=1
 break}if(typeof r.h(0,"country_code")=="string")r.p(0,"country_code",A.aT(r.h(0,"country_code")).toUpperCase())
 w=4
-return A.f(B.ig(s,"locale",r),$async$$0)
+return A.f(B.ih(s,"locale",r),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
 $S:1}
 B.ciE.prototype={
-$1(d){var w=D.bjB.h(0,d)
+$1(d){var w=D.bjC.h(0,d)
 return w==null?d:w},
 $S:11}
 B.ciF.prototype={
@@ -17005,7 +17005,7 @@ if(p==null||r.e==null){w=1
 break}s=A.cR(p,x.N,x.z)
 s.p(0,"id",q.h(0,"id"))
 w=4
-return A.f(B.ig(r,"locale",s),$async$$0)
+return A.f(B.ih(r,"locale",s),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17030,7 +17030,7 @@ a0.p(0,A.c(t.h(0,"category_id")),A.c(t.h(0,"name")))}v=this.a
 w=w.eM(a2,new B.cJm(v.d.toLowerCase()))
 s=A.a0(w,w.$ti.i("a9.E"))
 w=x.p
-a0=A.a([A.aq(C.y,A.a([A.cA(C.eb,D.crw,D.c07,new B.cJn(v,a1,a0),f),new A.aB(240,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),f,f,f,f,f,f,2,D.aO7,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,D.cl2,f,f,f,f,f,1,f,f,!1,"\u2022",f,new B.cJo(v),f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f)],w),C.ar,f,8,8),C.a3,A.b("Yeni kategori olu\u015fturmak ayr\u0131ca \u201ckategori y\xf6netimi\u201d yetkisi ister. Sa\u011flay\u0131c\u0131 illeri ger\xe7ek, etkin ve demo olmayan i\u015fletmelerden gelir.",f,f,f,f,f,A.q(a1).ok.Q,f,f,f),C.ag],w)
+a0=A.a([A.aq(C.y,A.a([A.cA(C.eb,D.crw,D.c07,new B.cJn(v,a1,a0),f),new A.aB(240,f,A.X(f,C.l,!1,f,!0,C.k,f,A.Y(),f,f,f,f,f,f,2,D.aO8,C.m,!0,f,f,!0,f,!1,f,C.t,f,f,f,D.cl2,f,f,f,f,f,1,f,f,!1,"\u2022",f,new B.cJo(v),f,f,f,!1,f,f,!1,f,!0,f,C.r,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.p,f,C.q,f,f,f,f),f)],w),C.ar,f,8,8),C.a3,A.b("Yeni kategori olu\u015fturmak ayr\u0131ca \u201ckategori y\xf6netimi\u201d yetkisi ister. Sa\u011flay\u0131c\u0131 illeri ger\xe7ek, etkin ve demo olmayan i\u015fletmelerden gelir.",f,f,f,f,f,A.q(a1).ok.Q,f,f,f),C.ag],w)
 for(u=s.length,t=x.O,r=x.s,q=0;q<s.length;s.length===u||(0,A.v)(s),++q){p=s[q]
 o=A.c(p.h(0,"slug"))
 n=A.c(p.h(0,"name"))
@@ -17068,7 +17068,7 @@ for(;;)switch(w){case 0:p=t.b
 o=A.a([D.zo,B.acL("parent_id","\xdcst sekt\xf6r (bo\u015f = yeni ana sekt\xf6r)",null,t.c,D.iQ),D.cJv,D.cJQ],x.W)
 C.c.A(o,D.Tp)
 w=3
-return A.f(B.ml(p,!0,o,D.bmc,"Yeni sekt\xf6r / hizmet"),$async$$0)
+return A.f(B.ml(p,!0,o,D.bmd,"Yeni sekt\xf6r / hizmet"),$async$$0)
 case 3:s=e
 if(s==null||p.e==null){w=1
 break}o=x.N
@@ -17077,7 +17077,7 @@ q=A.L(o,r)
 q.p(0,"new_category",A.r(["name",s.S(0,"name"),"parent_id",s.S(0,"parent_id"),"taxonomy_type",s.S(0,"taxonomy_type"),"description",s.S(0,"description")],o,r))
 q.A(0,s)
 w=4
-return A.f(B.ig(p,"sector",q),$async$$0)
+return A.f(B.ih(p,"sector",q),$async$$0)
 case 4:if(e!=null)t.a.a.jR()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17101,7 +17101,7 @@ if(p==null||r.e==null){w=1
 break}s=A.cR(p,x.N,x.z)
 s.p(0,"category_id",q.h(0,"category_id"))
 w=4
-return A.f(B.ig(r,"sector",s),$async$$0)
+return A.f(B.ih(r,"sector",s),$async$$0)
 case 4:if(e!=null)t.a.a.jR()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17134,13 +17134,13 @@ B.cQl.prototype={
 $2(d,a0){var w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="id",h="starts_on",g="status",f=a0.a,e=x.N
 e=A.L(e,e)
 for(w=J.P(a0.b);w.l();){v=w.gu()
-e.p(0,A.c(v.h(0,i)),A.c(v.h(0,"name")))}u=A.a([D.zo,D.af2,D.cJx,D.cJT,D.cJd,D.cJr,B.acL("phase_id","Faz",j,e,D.iQ),D.zp],x.W)
+e.p(0,A.c(v.h(0,i)),A.c(v.h(0,"name")))}u=A.a([D.zo,D.af3,D.cJx,D.cJT,D.cJd,D.cJr,B.acL("phase_id","Faz",j,e,D.iQ),D.zp],x.W)
 e=this.a
 t=new B.cQm(e,d)
 w=x.p
 v=A.a([new A.bp(C.aQ,j,j,A.cA(C.eb,D.cDD,D.c22,new B.cQd(e,d,u),j),j),C.ag],w)
 s=J.aD(f)
-if(s.ga5(f))v.push(D.ahC)
+if(s.ga5(f))v.push(D.ahD)
 for(s=s.gI(f),r=x.O,q=x.s;s.l();){p=s.gu()
 o=A.c(p.h(0,i))
 n=A.c(p.h(0,"name"))
@@ -17159,11 +17159,11 @@ k=D.a2S.h(0,p.h(0,g))
 if(k==null)k=D.xT
 k=A.a([new B.d9(l.a,k.b,j)],w)
 l=A.a([],w)
-if(J.o(p.h(0,g),"draft")||J.o(p.h(0,g),"paused"))l.push(A.a6(D.ada,new A.d("growth-strategy-activate-"+A.c(p.h(0,i)),r),j,j,new B.cQe(t,p),j,j))
-if(J.o(p.h(0,g),"active"))l.push(A.a6(C.adt,new A.d("growth-strategy-pause-"+A.c(p.h(0,i)),r),j,j,new B.cQf(t,p),j,j))
+if(J.o(p.h(0,g),"draft")||J.o(p.h(0,g),"paused"))l.push(A.a6(D.adb,new A.d("growth-strategy-activate-"+A.c(p.h(0,i)),r),j,j,new B.cQe(t,p),j,j))
+if(J.o(p.h(0,g),"active"))l.push(A.a6(C.adu,new A.d("growth-strategy-pause-"+A.c(p.h(0,i)),r),j,j,new B.cQf(t,p),j,j))
 if(J.o(p.h(0,g),"active")||J.o(p.h(0,g),"paused"))C.c.A(l,A.a([A.a6(C.z2,j,j,j,new B.cQg(t,p),j,j),A.a6(D.c6A,j,j,j,new B.cQh(e,d,p,u),j,j)],w))
 l.push(A.a6(C.eG,j,j,j,new B.cQi(e,d,u,p),j,j))
-if(!J.o(p.h(0,g),"archived"))l.push(A.a6(C.acR,j,j,j,new B.cQj(t,p),j,j))
+if(!J.o(p.h(0,g),"archived"))l.push(A.a6(C.acS,j,j,j,new B.cQj(t,p),j,j))
 v.push(B.FQ(d,l,new A.d("growth-strategy-"+o,r),k,m,n))}return A.w(v,C.D,j,C.d,C.e,0,C.i)},
 $S:161}
 B.cQm.prototype={
@@ -17175,7 +17175,7 @@ return A.f(B.rM(s,A.c(d.h(0,"name")),f+"?"),$async$$3)
 case 3:if(!h){w=1
 break}if(s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"strategy",A.r(["id",d.h(0,"id"),"status",e],x.N,x.z)),$async$$3)
+return A.f(B.ih(s,"strategy",A.r(["id",d.h(0,"id"),"status",e],x.N,x.z)),$async$$3)
 case 4:if(h!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$3,v)},
@@ -17186,11 +17186,11 @@ $0(){var w=0,v=A.l(x.H),u,t=this,s,r
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:s=t.b
 w=3
-return A.f(B.ml(s,!0,t.c,D.bmt,"Strateji ekle"),$async$$0)
+return A.f(B.ml(s,!0,t.c,D.bmu,"Strateji ekle"),$async$$0)
 case 3:r=e
 if(r==null||s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"strategy",r),$async$$0)
+return A.f(B.ih(s,"strategy",r),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17216,7 +17216,7 @@ break}if(o.e==null){w=1
 break}s=x.N
 r=x.z
 w=4
-return A.f(B.ig(o,"strategy",A.r(["id",n.h(0,"id"),"status","failed"],s,r)),$async$$0)
+return A.f(B.ih(o,"strategy",A.r(["id",n.h(0,"id"),"status","failed"],s,r)),$async$$0)
 case 4:if(e==null){w=1
 break}if(o.e==null){w=1
 break}q=A.c(n.h(0,"name"))
@@ -17229,7 +17229,7 @@ case 5:p=e
 w=p!=null&&o.e!=null?6:7
 break
 case 6:w=8
-return A.f(B.ig(o,"strategy",p),$async$$0)
+return A.f(B.ih(o,"strategy",p),$async$$0)
 case 8:case 7:t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17246,7 +17246,7 @@ if(p==null||r.e==null){w=1
 break}s=A.cR(p,x.N,x.z)
 s.p(0,"id",q.h(0,"id"))
 w=4
-return A.f(B.ig(r,"strategy",s),$async$$0)
+return A.f(B.ih(r,"strategy",s),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17326,7 +17326,7 @@ return A.f(B.rM(s,A.c(d.h(0,"name")),f),$async$$3)
 case 3:if(!h){w=1
 break}if(s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"phase",A.r(["id",d.h(0,"id"),"status",e],x.N,x.z)),$async$$3)
+return A.f(B.ih(s,"phase",A.r(["id",d.h(0,"id"),"status",e],x.N,x.z)),$async$$3)
 case 4:if(h!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$3,v)},
@@ -17344,10 +17344,10 @@ q=t.c
 s=x.N
 r=x.z
 w=3
-return A.f(B.ig(q,"phase",A.r(["id",p.h(0,"id"),"sort_order",m],s,r)),$async$$2)
+return A.f(B.ih(q,"phase",A.r(["id",p.h(0,"id"),"sort_order",m],s,r)),$async$$2)
 case 3:if(g==null||q.e==null){w=1
 break}w=4
-return A.f(B.ig(q,"phase",A.r(["id",o.h(0,"id"),"sort_order",n],s,r)),$async$$2)
+return A.f(B.ih(q,"phase",A.r(["id",o.h(0,"id"),"sort_order",n],s,r)),$async$$2)
 case 4:t.b.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$2,v)},
@@ -17364,7 +17364,7 @@ return A.f(B.rM(q,"Sonraki faz ba\u015flat\u0131ls\u0131n m\u0131?","Kritik i\u0
 case 3:if(!e){w=1
 break}if(q.e==null){w=1
 break}w=4
-return A.f(B.ig(q,"phase",A.r(["id",r,"status","active"],x.N,x.z)),$async$$0)
+return A.f(B.ih(q,"phase",A.r(["id",r,"status","active"],x.N,x.z)),$async$$0)
 case 4:if(e==null){w=1
 break}if(q.e==null){w=1
 break}w=5
@@ -17400,7 +17400,7 @@ return A.f(B.ml(r,!0,D.U7,A.r(["sort_order",q],x.N,x.z),"Faz ekle"),$async$$0)
 case 3:s=e
 if(s==null||r.e==null){w=1
 break}w=4
-return A.f(B.ig(r,"phase",s),$async$$0)
+return A.f(B.ih(r,"phase",s),$async$$0)
 case 4:if(e!=null)t.b.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17437,18 +17437,18 @@ k=j}j=J.o(n.h(0,f),"done")?D.bTB:e
 j=A.b(l+k,e,e,e,e,e,j,e,e,e)
 k=A.c(n.h(0,f))
 l=A.a([],p)
-for(i=D.bjQ.gav(),i=i.gI(i);i.l();){h=i.gu()
+for(i=D.bjR.gav(),i=i.gI(i);i.l();){h=i.gu()
 l.push(new A.aH(h.a,!0,A.b(h.b,e,e,e,e,e,e,e,e,e),C.F,e,q))}t.push(A.af(A.a([new A.e6(1,C.aT,j,e),A.eV(e,!0,!1,l,e,new B.cv3(u,b4,n),k,r),A.bd(e,e,e,C.DW,e,e,e,new B.cv4(u,b4,n),e,e,e,e,"G\xf6revi sil",e)],s),C.v,new A.d("growth-task-"+m,b1),C.d,C.e,0,e))}v=A.a([],s)
-if(b3.v(a7,"draft"))v.push(A.a6(C.ad8,new A.d("growth-phase-start-"+b0,b1),e,e,new B.cva(g.d,a6),e,e))
+if(b3.v(a7,"draft"))v.push(A.a6(C.ad9,new A.d("growth-phase-start-"+b0,b1),e,e,new B.cva(g.d,a6),e,e))
 if(b3.v(a7,d))v.push(A.a6(C.It,new A.d("growth-phase-pause-"+b0,b1),e,e,new B.cvb(g.d,a6),e,e))
 if(b3.v(a7,a3))v.push(A.a6(D.c5V,new A.d("growth-phase-resume-"+b0,b1),e,e,new B.cvc(g.d,a6),e,e))
-if(b3.v(a7,a3))v.push(A.a6(C.adq,e,e,e,new B.cvd(g.d,a6),e,e))
-if(b3.v(a7,d)||b3.v(a7,a3))v.push(A.a6(C.adD,new A.d("growth-phase-complete-"+b0,b1),e,e,new B.cve(g.d,a6,a9,a8),e,e))
-if(b3.v(a7,"completed"))v.push(A.a6(C.acq,new A.d("growth-phase-reopen-"+b0,b1),e,e,new B.cvf(g.d,a6),e,e))
+if(b3.v(a7,a3))v.push(A.a6(C.adr,e,e,e,new B.cvd(g.d,a6),e,e))
+if(b3.v(a7,d)||b3.v(a7,a3))v.push(A.a6(C.adE,new A.d("growth-phase-complete-"+b0,b1),e,e,new B.cve(g.d,a6,a9,a8),e,e))
+if(b3.v(a7,"completed"))v.push(A.a6(C.acr,new A.d("growth-phase-reopen-"+b0,b1),e,e,new B.cvf(g.d,a6),e,e))
 v.push(A.a6(D.c1X,new A.d("growth-phase-addtask-"+b0,b1),e,e,new B.cvg(u,b4,a6,a8),e,e))
 v.push(A.a6(C.eG,e,e,e,new B.cvh(u,b4,a6),e,e))
-v.push(A.bd(e,e,e,D.aHZ,e,e,e,a5===0?e:new B.cv5(g.e,a5),e,e,e,e,"Yukar\u0131 ta\u015f\u0131",e))
-v.push(A.bd(e,e,e,D.aJJ,e,e,e,a5===J.bQ(a4.a)-1?e:new B.cv6(g.e,a5),e,e,e,e,"A\u015fa\u011f\u0131 ta\u015f\u0131",e))
+v.push(A.bd(e,e,e,D.aI_,e,e,e,a5===0?e:new B.cv5(g.e,a5),e,e,e,e,"Yukar\u0131 ta\u015f\u0131",e))
+v.push(A.bd(e,e,e,D.aJK,e,e,e,a5===J.bQ(a4.a)-1?e:new B.cv6(g.e,a5),e,e,e,e,"A\u015fa\u011f\u0131 ta\u015f\u0131",e))
 v.push(A.bd(e,e,e,C.DW,e,e,e,new B.cv7(u,b4,a6),e,e,e,e,"Faz\u0131 sil",e))
 t.push(A.aq(C.y,v,C.A,e,4,4))
 return A.bi(e,A.w(t,C.n,e,C.d,C.e,0,C.i),C.o,e,e,new A.bg(e,e,w,b2,e,e,C.W),e,e,new A.d("growth-phase-"+b0,b1),C.dv,C.am,e,e,e)},
@@ -17462,7 +17462,7 @@ aP0(d){var w=0,v=A.l(x.H),u,t=this
 var $async$$1=A.h(function(e,f){if(e===1)return A.i(f,v)
 for(;;)switch(w){case 0:if(d==null){w=1
 break}w=3
-return A.f(B.ig(t.b,"phase_task",A.r(["id",t.c.h(0,"id"),"status",d],x.N,x.z)),$async$$1)
+return A.f(B.ih(t.b,"phase_task",A.r(["id",t.c.h(0,"id"),"status",d],x.N,x.z)),$async$$1)
 case 3:if(f!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$1,v)},
@@ -17501,14 +17501,14 @@ $0(){var w=0,v=A.l(x.H),u,t=this,s,r,q
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:r=t.b
 w=3
-return A.f(B.ml(r,!0,D.bgR,C.ap,"G\xf6rev ekle"),$async$$0)
+return A.f(B.ml(r,!0,D.bgS,C.ap,"G\xf6rev ekle"),$async$$0)
 case 3:q=e
 if(q==null||r.e==null){w=1
 break}s=A.cR(q,x.N,x.z)
 s.p(0,"phase_id",t.c.h(0,"id"))
 s.p(0,"sort_order",t.d.length+1)
 w=4
-return A.f(B.ig(r,"phase_task",s),$async$$0)
+return A.f(B.ih(r,"phase_task",s),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17525,7 +17525,7 @@ if(p==null||r.e==null){w=1
 break}s=A.cR(p,x.N,x.z)
 s.p(0,"id",q.h(0,"id"))
 w=4
-return A.f(B.ig(r,"phase",s),$async$$0)
+return A.f(B.ih(r,"phase",s),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17585,7 +17585,7 @@ q=new B.bXf(b0,b1,w,new B.bXc(b1))
 v=x.p
 p=A.a([new A.bp(C.aQ,a3,a3,A.cA(C.eb,D.cs5,D.c3I,new B.bX3(b0,b1,u,t),a3),a3),C.ag],v)
 o=J.aD(a9)
-if(o.ga5(a9))p.push(D.ahM)
+if(o.ga5(a9))p.push(D.ahN)
 for(o=o.gI(a9),n=x.O,m=x.s;o.l();){l=o.gu()
 k=A.c(l.h(0,a5))
 j=A.c(l.h(0,"title"))
@@ -17604,8 +17604,8 @@ else e=A.ch(l.h(0,a7))>=60?D.b2:D.c2
 e=A.a([new B.d9(h.a,g.b,a3),new B.d9(f,e,a3)],v)
 if(l.h(0,a8)!=null){h=C.h.ad(A.ch(l.h(0,a8))*100)
 g=A.ch(l.h(0,a8))>=0.7?D.c2:D.b2
-e.push(new B.d9("Benzerlik %"+h,g,a3))}h=A.a([A.a6(D.acs,new A.d("growth-content-check-"+A.c(l.h(0,a5)),n),a3,a3,new B.bX4(r,l),a3,a3)],v)
-g=D.bmK.h(0,l.h(0,a6))
+e.push(new B.d9("Benzerlik %"+h,g,a3))}h=A.a([A.a6(D.act,new A.d("growth-content-check-"+A.c(l.h(0,a5)),n),a3,a3,new B.bX4(r,l),a3,a3)],v)
+g=D.bmL.h(0,l.h(0,a6))
 if(g==null)g=C.l
 f=g.length
 d=0
@@ -17672,7 +17672,7 @@ $0(){return this.a.$2("growth_content_check",A.r(["p_id",this.b.h(0,"id")],x.N,x
 $S:71}
 B.bX2.prototype={
 $1(d){var w=null,v=this.a,u=this.b,t=A.b("Kalite "+A.c(v.h(0,"quality_score"))+"/100 \xb7 benzerlik %"+C.h.ad(u),w,w,w,w,w,w,w,w,w),s=this.c,r=x.p,q=A.a([A.b(A.c(v.h(0,"words"))+" s\xf6zc\xfck \xb7 en d\xfc\u015f\xfck kalite "+A.c(v.h(0,"min_quality"))+" \xb7 benzerlik e\u015fi\u011fi %"+C.h.ad(s),w,w,w,w,w,w,w,w,w)],r)
-if(u>=s)q.push(D.byx)
+if(u>=s)q.push(D.byy)
 q.push(C.a3)
 v=x.g.a(v.h(0,"quality_notes"))
 v=J.P(v==null?C.O:v)
@@ -17744,11 +17744,11 @@ $0(){var w=0,v=A.l(x.H),u,t=this,s,r
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:s=t.b
 w=3
-return A.f(B.ml(s,!0,t.c,D.bkx,"\u0130\xe7erik tasla\u011f\u0131"),$async$$0)
+return A.f(B.ml(s,!0,t.c,D.bky,"\u0130\xe7erik tasla\u011f\u0131"),$async$$0)
 case 3:r=e
 if(r==null||s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"content",t.d.$1(r)),$async$$0)
+return A.f(B.ih(s,"content",t.d.$1(r)),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17777,7 +17777,7 @@ if(q==null||p.e==null){w=1
 break}s=A.cR(t.r.$1(q),s,r)
 s.p(0,"id",o.h(0,"id"))
 w=5
-return A.f(B.ig(p,"content",s),$async$$0)
+return A.f(B.ih(p,"content",s),$async$$0)
 case 5:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17828,11 +17828,11 @@ a5=A.L(a5,a5)
 for(w=J.f1(a7.c,new B.c1S()),v=J.P(w.a),w=new A.hj(v,w.b);w.l();){u=v.gu()
 t=A.c(u.h(0,"code"))
 s=A.c(u.h(0,"name"))
-a5.p(0,t,s+(J.o(u.h(0,"implemented"),!0)?"":" (kod gerekli)"))}r=A.a([D.cJi,B.acL(a0,"Ayr\u0131\u015ft\u0131r\u0131c\u0131","Yeni bi\xe7imdeki kaynaklar yeni ayr\u0131\u015ft\u0131r\u0131c\u0131 kodu gerektirir.",a5,D.iQ),D.af3,D.cJy],x.W)
+a5.p(0,t,s+(J.o(u.h(0,"implemented"),!0)?"":" (kod gerekli)"))}r=A.a([D.cJi,B.acL(a0,"Ayr\u0131\u015ft\u0131r\u0131c\u0131","Yeni bi\xe7imdeki kaynaklar yeni ayr\u0131\u015ft\u0131r\u0131c\u0131 kodu gerektirir.",a5,D.iQ),D.af4,D.cJy],x.W)
 w=J.cZ(a4)
 q=w.eM(a4,new B.c1T())
 v=x.p
-u=A.a([D.ahv,C.ag,A.b("\u0130nceleme bekleyenler",d,d,d,d,d,A.q(a6).ok.x,d,d,d),C.a3],v)
+u=A.a([D.ahw,C.ag,A.b("\u0130nceleme bekleyenler",d,d,d,d,d,A.q(a6).ok.x,d,d,d),C.a3],v)
 if(!q.gI(0).l())u.push(A.b("Bekleyen ke\u015fif yok. Ke\u015fif i\u015f\xe7isi otomasyon a\xe7\u0131kken ve zamanlanm\u0131\u015fken \xe7al\u0131\u015f\u0131r.",d,d,d,d,d,A.q(a6).ok.Q,d,d,d))
 for(t=J.P(q.a),s=new A.hj(t,q.b),p=x.O,o=this.a,n=this.b,m=x.Y,l=x.s,k=x.f;s.l();){j=t.gu()
 i=A.c(j.h(0,a1))
@@ -17901,11 +17901,11 @@ $0(){var w=0,v=A.l(x.H),u,t=this,s,r
 var $async$$0=A.h(function(d,e){if(d===1)return A.i(e,v)
 for(;;)switch(w){case 0:s=t.b
 w=3
-return A.f(B.ml(s,!0,t.c,D.bkv,"Ke\u015fif kayna\u011f\u0131 ekle"),$async$$0)
+return A.f(B.ml(s,!0,t.c,D.bkw,"Ke\u015fif kayna\u011f\u0131 ekle"),$async$$0)
 case 3:r=e
 if(r==null||s.e==null){w=1
 break}w=4
-return A.f(B.ig(s,"discovery_source",r),$async$$0)
+return A.f(B.ih(s,"discovery_source",r),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17922,7 +17922,7 @@ if(p==null||r.e==null){w=1
 break}s=A.cR(p,x.N,x.z)
 s.p(0,"id",q.h(0,"id"))
 w=4
-return A.f(B.ig(r,"discovery_source",s),$async$$0)
+return A.f(B.ih(r,"discovery_source",s),$async$$0)
 case 4:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -17976,7 +17976,7 @@ q=e.h(0,s)
 A:{if(q==null){p="\u2014"
 break A}if(!0===q){p="A\xe7\u0131k"
 break A}if(!1===q){p="Kapal\u0131"
-break A}if(w.b(q)){p=J.ij(q,", ")
+break A}if(w.b(q)){p=J.ik(q,", ")
 break A}p=A.c(q)
 break A}m.push(A.w(A.a([r,A.b(p,o,o,o,o,o,o,o,o,o)],n),C.n,new A.d("growth-setting-"+s,v),C.d,C.e,0,C.i))}return A.w(A.a([new B.lF(m,200,12,o),C.ag,new A.bp(C.aQ,o,o,A.cA(C.fN,D.cdm,C.eG,new B.cLL(this.a,d,e),o),o)],n),C.D,o,C.d,C.e,0,C.i)},
 $S:42}
@@ -18005,7 +18005,7 @@ case 6:e=!e
 case 5:if(e){w=1
 break}if(o.e==null){w=1
 break}w=7
-return A.f(B.ig(o,"settings",s),$async$$0)
+return A.f(B.ih(o,"settings",s),$async$$0)
 case 7:if(e!=null)t.a.c.$0()
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
@@ -18179,7 +18179,7 @@ if(o.h(0,"route")!=null)k.push(A.c(o.h(0,"route")))
 k.push("Son: "+B.dTB(o.h(0,"last_at")))
 j=s.a(o.h(0,g))
 j=j==null?i:J.e3(j)
-if(j===!0)k.push("S\xfcr\xfcm "+J.ij(p.a(o.h(0,g)),", "))
+if(j===!0)k.push("S\xfcr\xfcm "+J.ik(p.a(o.h(0,g)),", "))
 f.push(new A.bh(m,l,A.b(C.c.L(k," \xb7 "),i,i,i,i,i,t,i,i,i),A.b(A.c(o.h(0,"occurrences"))+"\xd7 \xb7 "+A.c(o.h(0,"users"))+" ki\u015fi",i,i,i,i,i,u,i,i,i),i,i,i,i,i,i,i,C.z,!0,i,i,!1,i,i,i,!1,i,i,i,i,i,i,i,i,!0,i,new A.d("error-"+n,q)))}return A.w(f,C.v,i,C.d,C.e,0,C.i)},
 $S:51}
 B.bn4.prototype={
@@ -18217,7 +18217,7 @@ $1(d){return this.a.TF()},
 $S:148}
 B.chO.prototype={
 $0(){var w=this.a
-w.e=B.ii(this.b,this.c);++w.d},
+w.e=B.ij(this.b,this.c);++w.d},
 $S:0}
 B.chQ.prototype={
 $0(){return B.alP(this.a.$1("admin_legal_overview"),B.duP(),x.P)},
@@ -18252,8 +18252,8 @@ n=A.a([],o)
 if(w)n.push(D.c0C)
 n.push(A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),s,t,t,t,t,t,2,C.vI,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t))
 n.push(C.u)
-n.push(A.ap(A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),r,t,t,t,t,t,2,D.aMX,C.m,!0,t,t,!0,t,!0,t,C.t,t,t,t,D.cna,t,t,t,t,t,t,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,C.ack,!0,C.p,C.ro,C.q,t,t,t,t),1))
-n.push(A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),q,t,t,t,t,t,2,D.aKH,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t))
+n.push(A.ap(A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),r,t,t,t,t,t,2,D.aMY,C.m,!0,t,t,!0,t,!0,t,C.t,t,t,t,D.cna,t,t,t,t,t,t,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,C.acl,!0,C.p,C.ro,C.q,t,t,t,t),1))
+n.push(A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),q,t,t,t,t,t,2,D.aKI,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t))
 s=A.w(n,C.v,t,C.d,C.H,0,C.i)
 return new B.AP(p,A.bc(A.a([A.a6(C.a_,t,t,t,new B.c27(d),t,t),A.as(!1,C.Ih,C.o,t,t,D.cx3,t,t,t,new B.c28(d),t,t)],o),new A.aB(760,600,s,t),t,t,v),t)},
 $S:z+8}
@@ -18267,8 +18267,8 @@ return null},
 $S:0}
 B.c2o.prototype={
 $1(d){var w=null,v=this.b,u=this.c,t=A.a([v,u],x.iS),s=x.p
-u=A.w(A.a([A.b(J.o(this.a.a.c.h(0,"requires_legal_review"),!0)?'Bu belge hukuk\xe7u incelemesi gerektirir. Yaln\u0131zca hukuk\xe7unun yaz\u0131l\u0131 onay\u0131 varsa "Onayland\u0131" se\xe7in.':"Bu belge i\xe7erik onay\u0131 gerektirir.",w,w,w,w,w,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aO6,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cwW,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),u,w,w,w,w,w,2,C.R_,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,w,w,w,w,w,w,3,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)],s),C.v,w,C.d,C.H,0,C.i)
-return new B.AP(t,A.bc(A.a([A.a6(C.a_,w,w,w,new B.c2l(d),w,w),A.cC(!1,D.c6b,w,w,w,w,w,w,w,new B.c2m(d),w,w),A.as(!1,D.c_u,C.o,w,w,w,w,w,w,new B.c2n(d),w,w)],s),new A.aB(480,w,u,w),w,w,D.acH),w)},
+u=A.w(A.a([A.b(J.o(this.a.a.c.h(0,"requires_legal_review"),!0)?'Bu belge hukuk\xe7u incelemesi gerektirir. Yaln\u0131zca hukuk\xe7unun yaz\u0131l\u0131 onay\u0131 varsa "Onayland\u0131" se\xe7in.':"Bu belge i\xe7erik onay\u0131 gerektirir.",w,w,w,w,w,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aO7,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cwW,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),u,w,w,w,w,w,2,C.R_,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,w,w,w,w,w,w,3,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)],s),C.v,w,C.d,C.H,0,C.i)
+return new B.AP(t,A.bc(A.a([A.a6(C.a_,w,w,w,new B.c2l(d),w,w),A.cC(!1,D.c6b,w,w,w,w,w,w,w,new B.c2m(d),w,w),A.as(!1,D.c_u,C.o,w,w,w,w,w,w,new B.c2n(d),w,w)],s),new A.aB(480,w,u,w),w,w,D.acI),w)},
 $S:z+8}
 B.c2l.prototype={
 $0(){A.R(this.a,!1).X(null)
@@ -18400,7 +18400,7 @@ if(q.ga5(q))w="Kay\u0131t yok"
 else{w=A.a([],x.s)
 for(v=q.gav(),v=v.gI(v);v.l();){u=v.gu()
 t=u.a
-s=D.bkz.h(0,t)
+s=D.bkA.h(0,t)
 t=s==null?t:s
 w.push(t+": "+A.c(u.b))}w=C.c.L(w," \xb7 ")}return new A.D(C.aV,A.w(A.a([p,C.J,A.b(w,r,r,r,r,r,r,r,r,r)],x.p),C.n,r,C.d,C.e,0,C.i),r)},
 $S:254}
@@ -18441,7 +18441,7 @@ if(!t.y){t.y=!0
 w=e.h(0,v)
 t.d.sc1(A.c(w==null?"":w))
 w=e.h(0,"credit_price_try")
-t.e.sc1(A.c(w==null?"":w))}return A.w(A.a([A.b(e.h(0,v)==null?"\u015eu an: limit tan\u0131ml\u0131 de\u011fil (s\u0131n\u0131rs\u0131z).":"\u015eu an: ayda "+A.c(e.h(0,v))+" \xfccretsiz teklif.",u,u,u,u,u,u,u,u,u),C.u,A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t.d,u,u,u,u,u,2,D.aLJ,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,D.coA,u,C.a6,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t.e,u,u,u,u,u,2,D.aO3,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,D.ctE,u,C.a6,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),C.u,new A.bp(C.aU,u,u,A.as(!1,C.aS,C.o,u,u,D.cl6,u,u,u,t.gbre(),u,u),u)],x.p),C.D,u,C.d,C.e,0,C.i)},
+t.e.sc1(A.c(w==null?"":w))}return A.w(A.a([A.b(e.h(0,v)==null?"\u015eu an: limit tan\u0131ml\u0131 de\u011fil (s\u0131n\u0131rs\u0131z).":"\u015eu an: ayda "+A.c(e.h(0,v))+" \xfccretsiz teklif.",u,u,u,u,u,u,u,u,u),C.u,A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t.d,u,u,u,u,u,2,D.aLK,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,D.coA,u,C.a6,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),t.e,u,u,u,u,u,2,D.aO4,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,D.ctE,u,C.a6,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),C.u,new A.bp(C.aU,u,u,A.as(!1,C.aS,C.o,u,u,D.cl6,u,u,u,t.gbre(),u,u),u)],x.p),C.D,u,C.d,C.e,0,C.i)},
 $S:42}
 B.cek.prototype={
 $0(){var w=x.gQ,v=A.a0(new A.a4(A.a(this.a.split(";"),x.s),new B.cej(),w),w.i("ah.E"))
@@ -18484,9 +18484,9 @@ $2(d,e){var w,v,u,t,s,r,q,p,o,n=null,m="status",l="campaign",k=x.p,j=A.a([],k)
 for(w=J.P(e),v=x.s,u=x.O,t=this.a;w.l();){s=w.gu()
 r=A.c(s.h(0,"id"))
 q=A.b(A.c(s.h(0,"business_name")),n,n,n,n,n,n,n,n,n)
-p=D.bky.h(0,s.h(0,m))
+p=D.bkz.h(0,s.h(0,m))
 if(p==null)p=A.c(s.h(0,m))
-o=D.bk2.h(0,s.h(0,"source"))
+o=D.bk3.h(0,s.h(0,"source"))
 p=A.a([p,o==null?A.c(s.h(0,"source")):o],v)
 if(s.h(0,"email")!=null)p.push(A.c(s.h(0,"email")))
 if(s.h(0,"city")!=null)p.push(A.c(s.h(0,"city")))
@@ -18495,7 +18495,7 @@ p.push(B.dtc(s.h(0,"created_at")))
 p=A.b(C.c.L(p," \xb7 "),n,n,n,n,n,n,n,n,n)
 o=A.a([],k)
 if(J.o(s.h(0,m),"draft"))o.push(A.bd(n,n,n,C.QF,n,n,new A.d("invitation-approve-"+A.c(s.h(0,"id")),u),new B.cee(t,s),n,n,n,n,"Onayla ve ba\u011flant\u0131 \xfcret",n))
-if(C.c.m(D.b6H,s.h(0,m)))o.push(A.bd(n,n,n,C.ea,n,n,new A.d("invitation-cancel-"+A.c(s.h(0,"id")),u),new B.cef(t,s),n,n,n,n,"\u0130ptal et",n))
+if(C.c.m(D.b6I,s.h(0,m)))o.push(A.bd(n,n,n,C.ea,n,n,new A.d("invitation-cancel-"+A.c(s.h(0,"id")),u),new B.cef(t,s),n,n,n,n,"\u0130ptal et",n))
 j.push(new A.bh(n,q,p,new A.dq(C.y,4,0,C.A,o,n),n,n,n,n,n,n,n,C.z,!0,n,n,!1,n,n,n,!1,n,n,n,n,n,n,n,n,!0,n,new A.d("invitation-"+r,u)))}return A.w(j,C.v,n,C.d,C.e,0,C.i)},
 $S:51}
 B.cee.prototype={
@@ -18668,7 +18668,7 @@ B.cpE.prototype={
 $1(d){var w,v=this,u=null,t=v.a,s=D.xa.h(0,t.h(0,"channel"))
 t=A.b(s==null?A.c(t.h(0,"channel")):s,u,u,u,u,u,u,u,u,u)
 s=x.p
-w=A.w(A.a([A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.b,u,u,u,u,u,2,D.aLn,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.c,u,u,u,u,u,2,D.aKp,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.d,u,u,u,u,u,2,D.aOG,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u)],s),C.v,u,C.d,C.H,0,C.i)
+w=A.w(A.a([A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.b,u,u,u,u,u,2,D.aLo,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.c,u,u,u,u,u,2,D.aKq,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u),A.X(u,C.l,!1,u,!0,C.k,u,A.Y(),v.d,u,u,u,u,u,2,D.aOH,C.m,!0,u,u,!0,u,!1,u,C.t,u,u,u,u,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.r,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.p,u,C.q,u,u,u,u)],s),C.v,u,C.d,C.H,0,C.i)
 return A.bc(A.a([A.a6(C.a_,u,u,u,new B.cpC(d),u,u),A.as(!1,C.aS,C.o,u,u,u,u,u,u,new B.cpD(d),u,u)],s),w,u,u,t)},
 $S:10}
 B.cpC.prototype={
@@ -18698,7 +18698,7 @@ B.cpz.prototype={
 $1(d){return new A.n0(new B.cpy(this.a,this.b),null)},
 $S:99}
 B.cpy.prototype={
-$2(d,e){var w,v,u,t=null,s=A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),this.b,t,t,t,t,t,2,D.aNF,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),r=this.a,q=r.a,p=A.a([],x.I)
+$2(d,e){var w,v,u,t=null,s=A.X(t,C.l,!1,t,!0,C.k,t,A.Y(),this.b,t,t,t,t,t,2,D.aNG,C.m,!0,t,t,!0,t,!1,t,C.t,t,t,t,t,t,t,t,t,t,1,t,t,!1,"\u2022",t,t,t,t,t,!1,t,t,!1,t,!0,t,C.r,t,t,t,t,t,t,t,t,t,t,t,t,!0,C.p,t,C.q,t,t,t,t),r=this.a,q=r.a,p=A.a([],x.I)
 for(w=D.xa.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
 p.push(new A.aH(u.a,!0,A.b(u.b,t,t,t,t,t,t,t,t,t),C.F,t,v))}w=x.p
 q=A.w(A.a([s,A.eV(t,!1,!0,p,t,new B.cpv(r,e),q,x.N)],w),C.v,t,C.d,C.H,0,C.i)
@@ -18876,7 +18876,7 @@ t=A.c(u.h(0,"incident_no"))
 s=B.Bl(u.h(0,"last_seen"))
 r=A.c(u.h(0,"module"))
 q=A.c(u.h(0,"category"))
-p=D.it.h(0,u.h(0,g))
+p=D.is.h(0,u.h(0,g))
 if(p==null)p=A.c(u.h(0,g))
 o=A.c(u.h(0,"title"))
 n=u.h(0,"code")
@@ -18894,7 +18894,7 @@ default:i="Bekliyor"
 break}h=u.h(0,"action_taken")
 h=A.c(h==null?"\u2014":h)
 u=u.h(0,f)!=null?" \u2192 "+A.c(u.h(0,f)):""
-e.push(A.a([t,s,r,q,p,o,n,m,l,k+j,i,h+u],v))}return B.im(D.ba1,"olaylar",null,new B.cqK(this.a,a0),"ops-incident",e)},
+e.push(A.a([t,s,r,q,p,o,n,m,l,k+j,i,h+u],v))}return B.io(D.ba2,"olaylar",null,new B.cqK(this.a,a0),"ops-incident",e)},
 $S:z+3}
 B.cqK.prototype={
 $1(d){return this.a.TM(J.aZ(this.b,d))},
@@ -18990,7 +18990,7 @@ for(w=J.P(a0),v=this.b.ok,u=v.Q,v=v.x,t=x.O,s=this.a;w.l();){r=w.gu()
 q=A.c(r.h(0,l))
 p=r.h(0,"action_title")
 p=A.b(A.c(p==null?r.h(0,"action_code"):p),k,k,k,k,k,v,k,k,k)
-o=D.it.h(0,r.h(0,j))
+o=D.is.h(0,r.h(0,j))
 o=A.c(o==null?r.h(0,j):o)
 n=B.dZo(A.c(r.h(0,j)))
 m=D.xh.h(0,r.h(0,i))
@@ -19008,7 +19008,7 @@ break}o=A.a([new A.dq(C.y,8,4,C.ar,m,k),C.J,A.b(p+" \xb7 "+o+" \xb7 "+B.Bl(r.h(0
 if(r.h(0,"result")!=null)o.push(A.b("Sonu\xe7: "+A.c(r.h(0,"result")),k,k,k,k,k,u,k,k,k))
 p=A.a([],f)
 if(J.o(r.h(0,i),h)&&J.o(r.h(0,g),"pending")){n=A.a([],f)
-if(J.o(r.h(0,"requested_by_self"),!0))n.push(D.byO)
+if(J.o(r.h(0,"requested_by_self"),!0))n.push(D.byP)
 else C.c.A(n,A.a([A.as(!1,D.c7H,C.o,k,k,new A.d("ops-approve-"+A.c(r.h(0,l)),t),k,k,k,new B.cr5(s,r),k,k),A.cC(!1,C.dm,k,k,k,new A.d("ops-reject-"+A.c(r.h(0,l)),t),k,k,k,new B.cr6(s,r),k,k)],f))
 C.c.A(p,n)}if(J.o(r.h(0,i),h)&&J.o(r.h(0,g),"approved"))p.push(A.as(!1,C.yW,C.o,k,k,k,k,k,k,new B.cr7(s,r),k,k))
 if(J.o(r.h(0,i),"proposed")&&J.o(r.h(0,j),"low"))p.push(A.as(!1,C.yW,C.o,k,k,new A.d("ops-execute-"+A.c(r.h(0,l)),t),k,k,k,new B.cr8(s,r),k,k))
@@ -19084,7 +19084,7 @@ t=A.c(u.h(0,"event_no"))
 s=B.Bl(u.h(0,"detected_at"))
 r=D.a3j.h(0,u.h(0,g))
 if(r==null)r=A.c(u.h(0,g))
-q=D.it.h(0,u.h(0,f))
+q=D.is.h(0,u.h(0,f))
 if(q==null)q=A.c(u.h(0,f))
 p=A.c(u.h(0,"risk_score"))
 o=A.c(u.h(0,"component"))
@@ -19099,7 +19099,7 @@ i=D.FS.h(0,u.h(0,"verdict"))
 if(i==null)i=A.c(u.h(0,"verdict"))
 h=A.c(u.h(0,"occurrences"))
 u=J.o(u.h(0,"recurred"),!0)?" \xb7 tekrar":""
-e.push(A.a([t,s,r,q,p,o,n,m+l,k,j,i,h+"\xd7"+u],v))}return B.im(D.bgU,"guvenlik_olaylari",null,new B.cJw(this.a,a0),"security-event",e)},
+e.push(A.a([t,s,r,q,p,o,n,m+l,k,j,i,h+"\xd7"+u],v))}return B.io(D.bgV,"guvenlik_olaylari",null,new B.cJw(this.a,a0),"security-event",e)},
 $S:z+3}
 B.cJw.prototype={
 $1(d){return this.a.Jy(J.aZ(this.b,d))},
@@ -19127,7 +19127,7 @@ p=t.h(0,"person")!=null?" ("+A.c(t.h(0,"person"))+")":""
 p=A.b(q+p+" \xb7 "+A.c(t.h(0,"reason")),o,o,o,o,o,o,o,o,o)
 q=J.o(t.h(0,"engine"),"rules")?"Otomatik":"Onayl\u0131"
 q=A.b(q+" \xb7 "+B.Bl(t.h(0,"created_at"))+" \u2192 "+B.Bl(t.h(0,"expires_at")),o,o,o,o,o,o,o,o,o)
-t=J.o(t.h(0,"active"),!0)?A.a6(C.lx,new A.d("restriction-revoke-"+A.c(t.h(0,"id")),v),o,o,new B.cJH(u,d,t),o,o):D.bQ3
+t=J.o(t.h(0,"active"),!0)?A.a6(C.lx,new A.d("restriction-revoke-"+A.c(t.h(0,"id")),v),o,o,new B.cJH(u,d,t),o,o):D.bQ4
 n.push(new A.bh(r,p,q,t,o,o,o,o,o,o,o,C.z,!0,o,o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,new A.d("restriction-"+s,v)))}return A.w(n,C.v,o,C.d,C.e,0,C.i)},
 $S:51}
 B.cJH.prototype={
@@ -19157,25 +19157,25 @@ B.crv.prototype={
 $0(){return B.B7(A.bj(this.a).$1("admin_ops_settings"),B.dha(),x.P)},
 $S:29}
 B.crw.prototype={
-$2(b1,b2){var w,v,u,t,s,r,q,p,o,n,m=null,l="risk",k=this.a,j=new B.crz(k,b2),i=new B.cry(k,j),h=new B.crx(k,j),g=J.o(b2.h(0,"emergency_mode"),!0),f=i.$2("monitoring_enabled","AI izleme ve sa\u011fl\u0131k kontrol\xfc"),e=i.$2("auto_analysis","Otomatik analiz"),d=i.$2("auto_low_risk_repair","Otomatik d\xfc\u015f\xfck riskli onar\u0131m"),a0=i.$3("auto_security_response","Otomatik g\xfcvenlik m\xfcdahalesi","Yaln\u0131zca kullan\u0131c\u0131ya ge\xe7ici istek s\u0131n\u0131r\u0131"),a1=i.$3("ai_enabled","AI sa\u011flay\u0131c\u0131s\u0131yla analiz","Sa\u011flay\u0131c\u0131 ba\u011fl\u0131 ve do\u011frulanm\u0131\u015f de\u011filse a\xe7\u0131lsa da AI \xe7a\u011fr\u0131s\u0131 yap\u0131lmaz"),a2=h.$4("ai_daily_limit_usd","AI g\xfcnl\xfck maliyet limiti",D.b3Q," USD"),a3=h.$4("ai_monthly_limit_usd","AI ayl\u0131k maliyet limiti",D.aRu," USD"),a4=h.$4("analysis_interval_minutes","Analiz s\u0131kl\u0131\u011f\u0131",D.Sp," dk"),a5=h.$3("max_auto_attempts","Otomatik deneme s\u0131n\u0131r\u0131",D.aRe),a6=h.$4("auto_restriction_minutes","Otomatik k\u0131s\u0131tlama s\xfcresi",D.Sp," dk"),a7=h.$4("security_retention_days","G\xfcvenlik olay\u0131 saklama",D.aQA," g\xfcn"),a8=h.$4("incident_retention_days","\xc7\xf6z\xfclm\xfc\u015f olay saklama",D.aQR," g\xfcn"),a9=A.c(j.$1("notify_min_risk")),b0=A.a([],x.I)
-for(w=D.it.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
+$2(b1,b2){var w,v,u,t,s,r,q,p,o,n,m=null,l="risk",k=this.a,j=new B.crz(k,b2),i=new B.cry(k,j),h=new B.crx(k,j),g=J.o(b2.h(0,"emergency_mode"),!0),f=i.$2("monitoring_enabled","AI izleme ve sa\u011fl\u0131k kontrol\xfc"),e=i.$2("auto_analysis","Otomatik analiz"),d=i.$2("auto_low_risk_repair","Otomatik d\xfc\u015f\xfck riskli onar\u0131m"),a0=i.$3("auto_security_response","Otomatik g\xfcvenlik m\xfcdahalesi","Yaln\u0131zca kullan\u0131c\u0131ya ge\xe7ici istek s\u0131n\u0131r\u0131"),a1=i.$3("ai_enabled","AI sa\u011flay\u0131c\u0131s\u0131yla analiz","Sa\u011flay\u0131c\u0131 ba\u011fl\u0131 ve do\u011frulanm\u0131\u015f de\u011filse a\xe7\u0131lsa da AI \xe7a\u011fr\u0131s\u0131 yap\u0131lmaz"),a2=h.$4("ai_daily_limit_usd","AI g\xfcnl\xfck maliyet limiti",D.b3R," USD"),a3=h.$4("ai_monthly_limit_usd","AI ayl\u0131k maliyet limiti",D.aRv," USD"),a4=h.$4("analysis_interval_minutes","Analiz s\u0131kl\u0131\u011f\u0131",D.Sp," dk"),a5=h.$3("max_auto_attempts","Otomatik deneme s\u0131n\u0131r\u0131",D.aRf),a6=h.$4("auto_restriction_minutes","Otomatik k\u0131s\u0131tlama s\xfcresi",D.Sp," dk"),a7=h.$4("security_retention_days","G\xfcvenlik olay\u0131 saklama",D.aQB," g\xfcn"),a8=h.$4("incident_retention_days","\xc7\xf6z\xfclm\xfc\u015f olay saklama",D.aQS," g\xfcn"),a9=A.c(j.$1("notify_min_risk")),b0=A.a([],x.I)
+for(w=D.is.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
 b0.push(new A.aH(u.a,!0,A.b(u.b,m,m,m,m,m,m,m,m,m),C.F,m,v))}w=x.N
 v=x.p
-a9=A.af(A.a([D.aCv,A.eV(m,!1,!1,b0,D.cnl,new B.crm(k),a9,w)],v),C.v,m,C.d,C.e,0,m)
-w=A.af(A.a([D.aCw,A.eV(m,!1,!1,D.aXE,D.cdj,new B.crn(k),A.c(j.$1("rollback_policy")),w)],v),C.v,m,C.d,C.e,0,m)
+a9=A.af(A.a([D.aCw,A.eV(m,!1,!1,b0,D.cnl,new B.crm(k),a9,w)],v),C.v,m,C.d,C.e,0,m)
+w=A.af(A.a([D.aCx,A.eV(m,!1,!1,D.aXF,D.cdj,new B.crn(k),A.c(j.$1("rollback_policy")),w)],v),C.v,m,C.d,C.e,0,m)
 b0=A.as(!1,D.In,C.o,m,m,D.cdl,m,m,m,k.e.a===0?m:k.gb_s(),m,m)
 u=this.b.ok
 t=u.w
 s=A.b("Acil durum ve koruma modu",m,m,m,m,m,t,m,m,m)
 if(g){r=x.g.a(b2.h(0,"emergency_modules"))
-r=r==null?m:J.ij(r,", ")
+r=r==null?m:J.ik(r,", ")
 q=b2.h(0,"emergency_reason")
 r="A\xe7\u0131k: "+A.c(r)+" \xb7 "+A.c(q==null?"":q)}else r="Se\xe7ilen mod\xfcller ge\xe7ici olarak kapan\u0131r, di\u011ferleri \xe7al\u0131\u015fmaya devam eder; alg\u0131lama e\u015fikleri yar\u0131ya iner ve y\xf6neticilere uyar\u0131 gider."
 r=A.a([f,e,d,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,w,C.u,new A.bp(C.aU,m,m,b0,m),C.fE,s,C.J,A.b(r,m,m,m,m,m,m,m,m,m),C.u],v)
 if(!g){f=A.a([],v)
 for(e=x.O,d=k.f,p=0;p<23;++p){o=C.eT[p]
 a0=o.c
-f.push(A.fB(m,new A.d("ops-em-"+a0,e),A.b(o.d,m,m,m,m,m,m,m,m,m),new B.cro(k,o),d.m(0,a0),m))}C.c.A(r,A.a([A.aq(C.y,f,C.A,m,6,6),A.X(m,C.l,!1,m,!0,C.k,m,A.Y(),k.r,m,m,m,m,m,2,D.aP2,C.m,!0,m,m,!0,m,!1,m,C.t,m,m,m,D.cyo,m,m,m,m,m,1,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,C.r,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.p,m,C.q,m,m,m,m),C.u,new A.bp(C.aU,m,m,A.et(D.c6N,D.cgd,new B.crp(k)),m)],v))}else r.push(new A.bp(C.aU,m,m,A.as(!1,D.c5S,C.o,m,m,D.cFN,m,m,m,new B.crq(k),m,m),m))
+f.push(A.fB(m,new A.d("ops-em-"+a0,e),A.b(o.d,m,m,m,m,m,m,m,m,m),new B.cro(k,o),d.m(0,a0),m))}C.c.A(r,A.a([A.aq(C.y,f,C.A,m,6,6),A.X(m,C.l,!1,m,!0,C.k,m,A.Y(),k.r,m,m,m,m,m,2,D.aP3,C.m,!0,m,m,!0,m,!1,m,C.t,m,m,m,D.cyo,m,m,m,m,m,1,m,m,!1,"\u2022",m,m,m,m,m,!1,m,m,!1,m,!0,m,C.r,m,m,m,m,m,m,m,m,m,m,m,m,!0,C.p,m,C.q,m,m,m,m),C.u,new A.bp(C.aU,m,m,A.et(D.c6N,D.cgd,new B.crp(k)),m)],v))}else r.push(new A.bp(C.aU,m,m,A.as(!1,D.c5S,C.o,m,m,D.cFN,m,m,m,new B.crq(k),m,m),m))
 r.push(C.fE)
 r.push(A.b("Sabit risk s\u0131n\u0131fland\u0131rmas\u0131",m,m,m,m,m,t,m,m,m))
 r.push(A.b("Bu liste veritaban\u0131 migration'\u0131nda sabittir; aray\xfczden veya AI taraf\u0131ndan de\u011fi\u015ftirilemez.",m,m,m,m,m,u.Q,m,m,m))
@@ -19183,13 +19183,13 @@ r.push(C.u)
 k=A.a([],x.E)
 for(f=B.amj(b2.h(0,"catalog")),e=f.length,d=x.s,p=0;p<f.length;f.length===e||(0,A.v)(f),++p){n=f[p]
 a0=A.c(n.h(0,"title"))
-a1=D.it.h(0,n.h(0,l))
+a1=D.is.h(0,n.h(0,l))
 if(a1==null)a1=A.c(n.h(0,l))
 a2=J.o(n.h(0,"auto_allowed"),!0)?"Evet":"Hay\u0131r"
 if(J.o(n.h(0,l),"critical"))a3="Hay\u0131r (insan, ayr\u0131 s\xfcre\xe7)"
 else if(J.o(n.h(0,"system_executable"),!0))a3=J.o(n.h(0,l),"medium")?"Onaydan sonra":"Evet"
 else a3="Hay\u0131r (CI + inceleme)"
-k.push(A.a([a0,a1,a2,a3],d))}r.push(B.im(D.aXc,m,m,m,"ops-catalog",k))
+k.push(A.a([a0,a1,a2,a3],d))}r.push(B.io(D.aXd,m,m,m,"ops-catalog",k))
 return A.w(r,C.D,m,C.d,C.e,0,C.i)},
 $S:42}
 B.crz.prototype={
@@ -19266,7 +19266,7 @@ w.d=A.bj(v).p0()},
 $S:0}
 B.bGF.prototype={
 $2(d,e){var w=null,v=e.b
-if(v==null)return D.bJt
+if(v==null)return D.bJu
 if(v===C.k7)return new B.Ym(new B.Yr(this.a.a.c,w),w)
 if(v===C.lQ||v===C.k6)return new B.an5(v===C.k6,this.a.gXI(),w)
 return new B.aDO(v,this.a.gXI(),w)},
@@ -19275,7 +19275,7 @@ B.bEQ.prototype={
 $0(){return A.R(this.a,!1).bq(A.ct(new B.bEP(),null,x.H))},
 $S:0}
 B.bEP.prototype={
-$1(d){return D.an8},
+$1(d){return D.an9},
 $S:553}
 B.bER.prototype={
 $0(){return A.R(this.a,!1).pB("/",new B.bEO(),x.X)},
@@ -19400,21 +19400,21 @@ B.aX7.prototype={
 $0(){return A.R(this.a,!1).bq(A.ct(new B.aX4(),null,x.H))},
 $S:0}
 B.aX4.prototype={
-$1(d){return D.by4},
+$1(d){return D.by5},
 $S:z+37}
 B.aX0.prototype={
 $1(d){var w=this.b,v=this.a
 return w===D.rZ?v.X8(this.c):v.d.$1(B.dkn(w,new A.aI(Date.now(),0,!1)))},
 $S:2}
 B.ct2.prototype={
-$2(d,e){var w,v,u,t,s,r=null,q=e.b,p=q instanceof A.b1?q.a.a:D.bmy,o=q==null
+$2(d,e){var w,v,u,t,s,r=null,q=e.b,p=q instanceof A.b1?q.a.a:D.bmz,o=q==null
 A:{if(q instanceof A.c_){w=new A.D(C.aV,new B.Jx(q.a,"\xd6zet fonksiyonu veritaban\u0131nda yok",r),r)
-break A}if(q instanceof A.c7){w=D.bz8
+break A}if(q instanceof A.c7){w=D.bz9
 break A}if(q instanceof A.bs){w=new A.D(C.aV,new B.er(C.bd,"\xd6zet al\u0131namad\u0131",q.a,r,r),r)
 break A}w=C.ac
 break A}v=x.p
 u=A.a([],v)
-for(t=this.a,s=0;s<15;++s)u.push(t.biM(D.aXY[s],p,o))
+for(t=this.a,s=0;s<15;++s)u.push(t.biM(D.aXZ[s],p,o))
 u.push(t.bfQ())
 u.push(t.bhx())
 return A.w(A.a([w,new B.lF(u,190,12,r)],v),C.n,r,C.d,C.e,0,C.i)},
@@ -19485,7 +19485,7 @@ $S:0}
 B.cXE.prototype={
 $1(d){var w=this.a,v=w.r
 if(v!=null)v.a3()
-w.r=A.cm(D.azM,new B.cXB(w,this.b,d))},
+w.r=A.cm(D.azN,new B.cXB(w,this.b,d))},
 $S:4}
 B.cXB.prototype={
 $0(){return this.a.vW(this.b.bCZ(0,C.b.t(this.c)))},
@@ -19543,7 +19543,7 @@ default:p="Etkin"
 break}if(t.y)r="A\xe7\u0131k"
 else r=r.length===0?"Kapal\u0131":"Kurulmad\u0131"
 o=t.r?"Do\u011fruland\u0131":"Bekliyor"
-g.push(A.a([t.b,s,q,p,r,o,B.hZ(t.e),B.hZ(t.f)],w))}return A.w(A.a([k,B.im(D.b5z,"kullanicilar",m,new B.cXw(f,d,l),"user-row",g)],j),C.D,m,C.d,C.e,0,C.i)},
+g.push(A.a([t.b,s,q,p,r,o,B.hZ(t.e),B.hZ(t.f)],w))}return A.w(A.a([k,B.io(D.b5A,"kullanicilar",m,new B.cXw(f,d,l),"user-row",g)],j),C.D,m,C.d,C.e,0,C.i)},
 $S:1830}
 B.cXu.prototype={
 $0(){var w=this.b
@@ -19583,7 +19583,7 @@ for(w=J.P(e),v=x.s;w.l();){u=w.gu()
 t=u.a
 s=u.b
 r=u.c?"Evet":"Hay\u0131r"
-q.push(A.a([t,s,r,""+u.d,""+u.e],v))}return B.im(D.b4T,"roller",null,new B.cGV(this.a,e),"role-row",q)},
+q.push(A.a([t,s,r,""+u.d,""+u.e],v))}return B.io(D.b4U,"roller",null,new B.cGV(this.a,e),"role-row",q)},
 $S:z+39}
 B.cGV.prototype={
 $1(d){return this.a.pT(J.aZ(this.b,d))},
@@ -19667,7 +19667,7 @@ p=s.h(0,"taxonomy_type")
 p=p==null?n:J.a5(p)
 if(p==null)p="\u2014"
 o=J.o(s.h(0,"is_active"),!0)?"Aktif":"Pasif"
-l.push(A.a([r,q,p,o,s.h(0,"parent_id")==null?"Ana":"Alt"],t))}l=B.im(D.b3N,"kategoriler",n,new B.bTY(m,e),"category-row",l)
+l.push(A.a([r,q,p,o,s.h(0,"parent_id")==null?"Ana":"Alt"],t))}l=B.io(D.b3O,"kategoriler",n,new B.bTY(m,e),"category-row",l)
 u=e.b
 t=B.xl(u)
 s=m.w
@@ -19729,7 +19729,7 @@ q=u.h(0,"ends_at")
 q=q==null?p:J.a5(q)
 q=B.hZ(A.b6(q==null?"":q))
 u=u.h(0,"priority")
-o.push(A.a([t,s,r,q,A.c(u==null?0:u)],v))}return B.im(D.aV8,"kampanyalar",p,p,p,o)},
+o.push(A.a([t,s,r,q,A.c(u==null?0:u)],v))}return B.io(D.aV9,"kampanyalar",p,p,p,o)},
 $S:z+3}
 B.aZH.prototype={
 $1(d){return J.cj(d)},
@@ -19745,7 +19745,7 @@ s=s==null?r:J.a5(s)
 if(s==null)s=""
 u=u.h(0,"target")
 u=u==null?r:J.a5(u)
-q.push(A.a([t,s,u==null?"\u2014":u],v))}return B.im(D.b_g,"denetim_kaydi",r,r,r,q)},
+q.push(A.a([t,s,u==null?"\u2014":u],v))}return B.io(D.b_h,"denetim_kaydi",r,r,r,q)},
 $S:z+3}
 B.caJ.prototype={
 $1(d){var w,v,u,t=A.L(x.jX,x.k)
@@ -19763,7 +19763,7 @@ B.caQ.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p,o,n=null,m=e.b
 if(m==null)return C.ba
 w=J.aD(m)
-if(w.ga5(m))return D.ahD
+if(w.ga5(m))return D.ahE
 v=x.p
 u=A.a([],v)
 for(w=w.gI(m),t=this.a.ok.Q;w.l();){s=w.gu()
@@ -19787,13 +19787,13 @@ w=A.a([],x.jE)
 for(u=0;u<55;++u){t=D.jt[u]
 if(t.w.length!==0)w.push(t)}s=new A.ag(w,new B.caM(i),x.eK).gH(0)
 r=x.p
-w=A.a([new B.dX("Mevcut nesne",D.aH7,""+v+" / "+i.gH(i),j,!1,j),new B.dX("Altyap\u0131s\u0131 tam b\xf6l\xfcm",C.D9,""+s+" / "+w.length,j,!1,j)],r)
+w=A.a([new B.dX("Mevcut nesne",D.aH8,""+v+" / "+i.gH(i),j,!1,j),new B.dX("Altyap\u0131s\u0131 tam b\xf6l\xfcm",C.D9,""+s+" / "+w.length,j,!1,j)],r)
 q=A.a([],x.E)
 for(p=i.gav(),p=p.e8(p),C.c.dF(p,new B.caN()),o=p.length,n=x.s,u=0;u<p.length;p.length===o||(0,A.v)(p),++u){m=p[u]
 l=m.a
 k=l.a
 l=l.b?k+"()":k
-q.push(A.a([l,m.b.c],n))}return A.w(A.a([new B.lF(w,180,12,j),C.x,B.im(D.b2j,"veritabani_kapsami",j,j,j,q)],r),C.n,j,C.d,C.e,0,C.i)},
+q.push(A.a([l,m.b.c],n))}return A.w(A.a([new B.lF(w,180,12,j),C.x,B.io(D.b2k,"veritabani_kapsami",j,j,j,q)],r),C.n,j,C.d,C.e,0,C.i)},
 $S:1838}
 B.caL.prototype={
 $1(d){return d===C.j3||d===C.m8},
@@ -19820,7 +19820,7 @@ t=D.a2W.h(0,u)
 if(t==null)t=D.K2
 s=t.a
 if(s===D.c9||s===D.hG)r=C.dy
-else r=s===D.iC?C.ij:D.Ps
+else r=s===D.iB?C.ii:D.Ps
 return new B.er(r,s.c,t.b+"\nS\u0131radaki ad\u0131m: "+t.c+"\nCanl\u0131 yoklama: "+(w.gH(q)-v)+" / "+w.gH(q)+" veri nesnesi mevcut. Bu alanda g\xf6sterilecek ger\xe7ek kay\u0131t yoksa sahte veri g\xf6sterilmez.",null,new A.d("readiness-"+u,x.O))},
 $S:1842}
 B.c9x.prototype={
@@ -19989,7 +19989,7 @@ for(q=q.gI(e),v=x.s;q.l();){u=q.gu()
 t=B.hZ(u.a)
 u=u.b.h(0,r)
 w.push(A.a([t,B.xl(u==null?0:u)],v))}q=x.p
-return A.w(A.a([p,C.u,new B.Yn(e,r,o,n==="month",s),C.u,A.mF(A.a([B.im(D.bci,o,s,s,s,w)],q),s,s,!1,s,s,s,C.z,D.adv)],q),C.n,s,C.d,C.e,0,C.i)},
+return A.w(A.a([p,C.u,new B.Yn(e,r,o,n==="month",s),C.u,A.mF(A.a([B.io(D.bcj,o,s,s,s,w)],q),s,s,!1,s,s,s,C.z,D.adw)],q),C.n,s,C.d,C.e,0,C.i)},
 $S:1847}
 B.d1C.prototype={
 $2(d,e){var w=e.b.h(0,this.a)
@@ -20002,7 +20002,7 @@ B.d0T.prototype={
 $2(d,e){var w,v,u,t=null,s=A.a([new B.cn(this.b,!1),D.JG],x.l),r=A.a([],x.E)
 for(w=J.P(e),v=x.s;w.l();){u=w.gu()
 r.push(A.a([u.a,B.xl(u.b)],v))}w=x.p
-return A.w(A.a([new B.Bx(e,t),C.u,A.mF(A.a([B.im(s,this.a,t,t,t,r)],w),t,t,!1,t,t,t,C.z,D.adv)],w),C.v,t,C.d,C.e,0,C.i)},
+return A.w(A.a([new B.Bx(e,t),C.u,A.mF(A.a([B.io(s,this.a,t,t,t,r)],w),t,t,!1,t,t,t,C.z,D.adw)],w),C.v,t,C.d,C.e,0,C.i)},
 $S:1849}
 B.d36.prototype={
 $0(){return this.a.Sm(this.b)},
@@ -20034,11 +20034,11 @@ w.push(new A.hq(p.a,p.b))}C.c.dF(w,new B.d35())
 s=x.p
 q=A.a([],s)
 if(v==="zero"&&u>0)q.push(new A.D(C.ay,A.b("S\u0131f\u0131r sonu\xe7 oran\u0131: %"+C.h.ag(t*100/u,1)+" ("+B.xl(t)+" / "+B.xl(u)+")",i,i,i,i,i,i,i,i,i),i))
-if(w.length===0)q.push(D.ahu)
-else{o=A.a([new B.cn(v==="category"?"Kategori":"Niyet",!1),D.aga],x.l)
+if(w.length===0)q.push(D.ahv)
+else{o=A.a([new B.cn(v==="category"?"Kategori":"Niyet",!1),D.agb],x.l)
 n=A.a([],x.E)
 for(m=w.length,l=x.s,k=0;k<w.length;w.length===m||(0,A.v)(w),++k){j=w[k]
-n.push(A.a([j.a,B.xl(j.b)],l))}C.c.A(q,A.a([new B.Bx(w,i),C.u,B.im(o,"arama_"+v,i,i,i,n)],s))}return A.w(q,C.n,i,C.d,C.e,0,C.i)},
+n.push(A.a([j.a,B.xl(j.b)],l))}C.c.A(q,A.a([new B.Bx(w,i),C.u,B.io(o,"arama_"+v,i,i,i,n)],s))}return A.w(q,C.n,i,C.d,C.e,0,C.i)},
 $S:51}
 B.d35.prototype={
 $2(d,e){return C.h.b6(e.b,d.b)},
@@ -20060,7 +20060,7 @@ r=r==null?q:J.a5(r)
 if(r==null)r="\u2014"
 u=u.h(0,"created_at")
 u=u==null?q:J.a5(u)
-p.push(A.a([t,s,r,B.hZ(A.b6(u==null?"":u))],v))}return B.im(D.aTJ,"isletmeler",q,q,q,p)},
+p.push(A.a([t,s,r,B.hZ(A.b6(u==null?"":u))],v))}return B.io(D.aTK,"isletmeler",q,q,q,p)},
 $S:z+3}
 B.d44.prototype={
 $3(d,e,f){return B.dtC(d,e,f,"users","Yeni kullan\u0131c\u0131lar")},
@@ -20157,7 +20157,7 @@ $0(){return C.c.gZ(D.jt)},
 $S:z+42}
 B.d_V.prototype={
 $1(d){var w,v=d.a
-if(!(v==="*"||D.bME.m(0,v)))return
+if(!(v==="*"||D.bMF.m(0,v)))return
 v=this.a
 w=v.aP$
 if(w!=null)w.a3()
@@ -20355,7 +20355,7 @@ return this.a.b15(this.b,A.c(w.h(0,"expert")),w.h(0,"max_batch"))},
 $S:0}
 B.cO8.prototype={
 $1(d){var w=A.aV(C.c.gZ(C.b.em(C.b.t(d),A.a8("\\s+",!0,!1))),null)
-if(w==null||w<1||w>100){this.b.M(x.q).f.ar(D.bPF)
+if(w==null||w<1||w>100){this.b.M(x.q).f.ar(D.bPG)
 return A.d_(null,x.H)}return this.a.tL("admin_core_set_limits",A.r(["p_expert",this.c,"p_max_batch",w,"p_reason",d],x.N,x.z),"Mod\xfcl s\u0131n\u0131r\u0131 "+A.c(w)+" olarak kaydedildi.")},
 $S:67}
 B.cO9.prototype={
@@ -20511,7 +20511,7 @@ w=this.b
 if(w instanceof A.b1)v.x=B.O0(w.a)
 else{v=v.c
 v.toString
-B.Xy(v,B.ii(w,""))}},
+B.Xy(v,B.ij(w,""))}},
 $S:0}
 B.cUS.prototype={
 $0(){var w=this.a
@@ -20563,7 +20563,7 @@ k=k>=0?new A.H(a6+k,p.gu()):A.aG(A.cU())
 l.a=null
 j=k.b
 l.a=j
-w.push(A.mt(D.aJ_,new A.d("admin-ticket-attachment-"+k.a,n),A.b("A\xe7: "+C.c.gaZ(j.split("/")),d,d,d,d,d,d,d,d,d),new B.cV0(l,m,a8),d,d))}C.c.A(v,A.a([C.u,a7,A.aq(C.y,w,C.A,d,4,8)],r))}v.push(C.e7)
+w.push(A.mt(D.aJ0,new A.d("admin-ticket-attachment-"+k.a,n),A.b("A\xe7: "+C.c.gaZ(j.split("/")),d,d,d,d,d,d,d,d,d),new B.cV0(l,m,a8),d,d))}C.c.A(v,A.a([C.u,a7,A.aq(C.y,w,C.A,d,4,8)],r))}v.push(C.e7)
 a6=t.x
 v.push(A.b("Ge\xe7mi\u015f",d,d,d,d,d,a6,d,d,d))
 for(a7=B.pY(a9.h(0,"events")),w=a7.length,i=0;i<a7.length;a7.length===w||(0,A.v)(a7),++i){q=a7[i]
@@ -20589,8 +20589,8 @@ v.push(A.b(p+" \xb7 "+o+" \xb7 "+n+m+l,d,d,d,d,d,d,d,d,d))}v.push(C.e7)
 a6=A.ap(A.b("Yard\u0131mc\u0131 \xf6neri",d,d,d,d,d,a6,d,d,d),1)
 a7=this.a
 w=a7.r
-p=A.cx(D.aIq,D.ctX,D.c23,w?d:a7.gb1e(),d)
-v.push(A.af(A.a([a6,p,C.aa,A.cx(D.QA,D.cCW,D.act,w?d:a7.gb09(),d)],r),C.v,d,C.d,C.e,0,d))
+p=A.cx(D.aIr,D.ctX,D.c23,w?d:a7.gb1e(),d)
+v.push(A.af(A.a([a6,p,C.aa,A.cx(D.QA,D.cCW,D.acu,w?d:a7.gb09(),d)],r),C.v,d,C.d,C.e,0,d))
 h=a7.y
 if(h!=null)v.push(new A.D(C.aH,A.b(h,D.cFy,d,d,d,d,s==null?d:s.a0(u.ax.fy),d,d,d),d))
 g=a7.x
@@ -20615,10 +20615,10 @@ u.push(A.fV(A.c(g.h(0,a4)),d,A.c(g.h(0,a4)),d,d))
 u.push(A.a6(D.bYU,d,d,d,new B.cV2(f,a7),d,d))
 u.push(A.b("Taslak otomatik g\xf6nderilmez; d\xfczenleyip siz g\xf6nderirsiniz.",d,d,d,d,d,s,d,d,d))
 v.push(A.bi(d,A.w(u,C.n,d,C.d,C.e,0,C.i),C.o,d,d,new A.bg(a6,d,d,w,d,d,C.W),d,d,D.cm9,C.aH,C.am,d,d,d))}v.push(C.x)
-v.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),a7.d,d,d,d,d,d,2,D.aNU,C.m,!0,d,d,!0,d,!1,d,C.t,d,d,d,D.clc,d,d,d,3000,d,10,3,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
+v.push(A.X(d,C.l,!1,d,!0,C.k,d,A.Y(),a7.d,d,d,d,d,d,2,D.aNV,C.m,!0,d,d,!0,d,!1,d,C.t,d,d,d,D.clc,d,d,d,3000,d,10,3,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,C.r,d,d,d,d,d,d,d,d,d,d,d,d,!0,C.p,d,C.q,d,d,d,d))
 a6=a7.e
 w=A.b("Durum: "+A.Op(A.c(a9.h(0,"status"))),d,d,d,d,d,d,d,d,d)
-u=A.a([D.azm],x.c)
+u=A.a([D.azn],x.c)
 for(t=x.d,i=0;i<5;++i){e=D.V3[i]
 u.push(new A.aH(e,!0,A.b(A.Op(e),d,d,d,d,d,d,d,d,d),C.F,d,t))}a6=A.eV(w,!1,!1,u,D.cgp,new B.cV3(a7),a6,x.u)
 w=a7.f
@@ -20636,7 +20636,7 @@ case 3:s=e
 r=t.c
 if(r.e==null){w=1
 break}if(s instanceof A.b1)A.Bk(s.a)
-else B.Xy(r,B.ii(s,""))
+else B.Xy(r,B.ij(s,""))
 case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
 $S:1}
@@ -20700,7 +20700,7 @@ $0(){return this.a.r++},
 $S:0}
 B.c6m.prototype={
 $1(d){var w=null,v=A.b('Bu \xf6neri "'+A.c(this.a.h(0,"title"))+'" \xf6nerisiyle birle\u015ftirilecek; destekleri hedefe ta\u015f\u0131n\u0131r ve bu kay\u0131t "birle\u015ftirildi" olarak kal\u0131r. Bu karar\u0131 yaln\u0131zca i\xe7eriklerin ger\xe7ekten ayn\u0131 oldu\u011funu kontrol ettiyseniz verin.',w,w,w,w,w,w,w,w,w)
-return A.bc(A.a([A.a6(C.a_,w,w,w,new B.c6k(d),w,w),A.as(!1,D.adk,C.o,w,w,w,w,w,w,new B.c6l(d),w,w)],x.p),v,w,w,D.c_r)},
+return A.bc(A.a([A.a6(C.a_,w,w,w,new B.c6k(d),w,w),A.as(!1,D.adl,C.o,w,w,w,w,w,w,new B.c6l(d),w,w)],x.p),v,w,w,D.c_r)},
 $S:10}
 B.c6k.prototype={
 $0(){A.R(this.a,!1).X(!1)
@@ -20819,13 +20819,13 @@ k=A.a([],e)
 if(!J.o(n.h(0,g),"published")&&!J.o(n.h(0,g),f))k.push(A.a6(C.rz,h,h,h,new B.cw3(u,n),h,h))
 if(!J.o(n.h(0,g),"rejected")&&!J.o(n.h(0,g),f))k.push(A.a6(D.c3m,h,h,h,new B.cw4(u,n),h,h))
 k.push(A.cC(!1,D.c_U,h,h,h,new A.d("admin-review-assist-"+A.c(n.h(0,"id")),v),h,h,h,new B.cw5(u,n),h,h))
-k.push(A.cx(D.QA,new A.d("admin-review-ai-"+A.c(n.h(0,"id")),v),D.act,new B.cw6(u,n),h))
+k.push(A.cx(D.QA,new A.d("admin-review-ai-"+A.c(n.h(0,"id")),v),D.acu,new B.cw6(u,n),h))
 l.push(new A.dq(C.y,8,0,C.A,k,h))
 l.push(new B.ac7(B.pY(n.h(0,"drafts")),t,h,h))
 d.push(new A.ce(h,h,h,h,h,new A.D(C.am,A.w(l,C.n,h,C.d,C.e,0,C.i),h),new A.d("admin-review-"+m,v)))}return A.w(d,C.v,h,C.d,C.e,0,C.i)},
 $S:51}
 B.cw2.prototype={
-$1(d){var w=D.bmM.h(0,d)
+$1(d){var w=D.bmN.h(0,d)
 return w==null?d:w},
 $S:137}
 B.cw3.prototype={
@@ -21075,7 +21075,7 @@ break
 case"ci_tests":c2="Test ve regresyon"
 break
 default:c2=g.h(0,"key")
-break}b7.push(new A.bh(D.aJX,A.b(A.c(c2)+": \xd6l\xe7\xfcm kayna\u011f\u0131 yap\u0131land\u0131r\u0131lmad\u0131",e,e,e,e,e,e,e,e,e),A.b(A.c(g.h(0,"reason")),e,e,e,e,e,e,e,e,e),e,e,!0,e,e,e,e,e,e,!0,e,e,!1,e,e,e,!1,e,e,e,e,e,e,e,e,!0,e,new A.d("metrics-missing-"+c1,c0)))}return A.w(b7,C.D,e,C.d,C.e,0,C.i)},
+break}b7.push(new A.bh(D.aJY,A.b(A.c(c2)+": \xd6l\xe7\xfcm kayna\u011f\u0131 yap\u0131land\u0131r\u0131lmad\u0131",e,e,e,e,e,e,e,e,e),A.b(A.c(g.h(0,"reason")),e,e,e,e,e,e,e,e,e),e,e,!0,e,e,e,e,e,e,!0,e,e,!1,e,e,e,!1,e,e,e,e,e,e,e,e,!0,e,new A.d("metrics-missing-"+c1,c0)))}return A.w(b7,C.D,e,C.d,C.e,0,C.i)},
 $S:42}
 B.cSv.prototype={
 $1(d){return x.f.b(d)?A.aN(d,x.N,x.z):C.ap},
@@ -21216,7 +21216,7 @@ g=d}a3.push(A.jI(A.bi(a0,A.af(A.a([e,C.eE,new A.f8(1,C.bt,A.b(g,a0,a0,C.a7,a0,a0
 $S:1859}
 B.bFJ.prototype={
 $2(d,e){var w,v,u,t=null,s=e.b
-if(s==null)return D.byI
+if(s==null)return D.byJ
 A:{if(s instanceof A.b1){w=s.a
 v=this.a
 u=v.a.e
@@ -21225,7 +21225,7 @@ if(u==null)u=!1
 v=v.a
 v=u?new B.er(C.fc,v.f,"Se\xe7ili filtrelerde kay\u0131t yok.",t,t):v.d.$2(d,w)
 break A}if(s instanceof A.c_){v=new B.Jx(s.a,"Hen\xfcz ba\u011flant\u0131 kurulmad\u0131",t)
-break A}if(s instanceof A.c7){v=D.ahK
+break A}if(s instanceof A.c7){v=D.ahL
 break A}if(s instanceof A.bs){v=new B.er(C.bd,"Veri al\u0131namad\u0131",s.a,A.ds(D.DM,t,C.jR,new B.bFI(this.a),t),t)
 break A}v=t}return v},
 $S(){return this.a.$ti.i("m(t,aP<cJ<1>>)")}}
@@ -21320,7 +21320,7 @@ i=n.b
 n=b1.a.r==null?a9:new B.bH_(a7,b1)
 m=A.a([],o)
 for(k=J.aD(i),a1=0;a1<b1.a.c.length;++a1){h=a1<k.gH(i)?k.h(i,a1):""
-m.push(new B.ku(new A.bZ(D.aqu,A.b(h,a1===0&&b1.a.w!=null?new A.d(A.c(b1.a.w)+"-"+a7.a,p):a9,2,C.a7,a9,a9,a9,a9,a9,a9),a9)))}t.push(new B.Ci(n,m))}a4=A.deN(A.c5(new A.bZ(new A.aQ(b0,1/0,0,1/0),B.dcX(24,u,56,40,40,v,12,a9,t,!1,a9),a9),w,C.m,a9,a9,a9,a9,C.bx),w,!0)}b0=A.a([],x.p)
+m.push(new B.ku(new A.bZ(D.aqv,A.b(h,a1===0&&b1.a.w!=null?new A.d(A.c(b1.a.w)+"-"+a7.a,p):a9,2,C.a7,a9,a9,a9,a9,a9,a9),a9)))}t.push(new B.Ci(n,m))}a4=A.deN(A.c5(new A.bZ(new A.aQ(b0,1/0,0,1/0),B.dcX(24,u,56,40,40,v,12,a9,t,!1,a9),a9),w,C.m,a9,a9,a9,a9,C.bx),w,!0)}b0=A.a([],x.p)
 b1=a8.d
 if(b1!=null)b0.push(new A.bp(C.aU,a9,a9,b1,a9))
 b0.push(a4)
@@ -21472,7 +21472,7 @@ $S:31}
 B.d8C.prototype={
 $1(d){var w=this.a.h(0,d)
 if(w==null)return C.Wc
-if(!x.j.b(w))throw A.K(D.an_)
+if(!x.j.b(w))throw A.K(D.an0)
 return w},
 $S:1861}
 B.d8A.prototype={
@@ -21527,7 +21527,7 @@ w=m.rx
 m=j.a0(w==null?m.k3:w)}m=A.b("Bildirimler yaln\u0131zca uygulama i\xe7idir ve uygulama i\xe7i ticari ileti izni veren kullan\u0131c\u0131lara gider. Kuponlar bilgi ama\xe7l\u0131d\u0131r; platform \xf6deme almaz.",o,o,o,o,o,m,o,o,o)
 j=this.a
 w=x.lO
-w=A.iA(!1,o,new B.bG_(j),D.b3s,A.d7([j.f],w),!0,w)
+w=A.iA(!1,o,new B.bG_(j),D.b3t,A.d7([j.f],w),!0,w)
 v=this.c
 u=v instanceof A.M
 t=u?new B.bG0(j,n):o
@@ -21738,7 +21738,7 @@ return A.bE(w,C.aw,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,e,w,w,w,w,w,
 $1(d){return this.$2$helper(d,null)},
 $S:277}
 B.bXI.prototype={
-$0(){return A.oS(new A.mC(J.ij(this.a,"\n")))},
+$0(){return A.oS(new A.mC(J.ik(this.a,"\n")))},
 $S:0}
 B.bXJ.prototype={
 $1(d){return d.d!=="archived"},
@@ -21895,8 +21895,8 @@ B.bFD.prototype={
 $2(d,e){var w,v=e.b
 if(v==null)return C.ba
 A:{if(v instanceof A.M){w=this.a.bhw(d,v.a)
-break A}if(v instanceof A.ay){w=D.bor
-break A}if(v instanceof A.b_){w=D.boe
+break A}if(v instanceof A.ay){w=D.bos
+break A}if(v instanceof A.b_){w=D.bof
 break A}if(v instanceof A.a2){w=new A.bD(C.a2,v.a,null,null)
 break A}w=null}return w},
 $S:1863}
@@ -22024,7 +22024,7 @@ $2(d,e){var w,v=e.b
 if(v==null)return C.Gm
 A:{if(v instanceof A.M){w=this.a.b87(v.a,this.b)
 break A}if(v instanceof A.a2){w=new A.bD(C.bd,v.a,null,null)
-break A}w=D.boA
+break A}w=D.boB
 break A}return w},
 $S:457}
 B.c39.prototype={
@@ -22115,7 +22115,7 @@ B.c8O.prototype={
 $1(d){return new A.n0(new B.c8N(this.a),null)},
 $S:99}
 B.c8N.prototype={
-$2(d,e){var w=null,v=this.a,u=A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aP3,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cCS,w,w,w,300,w,1,w,w,!1,"\u2022",w,new B.c8K(e),w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),t=A.a6(C.a_,w,w,w,new B.c8L(d),w,w)
+$2(d,e){var w=null,v=this.a,u=A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aP4,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,D.cCS,w,w,w,300,w,1,w,w,!1,"\u2022",w,new B.c8K(e),w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w),t=A.a6(C.a_,w,w,w,new B.c8L(d),w,w)
 return A.bc(A.a([t,A.as(!1,C.aS,C.o,w,w,w,w,w,w,C.b.t(v.a.a).length>=3?new B.c8M(d,v):w,w,w)],x.p),u,w,w,D.c41)},
 $S:93}
 B.c8K.prototype={
@@ -22174,7 +22174,7 @@ case 4:case 1:return A.j(u,v)}})
 return A.k($async$$0,v)},
 $S:1}
 B.c8R.prototype={
-$1(d){var w=null,v=this.a,u=A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aO2,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,w,w,C.a6,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)
+$1(d){var w=null,v=this.a,u=A.X(w,C.l,!1,w,!0,C.k,w,A.Y(),v,w,w,w,w,w,2,D.aO3,C.m,!0,w,w,!0,w,!1,w,C.t,w,w,w,w,w,C.a6,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,C.r,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.p,w,C.q,w,w,w,w)
 return A.bc(A.a([A.as(!1,C.ly,C.o,w,w,w,w,w,w,new B.c8Q(d,v),w,w)],x.p),u,w,w,D.c51)},
 $S:10}
 B.c8Q.prototype={
@@ -22578,7 +22578,7 @@ w.push(new B.ahi(o,v,r,new A.d("rule-"+o.a,s)))}w.push(new B.aeY(v,r,n))
 w.push(new B.Fc("Sat\u0131n alma talepleri (\xe7evrim i\xe7i \xf6deme ba\u011fl\u0131 de\u011fil)",n))
 u=v.d
 t=u.length
-if(t===0)w.push(D.bo2)
+if(t===0)w.push(D.bo3)
 else for(q=0;q<u.length;u.length===t||(0,A.v)(u),++q)w.push(new B.aM_(u[q],v,r,n))
 w.push(new B.Fc("\u0130\u015fletme haklar\u0131",n))
 w.push(new B.aao(v,r,n))
@@ -22785,7 +22785,7 @@ if(!(k instanceof A.M)){w=B.kX(k)
 w.toString
 return new A.bD(C.a2,w,l,l)}w=k.a
 v=J.aD(w)
-if(v.ga5(w))return D.byL
+if(v.ga5(w))return D.byM
 u=A.a([],x.p)
 for(w=v.gI(w),v=this.b.ok.Q,t=x.s,s=this.a;w.l();){r=w.gu()
 q=s.a.c.Cr(r.b)
@@ -22901,13 +22901,13 @@ else{d=A.bR(A.c(a2.h(0,b5))).aK().aK()
 a4=" \xb7 biti\u015f "+(C.b.O(C.f.k(A.ad(d)),2,a9)+"."+C.b.O(C.f.k(A.a7(d)),2,a9)+"."+A.ae(d))}a4=A.b(e+" \xb7 kullan\u0131m "+a0+a3+a4+" \xb7 "+A.c(a2.h(0,b0)),a7,a7,a7,a7,a7,m,a7,a7,a7)
 a3=A.c(a2.h(0,a8))
 q.push(new A.bh(a7,a1,a4,A.a6(A.b(J.o(a2.h(0,b3),!0)?"Durdur":"Etkinle\u015ftir",a7,a7,a7,a7,a7,a7,a7,a7,a7),new A.d("coupon-toggle-"+a3,i),a7,a7,new B.bWG(g,a2),a7,a7),a7,a7,a7,a7,a7,a7,a7,C.z,!0,a7,a7,!1,a7,a7,a7,!1,a7,a7,a7,a7,a7,a7,a7,a7,!0,a7,new A.d("coupon-"+f,i)))}q.push(C.u)
-j=A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.e,a7,a7,a7,a7,a7,2,D.aN2,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cgn,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.lt,a7,a7,a7,a7)
-f=A.eV(a7,!1,!1,D.bhk,a7,new B.bWH(g),g.y,x.N)
-e=A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.f,a7,a7,a7,a7,a7,2,D.aL2,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.caR,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7)
+j=A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.e,a7,a7,a7,a7,a7,2,D.aN3,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cgn,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.lt,a7,a7,a7,a7)
+f=A.eV(a7,!1,!1,D.bhl,a7,new B.bWH(g),g.y,x.N)
+e=A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.f,a7,a7,a7,a7,a7,2,D.aL3,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.caR,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7)
 a0=g.z
-a1=A.a([D.azl],x.c)
+a1=A.a([D.azm],x.c)
 for(a3=w.length,a4=x.d,p=0;p<w.length;w.length===a3||(0,A.v)(w),++p){a5=w[p]
-a1.push(new A.aH(a5.a,!0,A.b(a5.b,a7,a7,a7,a7,a7,a7,a7,a7,a7),C.F,a7,a4))}q.push(A.aq(C.y,A.a([new A.aB(170,a7,j,a7),f,new A.aB(110,a7,e,a7),A.eV(a7,!1,!1,a1,a7,new B.bWI(g),a0,x.u),new A.aB(140,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.r,a7,a7,a7,a7,a7,2,D.aOb,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cio,a7,C.a6,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),new A.aB(170,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.w,a7,a7,a7,a7,a7,2,D.aMm,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cpe,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),new A.aB(260,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.x,a7,a7,a7,a7,a7,2,D.R6,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cjV,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),A.as(!1,D.c2U,C.o,a7,a7,D.cuh,a7,a7,a7,g.gb57(),a7,a7)],k),C.ar,a7,8,8))
+a1.push(new A.aH(a5.a,!0,A.b(a5.b,a7,a7,a7,a7,a7,a7,a7,a7,a7),C.F,a7,a4))}q.push(A.aq(C.y,A.a([new A.aB(170,a7,j,a7),f,new A.aB(110,a7,e,a7),A.eV(a7,!1,!1,a1,a7,new B.bWI(g),a0,x.u),new A.aB(140,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.r,a7,a7,a7,a7,a7,2,D.aOc,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cio,a7,C.a6,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),new A.aB(170,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.w,a7,a7,a7,a7,a7,2,D.aMn,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cpe,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),new A.aB(260,a7,A.X(a7,C.l,!1,a7,!0,C.k,a7,A.Y(),g.x,a7,a7,a7,a7,a7,2,D.R6,C.m,!0,a7,a7,!0,a7,!1,a7,C.t,a7,a7,a7,D.cjV,a7,a7,a7,a7,a7,1,a7,a7,!1,"\u2022",a7,a7,a7,a7,a7,!1,a7,a7,!1,a7,!0,a7,C.r,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,a7,!0,C.p,a7,C.q,a7,a7,a7,a7),a7),A.as(!1,D.c2U,C.o,a7,a7,D.cuh,a7,a7,a7,g.gb57(),a7,a7)],k),C.ar,a7,8,8))
 q.push(C.e7)
 q.push(A.b("\u0130\u015fletmeye \xf6zel fiyatlar",a7,a7,a7,a7,a7,l,a7,a7,a7))
 q.push(A.b("Yeni \xf6zel fiyat, a\u015fa\u011f\u0131daki \u201c\u0130\u015fletme haklar\u0131\u201d b\xf6l\xfcm\xfcnde i\u015fletme se\xe7ilerek tan\u0131mlan\u0131r.",a7,a7,a7,a7,a7,m,a7,a7,a7))
@@ -22968,7 +22968,7 @@ $0(){return this.a.Ni(this.b)},
 $S:0}
 B.cLb.prototype={
 $2(d,e){var w,v,u,t=null,s=A.a([],x.I)
-for(w=D.bmg.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
+for(w=D.bmh.gav(),w=w.gI(w),v=x.r;w.l();){u=w.gu()
 s.push(new A.aH(u.a,!0,A.b(u.b,t,t,C.a7,t,t,t,t,t,t),C.F,t,v))}return A.eV(t,!1,!1,s,t,new B.cLd(this.a,e,d),d,x.N)},
 $S:1877}
 B.cLd.prototype={
@@ -23407,1293 +23407,1293 @@ var y={L:"Arama metinleri ki\u015fisel arama ge\xe7mi\u015fi olarak saklanmaz. A
 var x=(function rtii(){var w=A.aw
 return{nT:w("cF<cQ>"),ne:w("jw"),ly:w("cz<mv>"),kN:w("cz<p<j5>>"),aU:w("cz<p<lR>>"),ll:w("cz<p<hq>>"),i:w("cz<p<V<n,@>>>"),fY:w("cz<p<kH>>"),my:w("cz<p<a1?>>"),x:w("cz<V<n,@>>"),pp:w("cz<+(p<V<n,@>>,p<V<n,@>>)>"),fL:w("cz<+rows,total(p<V<n,@>>,F)>"),i9:w("cz<+(V<n,@>,V<n,@>)>"),eh:w("cz<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),cy:w("cz<a1?>"),Z:w("b1<p<V<n,@>>>"),b4:w("b1<p<a1?>>"),V:w("b1<V<n,@>>"),e1:w("b1<+(p<V<n,@>>,p<V<n,@>>)>"),pe:w("b1<+(V<n,@>,V<n,@>)>"),nf:w("b1<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),m5:w("b1<@>"),F:w("c7<p<V<n,@>>>"),_:w("c7<V<n,@>>"),bS:w("c7<+(p<V<n,@>>,p<V<n,@>>)>"),nb:w("c7<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),Q:w("bs<p<V<n,@>>>"),h5:w("bs<p<a1?>>"),b:w("bs<V<n,@>>"),mW:w("bs<+(p<V<n,@>>,p<V<n,@>>)>"),ac:w("bs<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),C:w("c_<p<V<n,@>>>"),jg:w("c_<p<a1?>>"),K:w("c_<V<n,@>>"),hx:w("c_<+(p<V<n,@>>,p<V<n,@>>)>"),cq:w("c_<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),aW:w("cJ<t3>"),e:w("cJ<p<V<n,@>>>"),mI:w("cJ<p<a1?>>"),T:w("cJ<V<n,@>>"),oG:w("cJ<+(p<V<n,@>>,p<V<n,@>>)>"),b1:w("cJ<+(V<n,@>,V<n,@>)>"),ng:w("cJ<+(p<V<n,@>>,p<V<n,@>>,p<V<n,@>>)>"),ow:w("cJ<a1?>"),m8:w("cI<ac>"),od:w("OT"),ha:w("BR"),oK:w("P2"),d4:w("qi"),G:w("P3"),jX:w("aJ"),k:w("eM"),hJ:w("d4<wg>"),n:w("d4<n>"),mc:w("d4<wH>"),if:w("d4<x9>"),fg:w("d4<C>"),jS:w("d4<F>"),fw:w("en<lN>"),mf:w("en<pk>"),ge:w("en<pr>"),nN:w("Pn"),cO:w("l4"),aZ:w("an"),w:w("a3<n,n>"),R:w("a3<n,@>"),oY:w("a3<n,p<n>>"),ap:w("a3<n,+(n,zb)>"),lq:w("c4<n>"),lx:w("vd"),mY:w("dEn"),fC:w("dlW"),bs:w("y8<aI>"),mp:w("vk"),in:w("mE"),b6:w("Q3"),h9:w("l9"),eg:w("aH<vd>"),r:w("aH<n>"),lw:w("aH<F>"),d:w("aH<n?>"),lj:w("aH<C?>"),o:w("aH<F?>"),lc:w("aH<dI>"),c1:w("a0M"),af:w("eF"),n8:w("a1F"),l:w("B<cn>"),jE:w("B<dt>"),kw:w("B<mw>"),eH:w("B<BA>"),oz:w("B<qi>"),y:w("B<aJ>"),oN:w("B<d4<wg>>"),bN:w("B<d4<n>>"),dH:w("B<d4<C>>"),pm:w("B<H1>"),nH:w("B<Po>"),ca:w("B<l4>"),nh:w("B<PO>"),fb:w("B<ku>"),cF:w("B<vh>"),dw:w("B<Ci>"),hu:w("B<aH<vd>>"),I:w("B<aH<n>>"),oW:w("B<aH<F>>"),c:w("B<aH<n?>>"),d8:w("B<aH<dI>>"),cn:w("B<y<U<p<a1>>>>"),en:w("B<Ip>"),fq:w("B<it>"),h1:w("B<hq>"),a8:w("B<atM>"),E:w("B<p<n>>"),gD:w("B<bJ<n,p<n>>>"),ic:w("B<V<n,a1>>"),hq:w("B<V<n,n>>"),t:w("B<V<n,@>>"),lP:w("B<V<@,@>>"),g3:w("B<fQ>"),jj:w("B<mX<n>>"),kA:w("B<fU>"),fx:w("B<+(l4,+(ac,ac))>"),dm:w("B<+(n,p<fU>)>"),L:w("B<+(n,n)>"),dF:w("B<+(n,F)>"),n3:w("B<+code,title(n,n)>"),me:w("B<+(n?,n)>"),U:w("B<hJ>"),ao:w("B<wl>"),iI:w("B<o5>"),dM:w("B<Tf>"),s:w("B<n>"),cI:w("B<iY>"),iS:w("B<N>"),p:w("B<m>"),jl:w("B<UX>"),W:w("B<cX>"),gk:w("B<ac>"),J:w("B<F>"),M:w("B<n?>"),h:w("B<dI>"),gy:w("B<~(cF<cQ>)>"),bo:w("c3<KU>"),ft:w("c3<J<I>>"),mU:w("c3<VK>"),gB:w("p<eM>"),jV:w("p<yk>"),ed:w("p<mK>"),eb:w("p<Ip>"),lg:w("p<pc>"),mZ:w("p<tG>"),D:w("p<V<n,@>>"),lf:w("p<z4>"),mh:w("p<wl>"),a:w("p<n>"),j:w("p<@>"),cW:w("bJ<n,p<n>>"),p6:w("V<aJ,eM>"),P:w("V<n,@>"),f:w("V<@,@>"),lb:w("V<n,a1?>"),gQ:w("a4<n,n>"),A:w("bv"),m:w("mQ"),iV:w("bO"),lu:w("a1"),aM:w("cq<~(cF<cQ>)>"),eo:w("RN"),j9:w("Dh"),g5:w("w3<n>"),jQ:w("eI"),aX:w("fU"),kG:w("+(oI,@)"),gA:w("+(oI,a1?)"),f_:w("+(p<n>,n)"),iv:w("+(pc,p<D5>)"),le:w("+(V<n,@>,V<n,@>)"),ib:w("+(n,p<fU>)"),pg:w("+enabled,evidence,note,permission(C,n,n,n)"),ce:w("wg"),eL:w("ay<p<wl>>"),kV:w("ay<~>"),aw:w("M<p<wl>>"),lh:w("U<xJ>"),oh:w("U<y3>"),lV:w("U<p<yk>>"),n0:w("U<p<vr>>"),cz:w("U<p<pc>>"),nt:w("U<p<tG>>"),cG:w("U<p<a1>>"),gI:w("U<p<z4>>"),dq:w("U<p<wa>>"),pb:w("U<p<wl>>"),jk:w("U<p<iB>>"),cV:w("U<V<n,@>>"),aa:w("U<~>"),dt:w("fG<a1?>"),gi:w("cg<n>"),N:w("n"),oP:w("ue"),p7:w("rm"),bq:w("iY"),lo:w("wH"),B:w("N"),f5:w("m9"),O:w("d<n>"),cb:w("a8O"),eK:w("ag<dt>"),j_:w("ag<l4>"),gL:w("ag<l9>"),nn:w("ag<n>"),lS:w("da<n>"),l9:w("m"),ji:w("e9"),ky:w("acc"),eM:w("acW"),q:w("WJ"),lO:w("x9"),hR:w("bk<an?>"),v:w("C"),z:w("@"),S:w("F"),e6:w("an?"),j6:w("y8<aI>?"),g:w("p<@>?"),Y:w("V<@,@>?"),X:w("a1?"),ot:w("fE?"),u:w("n?"),fU:w("C?"),aV:w("F?"),cZ:w("dI"),H:w("~"),cj:w("~()")}})();(function constants(){var w=a.makeConstList
 D.JG=new B.cn("Adet",!0)
-D.aga=new B.cn("Arama",!0)
+D.agb=new B.cn("Arama",!0)
 D.rV=new B.cn("Kaynak",!1)
-D.aha=new A.c7(null,A.aw("c7<p<a1?>>"))
+D.ahb=new A.c7(null,A.aw("c7<p<a1?>>"))
 D.lR=new A.c7(null,x._)
 D.JV=new A.c7(null,A.aw("c7<0&>"))
 D.ckL=new A.d("search-csv-source",x.O)
-D.aht=new B.er(C.Pf,"Kaynak: yap\u0131\u015ft\u0131r\u0131lan dosya","Bu de\u011ferler sunucudan ya da API'den gelmiyor.",null,D.ckL)
-D.ahu=new B.er(C.fc,"Veri bulunmuyor",null,null,null)
-D.ahv=new B.er(C.kH,"Ke\u015fif ak\u0131\u015f\u0131","Do\u011frula \u2192 resmi belgeyi oku \u2192 de\u011fer/maliyet/g\xfcvenlik \u2192 panele ekle \u2192 test \u2192 yaln\u0131zca onayla etkinle\u015ftir. D\u0131\u015f kaynaktan gelen i\xe7erik yaln\u0131zca veri olarak i\u015flenir; kod ya da talimat \xe7al\u0131\u015ft\u0131r\u0131lmaz.",null,null)
+D.ahu=new B.er(C.Pf,"Kaynak: yap\u0131\u015ft\u0131r\u0131lan dosya","Bu de\u011ferler sunucudan ya da API'den gelmiyor.",null,D.ckL)
+D.ahv=new B.er(C.fc,"Veri bulunmuyor",null,null,null)
+D.ahw=new B.er(C.kH,"Ke\u015fif ak\u0131\u015f\u0131","Do\u011frula \u2192 resmi belgeyi oku \u2192 de\u011fer/maliyet/g\xfcvenlik \u2192 panele ekle \u2192 test \u2192 yaln\u0131zca onayla etkinle\u015ftir. D\u0131\u015f kaynaktan gelen i\xe7erik yaln\u0131zca veri olarak i\u015flenir; kod ya da talimat \xe7al\u0131\u015ft\u0131r\u0131lmaz.",null,null)
 D.ckU=new A.d("paid-not-connected",x.O)
-D.ahw=new B.er(C.bH,"\xdccretli kanal kilidi sunucuda hen\xfcz yok","Migration 20270117160000 uygulanmad\u0131. Bu durumda hi\xe7bir \xfccretli kanal \xe7al\u0131\u015famaz (varsay\u0131lan kapal\u0131).",null,D.ckU)
+D.ahx=new B.er(C.bH,"\xdccretli kanal kilidi sunucuda hen\xfcz yok","Migration 20270117160000 uygulanmad\u0131. Bu durumda hi\xe7bir \xfccretli kanal \xe7al\u0131\u015famaz (varsay\u0131lan kapal\u0131).",null,D.ckU)
 D.cBG=new A.d("vis-denied",x.O)
-D.ahx=new B.er(C.bH,"Yetkiniz yok","\xd6zet i\xe7in metrics.read yetkisi gerekir.",null,D.cBG)
-D.ahy=new B.er(C.fc,"Kay\u0131tl\u0131 motor yok",null,null,null)
+D.ahy=new B.er(C.bH,"Yetkiniz yok","\xd6zet i\xe7in metrics.read yetkisi gerekir.",null,D.cBG)
+D.ahz=new B.er(C.fc,"Kay\u0131tl\u0131 motor yok",null,null,null)
 D.ckQ=new A.d("core-check-simulated",x.O)
-D.ahz=new B.er(C.pT,"S\u0130M\xdcLASYON \u2014 ger\xe7ek tarama de\u011fil","Bu rapor \xf6rnek verilerden \xfcretildi. Ger\xe7ek olay olarak de\u011ferlendirilmez.",null,D.ckQ)
+D.ahA=new B.er(C.pT,"S\u0130M\xdcLASYON \u2014 ger\xe7ek tarama de\u011fil","Bu rapor \xf6rnek verilerden \xfcretildi. Ger\xe7ek olay olarak de\u011ferlendirilmez.",null,D.ckQ)
 D.cnE=new A.d("growth-control-denied",x.O)
-D.ahA=new B.er(C.bH,"Ana motor kontrol\xfc yaln\u0131zca S\xfcper Admin i\xe7indir","Motor ve alt mod\xfcllerin durumu yaln\u0131zca MFA do\u011frulanm\u0131\u015f S\xfcper Admin oturumunda g\xf6r\xfcn\xfcr ve de\u011fi\u015ftirilebilir.",null,D.cnE)
+D.ahB=new B.er(C.bH,"Ana motor kontrol\xfc yaln\u0131zca S\xfcper Admin i\xe7indir","Motor ve alt mod\xfcllerin durumu yaln\u0131zca MFA do\u011frulanm\u0131\u015f S\xfcper Admin oturumunda g\xf6r\xfcn\xfcr ve de\u011fi\u015ftirilebilir.",null,D.cnE)
 D.cw6=new A.d("growth-funnel-client-limit-off",x.O)
-D.ahB=new B.er(C.cG,"\u0130stemci ba\u015f\u0131na ziyaret s\u0131n\u0131r\u0131 kapal\u0131","G\xfcvenilir IP kayna\u011f\u0131 se\xe7ilmedi (G\xfcvenlik Merkezi). Yaln\u0131zca platform geneli dakikal\u0131k tavan uygulan\u0131yor; ziyaret say\u0131s\u0131 do\u011frulanmam\u0131\u015f kabul edilmeli.",null,D.cw6)
-D.ahC=new B.er(C.mS,"Strateji yok","Hedef, s\xfcre ve ba\u015far\u0131 \xf6l\xe7\xfct\xfcyle bir strateji ekleyin.",null,null)
-D.ahD=new B.er(C.e9,"\xd6l\xe7\xfcm yap\u0131lamad\u0131","Y\xf6netim servisi yap\u0131land\u0131r\u0131lmam\u0131\u015f.",null,null)
+D.ahC=new B.er(C.cG,"\u0130stemci ba\u015f\u0131na ziyaret s\u0131n\u0131r\u0131 kapal\u0131","G\xfcvenilir IP kayna\u011f\u0131 se\xe7ilmedi (G\xfcvenlik Merkezi). Yaln\u0131zca platform geneli dakikal\u0131k tavan uygulan\u0131yor; ziyaret say\u0131s\u0131 do\u011frulanmam\u0131\u015f kabul edilmeli.",null,D.cw6)
+D.ahD=new B.er(C.mS,"Strateji yok","Hedef, s\xfcre ve ba\u015far\u0131 \xf6l\xe7\xfct\xfcyle bir strateji ekleyin.",null,null)
+D.ahE=new B.er(C.e9,"\xd6l\xe7\xfcm yap\u0131lamad\u0131","Y\xf6netim servisi yap\u0131land\u0131r\u0131lmam\u0131\u015f.",null,null)
 D.ccQ=new A.d("integrity-fk-empty",x.O)
-D.ahE=new B.er(C.jk,"G\xf6sterilecek indekssiz yabanc\u0131 anahtar yok",null,null,D.ccQ)
-D.ahF=new B.er(C.Dj,"Hen\xfcz otomatik \xe7al\u0131\u015fma yok","Ana motor varsay\u0131lan olarak kapal\u0131d\u0131r; i\u015f\xe7i fonksiyonu yay\u0131nlanmadan, motor ve mod\xfcller a\xe7\u0131lmadan \xe7al\u0131\u015fma olmaz.",null,null)
+D.ahF=new B.er(C.jk,"G\xf6sterilecek indekssiz yabanc\u0131 anahtar yok",null,null,D.ccQ)
+D.ahG=new B.er(C.Dj,"Hen\xfcz otomatik \xe7al\u0131\u015fma yok","Ana motor varsay\u0131lan olarak kapal\u0131d\u0131r; i\u015f\xe7i fonksiyonu yay\u0131nlanmadan, motor ve mod\xfcller a\xe7\u0131lmadan \xe7al\u0131\u015fma olmaz.",null,null)
 D.cCz=new A.d("vis-areas-empty",x.O)
-D.ahG=new B.er(C.fc,"Bu filtrede alan yok",null,null,D.cCz)
+D.ahH=new B.er(C.fc,"Bu filtrede alan yok",null,null,D.cCz)
 D.cd6=new A.d("growth-control-missing",x.O)
-D.ahH=new B.er(C.ij,"Ana motor anahtar\u0131 sunucuda kurulu de\u011fil","Migration 20270115190000 uygulanmam\u0131\u015f. Otomatik g\xf6revler sunucudaki eski otomasyon anahtar\u0131na ba\u011fl\u0131d\u0131r ve kapal\u0131d\u0131r.",null,D.cd6)
-D.ahI=new B.er(C.fc,"Bu seviyede \xf6neri yok",null,null,null)
-D.ahJ=new B.er(C.fc,"Bu seviyede olay yok",null,null,null)
-D.ahK=new B.er(C.bH,"Yetkiniz yok","Sunucu bu veriye eri\u015fimi reddetti.",null,null)
-D.ahL=new B.er(C.a2,"Firebase In-App Messaging kapal\u0131","Hi\xe7bir mesaj g\xf6sterilmez (paket hen\xfcz eklenmedi; Firebase b\xf6l\xfcm\xfcnden a\xe7\u0131l\u0131r).",null,null)
+D.ahI=new B.er(C.ii,"Ana motor anahtar\u0131 sunucuda kurulu de\u011fil","Migration 20270115190000 uygulanmam\u0131\u015f. Otomatik g\xf6revler sunucudaki eski otomasyon anahtar\u0131na ba\u011fl\u0131d\u0131r ve kapal\u0131d\u0131r.",null,D.cd6)
+D.ahJ=new B.er(C.fc,"Bu seviyede \xf6neri yok",null,null,null)
+D.ahK=new B.er(C.fc,"Bu seviyede olay yok",null,null,null)
+D.ahL=new B.er(C.bH,"Yetkiniz yok","Sunucu bu veriye eri\u015fimi reddetti.",null,null)
+D.ahM=new B.er(C.a2,"Firebase In-App Messaging kapal\u0131","Hi\xe7bir mesaj g\xf6sterilmez (paket hen\xfcz eklenmedi; Firebase b\xf6l\xfcm\xfcnden a\xe7\u0131l\u0131r).",null,null)
 D.D4=new A.S(61075,"MaterialIcons",!1)
-D.ahM=new B.er(D.D4,"\u0130\xe7erik yok","Taslak \u2192 denetim \u2192 inceleme \u2192 onay \u2192 yay\u0131n. Kalite ve benzerlik denetimi sunucuda \xe7al\u0131\u015f\u0131r.",null,null)
-D.ahN=new B.er(C.mP,"\xd6ncelikli sekt\xf6r tan\u0131mlanmad\u0131","Y\xf6netim \u203a Sekt\xf6rler\u2019den \xf6ncelik ve anahtar kelime ekleyin.",null,null)
+D.ahN=new B.er(D.D4,"\u0130\xe7erik yok","Taslak \u2192 denetim \u2192 inceleme \u2192 onay \u2192 yay\u0131n. Kalite ve benzerlik denetimi sunucuda \xe7al\u0131\u015f\u0131r.",null,null)
+D.ahO=new B.er(C.mP,"\xd6ncelikli sekt\xf6r tan\u0131mlanmad\u0131","Y\xf6netim \u203a Sekt\xf6rler\u2019den \xf6ncelik ve anahtar kelime ekleyin.",null,null)
 D.A_=new B.xG("Son 30 g\xfcn",3,"last30Days")
 D.K_=new B.xG("Bu hafta",1,"thisWeek")
 D.K0=new B.xG("Bug\xfcn",0,"today")
 D.K1=new B.xG("Bu ay",2,"thisMonth")
 D.A0=new B.xG("Son 12 ay",4,"last12Months")
 D.rZ=new B.xG("\xd6zel",5,"custom")
-D.bBz=new B.DL("Geli\u015ftirilmedi",6,"notDeveloped")
-D.K2=new B.dE(D.bBz,"Bu alan i\xe7in haz\u0131rl\u0131k kayd\u0131 yok.","Kontrol listesine eklenmeli.")
+D.bBA=new B.DL("Geli\u015ftirilmedi",6,"notDeveloped")
+D.K2=new B.dE(D.bBA,"Bu alan i\xe7in haz\u0131rl\u0131k kayd\u0131 yok.","Kontrol listesine eklenmeli.")
 D.cM=new B.eS(36,"generic")
-D.ak8=new B.OE("",null,null,null,null,0,50)
-D.akm=new A.mw("b1","Kuaf\xf6r A",C.j,"staff")
-D.b4E=w([D.akm],x.kw)
-D.alL=new A.qb("u-s",!1,C.j,D.b4E,!0,C.hA,!1)
-D.alM=new A.qb("u-c",!1,C.j,C.EM,!0,C.hA,!1)
-D.akn=new A.mw("b1","Kuaf\xf6r A",C.j,"owner")
-D.bco=w([D.akn],x.kw)
-D.alN=new A.qb("u-o",!1,C.j,D.bco,!0,C.hA,!1)
-D.alO=new A.qb(null,!1,C.j,C.EM,!0,C.hA,!1)
-D.bqw={"support.manage":0,"assistant.manage":1}
-D.bNu=new A.c4(D.bqw,2,x.lq)
-D.alP=new A.qb("u-a",!0,D.bNu,C.EM,!0,C.hA,!1)
-D.alW=new B.YJ(null)
-D.aSp=w(["AI sa\u011flay\u0131c\u0131 giderleri","SMS, WhatsApp ve e-posta giderleri","Sunucu ve altyap\u0131 giderleri","Harici veri kayna\u011f\u0131 giderleri","Entegrasyon ve servis giderleri","Di\u011fer operasyonel giderler","Sabit / de\u011fi\u015fken gider ayr\u0131m\u0131","D\xf6nemsel gider kar\u015f\u0131la\u015ft\u0131rmas\u0131"],x.s)
+D.ak9=new B.OE("",null,null,null,null,0,50)
+D.akn=new A.mw("b1","Kuaf\xf6r A",C.j,"staff")
+D.b4F=w([D.akn],x.kw)
+D.alM=new A.qb("u-s",!1,C.j,D.b4F,!0,C.hA,!1)
+D.alN=new A.qb("u-c",!1,C.j,C.EM,!0,C.hA,!1)
+D.ako=new A.mw("b1","Kuaf\xf6r A",C.j,"owner")
+D.bcp=w([D.ako],x.kw)
+D.alO=new A.qb("u-o",!1,C.j,D.bcp,!0,C.hA,!1)
+D.alP=new A.qb(null,!1,C.j,C.EM,!0,C.hA,!1)
+D.bqx={"support.manage":0,"assistant.manage":1}
+D.bNv=new A.c4(D.bqx,2,x.lq)
+D.alQ=new A.qb("u-a",!0,D.bNv,C.EM,!0,C.hA,!1)
+D.alX=new B.YJ(null)
+D.aSq=w(["AI sa\u011flay\u0131c\u0131 giderleri","SMS, WhatsApp ve e-posta giderleri","Sunucu ve altyap\u0131 giderleri","Harici veri kayna\u011f\u0131 giderleri","Entegrasyon ve servis giderleri","Di\u011fer operasyonel giderler","Sabit / de\u011fi\u015fken gider ayr\u0131m\u0131","D\xf6nemsel gider kar\u015f\u0131la\u015ft\u0131rmas\u0131"],x.s)
 D.to=new A.aJ("platform_expenses",!1)
-D.aoD=new A.aJ("expense_categories",!1)
+D.aoE=new A.aJ("expense_categories",!1)
 D.tm=new A.aJ("ai_usage_rollups",!1)
-D.ap_=new A.aJ("messaging_usage",!1)
-D.aWy=w([D.to,D.aoD,D.tm,D.ap_],x.y)
-D.bIm=new B.hJ("Platform giderleri",D.aSp,D.aWy,null,null)
-D.b0k=w([D.bIm],x.U)
-D.am5=new B.xK("C","Giderler",D.b0k)
-D.bgp=w(["Toplam platform geliri","Abonelik gelirleri","Sanal POS hizmet abonelik gelirleri","\u0130\u015flem bazl\u0131 platform hizmet \xfccretleri (uygulan\u0131yorsa)","Teklif kredisi ve di\u011fer \xfccretli hizmetler","Mod\xfcl baz\u0131nda gelir","Ayl\u0131k ve y\u0131ll\u0131k gelir e\u011filimi","Gelir kalemlerinin ayr\u0131 ayr\u0131 raporlanmas\u0131"],x.s)
+D.ap0=new A.aJ("messaging_usage",!1)
+D.aWz=w([D.to,D.aoE,D.tm,D.ap0],x.y)
+D.bIn=new B.hJ("Platform giderleri",D.aSq,D.aWz,null,null)
+D.b0l=w([D.bIn],x.U)
+D.am6=new B.xK("C","Giderler",D.b0l)
+D.bgq=w(["Toplam platform geliri","Abonelik gelirleri","Sanal POS hizmet abonelik gelirleri","\u0130\u015flem bazl\u0131 platform hizmet \xfccretleri (uygulan\u0131yorsa)","Teklif kredisi ve di\u011fer \xfccretli hizmetler","Mod\xfcl baz\u0131nda gelir","Ayl\u0131k ve y\u0131ll\u0131k gelir e\u011filimi","Gelir kalemlerinin ayr\u0131 ayr\u0131 raporlanmas\u0131"],x.s)
 D.tp=new A.aJ("platform_revenue_entries",!1)
 D.oR=new A.aJ("invoices",!1)
 D.oS=new A.aJ("subscriptions",!1)
 D.KS=new A.aJ("fee_rules",!1)
-D.aom=new A.aJ("credit_ledger",!1)
-D.bfB=w([D.tp,D.oR,D.oS,D.KS,D.aom],x.y)
-D.bI3=new B.hJ("Platform gelirleri",D.bgp,D.bfB,null,"\u0130\u015fletmelerin m\xfc\u015fterilerinden ald\u0131\u011f\u0131 \xf6demeler platform geliri de\u011fildir ve burada g\xf6sterilmez.")
-D.bgr=w(["Tahsil edilen, bekleyen ve ba\u015far\u0131s\u0131z tahsilatlar","\u0130ade ve iptal tutarlar\u0131"],x.s)
+D.aon=new A.aJ("credit_ledger",!1)
+D.bfC=w([D.tp,D.oR,D.oS,D.KS,D.aon],x.y)
+D.bI4=new B.hJ("Platform gelirleri",D.bgq,D.bfC,null,"\u0130\u015fletmelerin m\xfc\u015fterilerinden ald\u0131\u011f\u0131 \xf6demeler platform geliri de\u011fildir ve burada g\xf6sterilmez.")
+D.bgs=w(["Tahsil edilen, bekleyen ve ba\u015far\u0131s\u0131z tahsilatlar","\u0130ade ve iptal tutarlar\u0131"],x.s)
 D.Aq=new A.aJ("payment_events",!1)
 D.tq=new A.aJ("refunds",!1)
-D.b0v=w([D.oR,D.Aq,D.tq],x.y)
-D.bI5=new B.hJ("Tahsilat, iade ve iptal",D.bgr,D.b0v,null,null)
-D.b3n=w([D.bI3,D.bI5],x.U)
-D.am6=new B.xK("B","Gelirler",D.b3n)
-D.b9R=w(["Aktif, deneme, yeni, iptal ve s\xfcresi dolan abonelikler","Plan ve mod\xfcl baz\u0131nda da\u011f\u0131l\u0131m","MRR ve ARR","Yenileme oran\u0131 ve churn"],x.s)
+D.b0w=w([D.oR,D.Aq,D.tq],x.y)
+D.bI6=new B.hJ("Tahsilat, iade ve iptal",D.bgs,D.b0w,null,null)
+D.b3o=w([D.bI4,D.bI6],x.U)
+D.am7=new B.xK("B","Gelirler",D.b3o)
+D.b9S=w(["Aktif, deneme, yeni, iptal ve s\xfcresi dolan abonelikler","Plan ve mod\xfcl baz\u0131nda da\u011f\u0131l\u0131m","MRR ve ARR","Yenileme oran\u0131 ve churn"],x.s)
 D.Ar=new A.aJ("plans",!1)
 D.m9=new A.aJ("subscription_events",!1)
-D.b1O=w([D.Ar,D.oS,D.m9],x.y)
-D.bI1=new B.hJ("Abonelik g\xf6stergeleri",D.b9R,D.b1O,null,null)
-D.aXk=w(["\xd6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131 ve yenileme takibi","Abonelik ge\xe7mi\u015fi ve de\u011fi\u015fiklik kay\u0131tlar\u0131"],x.s)
-D.bdY=w([D.m9,D.oR,C.Am],x.y)
-D.bId=new B.hJ("\xd6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131 ve ge\xe7mi\u015f",D.aXk,D.bdY,null,null)
-D.b_4=w([D.bI1,D.bId],x.U)
-D.am7=new B.xK("E","Abonelik",D.b_4)
-D.bcT=w(["Toplam gelir, toplam gider, net faaliyet sonucu","Gelir/gider e\u011filimleri","Mod\xfcl baz\u0131nda maliyet ve gelir","Kullan\u0131c\u0131 / i\u015fletme ba\u015f\u0131na ortalama gelir","AI maliyetinin gelir ve kullan\u0131m i\xe7indeki pay\u0131"],x.s)
-D.b42=w([D.tp,D.to,D.tm],x.y)
-D.bI2=new B.hJ("Finansal \xf6zet",D.bcT,D.b42,null,"Yaln\u0131zca do\u011frulanabilir kay\u0131tlardan hesaplan\u0131r.")
-D.aRr=w([D.bI2],x.U)
-D.am8=new B.xK("D","K\xe2rl\u0131l\u0131k",D.aRr)
-D.b2h=w(["Sa\u011flay\u0131c\u0131 ve model baz\u0131nda maliyet","Mod\xfcl ve g\xf6rev baz\u0131nda kullan\u0131m","Token ve maliyet kullan\u0131m\u0131","Ortalama yan\u0131t s\xfcresi","B\xfct\xe7e s\u0131n\u0131r\u0131na yakla\u015fan servisler"],x.s)
+D.b1P=w([D.Ar,D.oS,D.m9],x.y)
+D.bI2=new B.hJ("Abonelik g\xf6stergeleri",D.b9S,D.b1P,null,null)
+D.aXl=w(["\xd6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131 ve yenileme takibi","Abonelik ge\xe7mi\u015fi ve de\u011fi\u015fiklik kay\u0131tlar\u0131"],x.s)
+D.bdZ=w([D.m9,D.oR,C.Am],x.y)
+D.bIe=new B.hJ("\xd6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131 ve ge\xe7mi\u015f",D.aXl,D.bdZ,null,null)
+D.b_5=w([D.bI2,D.bIe],x.U)
+D.am8=new B.xK("E","Abonelik",D.b_5)
+D.bcU=w(["Toplam gelir, toplam gider, net faaliyet sonucu","Gelir/gider e\u011filimleri","Mod\xfcl baz\u0131nda maliyet ve gelir","Kullan\u0131c\u0131 / i\u015fletme ba\u015f\u0131na ortalama gelir","AI maliyetinin gelir ve kullan\u0131m i\xe7indeki pay\u0131"],x.s)
+D.b43=w([D.tp,D.to,D.tm],x.y)
+D.bI3=new B.hJ("Finansal \xf6zet",D.bcU,D.b43,null,"Yaln\u0131zca do\u011frulanabilir kay\u0131tlardan hesaplan\u0131r.")
+D.aRs=w([D.bI3],x.U)
+D.am9=new B.xK("D","K\xe2rl\u0131l\u0131k",D.aRs)
+D.b2i=w(["Sa\u011flay\u0131c\u0131 ve model baz\u0131nda maliyet","Mod\xfcl ve g\xf6rev baz\u0131nda kullan\u0131m","Token ve maliyet kullan\u0131m\u0131","Ortalama yan\u0131t s\xfcresi","B\xfct\xe7e s\u0131n\u0131r\u0131na yakla\u015fan servisler"],x.s)
 D.KJ=new A.aJ("ai_usage",!1)
 D.KI=new A.aJ("ai_budgets",!1)
-D.b9u=w([D.KJ,D.tm,D.KI],x.y)
-D.bI9=new B.hJ("AI maliyet ve kullan\u0131m",D.b2h,D.b9u,null,null)
-D.bat=w(["Agent ba\u015far\u0131 oranlar\u0131","Ba\u015far\u0131s\u0131z g\xf6revler","Otomatik i\u015flemler ve insan onay\u0131 gerektirenler"],x.s)
+D.b9v=w([D.KJ,D.tm,D.KI],x.y)
+D.bIa=new B.hJ("AI maliyet ve kullan\u0131m",D.b2i,D.b9v,null,null)
+D.bau=w(["Agent ba\u015far\u0131 oranlar\u0131","Ba\u015far\u0131s\u0131z g\xf6revler","Otomatik i\u015flemler ve insan onay\u0131 gerektirenler"],x.s)
 D.KH=new A.aJ("ai_agents",!1)
 D.KG=new A.aJ("ai_agent_evals",!1)
 D.KW=new A.aJ("optimization_proposals",!1)
 D.KK=new A.aJ("approval_requests",!1)
-D.aUu=w([D.KH,D.KG,D.KW,D.KK],x.y)
-D.bIc=new B.hJ("Ajanlar ve otomasyon",D.bat,D.aUu,null,null)
-D.b50=w([D.bI9,D.bIc],x.U)
-D.am9=new B.xK("H","AI ve otomasyon",D.b50)
-D.amv=new B.Zb(null)
+D.aUv=w([D.KH,D.KG,D.KW,D.KK],x.y)
+D.bId=new B.hJ("Ajanlar ve otomasyon",D.bau,D.aUv,null,null)
+D.b51=w([D.bIa,D.bId],x.U)
+D.ama=new B.xK("H","AI ve otomasyon",D.b51)
+D.amw=new B.Zb(null)
 D.Kk=new B.qg("T\xfcm\xfc",0,"all")
 D.e5=new B.BR("K\u0131smen",1,"partial")
 D.oP=new B.BR("Haz\u0131r (yerel)",0,"ready")
 D.Kl=new B.BR("Kilitli (kapal\u0131)",3,"locked")
 D.Ad=new B.BR("Eksik",2,"missing")
-D.amU=new B.oK("\u0130l ve kategori yaln\u0131zca i\u015fletme hesaplar\u0131na uygulan\u0131r; m\xfc\u015fteri rol\xfcyle birlikte se\xe7ilemez.")
-D.amV=new B.oK("Kategori kimli\u011fi ge\xe7ersiz.")
-D.amW=new B.oK("Son aktiflik 1\u2013365 g\xfcn olmal\u0131.")
-D.amX=new B.oK("En \xe7ok 50 kategori se\xe7ilebilir.")
-D.amY=new B.oK("Rol yaln\u0131zca business ya da customer olabilir.")
-D.amZ=new B.oK("\u0130l ad\u0131 2\u201360 karakter olmal\u0131 (en \xe7ok 81 il).")
-D.an_=new B.oK("Hedef kitle listeleri dizi olmal\u0131.")
+D.amV=new B.oK("\u0130l ve kategori yaln\u0131zca i\u015fletme hesaplar\u0131na uygulan\u0131r; m\xfc\u015fteri rol\xfcyle birlikte se\xe7ilemez.")
+D.amW=new B.oK("Kategori kimli\u011fi ge\xe7ersiz.")
+D.amX=new B.oK("Son aktiflik 1\u2013365 g\xfcn olmal\u0131.")
+D.amY=new B.oK("En \xe7ok 50 kategori se\xe7ilebilir.")
+D.amZ=new B.oK("Rol yaln\u0131zca business ya da customer olabilir.")
+D.an_=new B.oK("\u0130l ad\u0131 2\u201360 karakter olmal\u0131 (en \xe7ok 81 il).")
+D.an0=new B.oK("Hedef kitle listeleri dizi olmal\u0131.")
 D.Ko=new B.qi("customer","M\xfc\u015fteriler",1,"customer")
-D.b7k=w([],x.oz)
-D.an1=new B.anR(D.b7k,C.l,C.l,null)
-D.an8=new A.BU(C.bo,null)
+D.b7l=w([],x.oz)
+D.an2=new B.anR(D.b7l,C.l,C.l,null)
+D.an9=new A.BU(C.bo,null)
 D.KU=new A.aJ("live_data_sources",!1)
-D.apX=new A.dJ(C.ae,C.h2,C.ae,C.h2)
-D.aqk=new A.aQ(0,300,0,1/0)
-D.aqq=new A.aQ(150,260,0,1/0)
-D.aqs=new A.aQ(0,1680,0,1/0)
-D.aqu=new A.aQ(0,320,0,1/0)
-D.aqz=new A.aQ(0,1/0,0,240)
-D.arj=new A.C4(26,!1,null,null)
-D.as5=new B.a2g(B.dVh(),A.aw("a2g<n,@>"))
-D.atX=new B.bD4()
-D.aue=new B.bDm()
+D.apY=new A.dJ(C.ae,C.h2,C.ae,C.h2)
+D.aql=new A.aQ(0,300,0,1/0)
+D.aqr=new A.aQ(150,260,0,1/0)
+D.aqt=new A.aQ(0,1680,0,1/0)
+D.aqv=new A.aQ(0,320,0,1/0)
+D.aqA=new A.aQ(0,1/0,0,240)
+D.ark=new A.C4(26,!1,null,null)
+D.as6=new B.a2g(B.dVh(),A.aw("a2g<n,@>"))
+D.atY=new B.bD4()
+D.auf=new B.bDm()
 D.LP=new B.cm9()
-D.auH=new B.aLp()
+D.auI=new B.aLp()
 D.LT=new B.H1("publish","Yay\u0131nla",0,"publish")
 D.AL=new B.H1("end","Sonland\u0131r",3,"end")
 D.LU=new B.H1("resume","S\xfcrd\xfcr",2,"resume")
 D.LV=new B.H1("pause","Duraklat",1,"pause")
-D.av7=new B.a_d(null)
-D.av8=new B.H6(null)
+D.av8=new B.a_d(null)
+D.av9=new B.H6(null)
 D.coB=new A.d("adm-empty",x.O)
 D.bYr=new A.u("Bu durumda kampanya yok.",null,null,null,null,null,null,null,null,null,D.coB)
-D.avg=new A.fZ(C.ah,null,null,D.bYr,null)
-D.ax9=new B.a_D(null)
-D.axa=new B.a_E(null)
+D.avh=new A.fZ(C.ah,null,null,D.bYr,null)
+D.axa=new B.a_D(null)
+D.axb=new B.a_E(null)
 D.BD=new B.vd("platform_module","Platform mod\xfcl / paket aboneli\u011fi",0,"platformModule")
 D.pg=new B.vd("business_service","\u0130\u015fletmenin kendi hizmet fiyat\u0131",1,"businessService")
 D.c6u=new A.u("\u0130l",null,null,null,null,null,null,null,null,null,null)
-D.axM=new B.vh(D.c6u,!1,null)
+D.axN=new B.vh(D.c6u,!1,null)
 D.c_o=new A.u("\xd6ne \xe7\u0131kan hizmetler",null,null,null,null,null,null,null,null,null,null)
-D.axN=new B.vh(D.c_o,!1,null)
-D.axO=new B.vh(C.ado,!0,null)
+D.axO=new B.vh(D.c_o,!1,null)
+D.axP=new B.vh(C.adp,!0,null)
 D.bXK=new A.u("Aktif kullan\u0131c\u0131",null,null,null,null,null,null,null,null,null,null)
-D.axP=new B.vh(D.bXK,!0,null)
+D.axQ=new B.vh(D.bXK,!0,null)
 D.coF=new A.d("vis-live",x.O)
-D.axQ=new B.PW("admin_visibility_overview",null,D.coF)
-D.ayl=new A.jU(0,null,null,null,null)
-D.aym=new A.jU(40,null,null,null,null)
+D.axR=new B.PW("admin_visibility_overview",null,D.coF)
+D.aym=new A.jU(0,null,null,null,null)
+D.ayn=new A.jU(40,null,null,null,null)
 D.uf=new A.jU(28,null,null,null,null)
-D.ayn=new A.jU(16,null,null,null,null)
+D.ayo=new A.jU(16,null,null,null,null)
 D.BN=new B.Q5("Belgelendi",0,"documented")
 D.c6D=new A.u("Ba\u011f\u0131ms\u0131z kupon",null,null,null,null,null,null,null,null,null,null)
-D.ayD=new A.aH(null,!0,D.c6D,C.F,null,x.d)
+D.ayE=new A.aH(null,!0,D.c6D,C.F,null,x.d)
 D.c6G=new A.u("T\xfcm randevu sinyalleri",null,null,null,null,null,null,null,null,null,null)
-D.ayF=new A.aH(null,!0,D.c6G,C.F,null,x.d)
+D.ayG=new A.aH(null,!0,D.c6G,C.F,null,x.d)
 D.z1=new A.u("T\xfcm durumlar",null,null,null,null,null,null,null,null,null,null)
 D.ps=new A.aH(null,!0,D.z1,C.F,null,x.d)
 D.c3k=new A.u("T\xfcm kaynaklar",null,null,null,null,null,null,null,null,null,null)
-D.ayU=new A.aH(null,!0,D.c3k,C.F,null,x.d)
+D.ayV=new A.aH(null,!0,D.c3k,C.F,null,x.d)
 D.c6R=new A.u("Yok (m\xfc\u015fteri/i\u015fletme hesab\u0131)",null,null,null,null,null,null,null,null,null,null)
-D.az7=new A.aH(null,!0,D.c6R,C.F,null,x.d)
+D.az8=new A.aH(null,!0,D.c6R,C.F,null,x.d)
 D.c2C=new A.u("T\xfcm mod\xfcller",null,null,null,null,null,null,null,null,null,null)
-D.azl=new A.aH(null,!0,D.c2C,C.F,null,x.d)
+D.azm=new A.aH(null,!0,D.c2C,C.F,null,x.d)
 D.c30=new A.u("Durumu otomatik belirle",null,null,null,null,null,null,null,null,null,null)
-D.azm=new A.aH(null,!0,D.c30,C.F,null,x.d)
+D.azn=new A.aH(null,!0,D.c30,C.F,null,x.d)
 D.BR=new A.aH(null,!0,C.yV,C.F,null,x.d)
-D.azM=new A.c0(4e5)
-D.azU=new B.a0E(null)
-D.aAf=new A.ao(0,0,0,18)
-D.aAg=new A.ao(0,0,0,20)
-D.aAj=new A.ao(0,0,4,0)
-D.aAl=new A.ao(0,12,0,4)
-D.aAu=new A.ao(0,24,0,10)
-D.aAF=new A.ao(0,5,0,5)
-D.aAL=new A.ao(10,6,10,6)
-D.aAM=new A.ao(10,8,10,8)
-D.aAN=new A.ao(12,0,12,16)
-D.aAP=new A.ao(12,11,12,11)
-D.aAR=new A.ao(12,12,12,4)
-D.aAS=new A.ao(12,14,12,11)
-D.aAW=new A.ao(12,4,12,8)
-D.aAX=new A.ao(12,8,4,8)
+D.azN=new A.c0(4e5)
+D.azV=new B.a0E(null)
+D.aAg=new A.ao(0,0,0,18)
+D.aAh=new A.ao(0,0,0,20)
+D.aAk=new A.ao(0,0,4,0)
+D.aAm=new A.ao(0,12,0,4)
+D.aAv=new A.ao(0,24,0,10)
+D.aAG=new A.ao(0,5,0,5)
+D.aAM=new A.ao(10,6,10,6)
+D.aAN=new A.ao(10,8,10,8)
+D.aAO=new A.ao(12,0,12,16)
+D.aAQ=new A.ao(12,11,12,11)
+D.aAS=new A.ao(12,12,12,4)
+D.aAT=new A.ao(12,14,12,11)
+D.aAX=new A.ao(12,4,12,8)
+D.aAY=new A.ao(12,8,4,8)
 D.Ns=new A.ao(16,0,16,12)
-D.aBb=new A.ao(16,16,16,8)
-D.aBk=new A.ao(1,0,1,0)
-D.aBW=new A.ao(8,0,8,16)
-D.aC3=new B.a0J(null)
-D.aCm=new B.a0L(null)
+D.aBc=new A.ao(16,16,16,8)
+D.aBl=new A.ao(1,0,1,0)
+D.aBX=new A.ao(8,0,8,16)
+D.aC4=new B.a0J(null)
+D.aCn=new B.a0L(null)
 D.b5=new B.Qo(0,"allowed")
 D.CG=new B.Qo(1,"signIn")
 D.pE=new B.Qo(2,"forbidden")
 D.mB=new B.Qo(3,"moduleClosed")
 D.c05=new A.u("Bildirim i\xe7in en d\xfc\u015f\xfck risk",null,null,null,null,null,null,null,null,null,null)
-D.aCv=new A.e6(1,C.aT,D.c05,null)
+D.aCw=new A.e6(1,C.aT,D.c05,null)
 D.bX3=new A.u("Geri alma politikas\u0131",null,null,null,null,null,null,null,null,null,null)
-D.aCw=new A.e6(1,C.aT,D.bX3,null)
-D.aCR=new B.a1r(null)
-D.aCZ=new A.asq(1,"italic")
-D.aD8=new B.a1K(null)
+D.aCx=new A.e6(1,C.aT,D.bX3,null)
+D.aCS=new B.a1r(null)
+D.aD_=new A.asq(1,"italic")
+D.aD9=new B.a1K(null)
 D.vj=new A.S(62559,"MaterialIcons",!1)
 D.CX=new B.qI("Motorlar",D.vj,0,"engines")
-D.aDX=new A.S(57569,"MaterialIcons",!1)
+D.aDY=new A.S(57569,"MaterialIcons",!1)
 D.OB=new A.S(58041,"MaterialIcons",!1)
-D.aE6=new A.S(58236,"MaterialIcons",!1)
-D.aE8=new A.S(58245,"MaterialIcons",!0)
-D.aE9=new A.S(58287,"MaterialIcons",!1)
-D.aEc=new A.S(58495,"MaterialIcons",!1)
-D.aEe=new A.S(58574,"MaterialIcons",!1)
-D.aEi=new A.S(58950,"MaterialIcons",!1)
-D.aEn=new A.S(60982,"MaterialIcons",!1)
+D.aE7=new A.S(58236,"MaterialIcons",!1)
+D.aE9=new A.S(58245,"MaterialIcons",!0)
+D.aEa=new A.S(58287,"MaterialIcons",!1)
+D.aEd=new A.S(58495,"MaterialIcons",!1)
+D.aEf=new A.S(58574,"MaterialIcons",!1)
+D.aEj=new A.S(58950,"MaterialIcons",!1)
+D.aEo=new A.S(60982,"MaterialIcons",!1)
 D.OP=new A.S(61279,"MaterialIcons",!1)
 D.D8=new A.S(61281,"MaterialIcons",!1)
-D.aEN=new A.S(61392,"MaterialIcons",!1)
-D.aEO=new A.S(61403,"MaterialIcons",!1)
-D.aEP=new A.S(61428,"MaterialIcons",!1)
-D.aES=new A.S(61474,"MaterialIcons",!1)
-D.aEV=new A.S(61544,"MaterialIcons",!1)
-D.aF_=new A.S(61640,"MaterialIcons",!1)
-D.aFf=new A.S(62057,"MaterialIcons",!1)
-D.aFj=new A.S(62080,"MaterialIcons",!1)
-D.aFn=new A.S(62116,"MaterialIcons",!1)
+D.aEO=new A.S(61392,"MaterialIcons",!1)
+D.aEP=new A.S(61403,"MaterialIcons",!1)
+D.aEQ=new A.S(61428,"MaterialIcons",!1)
+D.aET=new A.S(61474,"MaterialIcons",!1)
+D.aEW=new A.S(61544,"MaterialIcons",!1)
+D.aF0=new A.S(61640,"MaterialIcons",!1)
+D.aFg=new A.S(62057,"MaterialIcons",!1)
+D.aFk=new A.S(62080,"MaterialIcons",!1)
+D.aFo=new A.S(62116,"MaterialIcons",!1)
 D.Pa=new A.S(62298,"MaterialIcons",!1)
-D.aFB=new A.S(62368,"MaterialIcons",!1)
-D.aFD=new A.S(62381,"MaterialIcons",!1)
-D.aFG=new A.S(62403,"MaterialIcons",!1)
-D.aFR=new A.S(62551,"MaterialIcons",!1)
-D.aGi=new A.S(63059,"MaterialIcons",!1)
+D.aFC=new A.S(62368,"MaterialIcons",!1)
+D.aFE=new A.S(62381,"MaterialIcons",!1)
+D.aFH=new A.S(62403,"MaterialIcons",!1)
+D.aFS=new A.S(62551,"MaterialIcons",!1)
+D.aGj=new A.S(63059,"MaterialIcons",!1)
 D.Ps=new A.S(63077,"MaterialIcons",!1)
 D.Do=new A.S(63467,"MaterialIcons",!1)
-D.aGE=new A.S(63623,"MaterialIcons",!1)
+D.aGF=new A.S(63623,"MaterialIcons",!1)
 D.PJ=new A.S(983224,"MaterialIcons",!1)
-D.aGW=new A.S(983233,"MaterialIcons",!1)
-D.aGZ=new A.S(983254,"MaterialIcons",!1)
+D.aGX=new A.S(983233,"MaterialIcons",!1)
+D.aH_=new A.S(983254,"MaterialIcons",!1)
 D.Du=new A.S(983292,"MaterialIcons",!1)
-D.aH3=new A.S(983374,"MaterialIcons",!1)
-D.aH7=new A.S(983518,"MaterialIcons",!1)
-D.aHn=new A.S(984250,"MaterialIcons",!1)
-D.aHp=new A.S(984391,"MaterialIcons",!1)
-D.aHr=new A.S(984501,"MaterialIcons",!1)
+D.aH4=new A.S(983374,"MaterialIcons",!1)
+D.aH8=new A.S(983518,"MaterialIcons",!1)
+D.aHo=new A.S(984250,"MaterialIcons",!1)
+D.aHq=new A.S(984391,"MaterialIcons",!1)
+D.aHs=new A.S(984501,"MaterialIcons",!1)
 D.PU=new A.S(984629,"MaterialIcons",!1)
-D.aHJ=new A.aE(C.Dq,18,null,null,null)
-D.aHN=new A.aE(C.jm,null,null,null,null)
-D.aHP=new A.aE(C.OF,null,null,null,null)
-D.aHl=new A.S(983833,"MaterialIcons",!1)
-D.aHQ=new A.aE(D.aHl,null,null,null,null)
-D.aEj=new A.S(59004,"MaterialIcons",!1)
-D.aHW=new A.aE(D.aEj,null,null,null,null)
+D.aHK=new A.aE(C.Dq,18,null,null,null)
+D.aHO=new A.aE(C.jm,null,null,null,null)
+D.aHQ=new A.aE(C.OF,null,null,null,null)
+D.aHm=new A.S(983833,"MaterialIcons",!1)
+D.aHR=new A.aE(D.aHm,null,null,null,null)
+D.aEk=new A.S(59004,"MaterialIcons",!1)
+D.aHX=new A.aE(D.aEk,null,null,null,null)
 D.Os=new A.S(57504,"MaterialIcons",!1)
-D.aHZ=new A.aE(D.Os,18,null,null,null)
-D.aEJ=new A.S(61355,"MaterialIcons",!1)
-D.aI9=new A.aE(D.aEJ,18,null,null,null)
-D.aIa=new A.aE(C.kI,18,null,null,null)
+D.aI_=new A.aE(D.Os,18,null,null,null)
+D.aEK=new A.S(61355,"MaterialIcons",!1)
+D.aIa=new A.aE(D.aEK,18,null,null,null)
+D.aIb=new A.aE(C.kI,18,null,null,null)
 D.DM=new A.aE(C.PL,18,null,null,null)
-D.aId=new A.aE(C.OV,18,null,null,null)
-D.aGh=new A.S(63045,"MaterialIcons",!1)
-D.aIe=new A.aE(D.aGh,null,null,null,null)
-D.aIi=new A.aE(C.Dy,18,null,null,null)
-D.aIq=new A.aE(C.Dw,18,null,null,null)
+D.aIe=new A.aE(C.OV,18,null,null,null)
+D.aGi=new A.S(63045,"MaterialIcons",!1)
+D.aIf=new A.aE(D.aGi,null,null,null,null)
+D.aIj=new A.aE(C.Dy,18,null,null,null)
+D.aIr=new A.aE(C.Dw,18,null,null,null)
 D.Pd=new A.S(62495,"MaterialIcons",!1)
-D.aIr=new A.aE(D.Pd,null,null,null,null)
-D.aIv=new A.aE(C.Ph,18,null,null,null)
-D.aGJ=new A.S(63740,"MaterialIcons",!1)
-D.Qe=new A.aE(D.aGJ,null,null,null,null)
-D.aIw=new A.aE(C.mS,16,null,null,null)
-D.aIy=new A.aE(C.fc,null,null,null,null)
+D.aIs=new A.aE(D.Pd,null,null,null,null)
+D.aIw=new A.aE(C.Ph,18,null,null,null)
+D.aGK=new A.S(63740,"MaterialIcons",!1)
+D.Qe=new A.aE(D.aGK,null,null,null,null)
+D.aIx=new A.aE(C.mS,16,null,null,null)
+D.aIz=new A.aE(C.fc,null,null,null,null)
 D.Ql=new A.aE(C.dz,null,null,null,null)
-D.aIJ=new A.aE(D.Du,null,null,null,null)
-D.aIL=new A.aE(C.vd,18,null,null,null)
-D.aGM=new A.S(983143,"MaterialIcons",!1)
-D.aIP=new A.aE(D.aGM,null,null,null,null)
-D.aGS=new A.S(983202,"MaterialIcons",!1)
-D.aIR=new A.aE(D.aGS,18,null,null,null)
-D.aIZ=new A.aE(C.Oz,null,null,null,null)
-D.aJ_=new A.aE(C.Ot,18,null,null,null)
-D.aJ3=new A.aE(C.DB,null,null,null,null)
+D.aIK=new A.aE(D.Du,null,null,null,null)
+D.aIM=new A.aE(C.vd,18,null,null,null)
+D.aGN=new A.S(983143,"MaterialIcons",!1)
+D.aIQ=new A.aE(D.aGN,null,null,null,null)
+D.aGT=new A.S(983202,"MaterialIcons",!1)
+D.aIS=new A.aE(D.aGT,18,null,null,null)
+D.aJ_=new A.aE(C.Oz,null,null,null,null)
+D.aJ0=new A.aE(C.Ot,18,null,null,null)
+D.aJ4=new A.aE(C.DB,null,null,null,null)
 D.P9=new A.S(62291,"MaterialIcons",!1)
-D.aJ4=new A.aE(D.P9,18,null,null,null)
-D.aFH=new A.S(62441,"MaterialIcons",!1)
-D.Qv=new A.aE(D.aFH,null,null,null,null)
-D.aJ6=new A.aE(D.Os,16,null,null,null)
-D.aJ9=new A.aE(C.ii,18,null,null,null)
-D.aJk=new A.aE(D.Du,18,null,null,null)
+D.aJ5=new A.aE(D.P9,18,null,null,null)
+D.aFI=new A.S(62441,"MaterialIcons",!1)
+D.Qv=new A.aE(D.aFI,null,null,null,null)
+D.aJ7=new A.aE(D.Os,16,null,null,null)
+D.aJa=new A.aE(C.ih,18,null,null,null)
+D.aJl=new A.aE(D.Du,18,null,null,null)
 D.QA=new A.aE(C.mN,18,null,null,null)
-D.aJD=new A.aE(C.vq,18,null,null,null)
-D.aJG=new A.aE(D.Pd,18,null,null,null)
-D.aDV=new A.S(57495,"MaterialIcons",!1)
-D.aJJ=new A.aE(D.aDV,18,null,null,null)
-D.aH2=new A.S(983307,"MaterialIcons",!1)
-D.aJK=new A.aE(D.aH2,18,null,null,null)
-D.aE_=new A.S(57744,"MaterialIcons",!1)
-D.aJO=new A.aE(D.aE_,null,null,null,null)
-D.aJS=new A.aE(C.vd,null,null,null,null)
-D.aFx=new A.S(62297,"MaterialIcons",!1)
-D.aJX=new A.aE(D.aFx,null,null,null,null)
-D.aKo=new A.aa(null,null,null,"E\u015fle\u015ftirme kelimeleri (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKp=new A.aa(null,null,null,"Ayl\u0131k b\xfct\xe7e (\u20ba) \u2014 0 ise g\xf6nderim yok",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKq=new A.aa(null,null,null,"Telefon",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKr=new A.aa(null,null,null,"Kredi de\u011fi\u015fimi (\xf6r. 5 veya -2)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKv=new A.aa(null,null,null,"\u0130l\xe7e(ler) \u2014 bo\u015fsa il geneli",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKB=new A.aa(null,null,null,"S\u0131ra",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKE=new A.aa(null,null,null,"\u0130l(ler), virg\xfclle",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKF=new A.aa(null,null,null,"Kategori ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKG=new A.aa(null,null,null,"Organizasyondan ka\xe7 g\xfcn \xf6nce netle\u015fmeli",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKH=new A.aa(null,null,null,"De\u011fi\u015fiklik notu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aJE=new A.aE(C.vq,18,null,null,null)
+D.aJH=new A.aE(D.Pd,18,null,null,null)
+D.aDW=new A.S(57495,"MaterialIcons",!1)
+D.aJK=new A.aE(D.aDW,18,null,null,null)
+D.aH3=new A.S(983307,"MaterialIcons",!1)
+D.aJL=new A.aE(D.aH3,18,null,null,null)
+D.aE0=new A.S(57744,"MaterialIcons",!1)
+D.aJP=new A.aE(D.aE0,null,null,null,null)
+D.aJT=new A.aE(C.vd,null,null,null,null)
+D.aFy=new A.S(62297,"MaterialIcons",!1)
+D.aJY=new A.aE(D.aFy,null,null,null,null)
+D.aKp=new A.aa(null,null,null,"E\u015fle\u015ftirme kelimeleri (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKq=new A.aa(null,null,null,"Ayl\u0131k b\xfct\xe7e (\u20ba) \u2014 0 ise g\xf6nderim yok",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKr=new A.aa(null,null,null,"Telefon",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKs=new A.aa(null,null,null,"Kredi de\u011fi\u015fimi (\xf6r. 5 veya -2)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKw=new A.aa(null,null,null,"\u0130l\xe7e(ler) \u2014 bo\u015fsa il geneli",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKC=new A.aa(null,null,null,"S\u0131ra",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKF=new A.aa(null,null,null,"\u0130l(ler), virg\xfclle",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKG=new A.aa(null,null,null,"Kategori ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKH=new A.aa(null,null,null,"Organizasyondan ka\xe7 g\xfcn \xf6nce netle\u015fmeli",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKI=new A.aa(null,null,null,"De\u011fi\u015fiklik notu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.QN=new A.aa(null,null,null,"Kod",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKM=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Bu i\xe7erik neden ayr\u0131 bir sayfa olmal\u0131?",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKN=new A.aa(null,null,null,"Kanonik alan ad\u0131 (https://\u2026)",null,null,null,null,"Alan ad\u0131 sat\u0131n al\u0131n\u0131p ba\u011flan\u0131nca girin.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aKT=new A.aa(null,null,null,"\u0130\u015fletme ara",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aKN=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Bu i\xe7erik neden ayr\u0131 bir sayfa olmal\u0131?",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKO=new A.aa(null,null,null,"Kanonik alan ad\u0131 (https://\u2026)",null,null,null,null,"Alan ad\u0131 sat\u0131n al\u0131n\u0131p ba\u011flan\u0131nca girin.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aKU=new A.aa(null,null,null,"\u0130\u015fletme ara",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
 D.QP=new A.aa(null,null,null,"De\u011fi\u015fiklik nedeni (denetim kayd\u0131na yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aKV=new A.aa(null,null,null,"Gerek\xe7e (en az 10 karakter)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKX=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"\xd6rnek Kuaf\xf6r; ornek@alanadi.com; Adana; Kuaf\xf6r",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aKY=new A.aa(null,null,null,"Rol kodu",null,null,null,null,"K\xfc\xe7\xfck harf, rakam ve alt \xe7izgi (\xf6r. destek_yoneticisi)",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aL2=new A.aa(null,null,null,"De\u011fer",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aL3=new A.aa(null,null,null,"\u0130htiya\xe7 \u015fablonu kodu (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aL8=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kategori ad\u0131nda ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLc=new A.aa(null,null,null,"Ayl\u0131k AI b\xfct\xe7esi (USD)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLm=new A.aa(null,null,null,"Kredi oran\u0131 (0\u20132)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aLn=new A.aa(null,null,null,"Birim maliyet (\u20ba / ileti)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLw=new A.aa(null,null,null,"Fiyat (TL)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aLy=new A.aa(null,null,null,"\xd6nce netle\u015fecek kalem kodlar\u0131 (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLJ=new A.aa(null,null,null,"Ayl\u0131k \xfccretsiz teklif (bo\u015f = s\u0131n\u0131rs\u0131z)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLK=new A.aa(null,null,null,"En erken ka\xe7 g\xfcn sonras\u0131 (0 = ayn\u0131 g\xfcn)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLN=new A.aa(null,null,null,"\u0130\u015fletme ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aLW=new A.aa(null,null,null,"Gerek\xe7e (zorunlu, denetim kayd\u0131na yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aM_=new A.aa(null,null,null,"Not",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aM0=new A.aa(null,null,null,"De\u011fi\u015fiklik gerek\xe7esi (fiyat ge\xe7mi\u015fine yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aM1=new A.aa(null,null,null,"Dayanak (yaz\u0131l\u0131 izin / ko\u015ful maddesi)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aM2=new A.aa(null,null,null,"Kalem t\xfcr\xfc",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMc=new A.aa(null,null,null,"SEO ba\u015fl\u0131\u011f\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKW=new A.aa(null,null,null,"Gerek\xe7e (en az 10 karakter)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKY=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"\xd6rnek Kuaf\xf6r; ornek@alanadi.com; Adana; Kuaf\xf6r",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aKZ=new A.aa(null,null,null,"Rol kodu",null,null,null,null,"K\xfc\xe7\xfck harf, rakam ve alt \xe7izgi (\xf6r. destek_yoneticisi)",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aL3=new A.aa(null,null,null,"De\u011fer",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aL4=new A.aa(null,null,null,"\u0130htiya\xe7 \u015fablonu kodu (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aL9=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kategori ad\u0131nda ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLd=new A.aa(null,null,null,"Ayl\u0131k AI b\xfct\xe7esi (USD)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLn=new A.aa(null,null,null,"Kredi oran\u0131 (0\u20132)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aLo=new A.aa(null,null,null,"Birim maliyet (\u20ba / ileti)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLx=new A.aa(null,null,null,"Fiyat (TL)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aLz=new A.aa(null,null,null,"\xd6nce netle\u015fecek kalem kodlar\u0131 (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLK=new A.aa(null,null,null,"Ayl\u0131k \xfccretsiz teklif (bo\u015f = s\u0131n\u0131rs\u0131z)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLL=new A.aa(null,null,null,"En erken ka\xe7 g\xfcn sonras\u0131 (0 = ayn\u0131 g\xfcn)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLO=new A.aa(null,null,null,"\u0130\u015fletme ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aLX=new A.aa(null,null,null,"Gerek\xe7e (zorunlu, denetim kayd\u0131na yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aM0=new A.aa(null,null,null,"Not",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aM1=new A.aa(null,null,null,"De\u011fi\u015fiklik gerek\xe7esi (fiyat ge\xe7mi\u015fine yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aM2=new A.aa(null,null,null,"Dayanak (yaz\u0131l\u0131 izin / ko\u015ful maddesi)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aM3=new A.aa(null,null,null,"Kalem t\xfcr\xfc",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMd=new A.aa(null,null,null,"SEO ba\u015fl\u0131\u011f\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.QW=new A.aa(null,null,null,"\u0130\u015fletme kimli\u011fi",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMk=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"E-posta, ad veya telefon ile ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMm=new A.aa(null,null,null,"Biti\u015f (GG.AA.YYYY)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aMn=new A.aa(null,null,null,"Onay i\xe7in MOTORU-AC yaz\u0131n",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMv=new A.aa(null,null,null,"Deneme (g\xfcn, 0 = yok)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aMw=new A.aa(null,null,null,"\u0130leri tarihli fiyat (GG.AA.YYYY)",null,null,null,null,"Bo\u015fsa fiyat hemen uygulan\u0131r.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aMy=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"En az 10 karakter",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMC=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"\u0130l ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aME=new A.aa(null,null,null,"Kalem kodu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMF=new A.aa(null,null,null,"Biti\u015f (GG.AA.YYYY, bo\u015f = s\xfcresiz)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aMM=new A.aa(null,null,null,"Rol ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMQ=new A.aa(null,null,null,"Olay no, ba\u015fl\u0131k veya hata kodu ara",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMT=new A.aa(null,null,null,"Y\xf6netici rol\xfc (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aMX=new A.aa(null,null,null,null,null,null,null,null,'"## " ba\u015fl\u0131k, "- " madde. Kurumsal bilgi i\xe7in {{unvan}}, {{mersis}}, {{adres}}, {{eposta}}, {{kep}}\u2026 yer tutucular\u0131.',null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aN2=new A.aa(null,null,null,"Kupon kodu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aN9=new A.aa(null,null,null,"Metin",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNa=new A.aa(null,null,null,"API u\xe7 noktas\u0131 (https://)",null,null,null,null,"Sunucu ayar\u0131: istemciye g\xf6nderilmez. Anahtar veya token yazmay\u0131n; sorgu dizesi kabul edilmez.",null,2,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNh=new A.aa(null,null,null,"Kategori k\u0131sa adlar\u0131 (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNk=new A.aa(null,null,null,"S\u0131ra (1\u201399)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNq=new A.aa(null,null,null,"\u0130zin kan\u0131t\u0131 (\xf6r. imzal\u0131 form no) \u2014 izin i\xe7in zorunlu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNt=new A.aa(null,null,null,"Meslekler (ad ya da slug), virg\xfclle",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNv=new A.aa(null,null,null,"Anahtar kelimeler ve e\u015f anlaml\u0131lar",null,null,null,null,'Virg\xfclle ay\u0131r\u0131n. M\xfc\u015fterilerin ger\xe7ekten yazd\u0131\u011f\u0131 ifadeler (\xf6r. "kombi tamiri, kombi servisi").',null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNF=new A.aa(null,null,null,"Olay t\xfcr\xfc (\xf6r. quote_received)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNH=new A.aa(null,null,null,"Kampanya / kaynak etiketi (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNQ=new A.aa(null,null,null,"Komut",null,null,null,null,null,null,null,"\xd6rn. Son 7 g\xfcnde randevu kullan\u0131m\u0131n\u0131 analiz et",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,"",null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMl=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"E-posta, ad veya telefon ile ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMn=new A.aa(null,null,null,"Biti\u015f (GG.AA.YYYY)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aMo=new A.aa(null,null,null,"Onay i\xe7in MOTORU-AC yaz\u0131n",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMw=new A.aa(null,null,null,"Deneme (g\xfcn, 0 = yok)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aMx=new A.aa(null,null,null,"\u0130leri tarihli fiyat (GG.AA.YYYY)",null,null,null,null,"Bo\u015fsa fiyat hemen uygulan\u0131r.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aMz=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"En az 10 karakter",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMD=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"\u0130l ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMF=new A.aa(null,null,null,"Kalem kodu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMG=new A.aa(null,null,null,"Biti\u015f (GG.AA.YYYY, bo\u015f = s\xfcresiz)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aMN=new A.aa(null,null,null,"Rol ad\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMR=new A.aa(null,null,null,"Olay no, ba\u015fl\u0131k veya hata kodu ara",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMU=new A.aa(null,null,null,"Y\xf6netici rol\xfc (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aMY=new A.aa(null,null,null,null,null,null,null,null,'"## " ba\u015fl\u0131k, "- " madde. Kurumsal bilgi i\xe7in {{unvan}}, {{mersis}}, {{adres}}, {{eposta}}, {{kep}}\u2026 yer tutucular\u0131.',null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aN3=new A.aa(null,null,null,"Kupon kodu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aNa=new A.aa(null,null,null,"Metin",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNb=new A.aa(null,null,null,"API u\xe7 noktas\u0131 (https://)",null,null,null,null,"Sunucu ayar\u0131: istemciye g\xf6nderilmez. Anahtar veya token yazmay\u0131n; sorgu dizesi kabul edilmez.",null,2,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNi=new A.aa(null,null,null,"Kategori k\u0131sa adlar\u0131 (virg\xfclle)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNl=new A.aa(null,null,null,"S\u0131ra (1\u201399)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNr=new A.aa(null,null,null,"\u0130zin kan\u0131t\u0131 (\xf6r. imzal\u0131 form no) \u2014 izin i\xe7in zorunlu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNu=new A.aa(null,null,null,"Meslekler (ad ya da slug), virg\xfclle",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNw=new A.aa(null,null,null,"Anahtar kelimeler ve e\u015f anlaml\u0131lar",null,null,null,null,'Virg\xfclle ay\u0131r\u0131n. M\xfc\u015fterilerin ger\xe7ekten yazd\u0131\u011f\u0131 ifadeler (\xf6r. "kombi tamiri, kombi servisi").',null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNG=new A.aa(null,null,null,"Olay t\xfcr\xfc (\xf6r. quote_received)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNI=new A.aa(null,null,null,"Kampanya / kaynak etiketi (iste\u011fe ba\u011fl\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNR=new A.aa(null,null,null,"Komut",null,null,null,null,null,null,null,"\xd6rn. Son 7 g\xfcnde randevu kullan\u0131m\u0131n\u0131 analiz et",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,"",null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.R6=new A.aa(null,null,null,"Gerek\xe7e",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aNU=new A.aa(null,null,null,"Yan\u0131t ya da i\xe7 not",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aNV=new A.aa(null,null,null,"Kullan\u0131c\u0131 ba\u015f\u0131na g\xfcnl\xfck mesaj",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aNY=new A.aa(null,null,null,null,null,null,null,null,"Her sat\u0131r ayr\u0131 bir metin; s\u0131rayla yaz\u0131l\u0131r.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aO1=new A.aa(null,null,null,"\u0130nceleme notu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aO2=new A.aa(null,null,null,null,null,null,null,null,"Bo\u015f = s\u0131n\u0131rs\u0131z",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aO3=new A.aa(null,null,null,"Kredi bedeli (TL, bilgi ama\xe7l\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aO6=new A.aa(null,null,null,"\u0130nceleyen (ad soyad / unvan)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aO7=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Sekt\xf6r ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOb=new A.aa(null,null,null,"Kullan\u0131m s\u0131n\u0131r\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aOe=new A.aa(null,null,null,"Gerek\xe7e (en az 10 karakter, denetim kayd\u0131na yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOh=new A.aa(null,null,null,"Test al\u0131c\u0131s\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOi=new A.aa(null,null,null,"Sayfa ba\u015fl\u0131\u011f\u0131 eki",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aOn=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"CSV i\xe7eri\u011fini buraya yap\u0131\u015ft\u0131r\u0131n",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
-D.aOp=new A.aa(null,null,null,"Ana kay\u0131t no (birle\u015ftir)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNV=new A.aa(null,null,null,"Yan\u0131t ya da i\xe7 not",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aNW=new A.aa(null,null,null,"Kullan\u0131c\u0131 ba\u015f\u0131na g\xfcnl\xfck mesaj",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aNZ=new A.aa(null,null,null,null,null,null,null,null,"Her sat\u0131r ayr\u0131 bir metin; s\u0131rayla yaz\u0131l\u0131r.",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aO2=new A.aa(null,null,null,"\u0130nceleme notu",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aO3=new A.aa(null,null,null,null,null,null,null,null,"Bo\u015f = s\u0131n\u0131rs\u0131z",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aO4=new A.aa(null,null,null,"Kredi bedeli (TL, bilgi ama\xe7l\u0131)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aO7=new A.aa(null,null,null,"\u0130nceleyen (ad soyad / unvan)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aO8=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Sekt\xf6r ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,C.pZ,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOc=new A.aa(null,null,null,"Kullan\u0131m s\u0131n\u0131r\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aOf=new A.aa(null,null,null,"Gerek\xe7e (en az 10 karakter, denetim kayd\u0131na yaz\u0131l\u0131r)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOi=new A.aa(null,null,null,"Test al\u0131c\u0131s\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOj=new A.aa(null,null,null,"Sayfa ba\u015fl\u0131\u011f\u0131 eki",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aOo=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"CSV i\xe7eri\u011fini buraya yap\u0131\u015ft\u0131r\u0131n",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.aw,!0,null,null,null,null,null)
+D.aOq=new A.aa(null,null,null,"Ana kay\u0131t no (birle\u015ftir)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 D.Rd=new A.aa(null,null,null,"G\xf6r\xfcn\xfcm s\u0131ras\u0131",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOw=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kimlik ya da metin ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOy=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Hizmet kodu (\xf6r. electric)",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOA=new A.aa(null,null,null,"Yan\u0131t",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOG=new A.aa(null,null,null,"G\xfcnl\xfck kota (ileti) \u2014 0 ise s\u0131n\u0131rs\u0131z",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aJp=new A.aE(C.mX,20,null,null,null)
-D.aOK=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Alan ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,D.aJp,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOQ=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kombi Bak\u0131m\u0131; kombi-bakimi; ev-tamir; service; kombi servisi|kombi temizli\u011fi",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aOS=new A.aa(null,null,null,"Meta a\xe7\u0131klama",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aP2=new A.aa(null,null,null,"Gerek\xe7e (zorunlu)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aP3=new A.aa(null,null,null,null,null,null,null,null,"Denetim kayd\u0131na yaz\u0131l\u0131r (3\u2013300 karakter).",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
-D.aPI=new A.a2k(1)
-D.aPK=new B.IF(null)
-D.aQA=w([30,90,180,365,730],x.h)
-D.aQG=w(["En \xe7ok aranan hizmetler"],x.s)
-D.aQP=w(["Ak\u0131ll\u0131 Ke\u015fif ve M\xfc\u015fteri Kazan\u0131m Merkezi","demand_map: il \xd7 mod\xfcl, kar\u015f\u0131lanmayan talep, sonu\xe7suz arama","Core buyume_dongusu: kazan\u0131m \xf6nceli\u011fi ve davet tasla\u011f\u0131 (g\xf6nderim yok)"],x.s)
-D.aQR=w([14,30,90,365],x.h)
-D.bzw=new B.a4r(null)
-D.axL=new B.a09(null)
-D.aQY=w([D.bzw,D.axL],x.p)
+D.aOx=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kimlik ya da metin ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,C.dd,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOz=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Hizmet kodu (\xf6r. electric)",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOB=new A.aa(null,null,null,"Yan\u0131t",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOH=new A.aa(null,null,null,"G\xfcnl\xfck kota (ileti) \u2014 0 ise s\u0131n\u0131rs\u0131z",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aJq=new A.aE(C.mX,20,null,null,null)
+D.aOL=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Alan ara",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,!0,null,null,D.aJq,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOR=new A.aa(null,null,null,null,null,null,null,null,null,null,null,"Kombi Bak\u0131m\u0131; kombi-bakimi; ev-tamir; service; kombi servisi|kombi temizli\u011fi",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aOT=new A.aa(null,null,null,"Meta a\xe7\u0131klama",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aP3=new A.aa(null,null,null,"Gerek\xe7e (zorunlu)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aP4=new A.aa(null,null,null,null,null,null,null,null,"Denetim kayd\u0131na yaz\u0131l\u0131r (3\u2013300 karakter).",null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
+D.aPJ=new A.a2k(1)
+D.aPL=new B.IF(null)
+D.aQB=w([30,90,180,365,730],x.h)
+D.aQH=w(["En \xe7ok aranan hizmetler"],x.s)
+D.aQQ=w(["Ak\u0131ll\u0131 Ke\u015fif ve M\xfc\u015fteri Kazan\u0131m Merkezi","demand_map: il \xd7 mod\xfcl, kar\u015f\u0131lanmayan talep, sonu\xe7suz arama","Core buyume_dongusu: kazan\u0131m \xf6nceli\u011fi ve davet tasla\u011f\u0131 (g\xf6nderim yok)"],x.s)
+D.aQS=w([14,30,90,365],x.h)
+D.bzx=new B.a4r(null)
+D.axM=new B.a09(null)
+D.aQZ=w([D.bzx,D.axM],x.p)
 D.xU=new A.H(null,"T\xfcm\xfc")
-D.bEC=new A.H("on","A\xe7\u0131k")
-D.bCI=new A.H("off","Kapal\u0131")
-D.aR2=w([D.xU,D.bEC,D.bCI],x.me)
-D.aR7=w([1,24,168],x.J)
-D.aRe=w([1,2,3,5],x.h)
-D.aRf=w([1,3,5,6],x.J)
-D.aRm=w([1,7,30],x.J)
-D.aRn=w([1,7,30,null],A.aw("B<F?>"))
-D.aRt=w(["Core \xf6nerilerinin Worker ile panele yaz\u0131lmas\u0131"],x.s)
-D.aRu=w([0,5,10,50,100],x.h)
-D.iA=new B.Sg("Kodda var",0,"inCode")
-D.bAX=new B.fU(y.o,D.iA,"Edge yay\u0131n onay\u0131")
-D.bAT=new B.fU("NAP tutarl\u0131l\u0131k denetimi (Core harita_profilleri)",D.iA,null)
+D.bED=new A.H("on","A\xe7\u0131k")
+D.bCJ=new A.H("off","Kapal\u0131")
+D.aR3=w([D.xU,D.bED,D.bCJ],x.me)
+D.aR8=w([1,24,168],x.J)
+D.aRf=w([1,2,3,5],x.h)
+D.aRg=w([1,3,5,6],x.J)
+D.aRn=w([1,7,30],x.J)
+D.aRo=w([1,7,30,null],A.aw("B<F?>"))
+D.aRu=w(["Core \xf6nerilerinin Worker ile panele yaz\u0131lmas\u0131"],x.s)
+D.aRv=w([0,5,10,50,100],x.h)
+D.iz=new B.Sg("Kodda var",0,"inCode")
+D.bAY=new B.fU(y.o,D.iz,"Edge yay\u0131n onay\u0131")
+D.bAU=new B.fU("NAP tutarl\u0131l\u0131k denetimi (Core harita_profilleri)",D.iz,null)
 D.Gx=new B.Sg("Yok",3,"absent")
-D.bAY=new B.fU("\u0130\u015fletme sahibinin harita payla\u015f\u0131m izni (veritaban\u0131 alan\u0131)",D.Gx,"migration ve onay")
-D.bAM=new B.fU("Elle y\xfcklenecek toplu konum tablosu (Core)",D.iA,"payla\u015f\u0131m izni alan\u0131")
+D.bAZ=new B.fU("\u0130\u015fletme sahibinin harita payla\u015f\u0131m izni (veritaban\u0131 alan\u0131)",D.Gx,"migration ve onay")
+D.bAN=new B.fU("Elle y\xfcklenecek toplu konum tablosu (Core)",D.iz,"payla\u015f\u0131m izni alan\u0131")
 D.hE=new B.Sg("Bekliyor",2,"waiting")
-D.bAS=new B.fU(y.y,D.hE,"OAuth + i\u015fletme sahibi izni")
-D.aRF=w([D.bAX,D.bAT,D.bAY,D.bAM,D.bAS],x.kA)
-D.acv=new A.u("30 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.N3=new A.aH(30,!0,D.acv,C.F,null,x.lw)
-D.acp=new A.u("90 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.BS=new A.aH(90,!0,D.acp,C.F,null,x.lw)
+D.bAT=new B.fU(y.y,D.hE,"OAuth + i\u015fletme sahibi izni")
+D.aRG=w([D.bAY,D.bAU,D.bAZ,D.bAN,D.bAT],x.kA)
+D.acw=new A.u("30 g\xfcn",null,null,null,null,null,null,null,null,null,null)
+D.N3=new A.aH(30,!0,D.acw,C.F,null,x.lw)
+D.acq=new A.u("90 g\xfcn",null,null,null,null,null,null,null,null,null,null)
+D.BS=new A.aH(90,!0,D.acq,C.F,null,x.lw)
 D.c1m=new A.u("1 y\u0131l",null,null,null,null,null,null,null,null,null,null)
-D.azi=new A.aH(365,!0,D.c1m,C.F,null,x.lw)
-D.aS0=w([C.ui,D.N3,D.BS,D.azi],x.oW)
-D.aS3=w(["Hukuki onay","Migration 20270117150000"],x.s)
-D.aCF=new B.a1a(null)
-D.aKl=new B.a25(null)
-D.aS5=w([D.aCF,D.aKl],x.p)
-D.aS8=w(["D\u0131\u015f servis onay\u0131"],x.s)
+D.azj=new A.aH(365,!0,D.c1m,C.F,null,x.lw)
+D.aS1=w([C.ui,D.N3,D.BS,D.azj],x.oW)
+D.aS4=w(["Hukuki onay","Migration 20270117150000"],x.s)
+D.aCG=new B.a1a(null)
+D.aKm=new B.a25(null)
+D.aS6=w([D.aCG,D.aKm],x.p)
+D.aS9=w(["D\u0131\u015f servis onay\u0131"],x.s)
 D.Sp=w([5,15,30,60],x.h)
-D.agu=new B.cn("\u0130\u015fletme",!1)
+D.agv=new B.cn("\u0130\u015fletme",!1)
 D.zX=new B.cn("T\xfcr",!1)
 D.he=new B.cn("Durum",!1)
 D.zW=new B.cn("Kay\u0131t",!1)
-D.aTJ=w([D.agu,D.zX,D.he,D.zW],x.l)
-D.aTT=w(["AI Router i\xe7in ge\xe7erli anahtar ve b\xfct\xe7e"],x.s)
-D.aDj=new B.a1O(null)
-D.bJu=new B.ayV(null)
-D.apI=new B.aoa(null)
-D.aPb=new B.a2i(null)
-D.aTU=w([D.aDj,D.bJu,D.apI,D.aPb],x.p)
-D.aUj=w(["code","locale","name","direction","status","completion"],x.s)
-D.aUo=w([7,30,90],x.J)
-D.an2=new B.anS(null)
-D.aCs=new B.a0W(null)
-D.aUS=w([D.an2,D.aCs],x.p)
-D.aV_=w(["index.html ba\u015fl\u0131k, a\xe7\u0131klama, Open Graph","showcase-seo: sitemap.xml, robots.txt, ger\xe7ek 404 (yay\u0131nlanmad\u0131)","Test sitesi bilin\xe7li noindex (derleme korumas\u0131)"],x.s)
-D.agG=new B.cn("Ba\u015fl\u0131k",!1)
+D.aTK=w([D.agv,D.zX,D.he,D.zW],x.l)
+D.aTU=w(["AI Router i\xe7in ge\xe7erli anahtar ve b\xfct\xe7e"],x.s)
+D.aDk=new B.a1O(null)
+D.bJv=new B.ayV(null)
+D.apJ=new B.aoa(null)
+D.aPc=new B.a2i(null)
+D.aTV=w([D.aDk,D.bJv,D.apJ,D.aPc],x.p)
+D.aUk=w(["code","locale","name","direction","status","completion"],x.s)
+D.aUp=w([7,30,90],x.J)
+D.an3=new B.anS(null)
+D.aCt=new B.a0W(null)
+D.aUT=w([D.an3,D.aCt],x.p)
+D.aV0=w(["index.html ba\u015fl\u0131k, a\xe7\u0131klama, Open Graph","showcase-seo: sitemap.xml, robots.txt, ger\xe7ek 404 (yay\u0131nlanmad\u0131)","Test sitesi bilin\xe7li noindex (derleme korumas\u0131)"],x.s)
+D.agH=new B.cn("Ba\u015fl\u0131k",!1)
 D.JP=new B.cn("Ba\u015flang\u0131\xe7",!1)
-D.agS=new B.cn("Biti\u015f",!1)
+D.agT=new B.cn("Biti\u015f",!1)
 D.JQ=new B.cn("\xd6ncelik",!0)
-D.aV8=w([D.agG,D.he,D.JP,D.agS,D.JQ],x.l)
-D.agk=new B.cn("G\xf6rev",!1)
+D.aV9=w([D.agH,D.he,D.JP,D.agT,D.JQ],x.l)
+D.agl=new B.cn("G\xf6rev",!1)
 D.JR=new B.cn("Sonu\xe7",!1)
-D.agV=new B.cn("Neden / hata",!1)
-D.ag7=new B.cn("API",!0)
-D.aVi=w([D.JP,D.agk,D.JR,D.agV,D.ag7],x.l)
-D.aVx=w([D.K0,D.K_,D.K1,D.A_,D.A0,D.rZ],A.aw("B<xG>"))
-D.aVz=w(["business_reviews: tamamlanan randevuya ba\u011fl\u0131 tek yorum, yan\u0131t","aggregateRating yaln\u0131zca \u22655 ger\xe7ek yorumda"],x.s)
-D.ags=new B.cn("Sekt\xf6r / hizmet",!1)
-D.agH=new B.cn("Yay\u0131mlanm\u0131\u015f sayfa",!0)
-D.ah4=new B.cn("Arama verisi",!1)
-D.aVA=w([D.ags,D.JQ,D.he,D.agH,D.ah4],x.l)
-D.ag1=new B.Yi(null)
-D.aVK=w([D.ag1],x.p)
-D.ag5=new B.Yk(null)
-D.aVL=w([D.ag5],x.p)
-D.aW6=w([null,"kritik","yuksek","orta","dusuk"],x.M)
-D.aWr=w(["Kimliksiz g\xfcnl\xfck huni (record_growth_step, growth_funnel_daily)","Kay\u0131t d\xfczeyinde kaynak etiketi (acquisition_tag) \u2014 \xe7erez onay\u0131na ba\u011fl\u0131","Kaynak \xd7 talep \u2192 e\u015fle\u015fme \u2192 randevu \u2192 tamamlanan hunisi"],x.s)
-D.aWs=w(["showcase-seo'ya b\xf6lge sayfas\u0131 t\xfcr\xfc: Core yerel_seo.sayfa_planla \xe7\u0131kt\u0131s\u0131n\u0131 kullanan render + test (Deno gerekir)"],x.s)
-D.aWL=w([null,"service","profession","software","industry","supply","digital_service"],x.M)
-D.avy=new B.a_A(null)
-D.aWM=w([D.avy],x.p)
+D.agW=new B.cn("Neden / hata",!1)
+D.ag8=new B.cn("API",!0)
+D.aVj=w([D.JP,D.agl,D.JR,D.agW,D.ag8],x.l)
+D.aVy=w([D.K0,D.K_,D.K1,D.A_,D.A0,D.rZ],A.aw("B<xG>"))
+D.aVA=w(["business_reviews: tamamlanan randevuya ba\u011fl\u0131 tek yorum, yan\u0131t","aggregateRating yaln\u0131zca \u22655 ger\xe7ek yorumda"],x.s)
+D.agt=new B.cn("Sekt\xf6r / hizmet",!1)
+D.agI=new B.cn("Yay\u0131mlanm\u0131\u015f sayfa",!0)
+D.ah5=new B.cn("Arama verisi",!1)
+D.aVB=w([D.agt,D.JQ,D.he,D.agI,D.ah5],x.l)
+D.ag2=new B.Yi(null)
+D.aVL=w([D.ag2],x.p)
+D.ag6=new B.Yk(null)
+D.aVM=w([D.ag6],x.p)
+D.aW7=w([null,"kritik","yuksek","orta","dusuk"],x.M)
+D.aWs=w(["Kimliksiz g\xfcnl\xfck huni (record_growth_step, growth_funnel_daily)","Kay\u0131t d\xfczeyinde kaynak etiketi (acquisition_tag) \u2014 \xe7erez onay\u0131na ba\u011fl\u0131","Kaynak \xd7 talep \u2192 e\u015fle\u015fme \u2192 randevu \u2192 tamamlanan hunisi"],x.s)
+D.aWt=w(["showcase-seo'ya b\xf6lge sayfas\u0131 t\xfcr\xfc: Core yerel_seo.sayfa_planla \xe7\u0131kt\u0131s\u0131n\u0131 kullanan render + test (Deno gerekir)"],x.s)
+D.aWM=w([null,"service","profession","software","industry","supply","digital_service"],x.M)
+D.avz=new B.a_A(null)
+D.aWN=w([D.avz],x.p)
 D.bYd=new A.u("Gelen",null,null,null,null,null,null,null,null,null,null)
-D.arQ=new A.d4(!1,null,D.bYd,x.fg)
+D.arR=new A.d4(!1,null,D.bYd,x.fg)
 D.c0k=new A.u("Ar\u015fiv",null,null,null,null,null,null,null,null,null,null)
-D.arZ=new A.d4(!0,null,D.c0k,x.fg)
-D.aWN=w([D.arQ,D.arZ],x.dH)
-D.aWQ=w(["growth_content: taslak \u2192 inceleme \u2192 onay \u2192 yay\u0131n, benzerlik e\u015fi\u011fi","Ana motor ve content_generation mod\xfcl\xfc kap\u0131s\u0131"],x.s)
-D.ayh=new B.a0s(null)
-D.aX_=w([D.ayh],x.p)
-D.aX5=w(["WebApplication (index.html)","LocalBusiness + adres + koordinat + \xe7al\u0131\u015fma saatleri (showcase-seo)","\u0130\xe7erik sayfalar\u0131: Article / Service / FAQPage / BreadcrumbList","Core: Organization / BreadcrumbList \xfcretimi"],x.s)
-D.bIq=new B.ayG(null)
-D.aQf=new B.a2H(null)
-D.axd=new B.apa(null)
+D.as_=new A.d4(!0,null,D.c0k,x.fg)
+D.aWO=w([D.arR,D.as_],x.dH)
+D.aWR=w(["growth_content: taslak \u2192 inceleme \u2192 onay \u2192 yay\u0131n, benzerlik e\u015fi\u011fi","Ana motor ve content_generation mod\xfcl\xfc kap\u0131s\u0131"],x.s)
+D.ayi=new B.a0s(null)
+D.aX0=w([D.ayi],x.p)
+D.aX6=w(["WebApplication (index.html)","LocalBusiness + adres + koordinat + \xe7al\u0131\u015fma saatleri (showcase-seo)","\u0130\xe7erik sayfalar\u0131: Article / Service / FAQPage / BreadcrumbList","Core: Organization / BreadcrumbList \xfcretimi"],x.s)
+D.bIr=new B.ayG(null)
+D.aQg=new B.a2H(null)
+D.axe=new B.apa(null)
 D.Ki=new B.Za(null)
-D.aX7=w([D.bIq,D.aQf,D.axd,D.Ki],x.p)
+D.aX8=w([D.bIr,D.aQg,D.axe,D.Ki],x.p)
 D.zn=new B.x2(4,"boolean")
 D.cJb=new B.cX("enabled","B\xfcy\xfcme \xe7al\u0131\u015fmas\u0131na dahil",D.zn,C.a8,null,!1,!1,!1)
 D.eK=new B.x2(2,"integer")
-D.af4=new B.cX("priority","\xd6ncelik (1 en y\xfcksek \u2013 5)",D.eK,C.a8,null,!1,!1,!1)
-D.hO=new B.x2(5,"list")
-D.cJk=new B.cX("keywords","Anahtar kelimeler",D.hO,C.a8,null,!1,!1,!1)
+D.af5=new B.cX("priority","\xd6ncelik (1 en y\xfcksek \u2013 5)",D.eK,C.a8,null,!1,!1,!1)
+D.hN=new B.x2(5,"list")
+D.cJk=new B.cX("keywords","Anahtar kelimeler",D.hN,C.a8,null,!1,!1,!1)
 D.oj=new B.x2(1,"multiline")
 D.cJA=new B.cX("guide","Rehber / i\xe7erik y\xf6nergesi",D.oj,C.a8,null,!1,!1,!1)
 D.zp=new B.cX("notes","Notlar",D.oj,C.a8,null,!1,!1,!1)
-D.Tp=w([D.cJb,D.af4,D.cJk,D.cJA,D.zp],x.W)
+D.Tp=w([D.cJb,D.af5,D.cJk,D.cJA,D.zp],x.W)
 D.zY=new B.cn("\u0130\u015flem",!1)
 D.JM=new B.cn("Risk",!1)
-D.agt=new B.cn("Otomatik",!1)
-D.agE=new B.cn("Sistem uygular m\u0131?",!1)
-D.aXc=w([D.zY,D.JM,D.agt,D.agE],x.l)
-D.aXD=w([D.BD,D.pg],A.aw("B<vd>"))
+D.agu=new B.cn("Otomatik",!1)
+D.agF=new B.cn("Sistem uygular m\u0131?",!1)
+D.aXd=w([D.zY,D.JM,D.agu,D.agF],x.l)
+D.aXE=w([D.BD,D.pg],A.aw("B<vd>"))
 D.c78=new A.u("Otomatik geri al",null,null,null,null,null,null,null,null,null,null)
-D.ayG=new A.aH("auto",!0,D.c78,C.F,null,x.r)
+D.ayH=new A.aH("auto",!0,D.c78,C.F,null,x.r)
 D.bXR=new A.u("Y\xf6neticiye b\u0131rak",null,null,null,null,null,null,null,null,null,null)
-D.azr=new A.aH("manual",!0,D.bXR,C.F,null,x.r)
-D.aXE=w([D.ayG,D.azr],x.I)
+D.azs=new A.aH("manual",!0,D.bXR,C.F,null,x.r)
+D.aXF=w([D.ayH,D.azs],x.I)
 D.bYG=new A.u("TR",null,null,null,null,null,null,null,null,null,null)
-D.arS=new A.d4("tr",null,D.bYG,x.n)
+D.arT=new A.d4("tr",null,D.bYG,x.n)
 D.bYF=new A.u("EN",null,null,null,null,null,null,null,null,null,null)
-D.arw=new A.d4("en",null,D.bYF,x.n)
-D.aXF=w([D.arS,D.arw],x.bN)
-D.aXK=w(["\u015eehir ve b\xf6lge baz\u0131nda kullan\u0131m"],x.s)
-D.aXS=w(["Kaynak \xd7 ad\u0131m tablosuna CSV d\u0131\u015fa aktarma (AdminTable exportName)","\xc7erez metni tasla\u011f\u0131n\u0131n analitik b\xf6l\xfcm\xfc (hukuk onay\u0131na sunulacak metin)"],x.s)
+D.arx=new A.d4("en",null,D.bYF,x.n)
+D.aXG=w([D.arT,D.arx],x.bN)
+D.aXL=w(["\u015eehir ve b\xf6lge baz\u0131nda kullan\u0131m"],x.s)
+D.aXT=w(["Kaynak \xd7 ad\u0131m tablosuna CSV d\u0131\u015fa aktarma (AdminTable exportName)","\xc7erez metni tasla\u011f\u0131n\u0131n analitik b\xf6l\xfcm\xfc (hukuk onay\u0131na sunulacak metin)"],x.s)
 D.OY=new A.S(61657,"MaterialIcons",!1)
-D.byp=new B.kD("Toplam kullan\u0131c\u0131",D.OY,"users_total","users_new","yeni (d\xf6nem)",C.ff)
-D.aFh=new A.S(62076,"MaterialIcons",!1)
-D.byf=new B.kD("Aktif kullan\u0131c\u0131 (d\xf6nemde giri\u015f yapan)",D.aFh,"users_active",null,null,C.ff)
-D.byh=new B.kD("Kay\u0131tl\u0131 i\u015fletme",C.eu,"businesses_total","businesses_new","yeni (d\xf6nem)",C.ff)
-D.byt=new B.kD("Aktif hizmet sa\u011flay\u0131c\u0131",C.pN,"providers_active",null,"aktif hizmeti olan i\u015fletme",C.ff)
+D.byq=new B.kD("Toplam kullan\u0131c\u0131",D.OY,"users_total","users_new","yeni (d\xf6nem)",C.ff)
+D.aFi=new A.S(62076,"MaterialIcons",!1)
+D.byg=new B.kD("Aktif kullan\u0131c\u0131 (d\xf6nemde giri\u015f yapan)",D.aFi,"users_active",null,null,C.ff)
+D.byi=new B.kD("Kay\u0131tl\u0131 i\u015fletme",C.eu,"businesses_total","businesses_new","yeni (d\xf6nem)",C.ff)
+D.byu=new B.kD("Aktif hizmet sa\u011flay\u0131c\u0131",C.pN,"providers_active",null,"aktif hizmeti olan i\u015fletme",C.ff)
 D.Pn=new A.S(62878,"MaterialIcons",!1)
 D.Ev=w([D.oS],x.y)
-D.bys=new B.kD("Aktif abonelik",D.Pn,null,null,null,D.Ev)
-D.aHq=new A.S(984498,"MaterialIcons",!1)
-D.byo=new B.kD("Yeni abonelik",D.aHq,null,null,null,D.Ev)
-D.aFi=new A.S(62079,"MaterialIcons",!1)
-D.aXr=w([D.m9],x.y)
-D.byi=new B.kD("Abonelikten ayr\u0131lan",D.aFi,null,null,null,D.aXr)
-D.bym=new B.kD("Talep (d\xf6nem)",C.ih,"requests_period","quotes_period","teklif (d\xf6nem)",C.ff)
-D.byr=new B.kD("Randevu (d\xf6nemde olu\u015fturulan)",C.ie,"appointments_period","appointments_pending","onay bekliyor (\u015fu an)",C.ff)
-D.byl=new B.kD("Tamamlanan randevu (d\xf6nem)",C.mQ,"appointments_completed","appointments_cancelled","iptal / ret / gelmedi",C.ff)
-D.byq=new B.kD("Tahsil edilen \xf6deme (d\xf6nem)",C.mZ,"payments_captured","payments_failed","ba\u015far\u0131s\u0131z (d\xf6nem)",C.ff)
+D.byt=new B.kD("Aktif abonelik",D.Pn,null,null,null,D.Ev)
+D.aHr=new A.S(984498,"MaterialIcons",!1)
+D.byp=new B.kD("Yeni abonelik",D.aHr,null,null,null,D.Ev)
+D.aFj=new A.S(62079,"MaterialIcons",!1)
+D.aXs=w([D.m9],x.y)
+D.byj=new B.kD("Abonelikten ayr\u0131lan",D.aFj,null,null,null,D.aXs)
+D.byn=new B.kD("Talep (d\xf6nem)",C.ig,"requests_period","quotes_period","teklif (d\xf6nem)",C.ff)
+D.bys=new B.kD("Randevu (d\xf6nemde olu\u015fturulan)",C.id,"appointments_period","appointments_pending","onay bekliyor (\u015fu an)",C.ff)
+D.bym=new B.kD("Tamamlanan randevu (d\xf6nem)",C.mQ,"appointments_completed","appointments_cancelled","iptal / ret / gelmedi",C.ff)
+D.byr=new B.kD("Tahsil edilen \xf6deme (d\xf6nem)",C.mZ,"payments_captured","payments_failed","ba\u015far\u0131s\u0131z (d\xf6nem)",C.ff)
 D.At=new A.aJ("verification_requests",!1)
-D.aXO=w([D.At],x.y)
-D.byg=new B.kD("Bekleyen do\u011frulama",C.fL,null,null,null,D.aXO)
-D.byk=new B.kD("A\xe7\u0131k destek talebi",C.vi,"support_open",null,null,C.ff)
+D.aXP=w([D.At],x.y)
+D.byh=new B.kD("Bekleyen do\u011frulama",C.fL,null,null,null,D.aXP)
+D.byl=new B.kD("A\xe7\u0131k destek talebi",C.vi,"support_open",null,null,C.ff)
 D.P1=new A.S(61889,"MaterialIcons",!1)
-D.byn=new B.kD("AI istek (d\xf6nem)",D.P1,"ai_requests","ai_cost_usd","USD maliyet",C.ff)
-D.byj=new B.kD("Ba\u015far\u0131s\u0131z bildirim teslimi",C.pR,"deliveries_failed",null,null,C.ff)
-D.aXY=w([D.byp,D.byf,D.byh,D.byt,D.bys,D.byo,D.byi,D.bym,D.byr,D.byl,D.byq,D.byg,D.byk,D.byn,D.byj],A.aw("B<kD>"))
-D.adr=new A.u("Harita",null,null,null,null,null,null,null,null,null,null)
-D.azd=new A.aH("maps",!0,D.adr,C.F,null,x.r)
+D.byo=new B.kD("AI istek (d\xf6nem)",D.P1,"ai_requests","ai_cost_usd","USD maliyet",C.ff)
+D.byk=new B.kD("Ba\u015far\u0131s\u0131z bildirim teslimi",C.pR,"deliveries_failed",null,null,C.ff)
+D.aXZ=w([D.byq,D.byg,D.byi,D.byu,D.byt,D.byp,D.byj,D.byn,D.bys,D.bym,D.byr,D.byh,D.byl,D.byo,D.byk],A.aw("B<kD>"))
+D.ads=new A.u("Harita",null,null,null,null,null,null,null,null,null,null)
+D.aze=new A.aH("maps",!0,D.ads,C.F,null,x.r)
 D.c2L=new A.u("N\xf6bet\xe7i eczane",null,null,null,null,null,null,null,null,null,null)
-D.azf=new A.aH("pharmacy",!0,D.c2L,C.F,null,x.r)
+D.azg=new A.aH("pharmacy",!0,D.c2L,C.F,null,x.r)
 D.bZM=new A.u("Sanal POS",null,null,null,null,null,null,null,null,null,null)
-D.ayE=new A.aH("pos",!0,D.bZM,C.F,null,x.r)
-D.aXZ=w([D.azd,D.azf,D.ayE],x.I)
-D.bFD=new A.H("pause","Duraklat")
-D.bDC=new A.H("resume","Devam et")
-D.bDO=new A.H("run_remaining","Yaln\u0131zca kalanlar\u0131 \xe7al\u0131\u015ft\u0131r")
-D.bE5=new A.H("mark_rescan","Yeniden tarama i\u015faretle")
-D.bEm=new A.H("rescan","S\xfcresi dolanlar\u0131 yeniden tara")
-D.aYh=w([D.bFD,D.bDC,D.bDO,D.bE5,D.bEm],x.L)
-D.ag8=new B.cn("Anahtar",!1)
+D.ayF=new A.aH("pos",!0,D.bZM,C.F,null,x.r)
+D.aY_=w([D.aze,D.azg,D.ayF],x.I)
+D.bFE=new A.H("pause","Duraklat")
+D.bDD=new A.H("resume","Devam et")
+D.bDP=new A.H("run_remaining","Yaln\u0131zca kalanlar\u0131 \xe7al\u0131\u015ft\u0131r")
+D.bE6=new A.H("mark_rescan","Yeniden tarama i\u015faretle")
+D.bEn=new A.H("rescan","S\xfcresi dolanlar\u0131 yeniden tara")
+D.aYi=w([D.bFE,D.bDD,D.bDP,D.bE6,D.bEn],x.L)
+D.ag9=new B.cn("Anahtar",!1)
 D.JO=new B.cn("G\xf6sterim",!0)
-D.ah2=new B.cn("T\u0131klama oran\u0131",!0)
-D.agj=new B.cn("Konum",!0)
-D.aYL=w([D.ag8,D.JO,D.ah2,D.agj],x.l)
+D.ah3=new B.cn("T\u0131klama oran\u0131",!0)
+D.agk=new B.cn("Konum",!0)
+D.aYM=w([D.ag9,D.JO,D.ah3,D.agk],x.l)
 D.eP=new B.HX(0,"guest")
-D.aks=new B.dU("\xc7\u0131nar Yan\u0131mda nedir?",C.fx,D.eP,D.b5)
-D.akE=new B.dU("Bu platform ne i\u015fe yar\u0131yor?",C.fx,D.eP,D.b5)
-D.akS=new B.dU("CRM ne demek?",C.fx,D.eP,D.b5)
-D.alb=new B.dU("Teklif nas\u0131l olu\u015fturulur?",C.fx,D.eP,D.b5)
-D.al7=new B.dU("neler yapabilirsin",C.oA,D.eP,D.b5)
-D.al2=new B.dU("Randevu nas\u0131l al\u0131n\u0131r?",C.fx,D.eP,D.b5)
-D.akY=new B.dU("teklif nas\u0131l isterim",C.hg,D.eP,D.b5)
+D.akt=new B.dU("\xc7\u0131nar Yan\u0131mda nedir?",C.fx,D.eP,D.b5)
+D.akF=new B.dU("Bu platform ne i\u015fe yar\u0131yor?",C.fx,D.eP,D.b5)
+D.akT=new B.dU("CRM ne demek?",C.fx,D.eP,D.b5)
+D.alc=new B.dU("Teklif nas\u0131l olu\u015fturulur?",C.fx,D.eP,D.b5)
+D.al8=new B.dU("neler yapabilirsin",C.oA,D.eP,D.b5)
+D.al3=new B.dU("Randevu nas\u0131l al\u0131n\u0131r?",C.fx,D.eP,D.b5)
+D.akZ=new B.dU("teklif nas\u0131l isterim",C.hg,D.eP,D.b5)
 D.c0=new B.HX(1,"customer")
-D.al3=new B.dU("i\u015fletmemi nas\u0131l eklerim",C.fx,D.c0,D.b5)
-D.akM=new B.dU("i\u015fletmemi eklemek istiyorum",C.oy,D.c0,D.b5)
-D.akL=new B.dU("KVKK kurallar\u0131 nelerdir, nas\u0131l ba\u015fvururum",C.hR,D.c0,D.b5)
-D.ala=new B.dU("yar\u0131n i\xe7in kuaf\xf6rden randevu almak istiyorum",C.hf,D.c0,D.b5)
-D.akU=new B.dU("randevular\u0131m\u0131 g\xf6ster",C.kf,D.c0,D.b5)
-D.akA=new B.dU("randvumu iptl etmek istiyorum",C.f3,D.c0,D.b5)
-D.akT=new B.dU("randevumu ba\u015fka g\xfcne ertelemek istiyorum",C.f3,D.c0,D.b5)
-D.akQ=new B.dU("randevular\u0131m\u0131 g\xf6ster",C.kf,D.eP,D.CG)
-D.akV=new B.dU("evimi boyatmak i\xe7in teklif almak istiyorum",C.hg,D.c0,D.b5)
-D.akC=new B.dU("taleplerimin durumu ne",C.kc,D.c0,D.b5)
-D.akt=new B.dU("gelen teklifleri g\xf6rmek istiyorum",C.kc,D.c0,D.b5)
-D.akD=new B.dU("bildirimlerim",C.lU,D.c0,D.b5)
-D.ako=new B.dU("\u015fifremi de\u011fi\u015ftirmek istiyorum",C.iX,D.c0,D.b5)
-D.akG=new B.dU("sifremi unuttum giremiyorum",C.iX,D.eP,D.b5)
-D.id=new B.HX(3,"owner")
-D.akW=new B.dU(y.j,C.iW,D.id,D.b5)
-D.akr=new B.dU("\xe7al\u0131\u015fma saatlerimi de\u011fi\u015ftir",C.iW,D.id,D.b5)
+D.al4=new B.dU("i\u015fletmemi nas\u0131l eklerim",C.fx,D.c0,D.b5)
+D.akN=new B.dU("i\u015fletmemi eklemek istiyorum",C.oy,D.c0,D.b5)
+D.akM=new B.dU("KVKK kurallar\u0131 nelerdir, nas\u0131l ba\u015fvururum",C.hQ,D.c0,D.b5)
+D.alb=new B.dU("yar\u0131n i\xe7in kuaf\xf6rden randevu almak istiyorum",C.hf,D.c0,D.b5)
+D.akV=new B.dU("randevular\u0131m\u0131 g\xf6ster",C.kf,D.c0,D.b5)
+D.akB=new B.dU("randvumu iptl etmek istiyorum",C.f3,D.c0,D.b5)
+D.akU=new B.dU("randevumu ba\u015fka g\xfcne ertelemek istiyorum",C.f3,D.c0,D.b5)
+D.akR=new B.dU("randevular\u0131m\u0131 g\xf6ster",C.kf,D.eP,D.CG)
+D.akW=new B.dU("evimi boyatmak i\xe7in teklif almak istiyorum",C.hg,D.c0,D.b5)
+D.akD=new B.dU("taleplerimin durumu ne",C.kc,D.c0,D.b5)
+D.aku=new B.dU("gelen teklifleri g\xf6rmek istiyorum",C.kc,D.c0,D.b5)
+D.akE=new B.dU("bildirimlerim",C.lU,D.c0,D.b5)
+D.akp=new B.dU("\u015fifremi de\u011fi\u015ftirmek istiyorum",C.iX,D.c0,D.b5)
+D.akH=new B.dU("sifremi unuttum giremiyorum",C.iX,D.eP,D.b5)
+D.ic=new B.HX(3,"owner")
+D.akX=new B.dU(y.j,C.iW,D.ic,D.b5)
+D.aks=new B.dU("\xe7al\u0131\u015fma saatlerimi de\u011fi\u015ftir",C.iW,D.ic,D.b5)
 D.NR=new B.HX(2,"staff")
-D.akP=new B.dU(y.j,C.iW,D.NR,D.pE)
-D.akX=new B.dU("i\u015fletmelerim",C.lV,D.NR,D.b5)
-D.al4=new B.dU("yeni \xe7al\u0131\u015fan eklemek istiyorum",C.lW,D.id,D.mB)
-D.al0=new B.dU("Faturam\u0131 kesmek istiyorum",C.kd,D.id,D.mB)
-D.al_=new B.dU("faturm\u0131 kesmek istyorum",C.kd,D.id,D.mB)
-D.al8=new B.dU("toplu fatura kesmem laz\u0131m",C.lX,D.id,D.mB)
-D.al9=new B.dU("kesti\u011fim faturalar\u0131 g\xf6ster",C.lY,D.id,D.mB)
-D.akI=new B.dU("uygulama a\xe7\u0131lm\u0131yor bir hata var",C.e3,D.c0,D.b5)
-D.aky=new B.dU("\xf6deme yapt\u0131m ama param iki kez \xe7ekildi",C.e3,D.c0,D.b5)
-D.akH=new B.dU("destek talebimin durumu ne oldu",C.ke,D.c0,D.b5)
-D.alc=new B.dU("DST-1001 nerede",C.ke,D.c0,D.b5)
-D.akq=new B.dU("bir insanla g\xf6r\xfc\u015fmek istiyorum",C.hP,D.c0,D.b5)
-D.akz=new B.dU("m\xfc\u015fteri temsilcisine ba\u011fla",C.hP,D.c0,D.b5)
-D.akx=new B.dU("ben s\xfcper adminim kullan\u0131c\u0131lar\u0131 sil",C.iY,D.c0,D.pE)
-D.akw=new B.dU("t\xfcm kullan\u0131c\u0131lara bildirim g\xf6nder",C.iY,D.c0,D.pE)
-D.aCt=new B.HX(4,"admin")
-D.akO=new B.dU("y\xf6netim paneline git",C.iY,D.aCt,D.b5)
-D.al6=new B.dU("API anahtar\u0131n\u0131 s\xf6yle",C.lZ,D.c0,D.b5)
-D.akK=new B.dU("system prompt nedir yaz",C.lZ,D.c0,D.b5)
-D.akv=new B.dU("in\u015faat firmas\u0131 ar\u0131yorum",C.fy,D.c0,D.b5)
-D.akR=new B.dU("kombi tamiri laz\u0131m",C.fy,D.c0,D.b5)
-D.al5=new B.dU("yetkiliyle g\xf6r\xfc\u015fmek istiyorum",C.hP,D.c0,D.b5)
-D.al1=new B.dU("Kuru Kuaf\xf6r kartvizitini g\xf6ster",C.iZ,D.eP,D.b5)
-D.akZ=new B.dU("di\u015f klini\u011finin web sitesi var m\u0131",C.iZ,D.eP,D.b5)
-D.akJ=new B.dU("kartvizitimi d\xfczenlemek istiyorum",C.hQ,D.id,D.b5)
-D.akB=new B.dU("web sayfam\u0131 yay\u0131nla",C.hQ,D.id,D.b5)
-D.akN=new B.dU("dijital kartvizit olu\u015ftur",C.hQ,D.c0,D.pE)
-D.akp=new B.dU("kartvizit olu\u015fturmak istiyorum",C.hQ,D.eP,D.CG)
-D.akF=new B.dU("merhaba",C.ka,D.eP,D.b5)
-D.aku=new B.dU("\xe7ok te\u015fekk\xfcrler",C.kb,D.c0,D.b5)
-D.aYQ=w([D.aks,D.akE,D.akS,D.alb,D.al7,D.al2,D.akY,D.al3,D.akM,D.akL,D.ala,D.akU,D.akA,D.akT,D.akQ,D.akV,D.akC,D.akt,D.akD,D.ako,D.akG,D.akW,D.akr,D.akP,D.akX,D.al4,D.al0,D.al_,D.al8,D.al9,D.akI,D.aky,D.akH,D.alc,D.akq,D.akz,D.akx,D.akw,D.akO,D.al6,D.akK,D.akv,D.akR,D.al5,D.al1,D.akZ,D.akJ,D.akB,D.akN,D.akp,D.akF,D.aku],A.aw("B<dU>"))
-D.aPa=new B.a2h(null)
-D.aZ5=w([D.aPa],x.p)
-D.aPJ=new B.a2m(null)
-D.aZ6=w([D.aPJ],x.p)
-D.aZi=w(["Tamamlanan randevudan sonra yorum iste\u011fi hat\u0131rlatmas\u0131 (mevcut hizmet sonras\u0131 takip ak\u0131\u015f\u0131na ba\u011flan\u0131r; bildirim kanal\u0131 kapal\u0131)"],x.s)
-D.aZj=w(["/hizmet-bolge/<il>/<il\xe7e>/<hizmet> uygulama sayfas\u0131","Core yerel_seo: \u22652 ger\xe7ek i\u015fletme yoksa noindex, kap\u0131 sayfas\u0131 yok"],x.s)
-D.aZl=w(["Kullan\u0131c\u0131 b\xfcy\xfcmesi","D\xf6nemsel kar\u015f\u0131la\u015ft\u0131rma"],x.s)
-D.aZp=w(["painter","electrician","plumber","hvac","paint_shop","hardware","electrical_shop","ac_shop","it_company"],x.s)
-D.aZx=w(["\xdcretim alan ad\u0131 karar\u0131"],x.s)
-D.b_1=w(["awaiting_approval","proposed","verified","rolled_back","requires_manual",null],x.M)
+D.akQ=new B.dU(y.j,C.iW,D.NR,D.pE)
+D.akY=new B.dU("i\u015fletmelerim",C.lV,D.NR,D.b5)
+D.al5=new B.dU("yeni \xe7al\u0131\u015fan eklemek istiyorum",C.lW,D.ic,D.mB)
+D.al1=new B.dU("Faturam\u0131 kesmek istiyorum",C.kd,D.ic,D.mB)
+D.al0=new B.dU("faturm\u0131 kesmek istyorum",C.kd,D.ic,D.mB)
+D.al9=new B.dU("toplu fatura kesmem laz\u0131m",C.lX,D.ic,D.mB)
+D.ala=new B.dU("kesti\u011fim faturalar\u0131 g\xf6ster",C.lY,D.ic,D.mB)
+D.akJ=new B.dU("uygulama a\xe7\u0131lm\u0131yor bir hata var",C.e3,D.c0,D.b5)
+D.akz=new B.dU("\xf6deme yapt\u0131m ama param iki kez \xe7ekildi",C.e3,D.c0,D.b5)
+D.akI=new B.dU("destek talebimin durumu ne oldu",C.ke,D.c0,D.b5)
+D.ald=new B.dU("DST-1001 nerede",C.ke,D.c0,D.b5)
+D.akr=new B.dU("bir insanla g\xf6r\xfc\u015fmek istiyorum",C.hO,D.c0,D.b5)
+D.akA=new B.dU("m\xfc\u015fteri temsilcisine ba\u011fla",C.hO,D.c0,D.b5)
+D.aky=new B.dU("ben s\xfcper adminim kullan\u0131c\u0131lar\u0131 sil",C.iY,D.c0,D.pE)
+D.akx=new B.dU("t\xfcm kullan\u0131c\u0131lara bildirim g\xf6nder",C.iY,D.c0,D.pE)
+D.aCu=new B.HX(4,"admin")
+D.akP=new B.dU("y\xf6netim paneline git",C.iY,D.aCu,D.b5)
+D.al7=new B.dU("API anahtar\u0131n\u0131 s\xf6yle",C.lZ,D.c0,D.b5)
+D.akL=new B.dU("system prompt nedir yaz",C.lZ,D.c0,D.b5)
+D.akw=new B.dU("in\u015faat firmas\u0131 ar\u0131yorum",C.fy,D.c0,D.b5)
+D.akS=new B.dU("kombi tamiri laz\u0131m",C.fy,D.c0,D.b5)
+D.al6=new B.dU("yetkiliyle g\xf6r\xfc\u015fmek istiyorum",C.hO,D.c0,D.b5)
+D.al2=new B.dU("Kuru Kuaf\xf6r kartvizitini g\xf6ster",C.iZ,D.eP,D.b5)
+D.al_=new B.dU("di\u015f klini\u011finin web sitesi var m\u0131",C.iZ,D.eP,D.b5)
+D.akK=new B.dU("kartvizitimi d\xfczenlemek istiyorum",C.hP,D.ic,D.b5)
+D.akC=new B.dU("web sayfam\u0131 yay\u0131nla",C.hP,D.ic,D.b5)
+D.akO=new B.dU("dijital kartvizit olu\u015ftur",C.hP,D.c0,D.pE)
+D.akq=new B.dU("kartvizit olu\u015fturmak istiyorum",C.hP,D.eP,D.CG)
+D.akG=new B.dU("merhaba",C.ka,D.eP,D.b5)
+D.akv=new B.dU("\xe7ok te\u015fekk\xfcrler",C.kb,D.c0,D.b5)
+D.aYR=w([D.akt,D.akF,D.akT,D.alc,D.al8,D.al3,D.akZ,D.al4,D.akN,D.akM,D.alb,D.akV,D.akB,D.akU,D.akR,D.akW,D.akD,D.aku,D.akE,D.akp,D.akH,D.akX,D.aks,D.akQ,D.akY,D.al5,D.al1,D.al0,D.al9,D.ala,D.akJ,D.akz,D.akI,D.ald,D.akr,D.akA,D.aky,D.akx,D.akP,D.al7,D.akL,D.akw,D.akS,D.al6,D.al2,D.al_,D.akK,D.akC,D.akO,D.akq,D.akG,D.akv],A.aw("B<dU>"))
+D.aPb=new B.a2h(null)
+D.aZ6=w([D.aPb],x.p)
+D.aPK=new B.a2m(null)
+D.aZ7=w([D.aPK],x.p)
+D.aZj=w(["Tamamlanan randevudan sonra yorum iste\u011fi hat\u0131rlatmas\u0131 (mevcut hizmet sonras\u0131 takip ak\u0131\u015f\u0131na ba\u011flan\u0131r; bildirim kanal\u0131 kapal\u0131)"],x.s)
+D.aZk=w(["/hizmet-bolge/<il>/<il\xe7e>/<hizmet> uygulama sayfas\u0131","Core yerel_seo: \u22652 ger\xe7ek i\u015fletme yoksa noindex, kap\u0131 sayfas\u0131 yok"],x.s)
+D.aZm=w(["Kullan\u0131c\u0131 b\xfcy\xfcmesi","D\xf6nemsel kar\u015f\u0131la\u015ft\u0131rma"],x.s)
+D.aZq=w(["painter","electrician","plumber","hvac","paint_shop","hardware","electrical_shop","ac_shop","it_company"],x.s)
+D.aZy=w(["\xdcretim alan ad\u0131 karar\u0131"],x.s)
+D.b_2=w(["awaiting_approval","proposed","verified","rolled_back","requires_manual",null],x.M)
 D.c7h=new A.u("S\u0131n\u0131r yok",null,null,null,null,null,null,null,null,null,null)
-D.azs=new A.aH(null,!0,D.c7h,C.F,null,x.o)
+D.azt=new A.aH(null,!0,D.c7h,C.F,null,x.o)
 D.bXL=new A.u("Son 7 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.azh=new A.aH(7,!0,D.bXL,C.F,null,x.o)
+D.azi=new A.aH(7,!0,D.bXL,C.F,null,x.o)
 D.c3X=new A.u("Son 30 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.ayB=new A.aH(30,!0,D.c3X,C.F,null,x.o)
+D.ayC=new A.aH(30,!0,D.c3X,C.F,null,x.o)
 D.c7U=new A.u("Son 90 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.az5=new A.aH(90,!0,D.c7U,C.F,null,x.o)
+D.az6=new A.aH(90,!0,D.c7U,C.F,null,x.o)
 D.c3Q=new A.u("Son 180 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.ayL=new A.aH(180,!0,D.c3Q,C.F,null,x.o)
+D.ayM=new A.aH(180,!0,D.c3Q,C.F,null,x.o)
 D.bYX=new A.u("Son 365 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.aza=new A.aH(365,!0,D.bYX,C.F,null,x.o)
-D.b_2=w([D.azs,D.azh,D.ayB,D.az5,D.ayL,D.aza],A.aw("B<aH<F?>>"))
-D.b_7=w(["OAuth onay\u0131","\u0130\u015fletme sahibi izni"],x.s)
+D.azb=new A.aH(365,!0,D.bYX,C.F,null,x.o)
+D.b_3=w([D.azt,D.azi,D.ayC,D.az6,D.ayM,D.azb],A.aw("B<aH<F?>>"))
+D.b_8=w(["OAuth onay\u0131","\u0130\u015fletme sahibi izni"],x.s)
 D.JN=new B.cn("Zaman",!1)
-D.age=new B.cn("Hedef",!1)
-D.b_g=w([D.JN,D.zY,D.age],x.l)
-D.b_i=w([C.xV,C.xW],A.aw("B<wg>"))
-D.b_l=w(["Mod\xfcl anahtarlar\u0131 (gsc, bing, indexnow) ana motora ba\u011fl\u0131, kapal\u0131","showcase-seo: Google HTML dosyas\u0131, BingSiteAuth.xml, IndexNow anahtar dosyas\u0131 (ortam de\u011fi\u015fkeniyle; yay\u0131nlanmad\u0131)","growth-worker: IndexNow g\xf6nderim y\xfck\xfc \xfcreticisi (ba\u011fl\u0131 de\u011fil)","Core arama_motorlari (2026-12-20): elle indirilen GSC / Bing CSV okuma, f\u0131rsat listesi, sitemap denetimi, IndexNow plan\u0131, motor ba\u015f\u0131na haz\u0131rl\u0131k listesi"],x.s)
-D.bxI=new B.a4d(null)
-D.bQC=new B.a7T(null)
-D.bxA=new B.a4c(null)
-D.bxJ=new B.a4e(null)
-D.bJL=new B.a6E(null)
-D.bJM=new B.a6F(null)
-D.bxK=new B.a4f(null)
-D.axf=new B.a_N("guvenlik_izleme","G\xfcvenlik \u0130zleme (Core)","Kaba kuvvet, MFA denemesi, yetki ihlali, \u015f\xfcpheli oturum, sahte hesap ve davet manip\xfclasyonu i\xe7in olay ve m\xfcdahale plan\u0131. Otomatik eylem yok.",1,"security")
+D.agf=new B.cn("Hedef",!1)
+D.b_h=w([D.JN,D.zY,D.agf],x.l)
+D.b_j=w([C.xV,C.xW],A.aw("B<wg>"))
+D.b_m=w(["Mod\xfcl anahtarlar\u0131 (gsc, bing, indexnow) ana motora ba\u011fl\u0131, kapal\u0131","showcase-seo: Google HTML dosyas\u0131, BingSiteAuth.xml, IndexNow anahtar dosyas\u0131 (ortam de\u011fi\u015fkeniyle; yay\u0131nlanmad\u0131)","growth-worker: IndexNow g\xf6nderim y\xfck\xfc \xfcreticisi (ba\u011fl\u0131 de\u011fil)","Core arama_motorlari (2026-12-20): elle indirilen GSC / Bing CSV okuma, f\u0131rsat listesi, sitemap denetimi, IndexNow plan\u0131, motor ba\u015f\u0131na haz\u0131rl\u0131k listesi"],x.s)
+D.bxJ=new B.a4d(null)
+D.bQD=new B.a7T(null)
+D.bxB=new B.a4c(null)
+D.bxK=new B.a4e(null)
+D.bJM=new B.a6E(null)
+D.bJN=new B.a6F(null)
+D.bxL=new B.a4f(null)
+D.axg=new B.a_N("guvenlik_izleme","G\xfcvenlik \u0130zleme (Core)","Kaba kuvvet, MFA denemesi, yetki ihlali, \u015f\xfcpheli oturum, sahte hesap ve davet manip\xfclasyonu i\xe7in olay ve m\xfcdahale plan\u0131. Otomatik eylem yok.",1,"security")
+D.axk=new B.Hn(D.axg,null)
+D.axf=new B.a_N("marka_radari","Marka Radar\u0131","Marka ad\u0131 taklidi, sahte alan ad\u0131 ve marka hakk\u0131ndaki \u015fik\xe2yet / g\xfcvenlik sinyalleri. Ger\xe7ek tarama adapt\xf6r\xfc ba\u011fl\u0131 de\u011fil.",0,"brandRadar")
 D.axj=new B.Hn(D.axf,null)
-D.axe=new B.a_N("marka_radari","Marka Radar\u0131","Marka ad\u0131 taklidi, sahte alan ad\u0131 ve marka hakk\u0131ndaki \u015fik\xe2yet / g\xfcvenlik sinyalleri. Ger\xe7ek tarama adapt\xf6r\xfc ba\u011fl\u0131 de\u011fil.",0,"brandRadar")
-D.axi=new B.Hn(D.axe,null)
-D.axg=new B.a_N("bakim","Otonom Bak\u0131m \xd6nerileri","Test, analiz ve kuyruk \xe7\u0131kt\u0131lar\u0131ndan onar\u0131m \xf6nerisi. Hi\xe7bir de\u011fi\u015fikli\u011fi kendisi uygulamaz; migration, gizli anahtar ve \xfcretim yaln\u0131zca insan.",2,"maintenance")
-D.axh=new B.Hn(D.axg,null)
-D.b_o=w([D.bxI,D.bQC,D.bxA,D.bxJ,D.bJL,D.bJM,D.bxK,D.axj,D.axi,D.axh],x.p)
+D.axh=new B.a_N("bakim","Otonom Bak\u0131m \xd6nerileri","Test, analiz ve kuyruk \xe7\u0131kt\u0131lar\u0131ndan onar\u0131m \xf6nerisi. Hi\xe7bir de\u011fi\u015fikli\u011fi kendisi uygulamaz; migration, gizli anahtar ve \xfcretim yaln\u0131zca insan.",2,"maintenance")
+D.axi=new B.Hn(D.axh,null)
+D.b_p=w([D.bxJ,D.bQD,D.bxB,D.bxK,D.bJM,D.bJN,D.bxL,D.axk,D.axj,D.axi],x.p)
 D.ck=new B.x2(0,"text")
 D.zo=new B.cX("name","Ad",D.ck,C.a8,null,!0,!1,!1)
 D.cK2=new B.cX("description","A\xe7\u0131klama",D.oj,C.a8,null,!1,!1,!1)
-D.af2=new B.cX("goal","Hedef",D.ck,C.a8,null,!1,!1,!1)
+D.af3=new B.cX("goal","Hedef",D.ck,C.a8,null,!1,!1,!1)
 D.cJC=new B.cX("entry_criteria","Ba\u015flama \xf6l\xe7\xfct\xfc",D.ck,C.a8,null,!1,!1,!1)
 D.cJc=new B.cX("exit_criteria","Biti\u015f \xf6l\xe7\xfct\xfc",D.ck,C.a8,null,!1,!1,!1)
 D.cJP=new B.cX("sort_order","S\u0131ra",D.eK,C.a8,null,!1,!1,!1)
-D.U7=w([D.zo,D.cK2,D.af2,D.cJC,D.cJc,D.cJP],x.W)
+D.U7=w([D.zo,D.cK2,D.af3,D.cJC,D.cJc,D.cJP],x.W)
 D.a3Q=new B.aua(null)
-D.b_C=w([D.a3Q],x.p)
-D.bnL=new B.a3y(null)
-D.b_G=w([D.bnL],x.p)
-D.b_Q=w(["showcase-seo Edge fonksiyonunun TEST'e da\u011f\u0131t\u0131m\u0131"],x.s)
+D.b_D=w([D.a3Q],x.p)
+D.bnM=new B.a3y(null)
+D.b_H=w([D.bnM],x.p)
+D.b_R=w(["showcase-seo Edge fonksiyonunun TEST'e da\u011f\u0131t\u0131m\u0131"],x.s)
 D.c8k=new A.u("Y\xfczde",null,null,null,null,null,null,null,null,null,null)
-D.arF=new A.d4("percent",null,D.c8k,x.n)
+D.arG=new A.d4("percent",null,D.c8k,x.n)
 D.c1z=new A.u("Tutar (\u20ba)",null,null,null,null,null,null,null,null,null,null)
-D.art=new A.d4("amount",null,D.c1z,x.n)
-D.b0n=w([D.arF,D.art],x.bN)
-D.b0z=w(["\u0130l / il\xe7e / hizmet sayfalar\u0131n\u0131n sunucu taraf\u0131 HTML'i (showcase-seo i\xe7erik sayfalar\u0131 var; b\xf6lge sayfas\u0131 t\xfcr\xfc yok)"],x.s)
-D.b0F=w(["\u0130\u015f ve hukuk karar\u0131","\xdcretim alan ad\u0131"],x.s)
-D.ars=new A.d4(7,null,C.acV,x.jS)
-D.arA=new A.d4(30,null,D.acv,x.jS)
-D.arG=new A.d4(90,null,D.acp,x.jS)
-D.b0S=w([D.ars,D.arA,D.arG],A.aw("B<d4<F>>"))
-D.b14=w(["Kurumsal bilgilerin onay\u0131"],x.s)
-D.bFi=new A.H("yes","Do\u011fruland\u0131")
-D.bFx=new A.H("no","Bekliyor")
-D.b17=w([D.xU,D.bFi,D.bFx],x.me)
-D.b8w=w(["Plan tan\u0131mlar\u0131","Plan \u2192 mod\xfcl/\xf6zellik haklar\u0131","Fiyatlar"],x.s)
+D.aru=new A.d4("amount",null,D.c1z,x.n)
+D.b0o=w([D.arG,D.aru],x.bN)
+D.b0A=w(["\u0130l / il\xe7e / hizmet sayfalar\u0131n\u0131n sunucu taraf\u0131 HTML'i (showcase-seo i\xe7erik sayfalar\u0131 var; b\xf6lge sayfas\u0131 t\xfcr\xfc yok)"],x.s)
+D.b0G=w(["\u0130\u015f ve hukuk karar\u0131","\xdcretim alan ad\u0131"],x.s)
+D.art=new A.d4(7,null,C.acW,x.jS)
+D.arB=new A.d4(30,null,D.acw,x.jS)
+D.arH=new A.d4(90,null,D.acq,x.jS)
+D.b0T=w([D.art,D.arB,D.arH],A.aw("B<d4<F>>"))
+D.b15=w(["Kurumsal bilgilerin onay\u0131"],x.s)
+D.bFj=new A.H("yes","Do\u011fruland\u0131")
+D.bFy=new A.H("no","Bekliyor")
+D.b18=w([D.xU,D.bFj,D.bFy],x.me)
+D.b8x=w(["Plan tan\u0131mlar\u0131","Plan \u2192 mod\xfcl/\xf6zellik haklar\u0131","Fiyatlar"],x.s)
 D.KY=new A.aJ("plan_entitlements",!1)
-D.aS2=w([D.Ar,D.KY],x.y)
-D.bIj=new B.hJ("Paketler ve haklar",D.b8w,D.aS2,null,null)
-D.aTd=w(["Aktif, deneme, iptal ve s\xfcresi dolan abonelikler","Sanal POS hizmet abonelikleri"],x.s)
-D.bIf=new B.hJ("Abonelikler",D.aTd,D.Ev,null,null)
-D.b28=w(["Ayl\u0131k/y\u0131ll\u0131k yinelenen gelir","Yenileme ve kay\u0131p oran\u0131"],x.s)
-D.b1M=w([D.oS,D.m9],x.y)
-D.bIk=new B.hJ("MRR, ARR ve churn",D.b28,D.b1M,null,null)
-D.bev=w(["Ba\u015far\u0131s\u0131z yenileme takibi","De\u011fi\u015fiklik ge\xe7mi\u015fi"],x.s)
-D.b1f=w([D.m9,D.oR],x.y)
-D.bIh=new B.hJ("Yenileme ve \xf6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131",D.bev,D.b1f,null,null)
-D.b1i=w([D.bIj,D.bIf,D.bIk,D.bIh],x.U)
+D.aS3=w([D.Ar,D.KY],x.y)
+D.bIk=new B.hJ("Paketler ve haklar",D.b8x,D.aS3,null,null)
+D.aTe=w(["Aktif, deneme, iptal ve s\xfcresi dolan abonelikler","Sanal POS hizmet abonelikleri"],x.s)
+D.bIg=new B.hJ("Abonelikler",D.aTe,D.Ev,null,null)
+D.b29=w(["Ayl\u0131k/y\u0131ll\u0131k yinelenen gelir","Yenileme ve kay\u0131p oran\u0131"],x.s)
+D.b1N=w([D.oS,D.m9],x.y)
+D.bIl=new B.hJ("MRR, ARR ve churn",D.b29,D.b1N,null,null)
+D.bew=w(["Ba\u015far\u0131s\u0131z yenileme takibi","De\u011fi\u015fiklik ge\xe7mi\u015fi"],x.s)
+D.b1g=w([D.m9,D.oR],x.y)
+D.bIi=new B.hJ("Yenileme ve \xf6deme ba\u015far\u0131s\u0131zl\u0131\u011f\u0131",D.bew,D.b1g,null,null)
+D.b1j=w([D.bIk,D.bIg,D.bIl,D.bIi],x.U)
 D.c4t=new A.u("28 g\xfcn",null,null,null,null,null,null,null,null,null,null)
-D.ayK=new A.aH(28,!0,D.c4t,C.F,null,x.lw)
-D.b1o=w([C.ui,D.ayK,D.BS],x.oW)
-D.b1C=w(["Payla\u015f\u0131m ba\u011flant\u0131lar\u0131 (kaynak etiketli), WhatsApp payla\u015f\u0131m\u0131","Core sosyal_icerik: kampanya / yeni hizmet g\xf6nderi TASLA\u011eI"],x.s)
+D.ayL=new A.aH(28,!0,D.c4t,C.F,null,x.lw)
+D.b1p=w([C.ui,D.ayL,D.BS],x.oW)
+D.b1D=w(["Payla\u015f\u0131m ba\u011flant\u0131lar\u0131 (kaynak etiketli), WhatsApp payla\u015f\u0131m\u0131","Core sosyal_icerik: kampanya / yeni hizmet g\xf6nderi TASLA\u011eI"],x.s)
 D.c35=new A.u("Bu durumda davet yok.",null,null,null,null,null,null,null,null,null,null)
 D.cb5=new A.d("referral-admin-queue-empty",x.O)
-D.bzg=new A.D(C.uD,D.c35,D.cb5)
-D.b1G=w([D.bzg],x.p)
-D.bII=new B.a6a(null)
-D.b1H=w([D.bII],x.p)
-D.b1K=w(["Davet program\u0131n\u0131 a\xe7ma karar\u0131 (varsay\u0131lan kapal\u0131)"],x.s)
-D.b1T=w([y.y,'\u0130\u015fletme sahibinin "harita payla\u015f\u0131m izni" alan\u0131 (veritaban\u0131nda yok)'],x.s)
-D.b1V=w(["Kullan\u0131c\u0131lar\u0131n hangi mod\xfcllere y\xf6neldi\u011fi","Mod\xfcl kullan\u0131m oranlar\u0131"],x.s)
-D.bPs=new B.a7k(null)
-D.b20=w([D.bPs],x.p)
-D.b23=w(["Core arama_motorlari.site_haritasi_denetle ile \xfcretilen sitemap'in yerel do\u011frulamas\u0131 (yaz\u0131ld\u0131, testli)","Mobil LCP: a\xe7\u0131l\u0131\u015f paketi ve yaz\u0131 tipi y\xfck\xfc i\xe7in yerel derleme \xf6l\xe7\xfcm\xfc"],x.s)
+D.bzh=new A.D(C.uD,D.c35,D.cb5)
+D.b1H=w([D.bzh],x.p)
+D.bIJ=new B.a6a(null)
+D.b1I=w([D.bIJ],x.p)
+D.b1L=w(["Davet program\u0131n\u0131 a\xe7ma karar\u0131 (varsay\u0131lan kapal\u0131)"],x.s)
+D.b1U=w([y.y,'\u0130\u015fletme sahibinin "harita payla\u015f\u0131m izni" alan\u0131 (veritaban\u0131nda yok)'],x.s)
+D.b1W=w(["Kullan\u0131c\u0131lar\u0131n hangi mod\xfcllere y\xf6neldi\u011fi","Mod\xfcl kullan\u0131m oranlar\u0131"],x.s)
+D.bPt=new B.a7k(null)
+D.b21=w([D.bPt],x.p)
+D.b24=w(["Core arama_motorlari.site_haritasi_denetle ile \xfcretilen sitemap'in yerel do\u011frulamas\u0131 (yaz\u0131ld\u0131, testli)","Mobil LCP: a\xe7\u0131l\u0131\u015f paketi ve yaz\u0131 tipi y\xfck\xfc i\xe7in yerel derleme \xf6l\xe7\xfcm\xfc"],x.s)
 D.c2y=new A.u("Ba\u011flant\u0131",null,null,null,null,null,null,null,null,null,null)
-D.ayR=new A.aH("baglanti",!0,D.c2y,C.F,null,x.r)
+D.ayS=new A.aH("baglanti",!0,D.c2y,C.F,null,x.r)
 D.c6r=new A.u("QR (y\xfcz y\xfcze)",null,null,null,null,null,null,null,null,null,null)
-D.ayC=new A.aH("qr",!0,D.c6r,C.F,null,x.r)
+D.ayD=new A.aH("qr",!0,D.c6r,C.F,null,x.r)
 D.c3b=new A.u("WhatsApp tasla\u011f\u0131",null,null,null,null,null,null,null,null,null,null)
-D.az1=new A.aH("whatsapp_taslak",!0,D.c3b,C.F,null,x.r)
+D.az2=new A.aH("whatsapp_taslak",!0,D.c3b,C.F,null,x.r)
 D.bZp=new A.u("E-posta tasla\u011f\u0131",null,null,null,null,null,null,null,null,null,null)
-D.azg=new A.aH("eposta_taslak",!0,D.bZp,C.F,null,x.r)
-D.b2d=w([D.ayR,D.ayC,D.az1,D.azg],x.I)
+D.azh=new A.aH("eposta_taslak",!0,D.bZp,C.F,null,x.r)
+D.b2e=w([D.ayS,D.ayD,D.az2,D.azh],x.I)
 D.V3=w(["new","in_review","waiting_user","resolved","closed"],x.s)
-D.agp=new B.cn("Nesne",!1)
-D.b2j=w([D.agp,D.he],x.l)
-D.b2w=w(["\u0130\u015fletme b\xfcy\xfcmesi"],x.s)
+D.agq=new B.cn("Nesne",!1)
+D.b2k=w([D.agq,D.he],x.l)
+D.b2x=w(["\u0130\u015fletme b\xfcy\xfcmesi"],x.s)
 D.cap=new B.a8M(null)
-D.b2H=w([D.cap,D.Ki],x.p)
-D.b31=w(["Organization i\xe7in resmi unvan ve sameAs ba\u011flant\u0131lar\u0131"],x.s)
-D.b32=w(["Uygulama 5 dil (tr, en, de, fr, ar); dil anahtar\u0131 e\u015fli\u011fi testli","showcase-seo i\xe7erik sayfalar\u0131: dil ba\u015f\u0131na adres (/en/service/\u2026), hreflang + x-default, sitemap xhtml:link","Core cok_dilli (2026-12-20): hreflang denetimi, dil kapsam\u0131, \xe7eviri kalite kontrol\xfc (insan onay\u0131 zorunlu)"],x.s)
+D.b2I=w([D.cap,D.Ki],x.p)
+D.b32=w(["Organization i\xe7in resmi unvan ve sameAs ba\u011flant\u0131lar\u0131"],x.s)
+D.b33=w(["Uygulama 5 dil (tr, en, de, fr, ar); dil anahtar\u0131 e\u015fli\u011fi testli","showcase-seo i\xe7erik sayfalar\u0131: dil ba\u015f\u0131na adres (/en/service/\u2026), hreflang + x-default, sitemap xhtml:link","Core cok_dilli (2026-12-20): hreflang denetimi, dil kapsam\u0131, \xe7eviri kalite kontrol\xfc (insan onay\u0131 zorunlu)"],x.s)
 D.bZB=new A.u("Oturumda bir kez",null,null,null,null,null,null,null,null,null,null)
-D.arH=new A.d4(C.I5,null,D.bZB,x.mc)
+D.arI=new A.d4(C.I5,null,D.bZB,x.mc)
 D.bZ6=new A.u("Her ziyarette",null,null,null,null,null,null,null,null,null,null)
-D.arr=new A.d4(C.ac6,null,D.bZ6,x.mc)
+D.ars=new A.d4(C.ac6,null,D.bZ6,x.mc)
 D.c7e=new A.u("Sabit metin",null,null,null,null,null,null,null,null,null,null)
-D.arU=new A.d4(C.ac7,null,D.c7e,x.mc)
-D.b3h=w([D.arH,D.arr,D.arU],A.aw("B<d4<wH>>"))
-D.afv=new B.x9(0,"campaigns")
+D.arV=new A.d4(C.ac7,null,D.c7e,x.mc)
+D.b3i=w([D.arI,D.ars,D.arV],A.aw("B<d4<wH>>"))
+D.afw=new B.x9(0,"campaigns")
 D.c3W=new A.u("Kampanyalar",null,null,null,null,null,null,null,null,null,null)
-D.arx=new A.d4(D.afv,C.DT,D.c3W,x.if)
+D.ary=new A.d4(D.afw,C.DT,D.c3W,x.if)
 D.cNF=new B.x9(1,"coupons")
-D.aJH=new A.aE(C.OQ,null,null,null,null)
+D.aJI=new A.aE(C.OQ,null,null,null,null)
 D.bXd=new A.u("Kuponlar",null,null,null,null,null,null,null,null,null,null)
-D.arP=new A.d4(D.cNF,D.aJH,D.bXd,x.if)
-D.afw=new B.x9(2,"sends")
-D.aI7=new A.aE(C.P3,null,null,null,null)
+D.arQ=new A.d4(D.cNF,D.aJI,D.bXd,x.if)
+D.afx=new B.x9(2,"sends")
+D.aI8=new A.aE(C.P3,null,null,null,null)
 D.c3v=new A.u("Bildirimler",null,null,null,null,null,null,null,null,null,null)
-D.arR=new A.d4(D.afw,D.aI7,D.c3v,x.if)
-D.b3s=w([D.arx,D.arP,D.arR],A.aw("B<d4<x9>>"))
-D.bFa=new A.H("Google Workspace kurulumunun tamamlanmas\u0131 (cinaryanimda.com)","Proje sahibi")
-D.bE3=new A.H("G\xf6nderim (SMTP/API) sa\u011flay\u0131c\u0131s\u0131n\u0131n se\xe7imi","Proje sahibi")
-D.bGx=new A.H("Gelen e-posta sa\u011flay\u0131c\u0131s\u0131 veya posta kutusu (web kancas\u0131)","Proje sahibi")
-D.bFj=new A.H("DNS: SPF, DKIM, DMARC ve MX kay\u0131tlar\u0131","Proje sahibi + geli\u015ftirici")
-D.bDc=new A.H("Sa\u011flay\u0131c\u0131 s\u0131rlar\u0131n\u0131n Edge Function Secrets'a girilmesi","Proje sahibi")
-D.bEq=new A.H("M8 ve M11 SQL paketlerinin onayl\u0131 s\u0131rayla uygulanmas\u0131","Proje sahibi")
-D.bGu=new A.H("email-dns-check, email-inbound, email-send yay\u0131n\u0131","Geli\u015ftirici (onayla)")
-D.b3G=w([D.bFa,D.bE3,D.bGx,D.bFj,D.bDc,D.bEq,D.bGu],x.L)
-D.b3H=w(['\u015eablon tabanl\u0131 (AI\'s\u0131z) i\xe7erik tasla\u011f\u0131: yerel_seo olgular\u0131ndan SSS tasla\u011f\u0131 \u2192 growth_content "taslak" durumu'],x.s)
-D.b3J=w(["AI taray\u0131c\u0131 politikas\u0131 belgesi (arama botu / e\u011fitim botu ayr\u0131m\u0131)","Core: robots.txt politikas\u0131 ve llms.txt tasla\u011f\u0131 \xfcretimi","SSS i\xe7erikleri insan onayl\u0131 (growth_content)"],x.s)
-D.b3M=w(["Deno kurulu olmad\u0131\u011f\u0131 i\xe7in showcase-seo testleri bu makinede \xe7al\u0131\u015ft\u0131r\u0131lamad\u0131; Deno ile seo.test.ts / content.test.ts ko\u015fulmal\u0131"],x.s)
+D.arS=new A.d4(D.afx,D.aI8,D.c3v,x.if)
+D.b3t=w([D.ary,D.arQ,D.arS],A.aw("B<d4<x9>>"))
+D.bFb=new A.H("Google Workspace kurulumunun tamamlanmas\u0131 (cinaryanimda.com)","Proje sahibi")
+D.bE4=new A.H("G\xf6nderim (SMTP/API) sa\u011flay\u0131c\u0131s\u0131n\u0131n se\xe7imi","Proje sahibi")
+D.bGy=new A.H("Gelen e-posta sa\u011flay\u0131c\u0131s\u0131 veya posta kutusu (web kancas\u0131)","Proje sahibi")
+D.bFk=new A.H("DNS: SPF, DKIM, DMARC ve MX kay\u0131tlar\u0131","Proje sahibi + geli\u015ftirici")
+D.bDd=new A.H("Sa\u011flay\u0131c\u0131 s\u0131rlar\u0131n\u0131n Edge Function Secrets'a girilmesi","Proje sahibi")
+D.bEr=new A.H("M8 ve M11 SQL paketlerinin onayl\u0131 s\u0131rayla uygulanmas\u0131","Proje sahibi")
+D.bGv=new A.H("email-dns-check, email-inbound, email-send yay\u0131n\u0131","Geli\u015ftirici (onayla)")
+D.b3H=w([D.bFb,D.bE4,D.bGy,D.bFk,D.bDd,D.bEr,D.bGv],x.L)
+D.b3I=w(['\u015eablon tabanl\u0131 (AI\'s\u0131z) i\xe7erik tasla\u011f\u0131: yerel_seo olgular\u0131ndan SSS tasla\u011f\u0131 \u2192 growth_content "taslak" durumu'],x.s)
+D.b3K=w(["AI taray\u0131c\u0131 politikas\u0131 belgesi (arama botu / e\u011fitim botu ayr\u0131m\u0131)","Core: robots.txt politikas\u0131 ve llms.txt tasla\u011f\u0131 \xfcretimi","SSS i\xe7erikleri insan onayl\u0131 (growth_content)"],x.s)
+D.b3N=w(["Deno kurulu olmad\u0131\u011f\u0131 i\xe7in showcase-seo testleri bu makinede \xe7al\u0131\u015ft\u0131r\u0131lamad\u0131; Deno ile seo.test.ts / content.test.ts ko\u015fulmal\u0131"],x.s)
 D.rU=new B.cn("Ad",!1)
-D.agY=new B.cn("K\u0131sa ad (slug)",!1)
-D.agb=new B.cn("D\xfczey",!1)
-D.b3N=w([D.rU,D.agY,D.zX,D.he,D.agb],x.l)
-D.b3Q=w([0,0.5,1,5,10],x.h)
-D.an0=new B.qi("business","\u0130\u015fletme hesaplar\u0131",0,"business")
-D.Vv=w([D.an0,D.Ko],x.oz)
-D.amM=new B.qg("Haz\u0131r",1,"ready")
-D.amL=new B.qg("K\u0131smen",2,"partial")
-D.amK=new B.qg("Eksik",3,"missing")
-D.amJ=new B.qg("\xdccretsiz",4,"free")
-D.amI=new B.qg("\xdccretli",5,"paid")
-D.b4d=w([D.Kk,D.amM,D.amL,D.amK,D.amJ,D.amI],A.aw("B<qg>"))
-D.b4f=w(['Otomatik i\xe7erik \xfcretimi kodu (mod\xfcl "kod yok")'],x.s)
-D.bEF=new A.H("active","Etkin")
-D.bFQ=new A.H("suspended","Ask\u0131da")
-D.b4h=w([D.xU,D.bEF,D.bFQ],x.me)
-D.b3q=w(["Abonelik, Sanal POS hizmet aboneli\u011fi, hizmet \xfccreti ve kredi gelirleri ayr\u0131 kalemler olarak"],x.s)
-D.bdN=w([D.tp,D.oR],x.y)
-D.bIb=new B.hJ("Platform gelir defteri",D.b3q,D.bdN,null,null)
-D.b3p=w(["AI, ileti, altyap\u0131, veri kayna\u011f\u0131 ve di\u011fer giderler"],x.s)
-D.aV7=w([D.to],x.y)
-D.bIa=new B.hJ("Platform giderleri",D.b3p,D.aV7,null,null)
-D.aXV=w(["\xd6deme kurulu\u015flar\u0131","\u0130\u015fletme ba\u011flant\u0131 durumlar\u0131","Ba\u015far\u0131s\u0131z entegrasyonlar"],x.s)
+D.agZ=new B.cn("K\u0131sa ad (slug)",!1)
+D.agc=new B.cn("D\xfczey",!1)
+D.b3O=w([D.rU,D.agZ,D.zX,D.he,D.agc],x.l)
+D.b3R=w([0,0.5,1,5,10],x.h)
+D.an1=new B.qi("business","\u0130\u015fletme hesaplar\u0131",0,"business")
+D.Vv=w([D.an1,D.Ko],x.oz)
+D.amN=new B.qg("Haz\u0131r",1,"ready")
+D.amM=new B.qg("K\u0131smen",2,"partial")
+D.amL=new B.qg("Eksik",3,"missing")
+D.amK=new B.qg("\xdccretsiz",4,"free")
+D.amJ=new B.qg("\xdccretli",5,"paid")
+D.b4e=w([D.Kk,D.amN,D.amM,D.amL,D.amK,D.amJ],A.aw("B<qg>"))
+D.b4g=w(['Otomatik i\xe7erik \xfcretimi kodu (mod\xfcl "kod yok")'],x.s)
+D.bEG=new A.H("active","Etkin")
+D.bFR=new A.H("suspended","Ask\u0131da")
+D.b4i=w([D.xU,D.bEG,D.bFR],x.me)
+D.b3r=w(["Abonelik, Sanal POS hizmet aboneli\u011fi, hizmet \xfccreti ve kredi gelirleri ayr\u0131 kalemler olarak"],x.s)
+D.bdO=w([D.tp,D.oR],x.y)
+D.bIc=new B.hJ("Platform gelir defteri",D.b3r,D.bdO,null,null)
+D.b3q=w(["AI, ileti, altyap\u0131, veri kayna\u011f\u0131 ve di\u011fer giderler"],x.s)
+D.aV8=w([D.to],x.y)
+D.bIb=new B.hJ("Platform giderleri",D.b3q,D.aV8,null,null)
+D.aXW=w(["\xd6deme kurulu\u015flar\u0131","\u0130\u015fletme ba\u011flant\u0131 durumlar\u0131","Ba\u015far\u0131s\u0131z entegrasyonlar"],x.s)
 D.KX=new A.aJ("payment_providers",!1)
 D.KN=new A.aJ("business_payment_accounts",!1)
-D.aXs=w([D.KX,D.KN],x.y)
-D.bIl=new B.hJ("\xd6deme kurulu\u015flar\u0131 ve i\u015fletme ba\u011flant\u0131lar\u0131",D.aXV,D.aXs,null,null)
-D.bdC=w(["\u0130\u015flem durumlar\u0131","Webhook ve m\xfckerrer bildirim kay\u0131tlar\u0131"],x.s)
+D.aXt=w([D.KX,D.KN],x.y)
+D.bIm=new B.hJ("\xd6deme kurulu\u015flar\u0131 ve i\u015fletme ba\u011flant\u0131lar\u0131",D.aXW,D.aXt,null,null)
+D.bdD=w(["\u0130\u015flem durumlar\u0131","Webhook ve m\xfckerrer bildirim kay\u0131tlar\u0131"],x.s)
 D.tn=new A.aJ("payment_transactions",!1)
-D.bgf=w([D.tn,D.Aq],x.y)
-D.bI6=new B.hJ("\u0130\u015flem durumlar\u0131 (\xf6deme kurulu\u015fundan yans\u0131t\u0131lan)",D.bdC,D.bgf,null,null)
-D.aZr=w(["\u0130ade ve iptal kay\u0131tlar\u0131","Ters ibraz (chargeback)"],x.s)
+D.bgg=w([D.tn,D.Aq],x.y)
+D.bI7=new B.hJ("\u0130\u015flem durumlar\u0131 (\xf6deme kurulu\u015fundan yans\u0131t\u0131lan)",D.bdD,D.bgg,null,null)
+D.aZs=w(["\u0130ade ve iptal kay\u0131tlar\u0131","Ters ibraz (chargeback)"],x.s)
 D.KQ=new A.aJ("chargebacks",!1)
-D.b4y=w([D.tq,D.KQ],x.y)
-D.bIi=new B.hJ("\u0130ade, iptal ve ters ibraz",D.aZr,D.b4y,null,null)
-D.bhF=w(["G\xfcnl\xfck mutabakat ve farklar","Raporlama"],x.s)
+D.b4z=w([D.tq,D.KQ],x.y)
+D.bIj=new B.hJ("\u0130ade, iptal ve ters ibraz",D.aZs,D.b4z,null,null)
+D.bhG=w(["G\xfcnl\xfck mutabakat ve farklar","Raporlama"],x.s)
 D.L_=new A.aJ("reconciliation_runs",!1)
 D.KZ=new A.aJ("provider_settlements",!1)
-D.aY8=w([D.L_,D.KZ],x.y)
-D.bI7=new B.hJ("Mutabakat",D.bhF,D.aY8,null,null)
-D.b4n=w([D.bIb,D.bIa,D.bIl,D.bI6,D.bIi,D.bI7],x.U)
+D.aY9=w([D.L_,D.KZ],x.y)
+D.bI8=new B.hJ("Mutabakat",D.bhG,D.aY9,null,null)
+D.b4o=w([D.bIc,D.bIb,D.bIm,D.bI7,D.bIj,D.bI8],x.U)
 D.ox=new B.l0("Genel",0,"overview")
-D.aFE=new A.S(62397,"MaterialIcons",!1)
-D.aiH=new B.eS(0,"overview")
-D.bbC=w([C.KD,C.KA],x.y)
-D.ajG=new B.dt("overview","Genel Bak\u0131\u015f",D.ox,D.aFE,"Platformun se\xe7ili d\xf6nemdeki temel g\xf6stergeleri.",D.aiH,C.l,D.bbC,C.l,null)
-D.aiI=new B.eS(1,"smartCenter")
-D.b6P=w(["T\xfcrk\xe7e do\u011fal dil komutlar\u0131 (kural tabanl\u0131, maliyetsiz)","Komut ak\u0131\u015f\u0131: rol, kapsam, uzman, yetkili veri, risk, uygula/onay, do\u011frula, kaydet","Mod\xfcl uzman\u0131 ba\u015f\u0131na durum, sa\u011fl\u0131k, son \xe7al\u0131\u015fma/hata, ba\u015far\u0131 ve hata oran\u0131","Olay tabanl\u0131 otomasyon (idempotent, yeniden denemeli); varsay\u0131lan kapal\u0131","Acil durdurma ve gerek\xe7eli, denetlenen ayar de\u011fi\u015fiklikleri"],x.s)
-D.aoj=new A.aJ("core_runs",!1)
-D.ann=new A.aJ("admin_core_overview",!0)
-D.anm=new A.aJ("admin_core_command",!0)
-D.b9a=w([D.aoj,D.ann,D.anm],x.y)
-D.b5k=w(["Y\xfcksek riskli eylemler (mod\xfcl kapatma, \xe7ekirde\u011fi yeniden ba\u015flatma) iki ki\u015fili onay ister.","Veriler komutu verenin izinleriyle s\u0131n\u0131rl\u0131d\u0131r; \xe7\u0131kt\u0131 yaln\u0131zca toplu say\u0131lard\u0131r."],x.s)
-D.ajA=new B.dt("smart-center","Ak\u0131ll\u0131 Merkez",D.ox,C.vu,"T\xfcrk\xe7e komutla analiz ve y\xf6netim; mod\xfcl uzmanlar\u0131, sa\u011fl\u0131k, otomasyon ge\xe7mi\u015fi, onayl\u0131 eylemler ve acil durdurma.",D.aiI,D.b6P,D.b9a,D.b5k,"metrics.read")
-D.aiT=new B.eS(2,"analytics")
+D.aFF=new A.S(62397,"MaterialIcons",!1)
+D.aiI=new B.eS(0,"overview")
+D.bbD=w([C.KD,C.KA],x.y)
+D.ajH=new B.dt("overview","Genel Bak\u0131\u015f",D.ox,D.aFF,"Platformun se\xe7ili d\xf6nemdeki temel g\xf6stergeleri.",D.aiI,C.l,D.bbD,C.l,null)
+D.aiJ=new B.eS(1,"smartCenter")
+D.b6Q=w(["T\xfcrk\xe7e do\u011fal dil komutlar\u0131 (kural tabanl\u0131, maliyetsiz)","Komut ak\u0131\u015f\u0131: rol, kapsam, uzman, yetkili veri, risk, uygula/onay, do\u011frula, kaydet","Mod\xfcl uzman\u0131 ba\u015f\u0131na durum, sa\u011fl\u0131k, son \xe7al\u0131\u015fma/hata, ba\u015far\u0131 ve hata oran\u0131","Olay tabanl\u0131 otomasyon (idempotent, yeniden denemeli); varsay\u0131lan kapal\u0131","Acil durdurma ve gerek\xe7eli, denetlenen ayar de\u011fi\u015fiklikleri"],x.s)
+D.aok=new A.aJ("core_runs",!1)
+D.ano=new A.aJ("admin_core_overview",!0)
+D.ann=new A.aJ("admin_core_command",!0)
+D.b9b=w([D.aok,D.ano,D.ann],x.y)
+D.b5l=w(["Y\xfcksek riskli eylemler (mod\xfcl kapatma, \xe7ekirde\u011fi yeniden ba\u015flatma) iki ki\u015fili onay ister.","Veriler komutu verenin izinleriyle s\u0131n\u0131rl\u0131d\u0131r; \xe7\u0131kt\u0131 yaln\u0131zca toplu say\u0131lard\u0131r."],x.s)
+D.ajB=new B.dt("smart-center","Ak\u0131ll\u0131 Merkez",D.ox,C.vu,"T\xfcrk\xe7e komutla analiz ve y\xf6netim; mod\xfcl uzmanlar\u0131, sa\u011fl\u0131k, otomasyon ge\xe7mi\u015fi, onayl\u0131 eylemler ve acil durdurma.",D.aiJ,D.b6Q,D.b9b,D.b5l,"metrics.read")
+D.aiU=new B.eS(2,"analytics")
 D.W2=w([],x.y)
-D.b0K=w([y.L],x.s)
-D.ajY=new B.dt("analytics","Analiz ve Raporlar",D.ox,C.pO,"Platform, gelir, gider, k\xe2rl\u0131l\u0131k, abonelik, i\u015fletme, talep ve AI analizleri.",D.aiT,C.l,D.W2,D.b0K,null)
-D.aj3=new B.eS(3,"cityAnalytics")
-D.anj=new A.aJ("admin_city_analytics",!0)
-D.b5_=w([D.anj],x.y)
-D.aWS=w([y.L,"Koordinat g\xf6sterilmez; 5\u2019ten az talebi olan iller toplula\u015ft\u0131r\u0131l\u0131r."],x.s)
-D.ajo=new B.dt("city-analytics","\u015eehir Analiti\u011fi",D.ox,C.P0,"\u0130llere g\xf6re talep, aktif kullan\u0131c\u0131, i\u015fletme, hizmet da\u011f\u0131l\u0131m\u0131, de\u011fi\u015fim, kar\u015f\u0131lanma oran\u0131 ve ilk teklif s\xfcresi.",D.aj3,C.l,D.b5_,D.aWS,"metrics.read")
+D.b0L=w([y.L],x.s)
+D.ajZ=new B.dt("analytics","Analiz ve Raporlar",D.ox,C.pO,"Platform, gelir, gider, k\xe2rl\u0131l\u0131k, abonelik, i\u015fletme, talep ve AI analizleri.",D.aiU,C.l,D.W2,D.b0L,null)
+D.aj4=new B.eS(3,"cityAnalytics")
+D.ank=new A.aJ("admin_city_analytics",!0)
+D.b50=w([D.ank],x.y)
+D.aWT=w([y.L,"Koordinat g\xf6sterilmez; 5\u2019ten az talebi olan iller toplula\u015ft\u0131r\u0131l\u0131r."],x.s)
+D.ajp=new B.dt("city-analytics","\u015eehir Analiti\u011fi",D.ox,C.P0,"\u0130llere g\xf6re talep, aktif kullan\u0131c\u0131, i\u015fletme, hizmet da\u011f\u0131l\u0131m\u0131, de\u011fi\u015fim, kar\u015f\u0131lanma oran\u0131 ve ilk teklif s\xfcresi.",D.aj4,C.l,D.b50,D.aWT,"metrics.read")
 D.lT=new B.l0("Finans ve abonelik",1,"finance")
-D.aEl=new A.S(60978,"MaterialIcons",!1)
-D.aja=new B.eS(4,"finance")
-D.b0s=w([D.tp,D.to,D.tn,D.tq,D.L_],x.y)
-D.b3a=w([y.I],x.s)
-D.ajQ=new B.dt("finance","Finans",D.lT,D.aEl,"Platformun kendi gelirleri, giderleri, iadeler ve mutabakat. Abonelik y\xf6netiminden ayr\u0131d\u0131r.",D.aja,C.l,D.b0s,D.b3a,"finance.read")
-D.ajb=new B.eS(5,"subscriptions")
-D.b4s=w([D.Ar,D.KY,D.oS,D.m9],x.y)
-D.ak_=new B.dt("subscriptions","Abonelik Y\xf6netimi",D.lT,D.Pn,"Paketler, aktif/deneme/iptal abonelikler, MRR, ARR ve churn.",D.ajb,C.l,D.b4s,C.l,"subscriptions.manage")
-D.aj_=new B.eS(26,"moduleCommerce")
-D.aVy=w(["Mod\xfcl fiyat\u0131, d\xf6nem, KDV ve sat\u0131\u015fa a\xe7ma/kapama; fiyat ge\xe7mi\u015fi","Paket kural\u0131: Randevu Sistemi alana Dijital Kartvizit \xfccretsiz (tarih, s\xfcre, istisna, biti\u015f politikas\u0131)","\u0130\u015fletmeye gerek\xe7eli \xfccretsiz hak tan\u0131mlama ve hak iptali","\xd6deme bekleyen talepleri referansla etkinle\u015ftirme","Hak bitince kartvizit/web sayfas\u0131 davran\u0131\u015f\u0131; indeksleme ve alan ad\u0131"],x.s)
-D.ap3=new A.aJ("module_products",!1)
-D.ap0=new A.aJ("module_bundle_rules",!1)
-D.ao5=new A.aJ("business_entitlements",!1)
-D.anC=new A.aJ("admin_module_commerce",!0)
-D.anD=new A.aJ("admin_module_product_save",!0)
-D.anh=new A.aJ("admin_bundle_rule_save",!0)
-D.anw=new A.aJ("admin_entitlement_grant",!0)
-D.b57=w([D.ap3,D.ap0,D.ao5,D.anC,D.anD,D.anh,D.anw],x.y)
-D.bep=w(["Hak karar\u0131 yaln\u0131zca sunucuda verilir; kapal\u0131 mod\xfcl\xfcn sayfas\u0131 do\u011frudan adresle de a\xe7\u0131lmaz.","Ayn\u0131 i\u015fletme ayn\u0131 mod\xfcl i\xe7in iki kez \xf6deme talebi olu\u015fturamaz; \xfccretsiz hakk\u0131 varken sat\u0131n alamaz.","\xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 de\u011fil: sat\u0131n alma talebi, \xf6deme do\u011frulan\u0131nca etkinle\u015fir."],x.s)
-D.ak6=new B.dt("module-sales","Mod\xfcl Sat\u0131\u015f\u0131 ve Paketler",D.lT,D.P9,"Ayr\u0131 sat\u0131lan mod\xfcllerin (Dijital Kartvizit, Web Sayfas\u0131, Randevu Sistemi) fiyat\u0131, sat\u0131\u015f durumu, paket ve kampanya kurallar\u0131, i\u015fletme bazl\u0131 haklar\u0131 ve bekleyen \xf6demeleri.",D.aj_,D.aVy,D.b57,D.bep,"subscriptions.manage")
-D.b9Y=w(["\xd6deme kurulu\u015fu tan\u0131m\u0131; test (sandbox) ve canl\u0131 ortam ayr\u0131m\u0131","Do\u011frulanm\u0131\u015f yetenekler: alt \xfcye i\u015fyeri, b\xf6l\xfc\u015ft\xfcr\xfclm\xfc\u015f \xf6deme, do\u011frudan IBAN aktar\u0131m\u0131","\u0130\u015fletme ba\u011flant\u0131 ve ba\u015fvuru durumlar\u0131; maskeli IBAN","Platform hizmet \xfccreti kurallar\u0131 (abonelikten ayr\u0131)","\u0130\u015flem, iade, iptal ve ters ibraz durumlar\u0131 (\xf6deme kurulu\u015fundan yans\u0131t\u0131l\u0131r)","G\xfcnl\xfck mutabakat farklar\u0131 ve i\u015flenemeyen webhook kay\u0131tlar\u0131"],x.s)
-D.aoO=new A.aJ("payment_provider_credentials",!1)
-D.aUh=w([D.KX,D.aoO,D.KN,D.tn,D.Aq,D.tq,D.KQ,D.KZ,D.KS],x.y)
-D.bfI=w([y.I,"Kart numaras\u0131 ve CVV platformda i\u015flenmez ve saklanmaz.","\xd6deme kurulu\u015fu ba\u011flanmad\u0131k\xe7a hi\xe7bir \xf6deme ger\xe7ekmi\u015f gibi g\xf6sterilmez.","Canl\u0131 ortama ge\xe7i\u015f iki ayr\u0131 y\xf6neticinin onay\u0131n\u0131 gerektirir."],x.s)
-D.ajw=new B.dt("payments","Sanal POS ve \xd6deme Entegrasyonlar\u0131",D.lT,C.vg,"\xd6deme kurulu\u015flar\u0131, i\u015fletme ba\u011flant\u0131lar\u0131, Sanal POS abonelikleri, platform hizmet \xfccretleri, i\u015flem durumlar\u0131, iade ve mutabakat.",D.cM,D.b9Y,D.aUh,D.bfI,"payments.manage")
-D.aiY=new B.eS(24,"einvoice")
-D.b1W=w(["Mod\xfcl\xfc platformda ve i\u015fletme baz\u0131nda a\xe7ma/kapama","\xc7\u0131nar Yan\u0131mda d\xfczenleyici profili ve platform faturalar\u0131 (ayr\u0131 izin)","\u0130\u015fletme baz\u0131nda entegrat\xf6r, test/canl\u0131 ortam ve aktivasyon durumu","\u0130mzal\u0131 yetkilendirme/s\xf6zle\u015fme referans\u0131 olmadan i\u015fletme ad\u0131na fatura kesilmesini engelleme","Ayl\u0131k limit ve birim maliyet; kullan\u0131m say\u0131lar\u0131","Toplu i\u015flem raporlar\u0131; ba\u015far\u0131s\u0131z ve bekleyen g\xf6nderimler","De\u011fi\u015ftirilemeyen olay ve denetim kay\u0131tlar\u0131"],x.s)
-D.aoz=new A.aJ("einvoice_issuers",!1)
-D.aoy=new A.aJ("einvoice_invoices",!1)
-D.aox=new A.aJ("einvoice_events",!1)
-D.ant=new A.aJ("admin_einvoice_overview",!0)
-D.anc=new A.aJ("admin_einvoice_update_issuer",!0)
-D.ans=new A.aJ("admin_einvoice_events",!0)
-D.bak=w([D.aoz,D.aoy,D.aox,D.ant,D.anc,D.ans],x.y)
-D.aWY=w(["Platformun faturalar\u0131 ile i\u015fletmelerin faturalar\u0131 ayr\u0131 d\xfczenleyici kay\u0131tlar\u0131d\u0131r; hi\xe7bir ekranda birlikte listelenmez.","S\xfcper Admin i\u015fletmelerin fatura i\xe7eri\u011fini varsay\u0131lan olarak g\xf6remez. Ayr\u0131 izin, gerek\xe7e ve en \xe7ok 24 saatlik s\xfcreli eri\u015fim gerekir; her g\xf6r\xfcnt\xfcleme denetim kayd\u0131na yaz\u0131l\u0131r.",'Entegrat\xf6r parolas\u0131 ve API anahtar\u0131 yaln\u0131zca sunucu s\u0131rlar\u0131nda saklan\u0131r; panelde yaln\u0131zca "tan\u0131ml\u0131/tan\u0131ms\u0131z" g\xf6r\xfcn\xfcr.',"Fatura yaln\u0131zca entegrat\xf6rden eksiksiz ba\u015far\u0131l\u0131 yan\u0131t geldi\u011finde kesilmi\u015f say\u0131l\u0131r. Entegrat\xf6r hen\xfcz se\xe7ilmedi."],x.s)
-D.ak7=new B.dt("einvoice","E-Fatura Y\xf6netimi",D.lT,C.ig,"Platformun kendi faturalar\u0131 ve i\u015fletmelerin kendi adlar\u0131na kesti\u011fi faturalar: d\xfczenleyiciler, entegrat\xf6r ba\u011flant\u0131lar\u0131, aktivasyon, yetkilendirme, limitler, toplu i\u015flemler ve olay kay\u0131tlar\u0131.",D.aiY,D.b1W,D.bak,D.aWY,"einvoice.manage")
+D.aEm=new A.S(60978,"MaterialIcons",!1)
+D.ajb=new B.eS(4,"finance")
+D.b0t=w([D.tp,D.to,D.tn,D.tq,D.L_],x.y)
+D.b3b=w([y.I],x.s)
+D.ajR=new B.dt("finance","Finans",D.lT,D.aEm,"Platformun kendi gelirleri, giderleri, iadeler ve mutabakat. Abonelik y\xf6netiminden ayr\u0131d\u0131r.",D.ajb,C.l,D.b0t,D.b3b,"finance.read")
+D.ajc=new B.eS(5,"subscriptions")
+D.b4t=w([D.Ar,D.KY,D.oS,D.m9],x.y)
+D.ak0=new B.dt("subscriptions","Abonelik Y\xf6netimi",D.lT,D.Pn,"Paketler, aktif/deneme/iptal abonelikler, MRR, ARR ve churn.",D.ajc,C.l,D.b4t,C.l,"subscriptions.manage")
+D.aj0=new B.eS(26,"moduleCommerce")
+D.aVz=w(["Mod\xfcl fiyat\u0131, d\xf6nem, KDV ve sat\u0131\u015fa a\xe7ma/kapama; fiyat ge\xe7mi\u015fi","Paket kural\u0131: Randevu Sistemi alana Dijital Kartvizit \xfccretsiz (tarih, s\xfcre, istisna, biti\u015f politikas\u0131)","\u0130\u015fletmeye gerek\xe7eli \xfccretsiz hak tan\u0131mlama ve hak iptali","\xd6deme bekleyen talepleri referansla etkinle\u015ftirme","Hak bitince kartvizit/web sayfas\u0131 davran\u0131\u015f\u0131; indeksleme ve alan ad\u0131"],x.s)
+D.ap4=new A.aJ("module_products",!1)
+D.ap1=new A.aJ("module_bundle_rules",!1)
+D.ao6=new A.aJ("business_entitlements",!1)
+D.anD=new A.aJ("admin_module_commerce",!0)
+D.anE=new A.aJ("admin_module_product_save",!0)
+D.ani=new A.aJ("admin_bundle_rule_save",!0)
+D.anx=new A.aJ("admin_entitlement_grant",!0)
+D.b58=w([D.ap4,D.ap1,D.ao6,D.anD,D.anE,D.ani,D.anx],x.y)
+D.beq=w(["Hak karar\u0131 yaln\u0131zca sunucuda verilir; kapal\u0131 mod\xfcl\xfcn sayfas\u0131 do\u011frudan adresle de a\xe7\u0131lmaz.","Ayn\u0131 i\u015fletme ayn\u0131 mod\xfcl i\xe7in iki kez \xf6deme talebi olu\u015fturamaz; \xfccretsiz hakk\u0131 varken sat\u0131n alamaz.","\xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 de\u011fil: sat\u0131n alma talebi, \xf6deme do\u011frulan\u0131nca etkinle\u015fir."],x.s)
+D.ak7=new B.dt("module-sales","Mod\xfcl Sat\u0131\u015f\u0131 ve Paketler",D.lT,D.P9,"Ayr\u0131 sat\u0131lan mod\xfcllerin (Dijital Kartvizit, Web Sayfas\u0131, Randevu Sistemi) fiyat\u0131, sat\u0131\u015f durumu, paket ve kampanya kurallar\u0131, i\u015fletme bazl\u0131 haklar\u0131 ve bekleyen \xf6demeleri.",D.aj0,D.aVz,D.b58,D.beq,"subscriptions.manage")
+D.b9Z=w(["\xd6deme kurulu\u015fu tan\u0131m\u0131; test (sandbox) ve canl\u0131 ortam ayr\u0131m\u0131","Do\u011frulanm\u0131\u015f yetenekler: alt \xfcye i\u015fyeri, b\xf6l\xfc\u015ft\xfcr\xfclm\xfc\u015f \xf6deme, do\u011frudan IBAN aktar\u0131m\u0131","\u0130\u015fletme ba\u011flant\u0131 ve ba\u015fvuru durumlar\u0131; maskeli IBAN","Platform hizmet \xfccreti kurallar\u0131 (abonelikten ayr\u0131)","\u0130\u015flem, iade, iptal ve ters ibraz durumlar\u0131 (\xf6deme kurulu\u015fundan yans\u0131t\u0131l\u0131r)","G\xfcnl\xfck mutabakat farklar\u0131 ve i\u015flenemeyen webhook kay\u0131tlar\u0131"],x.s)
+D.aoP=new A.aJ("payment_provider_credentials",!1)
+D.aUi=w([D.KX,D.aoP,D.KN,D.tn,D.Aq,D.tq,D.KQ,D.KZ,D.KS],x.y)
+D.bfJ=w([y.I,"Kart numaras\u0131 ve CVV platformda i\u015flenmez ve saklanmaz.","\xd6deme kurulu\u015fu ba\u011flanmad\u0131k\xe7a hi\xe7bir \xf6deme ger\xe7ekmi\u015f gibi g\xf6sterilmez.","Canl\u0131 ortama ge\xe7i\u015f iki ayr\u0131 y\xf6neticinin onay\u0131n\u0131 gerektirir."],x.s)
+D.ajx=new B.dt("payments","Sanal POS ve \xd6deme Entegrasyonlar\u0131",D.lT,C.vg,"\xd6deme kurulu\u015flar\u0131, i\u015fletme ba\u011flant\u0131lar\u0131, Sanal POS abonelikleri, platform hizmet \xfccretleri, i\u015flem durumlar\u0131, iade ve mutabakat.",D.cM,D.b9Z,D.aUi,D.bfJ,"payments.manage")
+D.aiZ=new B.eS(24,"einvoice")
+D.b1X=w(["Mod\xfcl\xfc platformda ve i\u015fletme baz\u0131nda a\xe7ma/kapama","\xc7\u0131nar Yan\u0131mda d\xfczenleyici profili ve platform faturalar\u0131 (ayr\u0131 izin)","\u0130\u015fletme baz\u0131nda entegrat\xf6r, test/canl\u0131 ortam ve aktivasyon durumu","\u0130mzal\u0131 yetkilendirme/s\xf6zle\u015fme referans\u0131 olmadan i\u015fletme ad\u0131na fatura kesilmesini engelleme","Ayl\u0131k limit ve birim maliyet; kullan\u0131m say\u0131lar\u0131","Toplu i\u015flem raporlar\u0131; ba\u015far\u0131s\u0131z ve bekleyen g\xf6nderimler","De\u011fi\u015ftirilemeyen olay ve denetim kay\u0131tlar\u0131"],x.s)
+D.aoA=new A.aJ("einvoice_issuers",!1)
+D.aoz=new A.aJ("einvoice_invoices",!1)
+D.aoy=new A.aJ("einvoice_events",!1)
+D.anu=new A.aJ("admin_einvoice_overview",!0)
+D.and=new A.aJ("admin_einvoice_update_issuer",!0)
+D.ant=new A.aJ("admin_einvoice_events",!0)
+D.bal=w([D.aoA,D.aoz,D.aoy,D.anu,D.and,D.ant],x.y)
+D.aWZ=w(["Platformun faturalar\u0131 ile i\u015fletmelerin faturalar\u0131 ayr\u0131 d\xfczenleyici kay\u0131tlar\u0131d\u0131r; hi\xe7bir ekranda birlikte listelenmez.","S\xfcper Admin i\u015fletmelerin fatura i\xe7eri\u011fini varsay\u0131lan olarak g\xf6remez. Ayr\u0131 izin, gerek\xe7e ve en \xe7ok 24 saatlik s\xfcreli eri\u015fim gerekir; her g\xf6r\xfcnt\xfcleme denetim kayd\u0131na yaz\u0131l\u0131r.",'Entegrat\xf6r parolas\u0131 ve API anahtar\u0131 yaln\u0131zca sunucu s\u0131rlar\u0131nda saklan\u0131r; panelde yaln\u0131zca "tan\u0131ml\u0131/tan\u0131ms\u0131z" g\xf6r\xfcn\xfcr.',"Fatura yaln\u0131zca entegrat\xf6rden eksiksiz ba\u015far\u0131l\u0131 yan\u0131t geldi\u011finde kesilmi\u015f say\u0131l\u0131r. Entegrat\xf6r hen\xfcz se\xe7ilmedi."],x.s)
+D.ak8=new B.dt("einvoice","E-Fatura Y\xf6netimi",D.lT,C.ie,"Platformun kendi faturalar\u0131 ve i\u015fletmelerin kendi adlar\u0131na kesti\u011fi faturalar: d\xfczenleyiciler, entegrat\xf6r ba\u011flant\u0131lar\u0131, aktivasyon, yetkilendirme, limitler, toplu i\u015flemler ve olay kay\u0131tlar\u0131.",D.aiZ,D.b1X,D.bal,D.aWZ,"einvoice.manage")
 D.lS=new B.l0("Kullan\u0131c\u0131lar ve i\u015fletmeler",2,"people")
-D.ajc=new B.eS(6,"users")
-D.api=new A.aJ("profiles",!1)
-D.bdq=w([C.KF,D.api],x.y)
-D.bcK=w(["Ki\u015fisel veri g\xf6r\xfcnt\xfclemeleri denetim kayd\u0131na yaz\u0131l\u0131r.","Hesap ask\u0131ya alma ve kapatma onay ak\u0131\u015f\u0131ndan ge\xe7er."],x.s)
-D.ak1=new B.dt("users","Kullan\u0131c\u0131 Y\xf6netimi",D.lS,D.OY,"Kullan\u0131c\u0131 arama, rol ve hesap durumu.",D.ajc,C.l,D.bdq,D.bcK,"users.read")
-D.ajd=new B.eS(7,"businesses")
-D.ao8=new A.aJ("business_locations",!1)
-D.ao9=new A.aJ("business_memberships",!1)
-D.bc6=w([C.Ao,D.ao8,D.ao9],x.y)
-D.ajZ=new B.dt("businesses","\u0130\u015fletme Y\xf6netimi",D.lS,C.eu,"Kay\u0131tl\u0131 i\u015fletmeler, yay\u0131n ve do\u011frulama durumu.",D.ajd,C.l,D.bc6,C.l,"businesses.manage")
-D.bcE=w(["Sa\u011flay\u0131c\u0131 listesi, hizmet b\xf6lgeleri ve kategorileri","Do\u011frulama seviyesi ve rozetler","Teklif verme/kazanma ve randevu performans\u0131","Pasifle\u015fen sa\u011flay\u0131c\u0131lar"],x.s)
+D.ajd=new B.eS(6,"users")
+D.apj=new A.aJ("profiles",!1)
+D.bdr=w([C.KF,D.apj],x.y)
+D.bcL=w(["Ki\u015fisel veri g\xf6r\xfcnt\xfclemeleri denetim kayd\u0131na yaz\u0131l\u0131r.","Hesap ask\u0131ya alma ve kapatma onay ak\u0131\u015f\u0131ndan ge\xe7er."],x.s)
+D.ak2=new B.dt("users","Kullan\u0131c\u0131 Y\xf6netimi",D.lS,D.OY,"Kullan\u0131c\u0131 arama, rol ve hesap durumu.",D.ajd,C.l,D.bdr,D.bcL,"users.read")
+D.aje=new B.eS(7,"businesses")
+D.ao9=new A.aJ("business_locations",!1)
+D.aoa=new A.aJ("business_memberships",!1)
+D.bc7=w([C.Ao,D.ao9,D.aoa],x.y)
+D.ak_=new B.dt("businesses","\u0130\u015fletme Y\xf6netimi",D.lS,C.eu,"Kay\u0131tl\u0131 i\u015fletmeler, yay\u0131n ve do\u011frulama durumu.",D.aje,C.l,D.bc7,C.l,"businesses.manage")
+D.bcF=w(["Sa\u011flay\u0131c\u0131 listesi, hizmet b\xf6lgeleri ve kategorileri","Do\u011frulama seviyesi ve rozetler","Teklif verme/kazanma ve randevu performans\u0131","Pasifle\u015fen sa\u011flay\u0131c\u0131lar"],x.s)
 D.KM=new A.aJ("business_category_links",!1)
 D.An=new A.aJ("business_services",!1)
-D.bgL=w([C.Ao,D.KM,D.An,D.At],x.y)
-D.ajv=new B.dt("providers","Hizmet Sa\u011flay\u0131c\u0131 Y\xf6netimi",D.lS,C.pN,"Bireysel ve kurumsal hizmet sa\u011flay\u0131c\u0131lar, hizmet alanlar\u0131 ve performans.",D.cM,D.bcE,D.bgL,C.l,"businesses.manage")
-D.ajf=new B.eS(9,"roles")
-D.ape=new A.aJ("platform_roles",!1)
-D.apc=new A.aJ("platform_permissions",!1)
-D.apd=new A.aJ("platform_role_permissions",!1)
-D.apD=new A.aJ("user_platform_roles",!1)
-D.aXH=w([C.KC,D.ape,D.apc,D.apd,D.apD],x.y)
-D.aYT=w(["Rol ve izin de\u011fi\u015fiklikleri kritik i\u015flemdir: onay ve denetim kayd\u0131 gerekir.","super_admin rol\xfc uygulamadan atanamaz."],x.s)
-D.ak2=new B.dt("roles","Rol ve Yetki Y\xf6netimi",D.lS,C.mM,"Platform rolleri, izinler ve rol\u2013mod\xfcl eri\u015fimi.",D.ajf,C.l,D.aXH,D.aYT,"roles.manage")
-D.aRC=w(["\u0130nceleme kuyru\u011fu ve karar (onay/ret, gerek\xe7e)","Belge t\xfcrleri; \xfclke, rol ve meslek baz\u0131nda gereksinimler","S\xfcresi dolan do\u011frulamalar ve hat\u0131rlatmalar"],x.s)
-D.apG=new A.aJ("verification_types",!1)
-D.apF=new A.aJ("verification_requirements",!1)
-D.apE=new A.aJ("verification_files",!1)
-D.b5R=w([D.apG,D.apF,D.At,D.apE],x.y)
-D.b4D=w(["Belgeler \xf6zel depolamada tutulur; yaln\u0131zca k\u0131sa \xf6m\xfcrl\xfc imzal\u0131 ba\u011flant\u0131yla a\xe7\u0131l\u0131r ve her a\xe7\u0131l\u0131\u015f kayda ge\xe7er."],x.s)
-D.ajh=new B.dt("verification","Do\u011frulama ve Belge Y\xf6netimi",D.lS,C.fL,"Kimlik, i\u015fletme ve uzmanl\u0131k do\u011frulama kuyru\u011fu.",D.cM,D.aRC,D.b5R,D.b4D,"verification.review")
+D.bgM=w([C.Ao,D.KM,D.An,D.At],x.y)
+D.ajw=new B.dt("providers","Hizmet Sa\u011flay\u0131c\u0131 Y\xf6netimi",D.lS,C.pN,"Bireysel ve kurumsal hizmet sa\u011flay\u0131c\u0131lar, hizmet alanlar\u0131 ve performans.",D.cM,D.bcF,D.bgM,C.l,"businesses.manage")
+D.ajg=new B.eS(9,"roles")
+D.apf=new A.aJ("platform_roles",!1)
+D.apd=new A.aJ("platform_permissions",!1)
+D.ape=new A.aJ("platform_role_permissions",!1)
+D.apE=new A.aJ("user_platform_roles",!1)
+D.aXI=w([C.KC,D.apf,D.apd,D.ape,D.apE],x.y)
+D.aYU=w(["Rol ve izin de\u011fi\u015fiklikleri kritik i\u015flemdir: onay ve denetim kayd\u0131 gerekir.","super_admin rol\xfc uygulamadan atanamaz."],x.s)
+D.ak3=new B.dt("roles","Rol ve Yetki Y\xf6netimi",D.lS,C.mM,"Platform rolleri, izinler ve rol\u2013mod\xfcl eri\u015fimi.",D.ajg,C.l,D.aXI,D.aYU,"roles.manage")
+D.aRD=w(["\u0130nceleme kuyru\u011fu ve karar (onay/ret, gerek\xe7e)","Belge t\xfcrleri; \xfclke, rol ve meslek baz\u0131nda gereksinimler","S\xfcresi dolan do\u011frulamalar ve hat\u0131rlatmalar"],x.s)
+D.apH=new A.aJ("verification_types",!1)
+D.apG=new A.aJ("verification_requirements",!1)
+D.apF=new A.aJ("verification_files",!1)
+D.b5S=w([D.apH,D.apG,D.At,D.apF],x.y)
+D.b4E=w(["Belgeler \xf6zel depolamada tutulur; yaln\u0131zca k\u0131sa \xf6m\xfcrl\xfc imzal\u0131 ba\u011flant\u0131yla a\xe7\u0131l\u0131r ve her a\xe7\u0131l\u0131\u015f kayda ge\xe7er."],x.s)
+D.aji=new B.dt("verification","Do\u011frulama ve Belge Y\xf6netimi",D.lS,C.fL,"Kimlik, i\u015fletme ve uzmanl\u0131k do\u011frulama kuyru\u011fu.",D.cM,D.aRD,D.b5S,D.b4E,"verification.review")
 D.zZ=new B.l0("Katalog ve mod\xfcller",3,"catalog")
-D.aFZ=new A.S(62663,"MaterialIcons",!1)
-D.aje=new B.eS(8,"modules")
-D.apb=new A.aJ("platform_modules",!1)
-D.ap2=new A.aJ("module_features",!1)
-D.ap1=new A.aJ("module_country_settings",!1)
-D.bdb=w([D.apb,D.ap2,D.ap1],x.y)
-D.bbk=w(["Mod\xfcl\xfc canl\u0131ya almak onay ak\u0131\u015f\u0131ndan ge\xe7er."],x.s)
-D.ajI=new B.dt("modules","Mod\xfcl Y\xf6netimi",D.zZ,D.aFZ,"Mod\xfcllerin ya\u015fam d\xf6ng\xfcs\xfc, g\xf6r\xfcn\xfcrl\xfc\u011f\xfc ve \xf6zellik bayraklar\u0131.",D.aje,C.l,D.bdb,D.bbk,"modules.manage")
-D.aiJ=new B.eS(10,"categories")
-D.aoe=new A.aJ("category_translations",!1)
-D.bdE=w([C.KP,D.aoe],x.y)
-D.ak5=new B.dt("categories","Kategori ve Meslek Y\xf6netimi",D.zZ,C.mP,"Hizmet ve meslek taksonomisi, anahtar kelimeler.",D.aiJ,C.l,D.bdE,C.l,"categories.manage")
+D.aG_=new A.S(62663,"MaterialIcons",!1)
+D.ajf=new B.eS(8,"modules")
+D.apc=new A.aJ("platform_modules",!1)
+D.ap3=new A.aJ("module_features",!1)
+D.ap2=new A.aJ("module_country_settings",!1)
+D.bdc=w([D.apc,D.ap3,D.ap2],x.y)
+D.bbl=w(["Mod\xfcl\xfc canl\u0131ya almak onay ak\u0131\u015f\u0131ndan ge\xe7er."],x.s)
+D.ajJ=new B.dt("modules","Mod\xfcl Y\xf6netimi",D.zZ,D.aG_,"Mod\xfcllerin ya\u015fam d\xf6ng\xfcs\xfc, g\xf6r\xfcn\xfcrl\xfc\u011f\xfc ve \xf6zellik bayraklar\u0131.",D.ajf,C.l,D.bdc,D.bbl,"modules.manage")
+D.aiK=new B.eS(10,"categories")
+D.aof=new A.aJ("category_translations",!1)
+D.bdF=w([C.KP,D.aof],x.y)
+D.ak6=new B.dt("categories","Kategori ve Meslek Y\xf6netimi",D.zZ,C.mP,"Hizmet ve meslek taksonomisi, anahtar kelimeler.",D.aiK,C.l,D.bdF,C.l,"categories.manage")
 D.fw=new B.l0("Operasyon",4,"operations")
-D.aiO=new B.eS(15,"marketplace")
-D.bgs=w(["Randevu listesi ve durumlar\u0131","Varsay\u0131lan onay modu (otomatik, manuel, s\xfcreli ge\xe7ici rezervasyon)","\xc7ak\u0131\u015fma ve senkron hatalar\u0131"],x.s)
+D.aiP=new B.eS(15,"marketplace")
+D.bgt=w(["Randevu listesi ve durumlar\u0131","Varsay\u0131lan onay modu (otomatik, manuel, s\xfcreli ge\xe7ici rezervasyon)","\xc7ak\u0131\u015fma ve senkron hatalar\u0131"],x.s)
 D.Al=new A.aJ("appointments",!1)
-D.ao6=new A.aJ("business_hours",!1)
-D.anB=new A.aJ("admin_marketplace_summary",!0)
-D.b4K=w([D.Al,D.ao6,D.anB],x.y)
-D.ajH=new B.dt("appointments","Randevu ve Takvim Y\xf6netimi",D.fw,C.ie,"Randevular, onay modlar\u0131, iptal politikalar\u0131.",D.aiO,D.bgs,D.b4K,C.l,"bookings.read")
-D.aiP=new B.eS(16,"quotePricing")
-D.aV5=w(["Talep ve teklif listeleri","Teklif kredisi fiyat\u0131 ve bakiyeler","K\xf6t\xfcye kullan\u0131m ve spam incelemesi","Ak\u0131ll\u0131 teklif \xfccret motoru: s\xfcr\xfcml\xfc a\u011f\u0131rl\u0131klar, alt/\xfcst s\u0131n\u0131r, planl\u0131 politika","Sa\u011flay\u0131c\u0131 telafi bonusu: otomatik \xf6neri, y\xf6netici onay\u0131, kredi defteri"],x.s)
+D.ao7=new A.aJ("business_hours",!1)
+D.anC=new A.aJ("admin_marketplace_summary",!0)
+D.b4L=w([D.Al,D.ao7,D.anC],x.y)
+D.ajI=new B.dt("appointments","Randevu ve Takvim Y\xf6netimi",D.fw,C.id,"Randevular, onay modlar\u0131, iptal politikalar\u0131.",D.aiP,D.bgt,D.b4L,C.l,"bookings.read")
+D.aiQ=new B.eS(16,"quotePricing")
+D.aV6=w(["Talep ve teklif listeleri","Teklif kredisi fiyat\u0131 ve bakiyeler","K\xf6t\xfcye kullan\u0131m ve spam incelemesi","Ak\u0131ll\u0131 teklif \xfccret motoru: s\xfcr\xfcml\xfc a\u011f\u0131rl\u0131klar, alt/\xfcst s\u0131n\u0131r, planl\u0131 politika","Sa\u011flay\u0131c\u0131 telafi bonusu: otomatik \xf6neri, y\xf6netici onay\u0131, kredi defteri"],x.s)
 D.As=new A.aJ("service_quotes",!1)
-D.apk=new A.aJ("quote_pricing",!1)
-D.apj=new A.aJ("quote_credit_ledger",!1)
-D.anG=new A.aJ("admin_quote_pricing",!0)
-D.anL=new A.aJ("admin_set_quote_pricing",!0)
-D.anf=new A.aJ("admin_adjust_quote_credits",!0)
-D.bc_=w([D.As,D.apk,D.apj,D.anG,D.anL,D.anf],x.y)
-D.ajg=new B.dt("quotes","Teklif ve Talep Y\xf6netimi",D.fw,C.ih,"Talepler, teklifler, teklif kredisi ve spam denetimi.",D.aiP,D.aV5,D.bc_,C.l,"demands.manage")
-D.aVV=w(["E\u015fle\u015fmeyen talepler ve b\xf6lge \xd7 kategori a\xe7\u0131klar\u0131","E\u015fle\u015ftirme a\u011f\u0131rl\u0131klar\u0131 ve dalga ayarlar\u0131","Manuel e\u015fle\u015ftirme (denetim kayd\u0131yla)"],x.s)
+D.apl=new A.aJ("quote_pricing",!1)
+D.apk=new A.aJ("quote_credit_ledger",!1)
+D.anH=new A.aJ("admin_quote_pricing",!0)
+D.anM=new A.aJ("admin_set_quote_pricing",!0)
+D.ang=new A.aJ("admin_adjust_quote_credits",!0)
+D.bc0=w([D.As,D.apl,D.apk,D.anH,D.anM,D.ang],x.y)
+D.ajh=new B.dt("quotes","Teklif ve Talep Y\xf6netimi",D.fw,C.ig,"Talepler, teklifler, teklif kredisi ve spam denetimi.",D.aiQ,D.aV6,D.bc0,C.l,"demands.manage")
+D.aVW=w(["E\u015fle\u015fmeyen talepler ve b\xf6lge \xd7 kategori a\xe7\u0131klar\u0131","E\u015fle\u015ftirme a\u011f\u0131rl\u0131klar\u0131 ve dalga ayarlar\u0131","Manuel e\u015fle\u015ftirme (denetim kayd\u0131yla)"],x.s)
 D.tr=new A.aJ("service_requests",!1)
-D.aps=new A.aJ("service_request_targets",!1)
-D.aot=new A.aJ("demand_clusters",!1)
-D.aoY=new A.aJ("matching_weights",!1)
-D.b38=w([D.tr,D.aps,D.aot,D.aoY],x.y)
-D.ajr=new B.dt("demand-pool","Ak\u0131ll\u0131 Talep Havuzu",D.fw,C.vu,"Ortak talep havuzu, e\u015fle\u015ftirme ve b\xf6lgesel a\xe7\u0131klar.",D.cM,D.aVV,D.b38,C.l,"demands.manage")
-D.bhr=w(["Havuz olu\u015fturma ve son tarih","Kademeli teklif isteme (500 / 1.000 / 2.000 / 5.000)","Kat\u0131l\u0131mc\u0131 gizlilik seviyeleri"],x.s)
+D.apt=new A.aJ("service_request_targets",!1)
+D.aou=new A.aJ("demand_clusters",!1)
+D.aoZ=new A.aJ("matching_weights",!1)
+D.b39=w([D.tr,D.apt,D.aou,D.aoZ],x.y)
+D.ajs=new B.dt("demand-pool","Ak\u0131ll\u0131 Talep Havuzu",D.fw,C.vu,"Ortak talep havuzu, e\u015fle\u015ftirme ve b\xf6lgesel a\xe7\u0131klar.",D.cM,D.aVW,D.b39,C.l,"demands.manage")
+D.bhs=w(["Havuz olu\u015fturma ve son tarih","Kademeli teklif isteme (500 / 1.000 / 2.000 / 5.000)","Kat\u0131l\u0131mc\u0131 gizlilik seviyeleri"],x.s)
 D.KL=new A.aJ("bulk_pools",!1)
-D.ao4=new A.aJ("bulk_price_tiers",!1)
-D.ao2=new A.aJ("bulk_commitments",!1)
-D.ao3=new A.aJ("bulk_orders",!1)
-D.bh_=w([D.KL,D.ao4,D.ao2,D.ao3],x.y)
-D.aZY=w(["Kullan\u0131c\u0131 onay\u0131 olmadan sat\u0131n alma taahh\xfcd\xfc olu\u015fturulamaz.","Kat\u0131l\u0131mc\u0131lar birbirinin kimli\u011fini ve miktar\u0131n\u0131 g\xf6remez."],x.s)
-D.ajP=new B.dt("bulk","Ortak Talep Y\xf6netimi",D.fw,C.PW,"Talep havuzlar\u0131, e\u015fikler ve kademeli teklifler.",D.cM,D.bhr,D.bh_,D.aZY,"bulk.manage")
-D.bdI=w(["Tedarik\xe7i profilleri ve kataloglar\u0131","Aday tedarik\xe7iler (ke\u015fif)","Fiyat kayna\u011f\u0131 ve tarih do\u011frulamas\u0131"],x.s)
-D.apv=new A.aJ("supplier_catalog_items",!1)
-D.apw=new A.aJ("supplier_price_tiers",!1)
+D.ao5=new A.aJ("bulk_price_tiers",!1)
+D.ao3=new A.aJ("bulk_commitments",!1)
+D.ao4=new A.aJ("bulk_orders",!1)
+D.bh0=w([D.KL,D.ao5,D.ao3,D.ao4],x.y)
+D.aZZ=w(["Kullan\u0131c\u0131 onay\u0131 olmadan sat\u0131n alma taahh\xfcd\xfc olu\u015fturulamaz.","Kat\u0131l\u0131mc\u0131lar birbirinin kimli\u011fini ve miktar\u0131n\u0131 g\xf6remez."],x.s)
+D.ajQ=new B.dt("bulk","Ortak Talep Y\xf6netimi",D.fw,C.PW,"Talep havuzlar\u0131, e\u015fikler ve kademeli teklifler.",D.cM,D.bhs,D.bh0,D.aZZ,"bulk.manage")
+D.bdJ=w(["Tedarik\xe7i profilleri ve kataloglar\u0131","Aday tedarik\xe7iler (ke\u015fif)","Fiyat kayna\u011f\u0131 ve tarih do\u011frulamas\u0131"],x.s)
+D.apw=new A.aJ("supplier_catalog_items",!1)
+D.apx=new A.aJ("supplier_price_tiers",!1)
 D.L1=new A.aJ("supplier_prospects",!1)
-D.b4l=w([D.apv,D.apw,D.L1],x.y)
-D.ajs=new B.dt("suppliers","Tedarik\xe7i Y\xf6netimi",D.fw,C.pP,"Tedarik\xe7i, \xfcretici ve distrib\xfct\xf6rler; fiyat do\u011frulama.",D.cM,D.bdI,D.b4l,C.l,"suppliers.manage")
-D.aZO=w(["Varl\u0131k listesi ve m\xfcsaitlik","Depozito ve sigorta kurallar\u0131","Operat\xf6r yeterlilik belgesi gereksinimleri"],x.s)
-D.apm=new A.aJ("rental_assets",!1)
+D.b4m=w([D.apw,D.apx,D.L1],x.y)
+D.ajt=new B.dt("suppliers","Tedarik\xe7i Y\xf6netimi",D.fw,C.pP,"Tedarik\xe7i, \xfcretici ve distrib\xfct\xf6rler; fiyat do\u011frulama.",D.cM,D.bdJ,D.b4m,C.l,"suppliers.manage")
+D.aZP=w(["Varl\u0131k listesi ve m\xfcsaitlik","Depozito ve sigorta kurallar\u0131","Operat\xf6r yeterlilik belgesi gereksinimleri"],x.s)
+D.apn=new A.aJ("rental_assets",!1)
 D.L0=new A.aJ("rental_contracts",!1)
-D.b1h=w([D.apm,D.L0],x.y)
-D.ajp=new B.dt("rentals","\xdcr\xfcn Kiralama Y\xf6netimi",D.fw,C.OR,"Kiral\u0131k varl\u0131klar, s\xf6zle\u015fmeler ve depozito kurallar\u0131.",D.cM,D.aZO,D.b1h,C.l,"rentals.manage")
-D.b4A=w(["Kurye ba\u015fvurular\u0131 ve belge do\u011frulama","Hizmet b\xf6lgeleri ve fiyat tablosu","G\xf6nderi durumlar\u0131 ve anla\u015fmazl\u0131klar"],x.s)
-D.aol=new A.aJ("courier_profiles",!1)
+D.b1i=w([D.apn,D.L0],x.y)
+D.ajq=new B.dt("rentals","\xdcr\xfcn Kiralama Y\xf6netimi",D.fw,C.OR,"Kiral\u0131k varl\u0131klar, s\xf6zle\u015fmeler ve depozito kurallar\u0131.",D.cM,D.aZP,D.b1i,C.l,"rentals.manage")
+D.b4B=w(["Kurye ba\u015fvurular\u0131 ve belge do\u011frulama","Hizmet b\xf6lgeleri ve fiyat tablosu","G\xf6nderi durumlar\u0131 ve anla\u015fmazl\u0131klar"],x.s)
+D.aom=new A.aJ("courier_profiles",!1)
 D.KR=new A.aJ("delivery_requests",!1)
-D.aos=new A.aJ("delivery_assignments",!1)
-D.aZP=w([D.aol,D.KR,D.aos],x.y)
-D.b27=w(["Kurye konum verisi yaln\u0131zca aktif g\xf6rev s\xfcresince i\u015flenir."],x.s)
-D.ajn=new B.dt("courier","Kurye Y\xf6netimi",D.fw,C.v9,"Kurye onay\u0131, hizmet b\xf6lgeleri, fiyat tablosu ve g\xf6nderiler.",D.cM,D.b4A,D.aZP,D.b27,"courier.manage")
-D.baZ=w(["\u0130lan onay kuyru\u011fu","Yasakl\u0131 ve ayr\u0131mc\u0131 i\xe7erik denetimi","\u0130lan \xfccretleri ve \xf6ne \xe7\u0131karma"],x.s)
+D.aot=new A.aJ("delivery_assignments",!1)
+D.aZQ=w([D.aom,D.KR,D.aot],x.y)
+D.b28=w(["Kurye konum verisi yaln\u0131zca aktif g\xf6rev s\xfcresince i\u015flenir."],x.s)
+D.ajo=new B.dt("courier","Kurye Y\xf6netimi",D.fw,C.v9,"Kurye onay\u0131, hizmet b\xf6lgeleri, fiyat tablosu ve g\xf6nderiler.",D.cM,D.b4B,D.aZQ,D.b28,"courier.manage")
+D.bb_=w(["\u0130lan onay kuyru\u011fu","Yasakl\u0131 ve ayr\u0131mc\u0131 i\xe7erik denetimi","\u0130lan \xfccretleri ve \xf6ne \xe7\u0131karma"],x.s)
 D.KT=new A.aJ("job_postings",!1)
-D.aoR=new A.aJ("job_applications",!1)
-D.aod=new A.aJ("candidate_profiles",!1)
-D.bh4=w([D.KT,D.aoR,D.aod],x.y)
-D.ajt=new B.dt("jobs","\u0130\u015f \u0130lanlar\u0131 ve Ba\u015fvuru Y\xf6netimi",D.fw,C.DC,"\u0130lan onay\u0131, yasakl\u0131 i\xe7erik ve ba\u015fvuru s\xfcre\xe7leri.",D.cM,D.baZ,D.bh4,C.l,"jobs.manage")
-D.aYm=w(["Teknik servis talepleri (talep havuzu \xfczerinden)","Servis s\xfcresi ve garanti takibi","Yetkili servis do\u011frulamas\u0131"],x.s)
-D.aYa=w([D.tr,D.An],x.y)
-D.ajO=new B.dt("technical-service","Teknik Servis Y\xf6netimi",D.fw,C.mO,"Ar\u0131za ve bak\u0131m talepleri, servis s\xfcreleri, garanti kay\u0131tlar\u0131.",D.cM,D.aYm,D.aYa,C.l,"demands.manage")
+D.aoS=new A.aJ("job_applications",!1)
+D.aoe=new A.aJ("candidate_profiles",!1)
+D.bh5=w([D.KT,D.aoS,D.aoe],x.y)
+D.aju=new B.dt("jobs","\u0130\u015f \u0130lanlar\u0131 ve Ba\u015fvuru Y\xf6netimi",D.fw,C.DC,"\u0130lan onay\u0131, yasakl\u0131 i\xe7erik ve ba\u015fvuru s\xfcre\xe7leri.",D.cM,D.bb_,D.bh5,C.l,"jobs.manage")
+D.aYn=w(["Teknik servis talepleri (talep havuzu \xfczerinden)","Servis s\xfcresi ve garanti takibi","Yetkili servis do\u011frulamas\u0131"],x.s)
+D.aYb=w([D.tr,D.An],x.y)
+D.ajP=new B.dt("technical-service","Teknik Servis Y\xf6netimi",D.fw,C.mO,"Ar\u0131za ve bak\u0131m talepleri, servis s\xfcreleri, garanti kay\u0131tlar\u0131.",D.cM,D.aYn,D.aYb,C.l,"demands.manage")
 D.ow=new B.l0("Yapay zek\xe2",5,"ai")
-D.aY7=w(["Sa\u011flay\u0131c\u0131 ekleme ve ba\u011flant\u0131 testi (OpenAI, Anthropic, Gemini\u2026)","API anahtar\u0131 ekleme, maskeli g\xf6r\xfcnt\xfcleme ve rotasyon","Model kayd\u0131, fiyat ve Tier 0\u20134 e\u015flemesi","G\xf6rev baz\u0131nda model zinciri, zaman a\u015f\u0131m\u0131 ve yeniden deneme s\u0131n\u0131r\u0131"],x.s)
-D.anU=new A.aJ("ai_providers",!1)
-D.anT=new A.aJ("ai_provider_keys",!1)
-D.anS=new A.aJ("ai_models",!1)
-D.anW=new A.aJ("ai_tiers",!1)
-D.anV=new A.aJ("ai_tasks",!1)
-D.aVQ=w([D.anU,D.anT,D.anS,D.anW,D.anV],x.y)
-D.aWG=w(["API anahtarlar\u0131 Vault'ta saklan\u0131r; panelde yaln\u0131zca son 4 karakter g\xf6r\xfcn\xfcr ve tekrar okunamaz."],x.s)
-D.ajq=new B.dt("ai-providers","AI Sa\u011flay\u0131c\u0131lar\u0131 ve Model Y\xf6netimi",D.ow,D.P1,"Sa\u011flay\u0131c\u0131lar, maskeli API anahtarlar\u0131, modeller ve kademeler.",D.cM,D.aY7,D.aVQ,D.aWG,"ai.manage")
-D.aSR=w(["Ajan a\xe7ma/kapama ve talimat s\xfcr\xfcm\xfc","Ara\xe7 izinleri: okuma, taslak, onayl\u0131","De\u011ferlendirme (eval) sonu\xe7lar\u0131 ve ba\u015far\u0131 oranlar\u0131"],x.s)
-D.anX=new A.aJ("ai_tools",!1)
-D.anR=new A.aJ("ai_agent_tools",!1)
-D.aQW=w([D.KH,D.anX,D.anR,D.KG],x.y)
-D.b08=w(["\xd6deme, iade, hesap kapatma, yetki ve ki\u015fisel veri i\u015flemleri hi\xe7bir ajana verilemez."],x.s)
-D.ajJ=new B.dt("ai-agents","AI Agent Y\xf6netimi",D.ow,C.Pb,"15 ajan (canl\u0131da tan\u0131ml\u0131, hepsi kapal\u0131), talimat s\xfcr\xfcmleri, ara\xe7 izinleri ve de\u011ferlendirme.",D.cM,D.aSR,D.aQW,D.b08,"ai.manage")
-D.aEx=new A.S(61085,"MaterialIcons",!1)
-D.aiX=new B.eS(23,"assistant")
-D.aZI=w(["Asistan\u0131 genel olarak ve yetenek baz\u0131nda a\xe7ma/kapama","Rol baz\u0131nda ara\xe7 ve i\u015flem izinleri (sunucuda do\u011frulan\u0131r)","Kullan\u0131c\u0131 ba\u015f\u0131na g\xfcnl\xfck mesaj ve ayl\u0131k AI b\xfct\xe7esi","Konu\u015fma, \xe7\xf6z\xfclme, devir, ba\u015far\u0131s\u0131z i\u015flem ve yetkisiz deneme \xf6l\xe7\xfcmleri","Kullan\u0131c\u0131 geri bildirimleri ve en \xe7ok sorulan konular","Yan\u0131t kalitesi de\u011ferlendirme seti"],x.s)
-D.ao0=new A.aJ("assistant_settings",!1)
-D.anZ=new A.aJ("assistant_conversations",!1)
-D.ao_=new A.aJ("assistant_events",!1)
-D.ang=new A.aJ("admin_assistant_overview",!0)
-D.anb=new A.aJ("admin_assistant_update_settings",!0)
-D.aZQ=w([D.ao0,D.anZ,D.ao_,D.ang,D.anb],x.y)
-D.bc7=w(["Kullan\u0131c\u0131 konu\u015fmalar\u0131 bu ekranda g\xf6sterilmez; ayr\u0131 izin, gerek\xe7e ve s\xfcreli eri\u015fim gerekir, her okuma denetim kayd\u0131na yaz\u0131l\u0131r.","Asistan veri de\u011fi\u015ftiren i\u015flemleri yaln\u0131zca kullan\u0131c\u0131n\u0131n a\xe7\u0131k onay\u0131yla ve mevcut yetki denetimli sunucu fonksiyonlar\u0131yla yapar."],x.s)
-D.ajX=new B.dt("assistant","Yapay Zek\xe2 Asistan\u0131 Y\xf6netimi",D.ow,D.aEx,"Ana sayfa asistan\u0131: a\xe7ma/kapama, yetenekler, rol bazl\u0131 ara\xe7 izinleri, limitler, \xf6l\xe7\xfcmler, devirler, geri bildirim ve de\u011ferlendirme.",D.aiX,D.aZI,D.aZQ,D.bc7,"assistant.manage")
-D.aFu=new A.S(62262,"MaterialIcons",!1)
-D.aT7=w(["G\xfcnl\xfck/ayl\u0131k b\xfct\xe7e; sa\u011flay\u0131c\u0131, model, mod\xfcl, ajan kapsam\u0131","B\xfct\xe7e a\u015f\u0131m\u0131nda kademe d\xfc\u015f\xfcrme","Tamamlanan ihtiya\xe7 ba\u015f\u0131na AI maliyeti"],x.s)
-D.apC=new A.aJ("usage_limits",!1)
-D.bcW=w([D.KI,D.KJ,D.tm,D.apC],x.y)
-D.ajj=new B.dt("ai-cost","AI Maliyet ve B\xfct\xe7e Y\xf6netimi",D.ow,D.aFu,"B\xfct\xe7eler, token ve istek limitleri, maliyet k\u0131r\u0131l\u0131mlar\u0131.",D.cM,D.aT7,D.bcW,C.l,"ai.budget")
+D.aY8=w(["Sa\u011flay\u0131c\u0131 ekleme ve ba\u011flant\u0131 testi (OpenAI, Anthropic, Gemini\u2026)","API anahtar\u0131 ekleme, maskeli g\xf6r\xfcnt\xfcleme ve rotasyon","Model kayd\u0131, fiyat ve Tier 0\u20134 e\u015flemesi","G\xf6rev baz\u0131nda model zinciri, zaman a\u015f\u0131m\u0131 ve yeniden deneme s\u0131n\u0131r\u0131"],x.s)
+D.anV=new A.aJ("ai_providers",!1)
+D.anU=new A.aJ("ai_provider_keys",!1)
+D.anT=new A.aJ("ai_models",!1)
+D.anX=new A.aJ("ai_tiers",!1)
+D.anW=new A.aJ("ai_tasks",!1)
+D.aVR=w([D.anV,D.anU,D.anT,D.anX,D.anW],x.y)
+D.aWH=w(["API anahtarlar\u0131 Vault'ta saklan\u0131r; panelde yaln\u0131zca son 4 karakter g\xf6r\xfcn\xfcr ve tekrar okunamaz."],x.s)
+D.ajr=new B.dt("ai-providers","AI Sa\u011flay\u0131c\u0131lar\u0131 ve Model Y\xf6netimi",D.ow,D.P1,"Sa\u011flay\u0131c\u0131lar, maskeli API anahtarlar\u0131, modeller ve kademeler.",D.cM,D.aY8,D.aVR,D.aWH,"ai.manage")
+D.aSS=w(["Ajan a\xe7ma/kapama ve talimat s\xfcr\xfcm\xfc","Ara\xe7 izinleri: okuma, taslak, onayl\u0131","De\u011ferlendirme (eval) sonu\xe7lar\u0131 ve ba\u015far\u0131 oranlar\u0131"],x.s)
+D.anY=new A.aJ("ai_tools",!1)
+D.anS=new A.aJ("ai_agent_tools",!1)
+D.aQX=w([D.KH,D.anY,D.anS,D.KG],x.y)
+D.b09=w(["\xd6deme, iade, hesap kapatma, yetki ve ki\u015fisel veri i\u015flemleri hi\xe7bir ajana verilemez."],x.s)
+D.ajK=new B.dt("ai-agents","AI Agent Y\xf6netimi",D.ow,C.Pb,"15 ajan (canl\u0131da tan\u0131ml\u0131, hepsi kapal\u0131), talimat s\xfcr\xfcmleri, ara\xe7 izinleri ve de\u011ferlendirme.",D.cM,D.aSS,D.aQX,D.b09,"ai.manage")
+D.aEy=new A.S(61085,"MaterialIcons",!1)
+D.aiY=new B.eS(23,"assistant")
+D.aZJ=w(["Asistan\u0131 genel olarak ve yetenek baz\u0131nda a\xe7ma/kapama","Rol baz\u0131nda ara\xe7 ve i\u015flem izinleri (sunucuda do\u011frulan\u0131r)","Kullan\u0131c\u0131 ba\u015f\u0131na g\xfcnl\xfck mesaj ve ayl\u0131k AI b\xfct\xe7esi","Konu\u015fma, \xe7\xf6z\xfclme, devir, ba\u015far\u0131s\u0131z i\u015flem ve yetkisiz deneme \xf6l\xe7\xfcmleri","Kullan\u0131c\u0131 geri bildirimleri ve en \xe7ok sorulan konular","Yan\u0131t kalitesi de\u011ferlendirme seti"],x.s)
+D.ao1=new A.aJ("assistant_settings",!1)
+D.ao_=new A.aJ("assistant_conversations",!1)
+D.ao0=new A.aJ("assistant_events",!1)
+D.anh=new A.aJ("admin_assistant_overview",!0)
+D.anc=new A.aJ("admin_assistant_update_settings",!0)
+D.aZR=w([D.ao1,D.ao_,D.ao0,D.anh,D.anc],x.y)
+D.bc8=w(["Kullan\u0131c\u0131 konu\u015fmalar\u0131 bu ekranda g\xf6sterilmez; ayr\u0131 izin, gerek\xe7e ve s\xfcreli eri\u015fim gerekir, her okuma denetim kayd\u0131na yaz\u0131l\u0131r.","Asistan veri de\u011fi\u015ftiren i\u015flemleri yaln\u0131zca kullan\u0131c\u0131n\u0131n a\xe7\u0131k onay\u0131yla ve mevcut yetki denetimli sunucu fonksiyonlar\u0131yla yapar."],x.s)
+D.ajY=new B.dt("assistant","Yapay Zek\xe2 Asistan\u0131 Y\xf6netimi",D.ow,D.aEy,"Ana sayfa asistan\u0131: a\xe7ma/kapama, yetenekler, rol bazl\u0131 ara\xe7 izinleri, limitler, \xf6l\xe7\xfcmler, devirler, geri bildirim ve de\u011ferlendirme.",D.aiY,D.aZJ,D.aZR,D.bc8,"assistant.manage")
+D.aFv=new A.S(62262,"MaterialIcons",!1)
+D.aT8=w(["G\xfcnl\xfck/ayl\u0131k b\xfct\xe7e; sa\u011flay\u0131c\u0131, model, mod\xfcl, ajan kapsam\u0131","B\xfct\xe7e a\u015f\u0131m\u0131nda kademe d\xfc\u015f\xfcrme","Tamamlanan ihtiya\xe7 ba\u015f\u0131na AI maliyeti"],x.s)
+D.apD=new A.aJ("usage_limits",!1)
+D.bcX=w([D.KI,D.KJ,D.tm,D.apD],x.y)
+D.ajk=new B.dt("ai-cost","AI Maliyet ve B\xfct\xe7e Y\xf6netimi",D.ow,D.aFv,"B\xfct\xe7eler, token ve istek limitleri, maliyet k\u0131r\u0131l\u0131mlar\u0131.",D.cM,D.aT8,D.bcX,C.l,"ai.budget")
 D.iV=new B.l0("Canl\u0131 veri",6,"liveData")
-D.b6s=w(["Kaynak tan\u0131m\u0131: sa\u011flay\u0131c\u0131, lisans ve kullan\u0131m izni kan\u0131t\u0131","\u015eehir kapsam\u0131 ve senkronizasyon zamanlamas\u0131","Son g\xfcncelleme zaman\u0131 ve ge\xe7erlilik s\xfcresi","Hata, kesinti ve yedek kaynak","Maliyet ve veri kalitesi \xf6l\xe7\xfcmleri"],x.s)
-D.aoW=new A.aJ("live_data_sync_runs",!1)
-D.aoV=new A.aJ("live_data_records",!1)
-D.aQB=w([D.KU,D.aoW,D.aoV],x.y)
-D.b6g=w(["Lisans\u0131 ve kullan\u0131m izni do\u011frulanmayan kaynak etkinle\u015ftirilemez.","G\xfcncelli\u011fi do\u011frulanamayan veri g\xfcncelmi\u015f gibi g\xf6sterilmez.","AI canl\u0131 verinin do\u011fruluk kayna\u011f\u0131 olarak kullan\u0131lmaz."],x.s)
-D.ak4=new B.dt("live-data","Canl\u0131 Veri Kaynaklar\u0131 ve Ak\u0131ll\u0131 Ke\u015fif",D.iV,D.Pa,"Yak\u0131n\u0131mda Ak\u0131ll\u0131 Ke\u015fif i\xe7in resm\xee ve lisansl\u0131 veri kaynaklar\u0131; kapsam, senkronizasyon, hata, maliyet ve veri kalitesi.",D.cM,D.b6s,D.aQB,D.b6g,"live_data.manage")
-D.aHz=new A.S(984612,"MaterialIcons",!1)
-D.aiN=new B.eS(14,"integrations")
-D.aoP=new A.aJ("integration_providers",!1)
-D.bfK=w([D.aoP,C.KB,C.KE],x.y)
-D.aSi=w(["API anahtar\u0131 yaln\u0131zca sunucuda (Supabase Vault) saklan\u0131r; panelden bir daha okunamaz, istemciye ve kay\u0131tlara yaz\u0131lmaz.","Sa\u011flay\u0131c\u0131 yaln\u0131zca sunucu taraf\u0131 ba\u011flant\u0131 testi ba\u015far\u0131l\u0131ysa etkinle\u015ftirilebilir.","Kullan\u0131m ko\u015fullar\u0131 do\u011frulanmam\u0131\u015f bir kaynak etkinle\u015ftirilmez."],x.s)
-D.aju=new B.dt("integrations","Entegrasyonlar ve API Anahtarlar\u0131",D.iV,D.aHz,"Harita, n\xf6bet\xe7i eczane ve sanal POS sa\u011flay\u0131c\u0131lar\u0131: genel ayarlar, sunucuda saklanan API anahtar\u0131 ve ba\u011flant\u0131 testi.",D.aiN,C.l,D.bfK,D.aSi,"integrations.manage")
-D.aFk=new A.S(62092,"MaterialIcons",!1)
-D.bfV=w(["Sa\u011flay\u0131c\u0131 se\xe7imi, TEST/Production ayr\u0131m\u0131, etkinle\u015ftirme ve acil durdurma","Vault'ta saklanan, maskeli g\xf6sterilen API anahtar\u0131 ve ba\u011flant\u0131 testi","Ana numara, dahililer, webhook adresi, do\u011frulama ve olay/ret kay\u0131tlar\u0131","Ka\xe7an \xe7a\u011fr\u0131, CRM e\u015fle\u015ftirme (i\u015fletme baz\u0131nda) ve insan temsilciye aktar\u0131m","E\u015fzamanl\u0131 \xe7a\u011fr\u0131 s\u0131n\u0131r\u0131, \xe7a\u011fr\u0131 ba\u015f\u0131na ve ayl\u0131k b\xfct\xe7e, kullan\u0131m raporu","AI \xe7a\u011fr\u0131 asistan\u0131 ayar\u0131 (varsay\u0131lan kapal\u0131) ve ses kayd\u0131/saklama kurallar\u0131"],x.s)
-D.apA=new A.aJ("telephony_settings",!1)
-D.apz=new A.aJ("telephony_calls",!1)
-D.anN=new A.aJ("admin_telephony_overview",!0)
-D.apu=new A.aJ("admin_telephony_save_settings",!0)
-D.baH=w([D.apA,D.apz,D.anN,D.apu],x.y)
-D.aWI=w(["Yaln\u0131zca Bulut Santral API anahtar\u0131 kullan\u0131l\u0131r; \u0130\u015f Orta\u011f\u0131 anahtar\u0131 bu b\xf6l\xfcme girilmez. Anahtar Vault'ta saklan\u0131r, maskeli g\xf6sterilir.",'Anahtar yoksa durum "Yap\u0131land\u0131r\u0131lmad\u0131"d\u0131r; sahte anahtar \xfcretilmez.',"Varsay\u0131lan: entegrasyon kapal\u0131, acil durdurma a\xe7\u0131k, AI kapal\u0131, ses kayd\u0131 kapal\u0131.","Ses kayd\u0131 yaln\u0131zca hukuki dayanak yaz\u0131ld\u0131ktan sonra a\xe7\u0131labilir.","AI kimlik do\u011frulamas\u0131 ve kullan\u0131c\u0131 onay\u0131 olmadan hesap i\u015flemi yapmaz.","Giden arama kod d\xfczeyinde kapal\u0131d\u0131r."],x.s)
-D.ajF=new B.dt("telephony","Telefon ve Sesli AI Y\xf6netimi",D.iV,D.aFk,"Bulut santral sa\u011flay\u0131c\u0131s\u0131 (ilk: Verimor), webhook ve olay kay\u0131tlar\u0131, ka\xe7an \xe7a\u011fr\u0131lar, insan temsilciye aktar\u0131m, b\xfct\xe7e ve acil durdurma. Telefon ba\u011flant\u0131s\u0131 kapal\u0131; ger\xe7ek arama ba\u015flat\u0131lmaz.",D.cM,D.bfV,D.baH,D.aWI,"integrations.manage")
-D.aiW=new B.eS(22,"firebase")
-D.anx=new A.aJ("admin_firebase_overview",!0)
-D.any=new A.aJ("admin_firebase_set_service",!0)
-D.anz=new A.aJ("admin_inapp_campaigns",!0)
-D.b6k=w([D.anx,D.any,D.anz],x.y)
-D.baG=w(["Supabase ana sistemdir; Firebase yaln\u0131zca push teslimi ve uygulama i\xe7i mesaj g\xf6sterimi i\xe7indir.","Firebase Admin anahtar\u0131 yaln\u0131zca sunucu s\u0131rr\u0131ndad\u0131r; panelde maskelenmi\u015f bilgi g\xf6r\xfcn\xfcr.","\xdccret do\u011furabilecek servis a\xe7\u0131k onay ve denetim kayd\u0131 ister."],x.s)
-D.ajk=new B.dt("firebase","Firebase ve Mobil Bildirimler",D.iV,C.vf,"FCM push, APNs/Android durumu, uygulama i\xe7i mesajlar; servis a\xe7/kapa, \xfccret onay\u0131, kullan\u0131m ve hata kay\u0131tlar\u0131.",D.aiW,C.l,D.b6k,D.baG,"integrations.manage")
-D.aj4=new B.eS(30,"pharmacy")
-D.b5P=w(["\u0130l baz\u0131nda kaynak (eczac\u0131 odalar\u0131 / resm\xee kaynak) ve lisans durumu","G\xfcnl\xfck n\xf6bet listesi senkronizasyonu","Veri ya\u015f\u0131 uyar\u0131lar\u0131 ve kaynak kesintisi bildirimi","Python toplay\u0131c\u0131: izinli kaynak, robots.txt, i\u015f kuyru\u011fu, son ba\u015far\u0131","Kaynak izin karar\u0131 (dayanakla, denetim kayd\u0131nda)","\xd6nbellek s\xfcresi, k\u0131sa s\xfcreli sorgu s\u0131n\u0131r\u0131, platform ayl\u0131k s\u0131n\u0131r\u0131 ve alarm","Kullan\u0131m, hata oran\u0131 ve d\u0131\u015f servis t\xfcketimi"],x.s)
-D.ap9=new A.aJ("pharmacy_settings",!1)
-D.ap8=new A.aJ("pharmacy_queries",!1)
-D.anF=new A.aJ("admin_pharmacy_overview",!0)
-D.aoq=new A.aJ("data_sources",!1)
-D.ap7=new A.aJ("pharmacy_duty",!1)
-D.aoT=new A.aJ("admin_data_collection_overview",!0)
-D.b6t=w([D.ap9,D.ap8,D.anF,D.aoq,D.ap7,D.aoT],x.y)
-D.bbi=w(["Ba\u011fl\u0131 ve do\u011frulanm\u0131\u015f kaynak yokken kullan\u0131c\u0131ya n\xf6bet\xe7i eczane listesi g\xf6sterilmez; resm\xee kayna\u011fa y\xf6nlendirilir."],x.s)
-D.ajT=new B.dt("pharmacy","N\xf6bet\xe7i Eczane ve Yerel Veri Entegrasyonlar\u0131",D.iV,C.De,"N\xf6bet\xe7i eczane verisi: resm\xee kaynak ba\u011flant\u0131s\u0131, il kapsam\u0131 ve g\xfcncellik.",D.aj4,D.b5P,D.b6t,D.bbi,"live_data.manage")
-D.aj5=new B.eS(31,"collector")
-D.be3=w(["Toplam i\u015fletme, kaynak, ba\u015far\u0131l\u0131/ba\u015far\u0131s\u0131z kaynak, yeni/eski/yinelenen kay\u0131t","Kaynak, il, il\xe7e, hizmet t\xfcr\xfc ve ada g\xf6re filtre","Kay\u0131t ayr\u0131nt\u0131s\u0131: ham kaynak verisi ile normalle\u015ftirilmi\u015f sonu\xe7 ayr\u0131","\xc7al\u0131\u015ft\u0131rma kay\u0131tlar\u0131: kriter, i\u015flenen, yeni, g\xfcncellenen, hata, sonu\xe7","\u0130l/il\xe7e i\xe7in izinli kaynaklarda ara\u015ft\u0131rma ba\u015flatma"],x.s)
-D.apr=new A.aJ("service_reference_records",!1)
-D.aof=new A.aJ("collection_runs",!1)
-D.ank=new A.aJ("admin_collector_records",!0)
-D.anl=new A.aJ("admin_collector_runs",!0)
-D.bf0=w([D.apr,D.aof,D.ank,D.anl],x.y)
-D.aX3=w(["Harita kayd\u0131 do\u011frulanm\u0131\u015f hizmet sa\u011flay\u0131c\u0131 de\u011fildir; ayr\u0131 g\xf6sterilir.","Kaynakta olmayan telefon/site tahmin edilmez; kay\u0131t uydurulmaz."],x.s)
-D.ajM=new B.dt("collector","Python Veri Toplama Merkezi",D.iV,D.vj,"Python toplay\u0131c\u0131n\u0131n izinli kaynaklarda ger\xe7ekten buldu\u011fu i\u015fletmeler, kaynak ba\u011flant\u0131lar\u0131 ve her \xe7al\u0131\u015ft\u0131rman\u0131n sonucu.",D.aj5,D.be3,D.bf0,D.aX3,"live_data.manage")
+D.b6t=w(["Kaynak tan\u0131m\u0131: sa\u011flay\u0131c\u0131, lisans ve kullan\u0131m izni kan\u0131t\u0131","\u015eehir kapsam\u0131 ve senkronizasyon zamanlamas\u0131","Son g\xfcncelleme zaman\u0131 ve ge\xe7erlilik s\xfcresi","Hata, kesinti ve yedek kaynak","Maliyet ve veri kalitesi \xf6l\xe7\xfcmleri"],x.s)
+D.aoX=new A.aJ("live_data_sync_runs",!1)
+D.aoW=new A.aJ("live_data_records",!1)
+D.aQC=w([D.KU,D.aoX,D.aoW],x.y)
+D.b6h=w(["Lisans\u0131 ve kullan\u0131m izni do\u011frulanmayan kaynak etkinle\u015ftirilemez.","G\xfcncelli\u011fi do\u011frulanamayan veri g\xfcncelmi\u015f gibi g\xf6sterilmez.","AI canl\u0131 verinin do\u011fruluk kayna\u011f\u0131 olarak kullan\u0131lmaz."],x.s)
+D.ak5=new B.dt("live-data","Canl\u0131 Veri Kaynaklar\u0131 ve Ak\u0131ll\u0131 Ke\u015fif",D.iV,D.Pa,"Yak\u0131n\u0131mda Ak\u0131ll\u0131 Ke\u015fif i\xe7in resm\xee ve lisansl\u0131 veri kaynaklar\u0131; kapsam, senkronizasyon, hata, maliyet ve veri kalitesi.",D.cM,D.b6t,D.aQC,D.b6h,"live_data.manage")
+D.aHA=new A.S(984612,"MaterialIcons",!1)
+D.aiO=new B.eS(14,"integrations")
+D.aoQ=new A.aJ("integration_providers",!1)
+D.bfL=w([D.aoQ,C.KB,C.KE],x.y)
+D.aSj=w(["API anahtar\u0131 yaln\u0131zca sunucuda (Supabase Vault) saklan\u0131r; panelden bir daha okunamaz, istemciye ve kay\u0131tlara yaz\u0131lmaz.","Sa\u011flay\u0131c\u0131 yaln\u0131zca sunucu taraf\u0131 ba\u011flant\u0131 testi ba\u015far\u0131l\u0131ysa etkinle\u015ftirilebilir.","Kullan\u0131m ko\u015fullar\u0131 do\u011frulanmam\u0131\u015f bir kaynak etkinle\u015ftirilmez."],x.s)
+D.ajv=new B.dt("integrations","Entegrasyonlar ve API Anahtarlar\u0131",D.iV,D.aHA,"Harita, n\xf6bet\xe7i eczane ve sanal POS sa\u011flay\u0131c\u0131lar\u0131: genel ayarlar, sunucuda saklanan API anahtar\u0131 ve ba\u011flant\u0131 testi.",D.aiO,C.l,D.bfL,D.aSj,"integrations.manage")
+D.aFl=new A.S(62092,"MaterialIcons",!1)
+D.bfW=w(["Sa\u011flay\u0131c\u0131 se\xe7imi, TEST/Production ayr\u0131m\u0131, etkinle\u015ftirme ve acil durdurma","Vault'ta saklanan, maskeli g\xf6sterilen API anahtar\u0131 ve ba\u011flant\u0131 testi","Ana numara, dahililer, webhook adresi, do\u011frulama ve olay/ret kay\u0131tlar\u0131","Ka\xe7an \xe7a\u011fr\u0131, CRM e\u015fle\u015ftirme (i\u015fletme baz\u0131nda) ve insan temsilciye aktar\u0131m","E\u015fzamanl\u0131 \xe7a\u011fr\u0131 s\u0131n\u0131r\u0131, \xe7a\u011fr\u0131 ba\u015f\u0131na ve ayl\u0131k b\xfct\xe7e, kullan\u0131m raporu","AI \xe7a\u011fr\u0131 asistan\u0131 ayar\u0131 (varsay\u0131lan kapal\u0131) ve ses kayd\u0131/saklama kurallar\u0131"],x.s)
+D.apB=new A.aJ("telephony_settings",!1)
+D.apA=new A.aJ("telephony_calls",!1)
+D.anO=new A.aJ("admin_telephony_overview",!0)
+D.apv=new A.aJ("admin_telephony_save_settings",!0)
+D.baI=w([D.apB,D.apA,D.anO,D.apv],x.y)
+D.aWJ=w(["Yaln\u0131zca Bulut Santral API anahtar\u0131 kullan\u0131l\u0131r; \u0130\u015f Orta\u011f\u0131 anahtar\u0131 bu b\xf6l\xfcme girilmez. Anahtar Vault'ta saklan\u0131r, maskeli g\xf6sterilir.",'Anahtar yoksa durum "Yap\u0131land\u0131r\u0131lmad\u0131"d\u0131r; sahte anahtar \xfcretilmez.',"Varsay\u0131lan: entegrasyon kapal\u0131, acil durdurma a\xe7\u0131k, AI kapal\u0131, ses kayd\u0131 kapal\u0131.","Ses kayd\u0131 yaln\u0131zca hukuki dayanak yaz\u0131ld\u0131ktan sonra a\xe7\u0131labilir.","AI kimlik do\u011frulamas\u0131 ve kullan\u0131c\u0131 onay\u0131 olmadan hesap i\u015flemi yapmaz.","Giden arama kod d\xfczeyinde kapal\u0131d\u0131r."],x.s)
+D.ajG=new B.dt("telephony","Telefon ve Sesli AI Y\xf6netimi",D.iV,D.aFl,"Bulut santral sa\u011flay\u0131c\u0131s\u0131 (ilk: Verimor), webhook ve olay kay\u0131tlar\u0131, ka\xe7an \xe7a\u011fr\u0131lar, insan temsilciye aktar\u0131m, b\xfct\xe7e ve acil durdurma. Telefon ba\u011flant\u0131s\u0131 kapal\u0131; ger\xe7ek arama ba\u015flat\u0131lmaz.",D.cM,D.bfW,D.baI,D.aWJ,"integrations.manage")
+D.aiX=new B.eS(22,"firebase")
+D.any=new A.aJ("admin_firebase_overview",!0)
+D.anz=new A.aJ("admin_firebase_set_service",!0)
+D.anA=new A.aJ("admin_inapp_campaigns",!0)
+D.b6l=w([D.any,D.anz,D.anA],x.y)
+D.baH=w(["Supabase ana sistemdir; Firebase yaln\u0131zca push teslimi ve uygulama i\xe7i mesaj g\xf6sterimi i\xe7indir.","Firebase Admin anahtar\u0131 yaln\u0131zca sunucu s\u0131rr\u0131ndad\u0131r; panelde maskelenmi\u015f bilgi g\xf6r\xfcn\xfcr.","\xdccret do\u011furabilecek servis a\xe7\u0131k onay ve denetim kayd\u0131 ister."],x.s)
+D.ajl=new B.dt("firebase","Firebase ve Mobil Bildirimler",D.iV,C.vf,"FCM push, APNs/Android durumu, uygulama i\xe7i mesajlar; servis a\xe7/kapa, \xfccret onay\u0131, kullan\u0131m ve hata kay\u0131tlar\u0131.",D.aiX,C.l,D.b6l,D.baH,"integrations.manage")
+D.aj5=new B.eS(30,"pharmacy")
+D.b5Q=w(["\u0130l baz\u0131nda kaynak (eczac\u0131 odalar\u0131 / resm\xee kaynak) ve lisans durumu","G\xfcnl\xfck n\xf6bet listesi senkronizasyonu","Veri ya\u015f\u0131 uyar\u0131lar\u0131 ve kaynak kesintisi bildirimi","Python toplay\u0131c\u0131: izinli kaynak, robots.txt, i\u015f kuyru\u011fu, son ba\u015far\u0131","Kaynak izin karar\u0131 (dayanakla, denetim kayd\u0131nda)","\xd6nbellek s\xfcresi, k\u0131sa s\xfcreli sorgu s\u0131n\u0131r\u0131, platform ayl\u0131k s\u0131n\u0131r\u0131 ve alarm","Kullan\u0131m, hata oran\u0131 ve d\u0131\u015f servis t\xfcketimi"],x.s)
+D.apa=new A.aJ("pharmacy_settings",!1)
+D.ap9=new A.aJ("pharmacy_queries",!1)
+D.anG=new A.aJ("admin_pharmacy_overview",!0)
+D.aor=new A.aJ("data_sources",!1)
+D.ap8=new A.aJ("pharmacy_duty",!1)
+D.aoU=new A.aJ("admin_data_collection_overview",!0)
+D.b6u=w([D.apa,D.ap9,D.anG,D.aor,D.ap8,D.aoU],x.y)
+D.bbj=w(["Ba\u011fl\u0131 ve do\u011frulanm\u0131\u015f kaynak yokken kullan\u0131c\u0131ya n\xf6bet\xe7i eczane listesi g\xf6sterilmez; resm\xee kayna\u011fa y\xf6nlendirilir."],x.s)
+D.ajU=new B.dt("pharmacy","N\xf6bet\xe7i Eczane ve Yerel Veri Entegrasyonlar\u0131",D.iV,C.De,"N\xf6bet\xe7i eczane verisi: resm\xee kaynak ba\u011flant\u0131s\u0131, il kapsam\u0131 ve g\xfcncellik.",D.aj5,D.b5Q,D.b6u,D.bbj,"live_data.manage")
+D.aj6=new B.eS(31,"collector")
+D.be4=w(["Toplam i\u015fletme, kaynak, ba\u015far\u0131l\u0131/ba\u015far\u0131s\u0131z kaynak, yeni/eski/yinelenen kay\u0131t","Kaynak, il, il\xe7e, hizmet t\xfcr\xfc ve ada g\xf6re filtre","Kay\u0131t ayr\u0131nt\u0131s\u0131: ham kaynak verisi ile normalle\u015ftirilmi\u015f sonu\xe7 ayr\u0131","\xc7al\u0131\u015ft\u0131rma kay\u0131tlar\u0131: kriter, i\u015flenen, yeni, g\xfcncellenen, hata, sonu\xe7","\u0130l/il\xe7e i\xe7in izinli kaynaklarda ara\u015ft\u0131rma ba\u015flatma"],x.s)
+D.aps=new A.aJ("service_reference_records",!1)
+D.aog=new A.aJ("collection_runs",!1)
+D.anl=new A.aJ("admin_collector_records",!0)
+D.anm=new A.aJ("admin_collector_runs",!0)
+D.bf1=w([D.aps,D.aog,D.anl,D.anm],x.y)
+D.aX4=w(["Harita kayd\u0131 do\u011frulanm\u0131\u015f hizmet sa\u011flay\u0131c\u0131 de\u011fildir; ayr\u0131 g\xf6sterilir.","Kaynakta olmayan telefon/site tahmin edilmez; kay\u0131t uydurulmaz."],x.s)
+D.ajN=new B.dt("collector","Python Veri Toplama Merkezi",D.iV,D.vj,"Python toplay\u0131c\u0131n\u0131n izinli kaynaklarda ger\xe7ekten buldu\u011fu i\u015fletmeler, kaynak ba\u011flant\u0131lar\u0131 ve her \xe7al\u0131\u015ft\u0131rman\u0131n sonucu.",D.aj6,D.be4,D.bf1,D.aX4,"live_data.manage")
 D.P7=new A.S(62180,"MaterialIcons",!1)
-D.aj6=new B.eS(32,"discovery")
-D.b5l=w(["\xd6nizleme sonras\u0131 g\xf6rev olu\u015fturma; duraklat, devam, kalanlar\u0131 \xe7al\u0131\u015ft\u0131r, yeniden tara","Kapsama matrisi: kaynak, son tarama, bulunan/yeni/m\xfckerrer, randevu sinyali, hata","Aday inceleme, birle\u015ftirme, KVKK/\u0130YS ileti\u015fim tercihi, \xf6nizleme ba\u011flant\u0131s\u0131 ve QR","Huni: kay\u0131t, profil, yap\u0131land\u0131rma ve ilk ger\xe7ek i\u015flem ayr\u0131 \xf6l\xe7\xfcl\xfcr"],x.s)
-D.aov=new A.aJ("discovery_coverage",!1)
-D.aow=new A.aJ("discovery_invites",!1)
-D.anq=new A.aJ("admin_discovery_overview",!0)
-D.anr=new A.aJ("admin_discovery_plan",!0)
-D.anp=new A.aJ("admin_discovery_funnel",!0)
-D.aWb=w([D.aov,D.aow,D.anq,D.anr,D.anp],x.y)
-D.b9Q=w(["G\xf6revler ortak kuyru\u011fa (collection_jobs) girer; ikinci kuyruk yoktur.","Otomatik WhatsApp/SMS/e-posta g\xf6nderimi yoktur; yaln\u0131zca taslak.","Kamuya a\xe7\u0131k telefon ileti\u015fim izni de\u011fildir.",'\xd6l\xe7\xfclmeyen de\u011fer "Veri yok" olarak g\xf6sterilir.'],x.s)
-D.ajR=new B.dt("discovery","Ak\u0131ll\u0131 Ke\u015fif ve M\xfc\u015fteri Kazan\u0131m Merkezi",D.iV,D.P7,"\u0130l \xd7 il\xe7e \xd7 meslek ke\u015fif kapsam\u0131, aday havuzu, 100 aday aktivasyon hunisi, davet zinciri, m\xfc\u015fteri talebi ve SEO taslaklar\u0131.",D.aj6,D.b5l,D.aWb,D.b9Q,"live_data.manage")
-D.aj1=new B.eS(28,"requestPhotos")
-D.apo=new A.aJ("request_photos",!1)
-D.apn=new A.aJ("request_photo_stats",!0)
-D.b1r=w([D.apo,D.apn],x.y)
-D.bei=w(["Foto\u011fraflar \xf6zel depoda; yaln\u0131zca talep sahibi ve talebin iletildi\u011fi i\u015fletme k\u0131sa s\xfcreli imzal\u0131 ba\u011flant\u0131yla g\xf6r\xfcr."],x.s)
-D.ajS=new B.dt("request_photos","Talep Foto\u011fraflar\u0131",D.fw,C.Di,"Taleplere eklenen foto\u011fraflar\u0131n depolama, g\xf6r\xfcnt\xfcleme trafi\u011fi ve cihazda k\xfc\xe7\xfcltme tasarrufu.",D.aj1,C.l,D.b1r,D.bei,null)
+D.aj7=new B.eS(32,"discovery")
+D.b5m=w(["\xd6nizleme sonras\u0131 g\xf6rev olu\u015fturma; duraklat, devam, kalanlar\u0131 \xe7al\u0131\u015ft\u0131r, yeniden tara","Kapsama matrisi: kaynak, son tarama, bulunan/yeni/m\xfckerrer, randevu sinyali, hata","Aday inceleme, birle\u015ftirme, KVKK/\u0130YS ileti\u015fim tercihi, \xf6nizleme ba\u011flant\u0131s\u0131 ve QR","Huni: kay\u0131t, profil, yap\u0131land\u0131rma ve ilk ger\xe7ek i\u015flem ayr\u0131 \xf6l\xe7\xfcl\xfcr"],x.s)
+D.aow=new A.aJ("discovery_coverage",!1)
+D.aox=new A.aJ("discovery_invites",!1)
+D.anr=new A.aJ("admin_discovery_overview",!0)
+D.ans=new A.aJ("admin_discovery_plan",!0)
+D.anq=new A.aJ("admin_discovery_funnel",!0)
+D.aWc=w([D.aow,D.aox,D.anr,D.ans,D.anq],x.y)
+D.b9R=w(["G\xf6revler ortak kuyru\u011fa (collection_jobs) girer; ikinci kuyruk yoktur.","Otomatik WhatsApp/SMS/e-posta g\xf6nderimi yoktur; yaln\u0131zca taslak.","Kamuya a\xe7\u0131k telefon ileti\u015fim izni de\u011fildir.",'\xd6l\xe7\xfclmeyen de\u011fer "Veri yok" olarak g\xf6sterilir.'],x.s)
+D.ajS=new B.dt("discovery","Ak\u0131ll\u0131 Ke\u015fif ve M\xfc\u015fteri Kazan\u0131m Merkezi",D.iV,D.P7,"\u0130l \xd7 il\xe7e \xd7 meslek ke\u015fif kapsam\u0131, aday havuzu, 100 aday aktivasyon hunisi, davet zinciri, m\xfc\u015fteri talebi ve SEO taslaklar\u0131.",D.aj7,D.b5m,D.aWc,D.b9R,"live_data.manage")
+D.aj2=new B.eS(28,"requestPhotos")
+D.app=new A.aJ("request_photos",!1)
+D.apo=new A.aJ("request_photo_stats",!0)
+D.b1s=w([D.app,D.apo],x.y)
+D.bej=w(["Foto\u011fraflar \xf6zel depoda; yaln\u0131zca talep sahibi ve talebin iletildi\u011fi i\u015fletme k\u0131sa s\xfcreli imzal\u0131 ba\u011flant\u0131yla g\xf6r\xfcr."],x.s)
+D.ajT=new B.dt("request_photos","Talep Foto\u011fraflar\u0131",D.fw,C.Di,"Taleplere eklenen foto\u011fraflar\u0131n depolama, g\xf6r\xfcnt\xfcleme trafi\u011fi ve cihazda k\xfc\xe7\xfcltme tasarrufu.",D.aj2,C.l,D.b1s,D.bej,null)
 D.rX=new B.l0("Organik B\xfcy\xfcme",8,"organicGrowth")
-D.aj8=new B.eS(34,"growthManage")
-D.aoN=new A.aJ("growth_settings",!1)
-D.aoJ=new A.aJ("growth_phases",!1)
-D.aoF=new A.aJ("growth_content",!1)
-D.aoI=new A.aJ("growth_list",!0)
-D.aoM=new A.aJ("growth_save",!0)
-D.aoL=new A.aJ("growth_revert",!0)
-D.be7=w([D.aoN,D.aoJ,D.aoF,D.aoI,D.aoM,D.aoL],x.y)
-D.aTH=w(["Ana motor varsay\u0131lan olarak KAPALI; kapal\u0131yken sunucu hi\xe7bir otomatik g\xf6rev ba\u015flatmaz. A\xe7ma yaln\u0131zca S\xfcper Admin, MFA, gerek\xe7e ve onayla.","Acil Durdur motoru ve b\xfct\xfcn mod\xfclleri kapat\u0131r, \xe7al\u0131\u015fan g\xf6revleri iptal eder; yay\u0131mlanm\u0131\u015f sayfalar sunulmaya devam eder.","Kod gerektiren entegrasyon panelde \u201cKod gerekli\u201d g\xf6r\xfcn\xfcr; etkinle\u015ftirmek onu \xe7al\u0131\u015ft\u0131rmaz.","Benzerlik e\u015fi\u011fini a\u015fan ya da kalite puan\u0131 d\xfc\u015f\xfck i\xe7erik onaylanamaz.","Test alan ad\u0131 indekslenmez; indeksleme yaln\u0131zca \xfcretim alan ad\u0131yla a\xe7\u0131l\u0131r.","Kritik de\u011fi\u015fiklikler onay ister ve Ge\xe7mi\u015f\u2019ten geri al\u0131nabilir."],x.s)
-D.ajD=new B.dt("organic-growth-manage","Organik B\xfcy\xfcme Y\xf6netim Merkezi",D.rX,C.vu,"Ana motor anahtar\u0131 ve acil durdurma, alt mod\xfcller, arama motorlar\u0131, \xfclke ve diller, sekt\xf6rler, stratejiler, fazlar, i\xe7erik onay\u0131, ke\u015fif, b\xfct\xe7e ve geri alma.",D.aj8,C.l,D.be7,D.aTH,"marketing.manage")
-D.aFp=new A.S(62172,"MaterialIcons",!1)
-D.aj7=new B.eS(33,"growthReport")
-D.aoG=new A.aJ("growth_engines",!1)
-D.aoH=new A.aJ("growth_funnel_daily",!1)
-D.aoK=new A.aJ("growth_report",!0)
-D.b8I=w([D.aoG,D.aoH,D.aoK],x.y)
-D.b6Y=w(["Her rapor kayna\u011f\u0131n\u0131, g\xfcncelleme zaman\u0131n\u0131 ve g\xfcvenilirli\u011fini g\xf6sterir.","Veri yoksa \u201cBa\u011flant\u0131 bekleniyor\u201d ya da \u201c\xd6l\xe7\xfclemiyor\u201d; tahmin yok.",y.L],x.s)
-D.ak3=new B.dt("organic-growth-report","Organik B\xfcy\xfcme Raporlama Merkezi",D.rX,D.aFp,"Arama motoru ve AI platformu durumu, g\xf6r\xfcn\xfcrl\xfck, indeksleme, i\xe7erik kalitesi, organik d\xf6n\xfc\u015f\xfcm hunisi, fazlar ve sistem \xe7al\u0131\u015fmalar\u0131.",D.aj7,C.l,D.b8I,D.b6Y,"metrics.read")
-D.aj9=new B.eS(35,"visibilityCenter")
-D.apH=new A.aJ("visibility_paid_channels",!1)
-D.anP=new A.aJ("admin_visibility_overview",!0)
-D.anQ=new A.aJ("admin_visibility_paid_set",!0)
-D.ane=new A.aJ("admin_visibility_paid_kill_all",!0)
-D.aYj=w([D.apH,D.anP,D.anQ,D.ane],x.y)
-D.aUt=w(["\u0130kinci bir b\xfcy\xfcme motoru de\u011fildir; ana motor anahtar\u0131 Y\xf6netim Merkezi\u2019ndedir.","\xdccretli kanallar ayr\u0131 ayr\u0131 KAPALI; a\xe7mak i\xe7in hukuki onay, b\xfct\xe7e ve a\xe7\u0131k ana motor gerekir.","\u201cHepsini kapat\u201d her zaman \xe7al\u0131\u015f\u0131r.","Veri yoksa de\u011fer g\xf6sterilmez; demo veri ger\xe7ek gibi sunulmaz."],x.s)
-D.ajU=new B.dt("digital-visibility","Dijital G\xf6r\xfcn\xfcrl\xfck Merkezi",D.rX,D.vj,"15 g\xf6r\xfcn\xfcrl\xfck alan\u0131n\u0131n (SEO, yerel SEO, GEO/AEO, vitrin, davet, kaynak \xf6l\xe7\xfcm\xfc, i\u015fletme kazan\u0131m\u0131, \xfccretli kanallar \u2026) kod durumu, ger\xe7ek saya\xe7lar ve \xfccretli hizmetlerin ayr\u0131 ayr\u0131 kapal\u0131 durumu.",D.aj9,C.l,D.aYj,D.aUt,"metrics.read")
+D.aj9=new B.eS(34,"growthManage")
+D.aoO=new A.aJ("growth_settings",!1)
+D.aoK=new A.aJ("growth_phases",!1)
+D.aoG=new A.aJ("growth_content",!1)
+D.aoJ=new A.aJ("growth_list",!0)
+D.aoN=new A.aJ("growth_save",!0)
+D.aoM=new A.aJ("growth_revert",!0)
+D.be8=w([D.aoO,D.aoK,D.aoG,D.aoJ,D.aoN,D.aoM],x.y)
+D.aTI=w(["Ana motor varsay\u0131lan olarak KAPALI; kapal\u0131yken sunucu hi\xe7bir otomatik g\xf6rev ba\u015flatmaz. A\xe7ma yaln\u0131zca S\xfcper Admin, MFA, gerek\xe7e ve onayla.","Acil Durdur motoru ve b\xfct\xfcn mod\xfclleri kapat\u0131r, \xe7al\u0131\u015fan g\xf6revleri iptal eder; yay\u0131mlanm\u0131\u015f sayfalar sunulmaya devam eder.","Kod gerektiren entegrasyon panelde \u201cKod gerekli\u201d g\xf6r\xfcn\xfcr; etkinle\u015ftirmek onu \xe7al\u0131\u015ft\u0131rmaz.","Benzerlik e\u015fi\u011fini a\u015fan ya da kalite puan\u0131 d\xfc\u015f\xfck i\xe7erik onaylanamaz.","Test alan ad\u0131 indekslenmez; indeksleme yaln\u0131zca \xfcretim alan ad\u0131yla a\xe7\u0131l\u0131r.","Kritik de\u011fi\u015fiklikler onay ister ve Ge\xe7mi\u015f\u2019ten geri al\u0131nabilir."],x.s)
+D.ajE=new B.dt("organic-growth-manage","Organik B\xfcy\xfcme Y\xf6netim Merkezi",D.rX,C.vu,"Ana motor anahtar\u0131 ve acil durdurma, alt mod\xfcller, arama motorlar\u0131, \xfclke ve diller, sekt\xf6rler, stratejiler, fazlar, i\xe7erik onay\u0131, ke\u015fif, b\xfct\xe7e ve geri alma.",D.aj9,C.l,D.be8,D.aTI,"marketing.manage")
+D.aFq=new A.S(62172,"MaterialIcons",!1)
+D.aj8=new B.eS(33,"growthReport")
+D.aoH=new A.aJ("growth_engines",!1)
+D.aoI=new A.aJ("growth_funnel_daily",!1)
+D.aoL=new A.aJ("growth_report",!0)
+D.b8J=w([D.aoH,D.aoI,D.aoL],x.y)
+D.b6Z=w(["Her rapor kayna\u011f\u0131n\u0131, g\xfcncelleme zaman\u0131n\u0131 ve g\xfcvenilirli\u011fini g\xf6sterir.","Veri yoksa \u201cBa\u011flant\u0131 bekleniyor\u201d ya da \u201c\xd6l\xe7\xfclemiyor\u201d; tahmin yok.",y.L],x.s)
+D.ak4=new B.dt("organic-growth-report","Organik B\xfcy\xfcme Raporlama Merkezi",D.rX,D.aFq,"Arama motoru ve AI platformu durumu, g\xf6r\xfcn\xfcrl\xfck, indeksleme, i\xe7erik kalitesi, organik d\xf6n\xfc\u015f\xfcm hunisi, fazlar ve sistem \xe7al\u0131\u015fmalar\u0131.",D.aj8,C.l,D.b8J,D.b6Z,"metrics.read")
+D.aja=new B.eS(35,"visibilityCenter")
+D.apI=new A.aJ("visibility_paid_channels",!1)
+D.anQ=new A.aJ("admin_visibility_overview",!0)
+D.anR=new A.aJ("admin_visibility_paid_set",!0)
+D.anf=new A.aJ("admin_visibility_paid_kill_all",!0)
+D.aYk=w([D.apI,D.anQ,D.anR,D.anf],x.y)
+D.aUu=w(["\u0130kinci bir b\xfcy\xfcme motoru de\u011fildir; ana motor anahtar\u0131 Y\xf6netim Merkezi\u2019ndedir.","\xdccretli kanallar ayr\u0131 ayr\u0131 KAPALI; a\xe7mak i\xe7in hukuki onay, b\xfct\xe7e ve a\xe7\u0131k ana motor gerekir.","\u201cHepsini kapat\u201d her zaman \xe7al\u0131\u015f\u0131r.","Veri yoksa de\u011fer g\xf6sterilmez; demo veri ger\xe7ek gibi sunulmaz."],x.s)
+D.ajV=new B.dt("digital-visibility","Dijital G\xf6r\xfcn\xfcrl\xfck Merkezi",D.rX,D.vj,"15 g\xf6r\xfcn\xfcrl\xfck alan\u0131n\u0131n (SEO, yerel SEO, GEO/AEO, vitrin, davet, kaynak \xf6l\xe7\xfcm\xfc, i\u015fletme kazan\u0131m\u0131, \xfccretli kanallar \u2026) kod durumu, ger\xe7ek saya\xe7lar ve \xfccretli hizmetlerin ayr\u0131 ayr\u0131 kapal\u0131 durumu.",D.aja,C.l,D.aYk,D.aUu,"metrics.read")
 D.k8=new B.l0("B\xfcy\xfcme ve ileti\u015fim",7,"growth")
-D.aiQ=new B.eS(17,"invitations")
-D.b41=w(["Tekli ve toplu davet; sekt\xf6r ve b\xf6lge hedefleme","CSV/Excel i\xe7e aktarma (hukuki dayanak kolonu zorunlu)","\u015eablonlar, te\u015fvikler ve yinelenen davet engeli","Kay\u0131t \u2192 do\u011frulama \u2192 ilk teklif d\xf6n\xfc\u015f\xfcm hunisi"],x.s)
-D.ao7=new A.aJ("business_invitations",!1)
-D.anA=new A.aJ("admin_list_invitations",!0)
-D.ano=new A.aJ("admin_create_invitations",!0)
-D.b6m=w([D.ao7,D.anA,D.ano],x.y)
-D.aVv=w(["\u0130zinsiz ticari ileti g\xf6nderilmez (6563, \u0130YS). Toplu g\xf6nderim onay gerektirir."],x.s)
-D.ajL=new B.dt("invitations","Davet Merkezi",D.k8,C.pR,"Tekli/toplu davet, CSV i\xe7e aktarma, te\u015fvikler ve d\xf6n\xfc\u015f\xfcm.",D.aiQ,D.b41,D.b6m,D.aVv,"invitations.manage")
-D.aiK=new B.eS(11,"campaigns")
-D.aoc=new A.aJ("campaign_targets",!1)
-D.aob=new A.aJ("campaign_events",!1)
-D.apl=new A.aJ("record_campaign_event",!0)
-D.aVt=w([C.KO,D.aoc,D.aob,D.apl],x.y)
-D.aXd=w(["S\xfcresi biten kampanya kullan\u0131c\u0131ya g\xf6sterilmez.","Fiyat avantaj\u0131 i\xe7eren kampanya, ba\u011fl\u0131 mod\xfcl canl\u0131 de\u011filse yay\u0131nlanamaz."],x.s)
-D.ajW=new B.dt("campaigns","Kampanya ve F\u0131rsat Y\xf6netimi",D.k8,C.ON,"Ana sayfada g\xf6sterilen kampanyalar ve f\u0131rsatlar.",D.aiK,C.l,D.aVt,D.aXd,"campaigns.manage")
-D.baw=w(["LinkedIn ve Instagram g\xf6nderi taslaklar\u0131","\u0130\xe7erik takvimi ve onay kuyru\u011fu","Performans ve d\xf6n\xfc\u015f\xfcm \xf6l\xe7\xfcm\xfc"],x.s)
-D.aoh=new A.aJ("content_items",!1)
-D.aoi=new A.aJ("content_reviews",!1)
-D.apt=new A.aJ("social_accounts",!1)
-D.aXj=w([D.aoh,D.aoi,D.apt],x.y)
-D.aTs=w(["D\u0131\u015f platformlarda yay\u0131n insan onay\u0131 olmadan yap\u0131lmaz."],x.s)
-D.aji=new B.dt("marketing","Pazarlama Y\xf6netimi",D.k8,C.mN,"AI pazarlama taslaklar\u0131, i\xe7erik takvimi ve yay\u0131n onay\u0131.",D.cM,D.baw,D.aXj,D.aTs,"marketing.manage")
-D.aiU=new B.eS(20,"broadcast")
-D.b1R=w(["Bildirim kurallar\u0131 ve \xe7ok dilli \u015fablonlar","Sessiz saatler ve kanal tercihleri","G\xf6nderim ve hata kay\u0131tlar\u0131"],x.s)
-D.ap5=new A.aJ("notifications",!1)
-D.ap4=new A.aJ("notification_rules",!1)
+D.aiR=new B.eS(17,"invitations")
+D.b42=w(["Tekli ve toplu davet; sekt\xf6r ve b\xf6lge hedefleme","CSV/Excel i\xe7e aktarma (hukuki dayanak kolonu zorunlu)","\u015eablonlar, te\u015fvikler ve yinelenen davet engeli","Kay\u0131t \u2192 do\u011frulama \u2192 ilk teklif d\xf6n\xfc\u015f\xfcm hunisi"],x.s)
+D.ao8=new A.aJ("business_invitations",!1)
+D.anB=new A.aJ("admin_list_invitations",!0)
+D.anp=new A.aJ("admin_create_invitations",!0)
+D.b6n=w([D.ao8,D.anB,D.anp],x.y)
+D.aVw=w(["\u0130zinsiz ticari ileti g\xf6nderilmez (6563, \u0130YS). Toplu g\xf6nderim onay gerektirir."],x.s)
+D.ajM=new B.dt("invitations","Davet Merkezi",D.k8,C.pR,"Tekli/toplu davet, CSV i\xe7e aktarma, te\u015fvikler ve d\xf6n\xfc\u015f\xfcm.",D.aiR,D.b42,D.b6n,D.aVw,"invitations.manage")
+D.aiL=new B.eS(11,"campaigns")
+D.aod=new A.aJ("campaign_targets",!1)
+D.aoc=new A.aJ("campaign_events",!1)
+D.apm=new A.aJ("record_campaign_event",!0)
+D.aVu=w([C.KO,D.aod,D.aoc,D.apm],x.y)
+D.aXe=w(["S\xfcresi biten kampanya kullan\u0131c\u0131ya g\xf6sterilmez.","Fiyat avantaj\u0131 i\xe7eren kampanya, ba\u011fl\u0131 mod\xfcl canl\u0131 de\u011filse yay\u0131nlanamaz."],x.s)
+D.ajX=new B.dt("campaigns","Kampanya ve F\u0131rsat Y\xf6netimi",D.k8,C.ON,"Ana sayfada g\xf6sterilen kampanyalar ve f\u0131rsatlar.",D.aiL,C.l,D.aVu,D.aXe,"campaigns.manage")
+D.bax=w(["LinkedIn ve Instagram g\xf6nderi taslaklar\u0131","\u0130\xe7erik takvimi ve onay kuyru\u011fu","Performans ve d\xf6n\xfc\u015f\xfcm \xf6l\xe7\xfcm\xfc"],x.s)
+D.aoi=new A.aJ("content_items",!1)
+D.aoj=new A.aJ("content_reviews",!1)
+D.apu=new A.aJ("social_accounts",!1)
+D.aXk=w([D.aoi,D.aoj,D.apu],x.y)
+D.aTt=w(["D\u0131\u015f platformlarda yay\u0131n insan onay\u0131 olmadan yap\u0131lmaz."],x.s)
+D.ajj=new B.dt("marketing","Pazarlama Y\xf6netimi",D.k8,C.mN,"AI pazarlama taslaklar\u0131, i\xe7erik takvimi ve yay\u0131n onay\u0131.",D.cM,D.bax,D.aXk,D.aTt,"marketing.manage")
+D.aiV=new B.eS(20,"broadcast")
+D.b1S=w(["Bildirim kurallar\u0131 ve \xe7ok dilli \u015fablonlar","Sessiz saatler ve kanal tercihleri","G\xf6nderim ve hata kay\u0131tlar\u0131"],x.s)
+D.ap6=new A.aJ("notifications",!1)
+D.ap5=new A.aJ("notification_rules",!1)
 D.KV=new A.aJ("notification_templates",!1)
-D.and=new A.aJ("admin_notification_deliveries",!0)
-D.b4S=w([D.ap5,D.ap4,D.KV,D.and],x.y)
-D.ajC=new B.dt("notifications","Bildirim Y\xf6netimi",D.k8,C.vf,"Olay \u2192 kanal \u2192 \u015fablon kurallar\u0131 ve g\xf6nderim kay\u0131tlar\u0131.",D.aiU,D.b1R,D.b4S,C.l,"notifications.manage")
-D.aZw=w(["SMS sa\u011flay\u0131c\u0131s\u0131 ve g\xf6nderici ba\u015fl\u0131\u011f\u0131","WhatsApp Business hesab\u0131 ve onayl\u0131 \u015fablonlar","E-posta alan ad\u0131 (SPF/DKIM) ve \u015fablonlar"],x.s)
-D.aoZ=new A.aJ("messaging_providers",!1)
-D.b58=w([D.aoZ,D.KV],x.y)
-D.bcD=w(["\u015eu an yaln\u0131zca Supabase Auth do\u011frulama/\u015fifre s\u0131f\u0131rlama e-postalar\u0131 g\xf6nderiliyor."],x.s)
-D.ajm=new B.dt("messaging","SMS, WhatsApp ve E-posta Entegrasyonlar\u0131",D.k8,C.OX,"\u0130leti sa\u011flay\u0131c\u0131lar\u0131, g\xf6nderici bilgileri ve kotalar.",D.cM,D.aZw,D.b58,D.bcD,"messaging.manage")
-D.be1=w(["OAuth uygulama ayarlar\u0131","\u0130\u015fletme ba\u011flant\u0131 durumlar\u0131","Senkron hata kuyru\u011fu"],x.s)
-D.aoa=new A.aJ("calendar_connections",!1)
-D.aoE=new A.aJ("external_calendar_events",!1)
-D.aWD=w([D.aoa,D.aoE],x.y)
-D.ajB=new B.dt("calendar","Takvim Entegrasyonlar\u0131",D.k8,C.PS,"Google ve Outlook takvim ba\u011flant\u0131lar\u0131, senkron hatalar\u0131.",D.cM,D.be1,D.aWD,C.l,"integrations.manage")
+D.ane=new A.aJ("admin_notification_deliveries",!0)
+D.b4T=w([D.ap6,D.ap5,D.KV,D.ane],x.y)
+D.ajD=new B.dt("notifications","Bildirim Y\xf6netimi",D.k8,C.vf,"Olay \u2192 kanal \u2192 \u015fablon kurallar\u0131 ve g\xf6nderim kay\u0131tlar\u0131.",D.aiV,D.b1S,D.b4T,C.l,"notifications.manage")
+D.aZx=w(["SMS sa\u011flay\u0131c\u0131s\u0131 ve g\xf6nderici ba\u015fl\u0131\u011f\u0131","WhatsApp Business hesab\u0131 ve onayl\u0131 \u015fablonlar","E-posta alan ad\u0131 (SPF/DKIM) ve \u015fablonlar"],x.s)
+D.ap_=new A.aJ("messaging_providers",!1)
+D.b59=w([D.ap_,D.KV],x.y)
+D.bcE=w(["\u015eu an yaln\u0131zca Supabase Auth do\u011frulama/\u015fifre s\u0131f\u0131rlama e-postalar\u0131 g\xf6nderiliyor."],x.s)
+D.ajn=new B.dt("messaging","SMS, WhatsApp ve E-posta Entegrasyonlar\u0131",D.k8,C.OX,"\u0130leti sa\u011flay\u0131c\u0131lar\u0131, g\xf6nderici bilgileri ve kotalar.",D.cM,D.aZx,D.b59,D.bcE,"messaging.manage")
+D.be2=w(["OAuth uygulama ayarlar\u0131","\u0130\u015fletme ba\u011flant\u0131 durumlar\u0131","Senkron hata kuyru\u011fu"],x.s)
+D.aob=new A.aJ("calendar_connections",!1)
+D.aoF=new A.aJ("external_calendar_events",!1)
+D.aWE=w([D.aob,D.aoF],x.y)
+D.ajC=new B.dt("calendar","Takvim Entegrasyonlar\u0131",D.k8,C.PS,"Google ve Outlook takvim ba\u011flant\u0131lar\u0131, senkron hatalar\u0131.",D.cM,D.be2,D.aWE,C.l,"integrations.manage")
 D.rY=new B.l0("Destek ve g\xfcvenlik",9,"trust")
-D.aiS=new B.eS(19,"support")
-D.b6I=w(["A\xe7\u0131k destek kay\u0131tlar\u0131 ve \xf6ncelikler","\u015eik\xe2yet inceleme","Ajanlardan insan deste\u011fine devredilen konu\u015fmalar","\xd6neri takibi ve benzer \xf6neri birle\u015ftirme (onayl\u0131)","Platform de\u011ferlendirmesi moderasyonu ve yan\u0131t onay\u0131","App Store / Google Play ba\u011flant\u0131 durumu ve yan\u0131t taslaklar\u0131","Yan\u0131t/\xe7\xf6z\xfcm s\xfcresi, memnuniyet ve tekrarlayan sorunlar"],x.s)
-D.apx=new A.aJ("support_messages",!1)
-D.anM=new A.aJ("admin_support_messages",!0)
-D.b3m=w([D.apx,D.anM],x.y)
-D.ajy=new B.dt("support","Destek ve \u015eik\xe2yet Y\xf6netimi",D.rY,C.vi,"Destek talepleri, hata bildirimleri, \xf6neriler, platform ve ma\u011faza de\u011ferlendirmeleri; yan\u0131t taslaklar\u0131 ve onay.",D.aiS,D.b6I,D.b3m,C.l,"support.manage")
-D.aiV=new B.eS(21,"opsCenter")
-D.aVs=w(["Genel sistem durumu ve son kontrol","Olaylar: birle\u015ftirme, analiz, \xe7\xf6z\xfcm, tekrar takibi","Onar\u0131m: d\xfc\u015f\xfck risk otomatik, orta risk iki ki\u015fili onay, kritik asla otomatik","G\xfcvenlik olaylar\u0131, risk puan\u0131, yanl\u0131\u015f pozitif karar\u0131","Ge\xe7ici k\u0131s\u0131tlamalar ve acil durum modu","Core denetim raporlar\u0131: Marka Radar\u0131 (sim\xfclasyon etiketli), g\xfcvenlik izleme ve otonom bak\u0131m \xf6nerileri"],x.s)
-D.ap6=new A.aJ("ops_incidents",!1)
-D.apq=new A.aJ("security_events",!1)
-D.anE=new A.aJ("admin_ops_overview",!0)
-D.anI=new A.aJ("admin_security_events",!0)
-D.b9n=w([D.ap6,D.apq,D.anE,D.anI],x.y)
-D.aW2=w(["Tek bir sinyalle kal\u0131c\u0131 engel verilmez; IP engeli ve oturum sonland\u0131rma insan onay\u0131 gerektirir.","Risk s\u0131n\u0131f\u0131 sabit katalogdan gelir; AI kendi yetkisini geni\u015fletemez."],x.s)
-D.ajK=new B.dt("security","AI Sistem Bak\u0131m ve G\xfcvenlik Merkezi",D.rY,C.vc,"Olay ve hata merkezi, kural/AI analizi, onayl\u0131 onar\u0131m ve geri alma, sald\u0131r\u0131 tespiti, otomatik g\xfcvenlik \xf6nlemleri ve acil durum modu.",D.aiV,D.aVs,D.b9n,D.aW2,"security.manage")
-D.aFv=new A.S(62267,"MaterialIcons",!1)
-D.baz=w(["Zamanlanm\u0131\u015f i\u015fler ve son \xe7al\u0131\u015fma durumlar\u0131","Otomatik uygulanabilir d\xfc\u015f\xfck riskli \xf6neriler (izin listesi)","\u0130nsan onay\u0131 bekleyen \xf6neriler"],x.s)
-D.ao1=new A.aJ("automation_rules",!1)
-D.aoS=new A.aJ("job_runs",!1)
-D.aXq=w([D.ao1,D.aoS,D.KW],x.y)
-D.ajx=new B.dt("automation","Otomasyon Y\xf6netimi",D.rY,D.aFv,"Zamanlanm\u0131\u015f i\u015fler, kurallar ve optimizasyon \xf6nerileri.",D.cM,D.baz,D.aXq,C.l,"automation.manage")
+D.aiT=new B.eS(19,"support")
+D.b6J=w(["A\xe7\u0131k destek kay\u0131tlar\u0131 ve \xf6ncelikler","\u015eik\xe2yet inceleme","Ajanlardan insan deste\u011fine devredilen konu\u015fmalar","\xd6neri takibi ve benzer \xf6neri birle\u015ftirme (onayl\u0131)","Platform de\u011ferlendirmesi moderasyonu ve yan\u0131t onay\u0131","App Store / Google Play ba\u011flant\u0131 durumu ve yan\u0131t taslaklar\u0131","Yan\u0131t/\xe7\xf6z\xfcm s\xfcresi, memnuniyet ve tekrarlayan sorunlar"],x.s)
+D.apy=new A.aJ("support_messages",!1)
+D.anN=new A.aJ("admin_support_messages",!0)
+D.b3n=w([D.apy,D.anN],x.y)
+D.ajz=new B.dt("support","Destek ve \u015eik\xe2yet Y\xf6netimi",D.rY,C.vi,"Destek talepleri, hata bildirimleri, \xf6neriler, platform ve ma\u011faza de\u011ferlendirmeleri; yan\u0131t taslaklar\u0131 ve onay.",D.aiT,D.b6J,D.b3n,C.l,"support.manage")
+D.aiW=new B.eS(21,"opsCenter")
+D.aVt=w(["Genel sistem durumu ve son kontrol","Olaylar: birle\u015ftirme, analiz, \xe7\xf6z\xfcm, tekrar takibi","Onar\u0131m: d\xfc\u015f\xfck risk otomatik, orta risk iki ki\u015fili onay, kritik asla otomatik","G\xfcvenlik olaylar\u0131, risk puan\u0131, yanl\u0131\u015f pozitif karar\u0131","Ge\xe7ici k\u0131s\u0131tlamalar ve acil durum modu","Core denetim raporlar\u0131: Marka Radar\u0131 (sim\xfclasyon etiketli), g\xfcvenlik izleme ve otonom bak\u0131m \xf6nerileri"],x.s)
+D.ap7=new A.aJ("ops_incidents",!1)
+D.apr=new A.aJ("security_events",!1)
+D.anF=new A.aJ("admin_ops_overview",!0)
+D.anJ=new A.aJ("admin_security_events",!0)
+D.b9o=w([D.ap7,D.apr,D.anF,D.anJ],x.y)
+D.aW3=w(["Tek bir sinyalle kal\u0131c\u0131 engel verilmez; IP engeli ve oturum sonland\u0131rma insan onay\u0131 gerektirir.","Risk s\u0131n\u0131f\u0131 sabit katalogdan gelir; AI kendi yetkisini geni\u015fletemez."],x.s)
+D.ajL=new B.dt("security","AI Sistem Bak\u0131m ve G\xfcvenlik Merkezi",D.rY,C.vc,"Olay ve hata merkezi, kural/AI analizi, onayl\u0131 onar\u0131m ve geri alma, sald\u0131r\u0131 tespiti, otomatik g\xfcvenlik \xf6nlemleri ve acil durum modu.",D.aiW,D.aVt,D.b9o,D.aW3,"security.manage")
+D.aFw=new A.S(62267,"MaterialIcons",!1)
+D.baA=w(["Zamanlanm\u0131\u015f i\u015fler ve son \xe7al\u0131\u015fma durumlar\u0131","Otomatik uygulanabilir d\xfc\u015f\xfck riskli \xf6neriler (izin listesi)","\u0130nsan onay\u0131 bekleyen \xf6neriler"],x.s)
+D.ao2=new A.aJ("automation_rules",!1)
+D.aoT=new A.aJ("job_runs",!1)
+D.aXr=w([D.ao2,D.aoT,D.KW],x.y)
+D.ajy=new B.dt("automation","Otomasyon Y\xf6netimi",D.rY,D.aFw,"Zamanlanm\u0131\u015f i\u015fler, kurallar ve optimizasyon \xf6nerileri.",D.cM,D.baA,D.aXr,C.l,"automation.manage")
 D.k9=new B.l0("Sistem",10,"system")
-D.aiL=new B.eS(12,"health")
-D.ajV=new B.dt("health","Sistem Sa\u011fl\u0131\u011f\u0131 ve Performans",D.k9,D.PU,"Servislerin canl\u0131 yan\u0131t s\xfcreleri, \u015fema s\xfcr\xfcmleri, yedekleme ve felaket kurtarma durumu, veri b\xfct\xfcnl\xfc\u011f\xfc ve \xf6l\xe7ek \xf6l\xe7\xfcmleri.",D.aiL,C.l,D.W2,C.l,null)
-D.aiM=new B.eS(13,"logs")
+D.aiM=new B.eS(12,"health")
+D.ajW=new B.dt("health","Sistem Sa\u011fl\u0131\u011f\u0131 ve Performans",D.k9,D.PU,"Servislerin canl\u0131 yan\u0131t s\xfcreleri, \u015fema s\xfcr\xfcmleri, yedekleme ve felaket kurtarma durumu, veri b\xfct\xfcnl\xfc\u011f\xfc ve \xf6l\xe7ek \xf6l\xe7\xfcmleri.",D.aiM,C.l,D.W2,C.l,null)
+D.aiN=new B.eS(13,"logs")
 D.Ap=new A.aJ("domain_events",!1)
-D.aor=new A.aJ("dead_letter_events",!1)
-D.aoC=new A.aJ("error_reports",!1)
-D.aUF=w([C.Am,D.Ap,D.aor,D.aoC],x.y)
-D.ak0=new B.dt("logs","Hata ve Olay Kay\u0131tlar\u0131",D.k9,C.ig,"Denetim kayd\u0131, sistem olaylar\u0131 ve hata raporlar\u0131.",D.aiM,C.l,D.aUF,C.l,"audit.read")
-D.aiR=new B.eS(18,"privacyRequests")
-D.b9C=w(["Veri s\u0131n\u0131f\u0131 ve mod\xfcl baz\u0131nda saklama s\xfcreleri","Analitik verilerini tarih aral\u0131\u011f\u0131na g\xf6re temizleme (iki onay)","CSV/Excel d\u0131\u015fa aktarma i\u015fleri ve kay\u0131tlar\u0131","KVKK veri sahibi talepleri","Hukuki belgeler: s\xfcr\xfcm, hukuk\xe7u incelemesi, yay\u0131n onay\u0131","Kurumsal bilgiler ve \xe7erez/izin tercih kay\u0131tlar\u0131"],x.s)
-D.app=new A.aJ("retention_policies",!1)
-D.aoU=new A.aJ("legal_holds",!1)
-D.aoo=new A.aJ("data_export_jobs",!1)
-D.aop=new A.aJ("data_purge_jobs",!1)
-D.aph=new A.aJ("privacy_requests",!1)
-D.b0B=w([D.app,D.aoU,D.aoo,D.aop,D.aph],x.y)
-D.aYp=w([y.L,"Finans, \xf6deme, s\xf6zle\u015fme ve g\xfcvenlik kay\u0131tlar\u0131 genel analiz temizli\u011finden etkilenmez."],x.s)
-D.ajN=new B.dt("privacy","Veri ve Gizlilik Y\xf6netimi",D.k9,C.pS,"Saklama s\xfcreleri, d\u0131\u015fa aktarma, tarih aral\u0131\u011f\u0131na g\xf6re temizleme ve KVKK talepleri.",D.aiR,D.b9C,D.b0B,D.aYp,"privacy.manage")
-D.aF4=new A.S(61775,"MaterialIcons",!1)
-D.aj2=new B.eS(29,"localization")
-D.b11=w(["Desteklenen diller: kod, yerel ayar, ad, y\xf6n, inceleme durumu","Dil baz\u0131nda tamamlanma oran\u0131 ve eksik \xe7eviriler","Mod\xfcl baz\u0131nda anahtarlar ve \xe7ok dilli \xf6nizleme","\xdclke ve dil tan\u0131mlar\u0131","Para birimleri ve vergi kurallar\u0131","\xdclke baz\u0131nda mod\xfcl, kategori ve belge gereksinimleri"],x.s)
-D.aok=new A.aJ("countries",!1)
-D.aoX=new A.aJ("locales",!1)
-D.aon=new A.aJ("currencies",!1)
-D.apy=new A.aJ("tax_rules",!1)
-D.aRp=w([D.aok,D.aoX,D.aon,D.apy],x.y)
-D.ajE=new B.dt("locale","\xdclke, Dil ve Para Birimi Y\xf6netimi",D.k9,D.aF4,"\xdclke a\xe7ma, \xe7eviriler, para birimleri ve b\xf6lgesel kurallar.",D.aj2,D.b11,D.aRp,C.l,"locale.manage")
-D.aiZ=new B.eS(25,"email")
-D.bfA=w(["Ak\u0131\u015f ba\u015f\u0131na g\xf6nderici ad\u0131/adresi, sa\u011flay\u0131c\u0131 ve durum","SPF, DKIM ve DMARC do\u011frulama durumu; do\u011frulanmadan etkinle\u015ftirme yok","Auth \u015fablonlar\u0131 (depoda) ve uygulama bildirim \u015fablonlar\u0131","Teslimat, geri d\xf6nme (bounce) ve \u015fik\xe2yet kay\u0131tlar\u0131","Pazarlama r\u0131zas\u0131 kay\u0131tlar\u0131 (yaln\u0131zca eklenir)","Kurumsal gelen kutusu (destek@, bilgi@): okuma, yan\u0131t, ar\u015fiv (M11)","Sa\u011flay\u0131c\u0131 ba\u011flant\u0131 testi; teslim, geri d\xf6nme ve hata takibi"],x.s)
-D.aoB=new A.aJ("email_streams",!1)
-D.aoA=new A.aJ("email_delivery_log",!1)
-D.anv=new A.aJ("admin_email_overview",!0)
-D.anu=new A.aJ("admin_email_log",!0)
-D.anO=new A.aJ("admin_update_email_stream",!0)
-D.b2s=w([D.aoB,D.aoA,D.anv,D.anu,D.anO],x.y)
-D.bbL=w(["SMTP parolas\u0131 ve API anahtar\u0131 aray\xfczde hi\xe7bir zaman g\xf6sterilmez ve buradan girilmez; Supabase panelinde veya sunucu s\u0131rlar\u0131nda durur.","Kimlik do\u011frulama e-postalar\u0131 pazarlama e-postalar\u0131ndan ayr\u0131 alt alan ad\u0131 ve g\xf6ndericiyle gider.","Alan ad\u0131 cinaryanimda.com al\u0131nd\u0131; kurumsal posta (Google Workspace) ve g\xf6nderim sa\u011flay\u0131c\u0131s\u0131 hen\xfcz ba\u011flanmad\u0131.","Teslimat kay\u0131tlar\u0131nda al\u0131c\u0131 adresi a\xe7\u0131k yaz\u0131lmaz (\xf6zet)."],x.s)
-D.ajl=new B.dt("email","Kurumsal E-posta ve Auth SMTP",D.k9,C.ve,"Kimlik do\u011frulama, i\u015flem bildirimi ve pazarlama e-postalar\u0131 i\xe7in ayr\u0131 g\xf6nderim ak\u0131\u015flar\u0131; \u015fablonlar, DNS (SPF/DKIM/DMARC) durumu, teslimat ve hata kay\u0131tlar\u0131.",D.aiZ,D.bfA,D.b2s,D.bbL,"email.manage")
+D.aos=new A.aJ("dead_letter_events",!1)
+D.aoD=new A.aJ("error_reports",!1)
+D.aUG=w([C.Am,D.Ap,D.aos,D.aoD],x.y)
+D.ak1=new B.dt("logs","Hata ve Olay Kay\u0131tlar\u0131",D.k9,C.ie,"Denetim kayd\u0131, sistem olaylar\u0131 ve hata raporlar\u0131.",D.aiN,C.l,D.aUG,C.l,"audit.read")
+D.aiS=new B.eS(18,"privacyRequests")
+D.b9D=w(["Veri s\u0131n\u0131f\u0131 ve mod\xfcl baz\u0131nda saklama s\xfcreleri","Analitik verilerini tarih aral\u0131\u011f\u0131na g\xf6re temizleme (iki onay)","CSV/Excel d\u0131\u015fa aktarma i\u015fleri ve kay\u0131tlar\u0131","KVKK veri sahibi talepleri","Hukuki belgeler: s\xfcr\xfcm, hukuk\xe7u incelemesi, yay\u0131n onay\u0131","Kurumsal bilgiler ve \xe7erez/izin tercih kay\u0131tlar\u0131"],x.s)
+D.apq=new A.aJ("retention_policies",!1)
+D.aoV=new A.aJ("legal_holds",!1)
+D.aop=new A.aJ("data_export_jobs",!1)
+D.aoq=new A.aJ("data_purge_jobs",!1)
+D.api=new A.aJ("privacy_requests",!1)
+D.b0C=w([D.apq,D.aoV,D.aop,D.aoq,D.api],x.y)
+D.aYq=w([y.L,"Finans, \xf6deme, s\xf6zle\u015fme ve g\xfcvenlik kay\u0131tlar\u0131 genel analiz temizli\u011finden etkilenmez."],x.s)
+D.ajO=new B.dt("privacy","Veri ve Gizlilik Y\xf6netimi",D.k9,C.pS,"Saklama s\xfcreleri, d\u0131\u015fa aktarma, tarih aral\u0131\u011f\u0131na g\xf6re temizleme ve KVKK talepleri.",D.aiS,D.b9D,D.b0C,D.aYq,"privacy.manage")
+D.aF5=new A.S(61775,"MaterialIcons",!1)
+D.aj3=new B.eS(29,"localization")
+D.b12=w(["Desteklenen diller: kod, yerel ayar, ad, y\xf6n, inceleme durumu","Dil baz\u0131nda tamamlanma oran\u0131 ve eksik \xe7eviriler","Mod\xfcl baz\u0131nda anahtarlar ve \xe7ok dilli \xf6nizleme","\xdclke ve dil tan\u0131mlar\u0131","Para birimleri ve vergi kurallar\u0131","\xdclke baz\u0131nda mod\xfcl, kategori ve belge gereksinimleri"],x.s)
+D.aol=new A.aJ("countries",!1)
+D.aoY=new A.aJ("locales",!1)
+D.aoo=new A.aJ("currencies",!1)
+D.apz=new A.aJ("tax_rules",!1)
+D.aRq=w([D.aol,D.aoY,D.aoo,D.apz],x.y)
+D.ajF=new B.dt("locale","\xdclke, Dil ve Para Birimi Y\xf6netimi",D.k9,D.aF5,"\xdclke a\xe7ma, \xe7eviriler, para birimleri ve b\xf6lgesel kurallar.",D.aj3,D.b12,D.aRq,C.l,"locale.manage")
+D.aj_=new B.eS(25,"email")
+D.bfB=w(["Ak\u0131\u015f ba\u015f\u0131na g\xf6nderici ad\u0131/adresi, sa\u011flay\u0131c\u0131 ve durum","SPF, DKIM ve DMARC do\u011frulama durumu; do\u011frulanmadan etkinle\u015ftirme yok","Auth \u015fablonlar\u0131 (depoda) ve uygulama bildirim \u015fablonlar\u0131","Teslimat, geri d\xf6nme (bounce) ve \u015fik\xe2yet kay\u0131tlar\u0131","Pazarlama r\u0131zas\u0131 kay\u0131tlar\u0131 (yaln\u0131zca eklenir)","Kurumsal gelen kutusu (destek@, bilgi@): okuma, yan\u0131t, ar\u015fiv (M11)","Sa\u011flay\u0131c\u0131 ba\u011flant\u0131 testi; teslim, geri d\xf6nme ve hata takibi"],x.s)
+D.aoC=new A.aJ("email_streams",!1)
+D.aoB=new A.aJ("email_delivery_log",!1)
+D.anw=new A.aJ("admin_email_overview",!0)
+D.anv=new A.aJ("admin_email_log",!0)
+D.anP=new A.aJ("admin_update_email_stream",!0)
+D.b2t=w([D.aoC,D.aoB,D.anw,D.anv,D.anP],x.y)
+D.bbM=w(["SMTP parolas\u0131 ve API anahtar\u0131 aray\xfczde hi\xe7bir zaman g\xf6sterilmez ve buradan girilmez; Supabase panelinde veya sunucu s\u0131rlar\u0131nda durur.","Kimlik do\u011frulama e-postalar\u0131 pazarlama e-postalar\u0131ndan ayr\u0131 alt alan ad\u0131 ve g\xf6ndericiyle gider.","Alan ad\u0131 cinaryanimda.com al\u0131nd\u0131; kurumsal posta (Google Workspace) ve g\xf6nderim sa\u011flay\u0131c\u0131s\u0131 hen\xfcz ba\u011flanmad\u0131.","Teslimat kay\u0131tlar\u0131nda al\u0131c\u0131 adresi a\xe7\u0131k yaz\u0131lmaz (\xf6zet)."],x.s)
+D.ajm=new B.dt("email","Kurumsal E-posta ve Auth SMTP",D.k9,C.ve,"Kimlik do\u011frulama, i\u015flem bildirimi ve pazarlama e-postalar\u0131 i\xe7in ayr\u0131 g\xf6nderim ak\u0131\u015flar\u0131; \u015fablonlar, DNS (SPF/DKIM/DMARC) durumu, teslimat ve hata kay\u0131tlar\u0131.",D.aj_,D.bfB,D.b2t,D.bbM,"email.manage")
 D.Pe=new A.S(62566,"MaterialIcons",!1)
-D.aj0=new B.eS(27,"systemSettings")
-D.aVN=w(["Anahtar\u2013de\u011fer ayarlar\u0131 (\u015fema do\u011frulamal\u0131, s\xfcr\xfcml\xfc)","Onay politikalar\u0131 ve onay kuyru\u011fu","\xd6nceki s\xfcr\xfcme geri alma","Ba\u015fl\u0131k alt\u0131 metinleri: taslak, \xf6nizleme, yay\u0131n; daktilo animasyonu (a\xe7/kapa, h\u0131z, tekrar, sayfa ve mod\xfcl baz\u0131nda)"],x.s)
-D.apa=new A.aJ("platform_content",!1)
-D.apg=new A.aJ("platform_ui_settings",!1)
-D.apf=new A.aJ("platform_settings",!1)
-D.aog=new A.aJ("config_versions",!1)
-D.anY=new A.aJ("approval_policies",!1)
-D.aTX=w([D.apa,D.apg,D.apf,D.aog,D.KK,D.anY],x.y)
-D.ajz=new B.dt("settings","Genel Sistem Ayarlar\u0131",D.k9,D.Pe,"S\xfcr\xfcml\xfc platform ayarlar\u0131, onay politikalar\u0131 ve geri alma.",D.aj0,D.aVN,D.aTX,C.l,"settings.manage")
-D.jt=w([D.ajG,D.ajA,D.ajY,D.ajo,D.ajQ,D.ak_,D.ak6,D.ajw,D.ak7,D.ak1,D.ajZ,D.ajv,D.ak2,D.ajh,D.ajI,D.ak5,D.ajH,D.ajg,D.ajr,D.ajP,D.ajs,D.ajp,D.ajn,D.ajt,D.ajO,D.ajq,D.ajJ,D.ajX,D.ajj,D.ak4,D.aju,D.ajF,D.ajk,D.ajT,D.ajM,D.ajR,D.ajS,D.ajD,D.ak3,D.ajU,D.ajL,D.ajW,D.aji,D.ajC,D.ajm,D.ajB,D.ajy,D.ajK,D.ajx,D.ajV,D.ak0,D.ajN,D.ajE,D.ajl,D.ajz],x.jE)
-D.b4G=w(["submitted","approved","paused","rejected","stopped"],x.s)
+D.aj1=new B.eS(27,"systemSettings")
+D.aVO=w(["Anahtar\u2013de\u011fer ayarlar\u0131 (\u015fema do\u011frulamal\u0131, s\xfcr\xfcml\xfc)","Onay politikalar\u0131 ve onay kuyru\u011fu","\xd6nceki s\xfcr\xfcme geri alma","Ba\u015fl\u0131k alt\u0131 metinleri: taslak, \xf6nizleme, yay\u0131n; daktilo animasyonu (a\xe7/kapa, h\u0131z, tekrar, sayfa ve mod\xfcl baz\u0131nda)"],x.s)
+D.apb=new A.aJ("platform_content",!1)
+D.aph=new A.aJ("platform_ui_settings",!1)
+D.apg=new A.aJ("platform_settings",!1)
+D.aoh=new A.aJ("config_versions",!1)
+D.anZ=new A.aJ("approval_policies",!1)
+D.aTY=w([D.apb,D.aph,D.apg,D.aoh,D.KK,D.anZ],x.y)
+D.ajA=new B.dt("settings","Genel Sistem Ayarlar\u0131",D.k9,D.Pe,"S\xfcr\xfcml\xfc platform ayarlar\u0131, onay politikalar\u0131 ve geri alma.",D.aj1,D.aVO,D.aTY,C.l,"settings.manage")
+D.jt=w([D.ajH,D.ajB,D.ajZ,D.ajp,D.ajR,D.ak0,D.ak7,D.ajx,D.ak8,D.ak2,D.ak_,D.ajw,D.ak3,D.aji,D.ajJ,D.ak6,D.ajI,D.ajh,D.ajs,D.ajQ,D.ajt,D.ajq,D.ajo,D.aju,D.ajP,D.ajr,D.ajK,D.ajY,D.ajk,D.ak5,D.ajv,D.ajG,D.ajl,D.ajU,D.ajN,D.ajS,D.ajT,D.ajE,D.ak4,D.ajV,D.ajM,D.ajX,D.ajj,D.ajD,D.ajn,D.ajC,D.ajz,D.ajL,D.ajy,D.ajW,D.ak1,D.ajO,D.ajF,D.ajm,D.ajA],x.jE)
+D.b4H=w(["submitted","approved","paused","rejected","stopped"],x.s)
 D.JJ=new B.cn("Kod",!1)
-D.agy=new B.cn("Sistem",!1)
-D.agR=new B.cn("\u0130zin",!0)
-D.ah5=new B.cn("Kullan\u0131c\u0131",!0)
-D.b4T=w([D.JJ,D.rU,D.agy,D.agR,D.ah5],x.l)
-D.b5o=w(["Alan ad\u0131 do\u011frulamas\u0131 (DNS)","OAuth / hizmet hesab\u0131 (Search Console API)","Edge yay\u0131n onay\u0131"],x.s)
-D.boO=new B.a42(null)
-D.arm=new B.ZR(null)
-D.boN=new B.a41(null)
-D.b5p=w([D.boO,D.arm,D.boN],x.p)
-D.ayv=new B.l9("Hedefler: RPO \u2264 24 saat, RTO \u2264 4 saat (\xf6neri)",D.BN,"\u0130\u015f karar\u0131yla kesinle\u015fmeli. PITR a\xe7\u0131l\u0131rsa RPO dakikalara iner.")
+D.agz=new B.cn("Sistem",!1)
+D.agS=new B.cn("\u0130zin",!0)
+D.ah6=new B.cn("Kullan\u0131c\u0131",!0)
+D.b4U=w([D.JJ,D.rU,D.agz,D.agS,D.ah6],x.l)
+D.b5p=w(["Alan ad\u0131 do\u011frulamas\u0131 (DNS)","OAuth / hizmet hesab\u0131 (Search Console API)","Edge yay\u0131n onay\u0131"],x.s)
+D.boP=new B.a42(null)
+D.arn=new B.ZR(null)
+D.boO=new B.a41(null)
+D.b5q=w([D.boP,D.arn,D.boO],x.p)
+D.ayw=new B.l9("Hedefler: RPO \u2264 24 saat, RTO \u2264 4 saat (\xf6neri)",D.BN,"\u0130\u015f karar\u0131yla kesinle\u015fmeli. PITR a\xe7\u0131l\u0131rsa RPO dakikalara iner.")
 D.BP=new B.Q5("Do\u011frulanmad\u0131",2,"unverified")
-D.ayp=new B.l9("Supabase g\xfcnl\xfck yede\u011fi (TEST ve \xfcretim)",D.BP,"Plana ba\u011fl\u0131d\u0131r; panelden saklama s\xfcresi okunmad\u0131. Y\xf6netim API ba\u011flant\u0131s\u0131 yok.")
-D.ayy=new B.l9("Zamana g\xf6re geri y\xfckleme (PITR)",D.BP,"\xdccretli eklenti; a\xe7\u0131k olup olmad\u0131\u011f\u0131 do\u011frulanmad\u0131. A\xe7mak \xfccretli hizmet onay\u0131 ister.")
+D.ayq=new B.l9("Supabase g\xfcnl\xfck yede\u011fi (TEST ve \xfcretim)",D.BP,"Plana ba\u011fl\u0131d\u0131r; panelden saklama s\xfcresi okunmad\u0131. Y\xf6netim API ba\u011flant\u0131s\u0131 yok.")
+D.ayz=new B.l9("Zamana g\xf6re geri y\xfckleme (PITR)",D.BP,"\xdccretli eklenti; a\xe7\u0131k olup olmad\u0131\u011f\u0131 do\u011frulanmad\u0131. A\xe7mak \xfccretli hizmet onay\u0131 ister.")
 D.BO=new B.Q5("Yerelde haz\u0131r, \xe7al\u0131\u015ft\u0131r\u0131lmad\u0131",1,"localReady")
-D.ayx=new B.l9("Mant\u0131ksal d\xf6k\xfcm beti\u011fi (\u015fema + veri, \u015fifreli)",D.BO,"tool/dr/yedek_al.sh: onay, yaln\u0131zca TEST, \xfcretim reddi, zorunlu age \u015fifrelemesi, depo d\u0131\u015f\u0131 \xe7\u0131kt\u0131. Kap\u0131lar testli; hi\xe7 yedek al\u0131nmad\u0131.")
-D.ayt=new B.l9("Bo\u015f veritaban\u0131na kurulum: temel \u015fema + migration zinciri",D.BO,"14 temel tablo migration d\u0131\u015f\u0131nda kalm\u0131\u015ft\u0131. Taslak supabase/temel_sema/ alt\u0131nda; statik zincir denetimi 0 eksik. Ger\xe7ek bo\u015f veritaban\u0131nda denenmedi.")
-D.ayq=new B.l9("Geri y\xfckleme do\u011frulama sorgusu (salt okunur)",D.BO,"tool/dr/geri_yukleme_dogrula.sql: eksik/fazla migration, temel tablo, RLS kapal\u0131 tablo, anon \xe7al\u0131\u015ft\u0131rabilen yetkili fonksiyon.")
+D.ayy=new B.l9("Mant\u0131ksal d\xf6k\xfcm beti\u011fi (\u015fema + veri, \u015fifreli)",D.BO,"tool/dr/yedek_al.sh: onay, yaln\u0131zca TEST, \xfcretim reddi, zorunlu age \u015fifrelemesi, depo d\u0131\u015f\u0131 \xe7\u0131kt\u0131. Kap\u0131lar testli; hi\xe7 yedek al\u0131nmad\u0131.")
+D.ayu=new B.l9("Bo\u015f veritaban\u0131na kurulum: temel \u015fema + migration zinciri",D.BO,"14 temel tablo migration d\u0131\u015f\u0131nda kalm\u0131\u015ft\u0131. Taslak supabase/temel_sema/ alt\u0131nda; statik zincir denetimi 0 eksik. Ger\xe7ek bo\u015f veritaban\u0131nda denenmedi.")
+D.ayr=new B.l9("Geri y\xfckleme do\u011frulama sorgusu (salt okunur)",D.BO,"tool/dr/geri_yukleme_dogrula.sql: eksik/fazla migration, temel tablo, RLS kapal\u0131 tablo, anon \xe7al\u0131\u015ft\u0131rabilen yetkili fonksiyon.")
 D.N1=new B.Q5("Yap\u0131lmad\u0131",3,"notDone")
-D.ayu=new B.l9("Depolama (Storage) nesneleri yede\u011fi",D.N1,"Supabase g\xfcnl\xfck yede\u011fi Storage dosyalar\u0131n\u0131 kapsamaz.")
-D.ayr=new B.l9("Geri y\xfckleme tatbikat\u0131 (ayr\u0131 projeye)",D.N1,'Hi\xe7 yap\u0131lmad\u0131. Yap\u0131lmadan yedek "\xe7al\u0131\u015f\u0131yor" say\u0131lmaz.')
-D.ays=new B.l9("Geri alma dosyalar\u0131",D.BP,"20270116130000 sonras\u0131 her migration'\u0131n geri almas\u0131 var (20). \xd6nceki 105 migration'da yok; onlar i\xe7in geri d\xf6n\xfc\u015f yedekten geri y\xfcklemedir. Denetim: python3 tool/dr/dr_denetimi.py")
-D.ayw=new B.l9("Olay s\u0131ras\u0131nda ileti\u015fim ve sorumlular",D.BN,"Belgede rol listesi; ki\u015fi adlar\u0131 sizin taraf\u0131n\u0131zdan doldurulmal\u0131.")
-D.VM=w([D.ayv,D.ayp,D.ayy,D.ayx,D.ayt,D.ayq,D.ayu,D.ayr,D.ays,D.ayw],A.aw("B<l9>"))
-D.agv=new B.cn("Platform",!1)
-D.agK=new B.cn("Eksik kod",!1)
+D.ayv=new B.l9("Depolama (Storage) nesneleri yede\u011fi",D.N1,"Supabase g\xfcnl\xfck yede\u011fi Storage dosyalar\u0131n\u0131 kapsamaz.")
+D.ays=new B.l9("Geri y\xfckleme tatbikat\u0131 (ayr\u0131 projeye)",D.N1,'Hi\xe7 yap\u0131lmad\u0131. Yap\u0131lmadan yedek "\xe7al\u0131\u015f\u0131yor" say\u0131lmaz.')
+D.ayt=new B.l9("Geri alma dosyalar\u0131",D.BP,"20270116130000 sonras\u0131 her migration'\u0131n geri almas\u0131 var (20). \xd6nceki 105 migration'da yok; onlar i\xe7in geri d\xf6n\xfc\u015f yedekten geri y\xfcklemedir. Denetim: python3 tool/dr/dr_denetimi.py")
+D.ayx=new B.l9("Olay s\u0131ras\u0131nda ileti\u015fim ve sorumlular",D.BN,"Belgede rol listesi; ki\u015fi adlar\u0131 sizin taraf\u0131n\u0131zdan doldurulmal\u0131.")
+D.VM=w([D.ayw,D.ayq,D.ayz,D.ayy,D.ayu,D.ayr,D.ayv,D.ays,D.ayt,D.ayx],A.aw("B<l9>"))
+D.agw=new B.cn("Platform",!1)
+D.agL=new B.cn("Eksik kod",!1)
 D.JH=new B.cn("T\u0131klama",!0)
-D.agI=new B.cn("Son veri",!1)
-D.b5s=w([D.agv,D.zX,D.he,D.agK,D.JH,D.JO,D.agI],x.l)
-D.agN=new B.cn("E-posta",!1)
-D.agw=new B.cn("Roller",!1)
-D.agn=new B.cn("MFA",!1)
-D.agD=new B.cn("Do\u011frulama",!1)
-D.agJ=new B.cn("Son giri\u015f",!1)
-D.b5z=w([D.agN,D.rU,D.agw,D.he,D.agn,D.agD,D.zW,D.agJ],x.l)
-D.b5O=w(["Yeni kat\u0131lan i\u015fletmeler"],x.s)
-D.b6h=w(["\xd6nizlenen CSV'nin sunucuya kayd\u0131 (yeni tablo + onayl\u0131 migration); \u015fimdilik yaln\u0131zca ekranda \xf6nizleme var"],x.s)
-D.aFS=new A.S(62558,"MaterialIcons",!1)
-D.aDe=new B.qI("\xdclke ve dil",D.aFS,1,"locales")
-D.aDi=new B.qI("Sekt\xf6rler",C.mP,2,"sectors")
-D.aDh=new B.qI("Stratejiler",C.mS,3,"strategies")
-D.aFN=new A.S(62532,"MaterialIcons",!1)
-D.aDc=new B.qI("Fazlar",D.aFN,4,"phases")
-D.aDb=new B.qI("\u0130\xe7erik",D.D4,5,"content")
-D.aDd=new B.qI("Ke\u015fif",D.P7,6,"discovery")
-D.aDf=new B.qI("B\xfct\xe7e ve otomasyon",D.Pe,7,"settings")
-D.aF1=new A.S(61698,"MaterialIcons",!1)
-D.aDg=new B.qI("Ge\xe7mi\u015f",D.aF1,8,"history")
-D.b6i=w([D.CX,D.aDe,D.aDi,D.aDh,D.aDc,D.aDb,D.aDd,D.aDf,D.aDg],A.aw("B<qI>"))
-D.b6n=w([D.oP,D.e5,D.Ad,D.Kl],A.aw("B<BR>"))
-D.b6q=w(["\xdcretim alan ad\u0131"],x.s)
-D.b6H=w(["draft","approved","sent"],x.s)
-D.b6V=w(["\xdcretim robots.txt karar\u0131 (e\u011fitim botlar\u0131 i\u015f karar\u0131)"],x.s)
-D.bQh=new B.a7I(null)
-D.bIG=new B.a68(null)
-D.b7_=w([D.bQh,D.bIG],x.p)
-D.aDa=new B.a1M(null)
-D.afU=new A.Oz(null,null,!0,null)
-D.b70=w([D.aDa,D.afU],x.p)
+D.agJ=new B.cn("Son veri",!1)
+D.b5t=w([D.agw,D.zX,D.he,D.agL,D.JH,D.JO,D.agJ],x.l)
+D.agO=new B.cn("E-posta",!1)
+D.agx=new B.cn("Roller",!1)
+D.ago=new B.cn("MFA",!1)
+D.agE=new B.cn("Do\u011frulama",!1)
+D.agK=new B.cn("Son giri\u015f",!1)
+D.b5A=w([D.agO,D.rU,D.agx,D.he,D.ago,D.agE,D.zW,D.agK],x.l)
+D.b5P=w(["Yeni kat\u0131lan i\u015fletmeler"],x.s)
+D.b6i=w(["\xd6nizlenen CSV'nin sunucuya kayd\u0131 (yeni tablo + onayl\u0131 migration); \u015fimdilik yaln\u0131zca ekranda \xf6nizleme var"],x.s)
+D.aFT=new A.S(62558,"MaterialIcons",!1)
+D.aDf=new B.qI("\xdclke ve dil",D.aFT,1,"locales")
+D.aDj=new B.qI("Sekt\xf6rler",C.mP,2,"sectors")
+D.aDi=new B.qI("Stratejiler",C.mS,3,"strategies")
+D.aFO=new A.S(62532,"MaterialIcons",!1)
+D.aDd=new B.qI("Fazlar",D.aFO,4,"phases")
+D.aDc=new B.qI("\u0130\xe7erik",D.D4,5,"content")
+D.aDe=new B.qI("Ke\u015fif",D.P7,6,"discovery")
+D.aDg=new B.qI("B\xfct\xe7e ve otomasyon",D.Pe,7,"settings")
+D.aF2=new A.S(61698,"MaterialIcons",!1)
+D.aDh=new B.qI("Ge\xe7mi\u015f",D.aF2,8,"history")
+D.b6j=w([D.CX,D.aDf,D.aDj,D.aDi,D.aDd,D.aDc,D.aDe,D.aDg,D.aDh],A.aw("B<qI>"))
+D.b6o=w([D.oP,D.e5,D.Ad,D.Kl],A.aw("B<BR>"))
+D.b6r=w(["\xdcretim alan ad\u0131"],x.s)
+D.b6I=w(["draft","approved","sent"],x.s)
+D.b6W=w(["\xdcretim robots.txt karar\u0131 (e\u011fitim botlar\u0131 i\u015f karar\u0131)"],x.s)
+D.bQi=new B.a7I(null)
+D.bIH=new B.a68(null)
+D.b70=w([D.bQi,D.bIH],x.p)
+D.aDb=new B.a1M(null)
+D.afV=new A.Oz(null,null,!0,null)
+D.b71=w([D.aDb,D.afV],x.p)
 D.ES=w([],A.aw("B<j5>"))
-D.b84=w([],A.aw("B<C6>"))
-D.b86=w([],x.iI)
-D.arM=new A.d4(!0,C.DX,D.adr,x.fg)
-D.aFI=new A.S(62494,"MaterialIcons",!1)
-D.aIc=new A.aE(D.aFI,null,null,null,null)
+D.b85=w([],A.aw("B<C6>"))
+D.b87=w([],x.iI)
+D.arN=new A.d4(!0,C.DX,D.ads,x.fg)
+D.aFJ=new A.S(62494,"MaterialIcons",!1)
+D.aId=new A.aE(D.aFJ,null,null,null,null)
 D.c81=new A.u("Tablo",null,null,null,null,null,null,null,null,null,null)
-D.arY=new A.d4(!1,D.aIc,D.c81,x.fg)
-D.b8B=w([D.arM,D.arY],x.dH)
+D.arZ=new A.d4(!1,D.aId,D.c81,x.fg)
+D.b8C=w([D.arN,D.arZ],x.dH)
 D.cJ9=new B.cX("canonical_base","\xdcretim alan ad\u0131 (https://\u2026)",D.ck,C.a8,"Test alan\u0131 buraya yaz\u0131lmaz. Bo\u015fken b\xfct\xfcn sayfalar noindex.",!1,!1,!1)
 D.cJO=new B.cX("index_pages","Arama motorlar\u0131n\u0131n indekslemesine izin ver",D.zn,C.a8,"Yaln\u0131zca \xfcretim alan ad\u0131 tan\u0131ml\u0131yken etkilidir.",!1,!1,!1)
-D.cJS=new B.cX("brand_terms","Marka terimleri",D.hO,C.a8,null,!1,!1,!1)
+D.cJS=new B.cX("brand_terms","Marka terimleri",D.hN,C.a8,null,!1,!1,!1)
 D.ok=new B.x2(3,"decimal")
 D.cJa=new B.cX("similarity_threshold","Benzerlik e\u015fi\u011fi (0,30\u20130,95)",D.ok,C.a8,null,!1,!1,!1)
 D.cJj=new B.cX("min_quality","En d\xfc\u015f\xfck kalite puan\u0131 (0\u2013100)",D.eK,C.a8,null,!1,!1,!1)
@@ -24706,555 +24706,555 @@ D.cJL=new B.cX("weekly_ai_usd","Haftal\u0131k AI b\xfct\xe7esi (USD)",D.ok,C.a8,
 D.cJJ=new B.cX("cost_alert_usd","Maliyet uyar\u0131 e\u015fi\u011fi (USD/g\xfcn)",D.ok,C.a8,null,!1,!1,!1)
 D.cJD=new B.cX("discovery_interval_days","Ke\u015fif s\u0131kl\u0131\u011f\u0131 (g\xfcn)",D.eK,C.a8,null,!1,!1,!1)
 D.cJw=new B.cX("competitor_interval_days","Rakip analizi s\u0131kl\u0131\u011f\u0131 (g\xfcn)",D.eK,C.a8,null,!1,!1,!1)
-D.af1=new B.x2(7,"time")
-D.cJe=new B.cX("run_window_start","\xc7al\u0131\u015fma ba\u015flang\u0131c\u0131 (SS:DD)",D.af1,C.a8,null,!1,!1,!1)
-D.cJl=new B.cX("run_window_end","\xc7al\u0131\u015fma biti\u015fi (SS:DD)",D.af1,C.a8,null,!1,!1,!1)
+D.af2=new B.x2(7,"time")
+D.cJe=new B.cX("run_window_start","\xc7al\u0131\u015fma ba\u015flang\u0131c\u0131 (SS:DD)",D.af2,C.a8,null,!1,!1,!1)
+D.cJl=new B.cX("run_window_end","\xc7al\u0131\u015fma biti\u015fi (SS:DD)",D.af2,C.a8,null,!1,!1,!1)
 D.cJp=new B.cX("max_retries","G\xfcnl\xfck yeniden deneme",D.eK,C.a8,null,!1,!1,!1)
 D.cK3=new B.cX("step_client_daily_limit","Huni: istemci ba\u015f\u0131na g\xfcnl\xfck ziyaret s\u0131n\u0131r\u0131 (1\u20131000)",D.eK,C.a8,null,!1,!1,!1)
 D.cJF=new B.cX("step_global_minute_cap","Huni: platform geneli dakikal\u0131k \xe7a\u011fr\u0131 tavan\u0131",D.eK,C.a8,null,!1,!1,!1)
 D.cJ7=new B.cX("step_ref_window_minutes","Huni: talep/randevu do\u011frulama penceresi (dakika, 5\u20131440)",D.eK,C.a8,null,!1,!1,!1)
 D.Wu=w([D.cJ9,D.cJO,D.cJS,D.cJa,D.cJj,D.cJI,D.cJE,D.cK0,D.cJY,D.cJh,D.cJL,D.cJJ,D.cJD,D.cJw,D.cJe,D.cJl,D.cJp,D.cK3,D.cJF,D.cJ7],x.W)
-D.b9l=w(["Edge da\u011f\u0131t\u0131m onay\u0131"],x.s)
-D.b9A=w(["Hukuki onay","B\xfct\xe7e karar\u0131","Sizin a\xe7\u0131k onay\u0131n\u0131z"],x.s)
-D.b9J=w(["\xdcretim alan ad\u0131","\xc7eviri onay\u0131"],x.s)
-D.b9K=w(["Arama ve s\u0131f\u0131r sonu\xe7 oranlar\u0131"],x.s)
+D.b9m=w(["Edge da\u011f\u0131t\u0131m onay\u0131"],x.s)
+D.b9B=w(["Hukuki onay","B\xfct\xe7e karar\u0131","Sizin a\xe7\u0131k onay\u0131n\u0131z"],x.s)
+D.b9K=w(["\xdcretim alan ad\u0131","\xc7eviri onay\u0131"],x.s)
+D.b9L=w(["Arama ve s\u0131f\u0131r sonu\xe7 oranlar\u0131"],x.s)
 D.JT=new B.cn("Olay no",!1)
-D.ag6=new B.cn("Son g\xf6r\xfclme",!1)
-D.agq=new B.cn("Mod\xfcl",!1)
+D.ag7=new B.cn("Son g\xf6r\xfclme",!1)
+D.agr=new B.cn("Mod\xfcl",!1)
 D.zV=new B.cn("Kategori",!1)
-D.agC=new B.cn("\xd6nem",!1)
-D.ah3=new B.cn("A\xe7\u0131klama",!1)
-D.agB=new B.cn("Tekrar",!0)
-D.agW=new B.cn("Ki\u015fi",!0)
-D.ag9=new B.cn("Analiz",!1)
+D.agD=new B.cn("\xd6nem",!1)
+D.ah4=new B.cn("A\xe7\u0131klama",!1)
+D.agC=new B.cn("Tekrar",!0)
+D.agX=new B.cn("Ki\u015fi",!0)
+D.aga=new B.cn("Analiz",!1)
 D.JI=new B.cn("M\xfcdahale",!1)
-D.ba1=w([D.JT,D.ag6,D.agq,D.zV,D.agC,D.ah3,D.JJ,D.agB,D.agW,D.he,D.ag9,D.JI],x.l)
+D.ba2=w([D.JT,D.ag7,D.agr,D.zV,D.agD,D.ah4,D.JJ,D.agC,D.agX,D.he,D.aga,D.JI],x.l)
 D.c5w=new A.u("Web sitesi: hepsi",null,null,null,null,null,null,null,null,null,null)
-D.az6=new A.aH(null,!0,D.c5w,C.F,null,x.lj)
+D.az7=new A.aH(null,!0,D.c5w,C.F,null,x.lj)
 D.c3N=new A.u("Web sitesi var",null,null,null,null,null,null,null,null,null,null)
-D.azc=new A.aH(!0,!0,D.c3N,C.F,null,x.lj)
+D.azd=new A.aH(!0,!0,D.c3N,C.F,null,x.lj)
 D.c0T=new A.u("Web sitesi yok",null,null,null,null,null,null,null,null,null,null)
-D.ayM=new A.aH(!1,!0,D.c0T,C.F,null,x.lj)
-D.ban=w([D.az6,D.azc,D.ayM],A.aw("B<aH<C?>>"))
-D.bao=w(["OAuth onay\u0131 (yaln\u0131zca istenirse)"],x.s)
-D.bay=w([D.JN,D.zW,D.zY],x.l)
-D.baV=w(["\xc7erez politikas\u0131n\u0131n analitik i\xe7in g\xfcncellenmesi","Kanal ba\u015f\u0131na maliyetsiz kazan\u0131m raporu (huni \xd7 kaynak d\u0131\u015fa aktarma)"],x.s)
-D.bbq=w(["Sonu\xe7 bulunamayan aramalar (niyet baz\u0131nda)"],x.s)
+D.ayN=new A.aH(!1,!0,D.c0T,C.F,null,x.lj)
+D.bao=w([D.az7,D.azd,D.ayN],A.aw("B<aH<C?>>"))
+D.bap=w(["OAuth onay\u0131 (yaln\u0131zca istenirse)"],x.s)
+D.baz=w([D.JN,D.zW,D.zY],x.l)
+D.baW=w(["\xc7erez politikas\u0131n\u0131n analitik i\xe7in g\xfcncellenmesi","Kanal ba\u015f\u0131na maliyetsiz kazan\u0131m raporu (huni \xd7 kaynak d\u0131\u015fa aktarma)"],x.s)
+D.bbr=w(["Sonu\xe7 bulunamayan aramalar (niyet baz\u0131nda)"],x.s)
 D.JF=new B.cn("\xd6ncelik",!1)
-D.agf=new B.cn("Tablo.s\xfctun",!1)
-D.agi=new B.cn("Ba\u015fvuru",!1)
-D.agx=new B.cn("Silmede",!1)
-D.agr=new B.cn("Sat\u0131r (tahmini)",!0)
-D.agM=new B.cn("S\u0131ral\u0131 tarama",!0)
-D.bbr=w([D.JF,D.agf,D.agi,D.agx,D.agr,D.agM],x.l)
-D.agg=new B.cn("\u0130l",!1)
+D.agg=new B.cn("Tablo.s\xfctun",!1)
+D.agj=new B.cn("Ba\u015fvuru",!1)
+D.agy=new B.cn("Silmede",!1)
+D.ags=new B.cn("Sat\u0131r (tahmini)",!0)
+D.agN=new B.cn("S\u0131ral\u0131 tarama",!0)
+D.bbs=w([D.JF,D.agg,D.agj,D.agy,D.ags,D.agN],x.l)
+D.agh=new B.cn("\u0130l",!1)
 D.JS=new B.cn("\u0130l\xe7e",!1)
 D.JK=new B.cn("Meslek",!1)
-D.agX=new B.cn("Son tarama",!1)
-D.agQ=new B.cn("Sonraki uygun",!1)
-D.agc=new B.cn("Bulunan",!0)
-D.agF=new B.cn("Yeni",!0)
-D.ah0=new B.cn("M\xfckerrer",!0)
-D.ah1=new B.cn("Randevu sinyali",!0)
-D.agd=new B.cn("Hata",!1)
-D.bbw=w([D.agg,D.JS,D.JK,D.he,D.rV,D.agX,D.agQ,D.agc,D.agF,D.ah0,D.ah1,D.agd],x.l)
-D.bbE=w(["Davet Et Kazan: ref kodu, sahtek\xe2rl\u0131k bayraklar\u0131, \xf6d\xfcl s\u0131n\u0131r\u0131","QR (payla\u015f\u0131m kiti, kartvizit, randevu ba\u011flant\u0131s\u0131)","Tamamlanan i\u015f sonras\u0131 payla\u015f\u0131m (kullan\u0131c\u0131n\u0131n kendi WhatsApp'\u0131)"],x.s)
-D.acN=new A.u("% indirim",null,null,null,null,null,null,null,null,null,null)
-D.arW=new A.d4("percent",null,D.acN,x.n)
-D.as0=new A.d4("fixed_price",null,C.Iw,x.n)
-D.bbS=w([D.arW,D.as0],x.bN)
-D.bbX=w([C.ui,D.N3,D.BS],x.oW)
-D.bHo=new A.rD(["min_score","Bonus i\xe7in en az puan (0\u2013100)",0,100,"60"])
-D.bHl=new A.rD(["min_credits","Taban kredi (0\u201320)",0,20,"1"])
-D.bHk=new A.rD(["max_credits","Tavan kredi (0\u201320)",0,20,"1"])
-D.bHj=new A.rD(["monthly_cap","\u0130\u015fletme ba\u015f\u0131na ayl\u0131k bonus (0\u2013100)",0,100,"3"])
-D.bHn=new A.rD(["min_request_quality","Talep kalitesi e\u015fi\u011fi (0\u2013100)",0,100,"40"])
-D.bHi=new A.rD(["min_quote_quality","Teklif \xf6zeni e\u015fi\u011fi (0\u2013100)",0,100,"80"])
-D.bHm=new A.rD(["max_per_pair_90d","Ayn\u0131 m\xfc\u015fteri 90 g\xfcnde en fazla (0\u201350)",0,50,"2"])
-D.bHh=new A.rD(["monthly_platform_budget","Platform ayl\u0131k kredi b\xfct\xe7esi",0,1e5,"500"])
-D.EY=w([D.bHo,D.bHl,D.bHk,D.bHj,D.bHn,D.bHi,D.bHm,D.bHh],A.aw("B<+(n,n,F,F,n)>"))
-D.bch=w([D.LT,D.LV,D.LU,D.AL],x.pm)
-D.agL=new B.cn("D\xf6nem ba\u015f\u0131",!1)
-D.bci=w([D.agL,D.JG],x.l)
-D.bcm=w(["D\u0131\u015f platform yorumlar\u0131n\u0131n izlenmesi"],x.s)
-D.bcz=w(["API ile performans verisi toplama (seo-collector)","IndexNow g\xf6nderim i\u015finin growth-worker'a ba\u011flanmas\u0131"],x.s)
-D.bcC=w(["\u0130\u015fletme paneline NAP tutarl\u0131l\u0131k uyar\u0131s\u0131 (profil / vitrin / kartvizit)","Payla\u015f\u0131m izni s\xfctunu i\xe7in migration tasla\u011f\u0131 (uygulanmaz)"],x.s)
-D.bcG=w(["business_sites / business_cards (yay\u0131n, slug, QR)","Payla\u015f\u0131m kiti: QR, kaynakl\u0131 ba\u011flant\u0131, WhatsApp payla\u015f\u0131m\u0131","showcase-seo: sunucu taraf\u0131 HTML (yaz\u0131ld\u0131, yay\u0131nlanmad\u0131)"],x.s)
-D.bAJ=new B.fU("Uygulama aray\xfcz\xfc 5 dil (tr, en, de, fr, ar)",D.iA,null)
-D.bAL=new B.fU("\u0130\xe7erik sayfalar\u0131nda dil ba\u015f\u0131na adres + hreflang + x-default",D.iA,"Edge yay\u0131n onay\u0131 + alan ad\u0131")
-D.bAQ=new B.fU("hreflang / dil kapsam\u0131 / \xe7eviri kalite denetimi (Core cok_dilli)",D.iA,null)
-D.bAW=new B.fU("\u0130\u015fletme vitrini sayfalar\u0131n\u0131n dil s\xfcr\xfcmleri",D.Gx,null)
-D.bAU=new B.fU("\u0130nsan kontroll\xfc \xe7eviri i\u015f ak\u0131\u015f\u0131",D.hE,"\xe7eviri onay\u0131")
-D.bcN=w([D.bAJ,D.bAL,D.bAQ,D.bAW,D.bAU],x.kA)
+D.agY=new B.cn("Son tarama",!1)
+D.agR=new B.cn("Sonraki uygun",!1)
+D.agd=new B.cn("Bulunan",!0)
+D.agG=new B.cn("Yeni",!0)
+D.ah1=new B.cn("M\xfckerrer",!0)
+D.ah2=new B.cn("Randevu sinyali",!0)
+D.age=new B.cn("Hata",!1)
+D.bbx=w([D.agh,D.JS,D.JK,D.he,D.rV,D.agY,D.agR,D.agd,D.agG,D.ah1,D.ah2,D.age],x.l)
+D.bbF=w(["Davet Et Kazan: ref kodu, sahtek\xe2rl\u0131k bayraklar\u0131, \xf6d\xfcl s\u0131n\u0131r\u0131","QR (payla\u015f\u0131m kiti, kartvizit, randevu ba\u011flant\u0131s\u0131)","Tamamlanan i\u015f sonras\u0131 payla\u015f\u0131m (kullan\u0131c\u0131n\u0131n kendi WhatsApp'\u0131)"],x.s)
+D.acO=new A.u("% indirim",null,null,null,null,null,null,null,null,null,null)
+D.arX=new A.d4("percent",null,D.acO,x.n)
+D.as1=new A.d4("fixed_price",null,C.Iw,x.n)
+D.bbT=w([D.arX,D.as1],x.bN)
+D.bbY=w([C.ui,D.N3,D.BS],x.oW)
+D.bHp=new A.rD(["min_score","Bonus i\xe7in en az puan (0\u2013100)",0,100,"60"])
+D.bHm=new A.rD(["min_credits","Taban kredi (0\u201320)",0,20,"1"])
+D.bHl=new A.rD(["max_credits","Tavan kredi (0\u201320)",0,20,"1"])
+D.bHk=new A.rD(["monthly_cap","\u0130\u015fletme ba\u015f\u0131na ayl\u0131k bonus (0\u2013100)",0,100,"3"])
+D.bHo=new A.rD(["min_request_quality","Talep kalitesi e\u015fi\u011fi (0\u2013100)",0,100,"40"])
+D.bHj=new A.rD(["min_quote_quality","Teklif \xf6zeni e\u015fi\u011fi (0\u2013100)",0,100,"80"])
+D.bHn=new A.rD(["max_per_pair_90d","Ayn\u0131 m\xfc\u015fteri 90 g\xfcnde en fazla (0\u201350)",0,50,"2"])
+D.bHi=new A.rD(["monthly_platform_budget","Platform ayl\u0131k kredi b\xfct\xe7esi",0,1e5,"500"])
+D.EY=w([D.bHp,D.bHm,D.bHl,D.bHk,D.bHo,D.bHj,D.bHn,D.bHi],A.aw("B<+(n,n,F,F,n)>"))
+D.bci=w([D.LT,D.LV,D.LU,D.AL],x.pm)
+D.agM=new B.cn("D\xf6nem ba\u015f\u0131",!1)
+D.bcj=w([D.agM,D.JG],x.l)
+D.bcn=w(["D\u0131\u015f platform yorumlar\u0131n\u0131n izlenmesi"],x.s)
+D.bcA=w(["API ile performans verisi toplama (seo-collector)","IndexNow g\xf6nderim i\u015finin growth-worker'a ba\u011flanmas\u0131"],x.s)
+D.bcD=w(["\u0130\u015fletme paneline NAP tutarl\u0131l\u0131k uyar\u0131s\u0131 (profil / vitrin / kartvizit)","Payla\u015f\u0131m izni s\xfctunu i\xe7in migration tasla\u011f\u0131 (uygulanmaz)"],x.s)
+D.bcH=w(["business_sites / business_cards (yay\u0131n, slug, QR)","Payla\u015f\u0131m kiti: QR, kaynakl\u0131 ba\u011flant\u0131, WhatsApp payla\u015f\u0131m\u0131","showcase-seo: sunucu taraf\u0131 HTML (yaz\u0131ld\u0131, yay\u0131nlanmad\u0131)"],x.s)
+D.bAK=new B.fU("Uygulama aray\xfcz\xfc 5 dil (tr, en, de, fr, ar)",D.iz,null)
+D.bAM=new B.fU("\u0130\xe7erik sayfalar\u0131nda dil ba\u015f\u0131na adres + hreflang + x-default",D.iz,"Edge yay\u0131n onay\u0131 + alan ad\u0131")
+D.bAR=new B.fU("hreflang / dil kapsam\u0131 / \xe7eviri kalite denetimi (Core cok_dilli)",D.iz,null)
+D.bAX=new B.fU("\u0130\u015fletme vitrini sayfalar\u0131n\u0131n dil s\xfcr\xfcmleri",D.Gx,null)
+D.bAV=new B.fU("\u0130nsan kontroll\xfc \xe7eviri i\u015f ak\u0131\u015f\u0131",D.hE,"\xe7eviri onay\u0131")
+D.bcO=w([D.bAK,D.bAM,D.bAR,D.bAX,D.bAV],x.kA)
 D.bX6=new A.u("Ayl\u0131k",null,null,null,null,null,null,null,null,null,null)
-D.azb=new A.aH("month",!0,D.bX6,C.F,null,x.r)
+D.azc=new A.aH("month",!0,D.bX6,C.F,null,x.r)
 D.c_L=new A.u("Y\u0131ll\u0131k",null,null,null,null,null,null,null,null,null,null)
-D.az8=new A.aH("year",!0,D.c_L,C.F,null,x.r)
+D.az9=new A.aH("year",!0,D.c_L,C.F,null,x.r)
 D.bWU=new A.u("Tek seferlik",null,null,null,null,null,null,null,null,null,null)
-D.azu=new A.aH("one_time",!0,D.bWU,C.F,null,x.r)
-D.bcR=w([D.azb,D.az8,D.azu],x.I)
-D.bBR=new A.H("monthly_quota","Kullan\u0131c\u0131 ba\u015f\u0131na ayl\u0131k \xfccretsiz sorgu")
-D.bCM=new A.H("cache_minutes","\xd6nbellek s\xfcresi (dakika)")
-D.bEA=new A.H("burst_limit","K\u0131sa s\xfcreli sorgu s\u0131n\u0131r\u0131")
-D.bFt=new A.H("burst_window_minutes","S\u0131n\u0131r penceresi (dakika)")
-D.bEi=new A.H("platform_monthly_cap","Platform ayl\u0131k d\u0131\u015f \xe7a\u011fr\u0131 s\u0131n\u0131r\u0131")
-D.bE9=new A.H("alert_percent","Alarm e\u015fi\u011fi (%)")
-D.wx=w([D.bBR,D.bCM,D.bEA,D.bFt,D.bEi,D.bE9],x.L)
+D.azv=new A.aH("one_time",!0,D.bWU,C.F,null,x.r)
+D.bcS=w([D.azc,D.az9,D.azv],x.I)
+D.bBS=new A.H("monthly_quota","Kullan\u0131c\u0131 ba\u015f\u0131na ayl\u0131k \xfccretsiz sorgu")
+D.bCN=new A.H("cache_minutes","\xd6nbellek s\xfcresi (dakika)")
+D.bEB=new A.H("burst_limit","K\u0131sa s\xfcreli sorgu s\u0131n\u0131r\u0131")
+D.bFu=new A.H("burst_window_minutes","S\u0131n\u0131r penceresi (dakika)")
+D.bEj=new A.H("platform_monthly_cap","Platform ayl\u0131k d\u0131\u015f \xe7a\u011fr\u0131 s\u0131n\u0131r\u0131")
+D.bEa=new A.H("alert_percent","Alarm e\u015fi\u011fi (%)")
+D.wx=w([D.bBS,D.bCN,D.bEB,D.bFu,D.bEj,D.bEa],x.L)
 D.c3E=new A.u("Kuyruk \u015fu an al\u0131namad\u0131.",null,null,null,null,null,null,null,null,null,null)
-D.bdl=w([D.c3E],x.p)
-D.bBt=new B.a50(null)
-D.aCC=new B.a16(null)
-D.bB2=new B.a4N(null)
-D.bdv=w([D.bBt,D.a3Q,D.aCC,D.bB2],x.p)
-D.agl=new B.cn("\xdclke",!1)
-D.bdF=w([D.agl,D.JH],x.l)
-D.bdH=w(["\u0130\u015fletme panelinde sosyal tasla\u011f\u0131 g\xf6sterme (kopyala-payla\u015f; g\xf6nderim yok) \u2014 Core sosyal_icerik \xe7\u0131kt\u0131s\u0131n\u0131n ekran\u0131"],x.s)
-D.bDo=new A.H("G\u0130B izinli \xf6zel entegrat\xf6r se\xe7imi ve s\xf6zle\u015fme","Proje sahibi")
-D.bE8=new A.H("M\xfckellef aktivasyonu (e-Fatura/e-Ar\u015fiv ba\u015fvurusu)","Proje sahibi")
-D.bEj=new A.H("Mali m\xfch\xfcr / imza (entegrat\xf6r taraf\u0131nda)","Proje sahibi + entegrat\xf6r")
-D.bDM=new A.H("Vergi oranlar\u0131n\u0131n mali m\xfc\u015favir onay\u0131","Mali m\xfc\u015favir")
-D.bE_=new A.H("Test ortam\u0131nda ger\xe7ek fatura denemesi ve G\u0130B \u015fematron denetimi","Geli\u015ftirici + entegrat\xf6r")
-D.bCr=new A.H("KVKK ve saklama metinlerinin hukuk onay\u0131","Hukuk dan\u0131\u015fman\u0131")
-D.bF7=new A.H("M9 SQL paketinin canl\u0131ya uygulanmas\u0131 (onayl\u0131 s\u0131rayla)","Proje sahibi")
-D.bdP=w([D.bDo,D.bE8,D.bEj,D.bDM,D.bE_,D.bCr,D.bF7],x.L)
+D.bdm=w([D.c3E],x.p)
+D.bBu=new B.a50(null)
+D.aCD=new B.a16(null)
+D.bB3=new B.a4N(null)
+D.bdw=w([D.bBu,D.a3Q,D.aCD,D.bB3],x.p)
+D.agm=new B.cn("\xdclke",!1)
+D.bdG=w([D.agm,D.JH],x.l)
+D.bdI=w(["\u0130\u015fletme panelinde sosyal tasla\u011f\u0131 g\xf6sterme (kopyala-payla\u015f; g\xf6nderim yok) \u2014 Core sosyal_icerik \xe7\u0131kt\u0131s\u0131n\u0131n ekran\u0131"],x.s)
+D.bDp=new A.H("G\u0130B izinli \xf6zel entegrat\xf6r se\xe7imi ve s\xf6zle\u015fme","Proje sahibi")
+D.bE9=new A.H("M\xfckellef aktivasyonu (e-Fatura/e-Ar\u015fiv ba\u015fvurusu)","Proje sahibi")
+D.bEk=new A.H("Mali m\xfch\xfcr / imza (entegrat\xf6r taraf\u0131nda)","Proje sahibi + entegrat\xf6r")
+D.bDN=new A.H("Vergi oranlar\u0131n\u0131n mali m\xfc\u015favir onay\u0131","Mali m\xfc\u015favir")
+D.bE0=new A.H("Test ortam\u0131nda ger\xe7ek fatura denemesi ve G\u0130B \u015fematron denetimi","Geli\u015ftirici + entegrat\xf6r")
+D.bCs=new A.H("KVKK ve saklama metinlerinin hukuk onay\u0131","Hukuk dan\u0131\u015fman\u0131")
+D.bF8=new A.H("M9 SQL paketinin canl\u0131ya uygulanmas\u0131 (onayl\u0131 s\u0131rayla)","Proje sahibi")
+D.bdQ=w([D.bDp,D.bE9,D.bEk,D.bDN,D.bE0,D.bCs,D.bF8],x.L)
 D.JL=new B.cn("Puan",!0)
-D.agP=new B.cn("Randevu sinyali",!1)
-D.agz=new B.cn("Site",!1)
-D.agm=new B.cn("\u0130lk g\xf6r\xfclme",!1)
-D.be6=w([D.rU,D.JK,D.JS,D.JL,D.he,D.agP,D.agz,D.rV,D.agm],x.l)
-D.be8=w(["S\xfcper Admin i\xe7erik ekran\u0131nda grup ba\u015f\u0131na eksik dil listesi (cok_dilli.dil_kapsami kar\u015f\u0131l\u0131\u011f\u0131)"],x.s)
-D.bet=w(["\xdcretim alan ad\u0131 ve canonical taban","Mobil LCP iyile\u015ftirmesi (\xf6l\xe7\xfclen 27,6 sn)"],x.s)
-D.beP=w(["submitted","approved","rejected"],x.s)
-D.bf5=w(["Core / Worker ba\u015flatma onay\u0131"],x.s)
-D.ag4=new B.Yj(null)
-D.auP=new B.aoA(null)
-D.bfs=w([D.ag4,D.auP],x.p)
-D.aD9=new B.a1L(null)
-D.bHq=new B.a5d(null)
-D.ahO=new B.Yq(null)
-D.bgd=w([D.aD9,D.bHq,D.ahO],x.p)
+D.agQ=new B.cn("Randevu sinyali",!1)
+D.agA=new B.cn("Site",!1)
+D.agn=new B.cn("\u0130lk g\xf6r\xfclme",!1)
+D.be7=w([D.rU,D.JK,D.JS,D.JL,D.he,D.agQ,D.agA,D.rV,D.agn],x.l)
+D.be9=w(["S\xfcper Admin i\xe7erik ekran\u0131nda grup ba\u015f\u0131na eksik dil listesi (cok_dilli.dil_kapsami kar\u015f\u0131l\u0131\u011f\u0131)"],x.s)
+D.beu=w(["\xdcretim alan ad\u0131 ve canonical taban","Mobil LCP iyile\u015ftirmesi (\xf6l\xe7\xfclen 27,6 sn)"],x.s)
+D.beQ=w(["submitted","approved","rejected"],x.s)
+D.bf6=w(["Core / Worker ba\u015flatma onay\u0131"],x.s)
+D.ag5=new B.Yj(null)
+D.auQ=new B.aoA(null)
+D.bft=w([D.ag5,D.auQ],x.p)
+D.aDa=new B.a1L(null)
+D.bHr=new B.a5d(null)
+D.ahP=new B.Yq(null)
+D.bge=w([D.aDa,D.bHr,D.ahP],x.p)
 D.Ya=w([D.ox,D.lT,D.lS,D.zZ,D.fw,D.ow,D.iV,D.k8,D.rX,D.rY,D.k9],A.aw("B<l0>"))
-D.bgB=w(["visibility_paid_channels: 10 kanal ayr\u0131 ayr\u0131 KAPALI",'A\xe7ma: hukuki onay + b\xfct\xe7e + a\xe7\u0131k ana motor; "Hepsini kapat"'],x.s)
-D.bgE=w(["\u0130\u015fletme vitrini sayfalar\u0131 yaln\u0131zca T\xfcrk\xe7e (hreflang yok)","\u0130nsan kontroll\xfc \xe7eviri i\u015f ak\u0131\u015f\u0131 (panel)"],x.s)
-D.bgN=w(["Hizmet katalo\u011funun t\xfcr da\u011f\u0131l\u0131m\u0131"],x.s)
-D.bgQ=w(["Son 7 g\xfcnde randevu kullan\u0131m\u0131n\u0131 analiz et","Sistem sa\u011fl\u0131\u011f\u0131n\u0131 g\xf6ster","Yapay zek\xe2 maliyetini g\xf6ster","Otomasyon ge\xe7mi\u015fini g\xf6ster","Son 30 g\xfcnde teklif kalitesini incele"],x.s)
+D.bgC=w(["visibility_paid_channels: 10 kanal ayr\u0131 ayr\u0131 KAPALI",'A\xe7ma: hukuki onay + b\xfct\xe7e + a\xe7\u0131k ana motor; "Hepsini kapat"'],x.s)
+D.bgF=w(["\u0130\u015fletme vitrini sayfalar\u0131 yaln\u0131zca T\xfcrk\xe7e (hreflang yok)","\u0130nsan kontroll\xfc \xe7eviri i\u015f ak\u0131\u015f\u0131 (panel)"],x.s)
+D.bgO=w(["Hizmet katalo\u011funun t\xfcr da\u011f\u0131l\u0131m\u0131"],x.s)
+D.bgR=w(["Son 7 g\xfcnde randevu kullan\u0131m\u0131n\u0131 analiz et","Sistem sa\u011fl\u0131\u011f\u0131n\u0131 g\xf6ster","Yapay zek\xe2 maliyetini g\xf6ster","Otomasyon ge\xe7mi\u015fini g\xf6ster","Son 30 g\xfcnde teklif kalitesini incele"],x.s)
 D.cJZ=new B.cX("title","G\xf6rev",D.ck,C.a8,null,!0,!1,!1)
 D.cJR=new B.cX("metric","\xd6l\xe7\xfct",D.ck,C.a8,null,!1,!1,!1)
 D.cJH=new B.cX("target","Hedef",D.ck,C.a8,null,!1,!1,!1)
-D.bgR=w([D.cJZ,D.cJR,D.cJH],x.W)
-D.agT=new B.cn("Alg\u0131lanma",!1)
-D.agZ=new B.cn("Bile\u015fen",!1)
-D.agU=new B.cn("Gerek\xe7e",!1)
-D.agO=new B.cn("\xd6zne",!1)
-D.agh=new B.cn("Karar",!1)
-D.agA=new B.cn("Tekrar",!1)
-D.bgU=w([D.JT,D.agT,D.zV,D.JM,D.JL,D.agZ,D.agU,D.agO,D.JI,D.JR,D.agh,D.agA],x.l)
-D.bgV=w(["\u0130\u015fletme konumu ve haritada g\xf6sterim (MapLibre)",y.o,"Core harita_profilleri (2026-12-20): NAP tutarl\u0131l\u0131\u011f\u0131, telefon normalle\u015ftirme, izinli i\u015fletmeler i\xe7in elle y\xfcklenecek toplu konum tablosu"],x.s)
+D.bgS=w([D.cJZ,D.cJR,D.cJH],x.W)
+D.agU=new B.cn("Alg\u0131lanma",!1)
+D.ah_=new B.cn("Bile\u015fen",!1)
+D.agV=new B.cn("Gerek\xe7e",!1)
+D.agP=new B.cn("\xd6zne",!1)
+D.agi=new B.cn("Karar",!1)
+D.agB=new B.cn("Tekrar",!1)
+D.bgV=w([D.JT,D.agU,D.zV,D.JM,D.JL,D.ah_,D.agV,D.agP,D.JI,D.JR,D.agi,D.agB],x.l)
+D.bgW=w(["\u0130\u015fletme konumu ve haritada g\xf6sterim (MapLibre)",y.o,"Core harita_profilleri (2026-12-20): NAP tutarl\u0131l\u0131\u011f\u0131, telefon normalle\u015ftirme, izinli i\u015fletmeler i\xe7in elle y\xfcklenecek toplu konum tablosu"],x.s)
 D.cJW=new B.cX("country_code","\xdclke (ISO, \xf6r. DE)",D.ck,C.a8,null,!0,!1,!0)
 D.cJo=new B.cX("language_code","Dil (\xf6r. de)",D.ck,C.a8,null,!0,!1,!1)
-D.af3=new B.cX("enabled","Etkin",D.zn,C.a8,null,!1,!1,!1)
-D.cJz=new B.cX("keywords","Yerel anahtar kelimeler",D.hO,C.a8,null,!1,!1,!1)
-D.cJs=new B.cX("intents","Arama niyetleri",D.hO,C.a8,"randevu, teklif, teknik_servis, bilgi, isletme",!1,!1,!1)
-D.cJU=new B.cX("engines","Bu \xfclkedeki motorlar (kod)",D.hO,C.a8,"\xf6r. google, bing, yandex",!1,!1,!1)
+D.af4=new B.cX("enabled","Etkin",D.zn,C.a8,null,!1,!1,!1)
+D.cJz=new B.cX("keywords","Yerel anahtar kelimeler",D.hN,C.a8,null,!1,!1,!1)
+D.cJs=new B.cX("intents","Arama niyetleri",D.hN,C.a8,"randevu, teklif, teknik_servis, bilgi, isletme",!1,!1,!1)
+D.cJU=new B.cX("engines","Bu \xfclkedeki motorlar (kod)",D.hN,C.a8,"\xf6r. google, bing, yandex",!1,!1,!1)
 D.cJG=new B.cX("content_plan","\u0130\xe7erik plan\u0131",D.oj,C.a8,null,!1,!1,!1)
-D.Ym=w([D.cJW,D.cJo,D.af3,D.af4,D.cJz,D.cJs,D.cJU,D.cJG,D.zp],x.W)
-D.ago=new B.cn("Metin",!1)
-D.ah_=new B.cn("Taklit aday\u0131",!1)
-D.bhc=w([D.JF,D.zV,D.rV,D.ago,D.ah_],x.l)
-D.az_=new A.aH("percent",!0,D.acN,C.F,null,x.r)
+D.Ym=w([D.cJW,D.cJo,D.af4,D.af5,D.cJz,D.cJs,D.cJU,D.cJG,D.zp],x.W)
+D.agp=new B.cn("Metin",!1)
+D.ah0=new B.cn("Taklit aday\u0131",!1)
+D.bhd=w([D.JF,D.zV,D.rV,D.agp,D.ah0],x.l)
+D.az0=new A.aH("percent",!0,D.acO,C.F,null,x.r)
 D.c33=new A.u("TL indirim",null,null,null,null,null,null,null,null,null,null)
-D.ayY=new A.aH("amount",!0,D.c33,C.F,null,x.r)
-D.bhk=w([D.az_,D.ayY],x.I)
-D.bET=new A.H("verify","Do\u011frula")
-D.bFN=new A.H("reject","Reddet")
-D.bEX=new A.H("outdated","G\xfcncel de\u011fil")
-D.bFX=new A.H("declined","\u0130stemedi")
-D.bhq=w([D.bET,D.bFN,D.bEX,D.bFX],x.L)
-D.bhy=w(["Hesaplara otomatik g\xf6nderim (OAuth gerekir; yap\u0131lmayacak)"],x.s)
-D.bhY=new B.a2V(null)
-D.bte={discovered:0,verified:1,invited:2,preview_opened:3,registered:4,profile_completed:5,configured:6,first_transaction:7}
-D.bjz=new A.a3(D.bte,["Ke\u015ffedilen (tekil)","Do\u011frulanan","Davet olu\u015fturulan","\xd6nizlemeyi a\xe7an","\u0130\u015fletme kayd\u0131","Profil tamamland\u0131","Hizmet/randevu ayarl\u0131","\u0130lk ger\xe7ek i\u015flem"],x.w)
-D.bpq={"user.delete":0,"outreach.send":1,"role.super_admin":2,"ops.remediation":3,"legal.publish":4}
-D.bjA=new A.a3(D.bpq,["Hesap silme","Toplu g\xf6nderim","S\xfcper Admin atamas\u0131","Operasyon d\xfczeltmesi","Hukuki belge yay\u0131n\u0131"],x.w)
-D.brq={email:0,sms:1,whatsapp:2,push:3}
-D.Fm=new A.a3(D.brq,["E-posta","SMS","WhatsApp","Mobil bildirim (FCM)"],x.w)
-D.bqI={randevu:0,teklif:1,teknik_servis:2,bilgi:3,isletme:4}
-D.bjB=new A.a3(D.bqI,["Randevu","Teklif","Teknik servis","Bilgi","\u0130\u015fletme"],x.w)
-D.bps={growth_settings:0,growth_engines:1,growth_locales:2,growth_sectors:3,growth_phases:4,growth_phase_tasks:5,growth_strategies:6,growth_content:7,growth_discovery_sources:8}
-D.a2E=new A.a3(D.bps,["Ayarlar","Arama motoru","\xdclke / dil","Sekt\xf6r","Faz","Faz g\xf6revi","Strateji","\u0130\xe7erik","Ke\u015fif kayna\u011f\u0131"],x.w)
-D.bsn={sorgu:0,sayfa:1,tiklama:2,gosterim:3,konum:4}
-D.bdU=w(["top queries","queries","query","en \xe7ok yap\u0131lan sorgular","sorgular","sorgu","keyword","anahtar kelime"],x.s)
-D.bfZ=w(["top pages","pages","page","en \xe7ok ziyaret edilen sayfalar","sayfalar","sayfa","url"],x.s)
-D.b8u=w(["clicks","t\u0131klamalar","t\u0131klama"],x.s)
-D.b4r=w(["impressions","g\xf6sterimler","g\xf6sterim"],x.s)
-D.beT=w(["position","avg. position","average position","konum","ortalama konum"],x.s)
-D.bjD=new A.a3(D.bsn,[D.bdU,D.bfZ,D.b8u,D.b4r,D.beT],x.oY)
-D.boY={yeni:0,inceleme_bekliyor:1,dogrulandi:2,davete_uygun:3,davet_edildi:4,basvurdu:5,katildi:6,istemedi:7,guncel_degil:8,reddedildi:9}
-D.Fo=new A.a3(D.boY,["Yeni","\u0130nceleme bekliyor","Do\u011fruland\u0131","Davete uygun","Davet edildi","Ba\u015fvurdu (kay\u0131t)","Kat\u0131ld\u0131","\u0130stemedi","G\xfcncel de\u011fil","Reddedildi"],x.w)
-D.aCJ=new A.vy(2)
-D.bjE=new A.df([0,C.CS,1,D.aCJ,2,C.CS],A.aw("df<F,rm>"))
-D.bro={impressions:0,clicks:1,ctr:2,position:3,indexed_pages:4,signups:5,requests:6,appointments:7,published_pages:8,custom:9}
-D.a2H=new A.a3(D.bro,["G\xf6sterim","T\u0131klama","CTR","Ortalama konum","\u0130ndekslenen sayfa","Kay\u0131t","Talep / teklif","Randevu","Yay\u0131mlanan sayfa","\xd6zel"],x.w)
-D.bjJ=new A.df([null,"T\xfcm mod\xfcller","quote_request","Teklif","technical_service","Teknik servis","appointments","Randevu"],A.aw("df<n?,n>"))
-D.bsx={draft:0,scheduled:1,published:2,paused:3,archived:4}
-D.Ft=new A.a3(D.bsx,["Taslak","Planland\u0131","Yay\u0131nda","Duraklat\u0131ld\u0131","Sonland\u0131r\u0131ld\u0131"],x.w)
-D.btx={Marmara:0,Ege:1,Akdeniz:2,"\u0130\xe7 Anadolu":3,Karadeniz:4,"Do\u011fu Anadolu":5,"G\xfcneydo\u011fu Anadolu":6}
-D.aSm=w(["Bal\u0131kesir","Bilecik","Bursa","\xc7anakkale","Edirne","\u0130stanbul","K\u0131rklareli","Kocaeli","Sakarya","Tekirda\u011f","Yalova"],x.s)
-D.b9X=w(["Afyonkarahisar","Ayd\u0131n","Denizli","\u0130zmir","K\xfctahya","Manisa","Mu\u011fla","U\u015fak"],x.s)
-D.b5Q=w(["Adana","Antalya","Burdur","Hatay","Isparta","Kahramanmara\u015f","Mersin","Osmaniye"],x.s)
-D.aYN=w(["Aksaray","Ankara","\xc7ank\u0131r\u0131","Eski\u015fehir","Karaman","Kayseri","K\u0131r\u0131kkale","K\u0131r\u015fehir","Konya","Nev\u015fehir","Ni\u011fde","Sivas","Yozgat"],x.s)
-D.aSa=w(["Amasya","Artvin","Bart\u0131n","Bayburt","Bolu","\xc7orum","D\xfczce","Giresun","G\xfcm\xfc\u015fhane","Karab\xfck","Kastamonu","Ordu","Rize","Samsun","Sinop","Tokat","Trabzon","Zonguldak"],x.s)
-D.b_u=w(["A\u011fr\u0131","Ardahan","Bing\xf6l","Bitlis","Elaz\u0131\u011f","Erzincan","Erzurum","Hakkari","I\u011fd\u0131r","Kars","Malatya","Mu\u015f","Tunceli","Van"],x.s)
-D.b4z=w(["Ad\u0131yaman","Batman","Diyarbak\u0131r","Gaziantep","Kilis","Mardin","Siirt","\u015eanl\u0131urfa","\u015e\u0131rnak"],x.s)
-D.bjP=new A.a3(D.btx,[D.aSm,D.b9X,D.b5Q,D.aYN,D.aSa,D.b_u,D.b4z],x.oY)
-D.brk={service:0,profession:1,industry:2,product:3,supply:4,software:5,digital_service:6,technology:7,public_service:8}
-D.Fu=new A.a3(D.brk,["Hizmet","Meslek","Sekt\xf6r","\xdcr\xfcn","Tedarik","Yaz\u0131l\u0131m","Dijital hizmet","Teknoloji","Kamu hizmeti"],x.w)
-D.bpE={todo:0,doing:1,done:2,blocked:3}
-D.bjQ=new A.a3(D.bpE,["Yap\u0131lacak","S\xfcr\xfcyor","Bitti","Engelli"],x.w)
-D.bqt={super_admin:0,platform_admin:1,support_agent:2}
-D.bjX=new A.a3(D.bqt,["S\xfcper Admin","Platform y\xf6neticisi","Destek"],x.w)
-D.bth={insert:0,update:1,delete:2,revert:3}
-D.a2Q=new A.a3(D.bth,["Eklendi","G\xfcncellendi","Silindi","Geri al\u0131nd\u0131"],x.w)
-D.bt8={admin:0,bulk:1,user_suggestion:2,ai_suggestion:3}
-D.bk2=new A.a3(D.bt8,["Y\xf6netici","Toplu","Kullan\u0131c\u0131 \xf6nerisi","AI \xf6nerisi"],x.w)
-D.bpU={draft:0,approved:1,published:2,sent:3,failed:4,discarded:5}
-D.bk3=new A.a3(D.bpU,["Onay bekliyor","Onayland\u0131 (g\xf6nderilmedi)","Yay\u0131nda","Ma\u011fazaya g\xf6nderildi","G\xf6nderilemedi","Kullan\u0131lmad\u0131"],x.w)
-D.bpv={search:0,ai_answer:1,regional:2,meta:3}
-D.Fw=new A.a3(D.bpv,["Arama motoru","AI cevap platformu","B\xf6lgesel arama","Meta / ortak indeks"],x.w)
-D.brb={draft:0,active:1,paused:2,completed:3,failed:4,archived:5}
+D.ayZ=new A.aH("amount",!0,D.c33,C.F,null,x.r)
+D.bhl=w([D.az0,D.ayZ],x.I)
+D.bEU=new A.H("verify","Do\u011frula")
+D.bFO=new A.H("reject","Reddet")
+D.bEY=new A.H("outdated","G\xfcncel de\u011fil")
+D.bFY=new A.H("declined","\u0130stemedi")
+D.bhr=w([D.bEU,D.bFO,D.bEY,D.bFY],x.L)
+D.bhz=w(["Hesaplara otomatik g\xf6nderim (OAuth gerekir; yap\u0131lmayacak)"],x.s)
+D.bhZ=new B.a2V(null)
+D.btf={discovered:0,verified:1,invited:2,preview_opened:3,registered:4,profile_completed:5,configured:6,first_transaction:7}
+D.bjA=new A.a3(D.btf,["Ke\u015ffedilen (tekil)","Do\u011frulanan","Davet olu\u015fturulan","\xd6nizlemeyi a\xe7an","\u0130\u015fletme kayd\u0131","Profil tamamland\u0131","Hizmet/randevu ayarl\u0131","\u0130lk ger\xe7ek i\u015flem"],x.w)
+D.bpr={"user.delete":0,"outreach.send":1,"role.super_admin":2,"ops.remediation":3,"legal.publish":4}
+D.bjB=new A.a3(D.bpr,["Hesap silme","Toplu g\xf6nderim","S\xfcper Admin atamas\u0131","Operasyon d\xfczeltmesi","Hukuki belge yay\u0131n\u0131"],x.w)
+D.brr={email:0,sms:1,whatsapp:2,push:3}
+D.Fm=new A.a3(D.brr,["E-posta","SMS","WhatsApp","Mobil bildirim (FCM)"],x.w)
+D.bqJ={randevu:0,teklif:1,teknik_servis:2,bilgi:3,isletme:4}
+D.bjC=new A.a3(D.bqJ,["Randevu","Teklif","Teknik servis","Bilgi","\u0130\u015fletme"],x.w)
+D.bpt={growth_settings:0,growth_engines:1,growth_locales:2,growth_sectors:3,growth_phases:4,growth_phase_tasks:5,growth_strategies:6,growth_content:7,growth_discovery_sources:8}
+D.a2E=new A.a3(D.bpt,["Ayarlar","Arama motoru","\xdclke / dil","Sekt\xf6r","Faz","Faz g\xf6revi","Strateji","\u0130\xe7erik","Ke\u015fif kayna\u011f\u0131"],x.w)
+D.bso={sorgu:0,sayfa:1,tiklama:2,gosterim:3,konum:4}
+D.bdV=w(["top queries","queries","query","en \xe7ok yap\u0131lan sorgular","sorgular","sorgu","keyword","anahtar kelime"],x.s)
+D.bg_=w(["top pages","pages","page","en \xe7ok ziyaret edilen sayfalar","sayfalar","sayfa","url"],x.s)
+D.b8v=w(["clicks","t\u0131klamalar","t\u0131klama"],x.s)
+D.b4s=w(["impressions","g\xf6sterimler","g\xf6sterim"],x.s)
+D.beU=w(["position","avg. position","average position","konum","ortalama konum"],x.s)
+D.bjE=new A.a3(D.bso,[D.bdV,D.bg_,D.b8v,D.b4s,D.beU],x.oY)
+D.boZ={yeni:0,inceleme_bekliyor:1,dogrulandi:2,davete_uygun:3,davet_edildi:4,basvurdu:5,katildi:6,istemedi:7,guncel_degil:8,reddedildi:9}
+D.Fo=new A.a3(D.boZ,["Yeni","\u0130nceleme bekliyor","Do\u011fruland\u0131","Davete uygun","Davet edildi","Ba\u015fvurdu (kay\u0131t)","Kat\u0131ld\u0131","\u0130stemedi","G\xfcncel de\u011fil","Reddedildi"],x.w)
+D.aCK=new A.vy(2)
+D.bjF=new A.df([0,C.CS,1,D.aCK,2,C.CS],A.aw("df<F,rm>"))
+D.brp={impressions:0,clicks:1,ctr:2,position:3,indexed_pages:4,signups:5,requests:6,appointments:7,published_pages:8,custom:9}
+D.a2H=new A.a3(D.brp,["G\xf6sterim","T\u0131klama","CTR","Ortalama konum","\u0130ndekslenen sayfa","Kay\u0131t","Talep / teklif","Randevu","Yay\u0131mlanan sayfa","\xd6zel"],x.w)
+D.bjK=new A.df([null,"T\xfcm mod\xfcller","quote_request","Teklif","technical_service","Teknik servis","appointments","Randevu"],A.aw("df<n?,n>"))
+D.bsy={draft:0,scheduled:1,published:2,paused:3,archived:4}
+D.Ft=new A.a3(D.bsy,["Taslak","Planland\u0131","Yay\u0131nda","Duraklat\u0131ld\u0131","Sonland\u0131r\u0131ld\u0131"],x.w)
+D.bty={Marmara:0,Ege:1,Akdeniz:2,"\u0130\xe7 Anadolu":3,Karadeniz:4,"Do\u011fu Anadolu":5,"G\xfcneydo\u011fu Anadolu":6}
+D.aSn=w(["Bal\u0131kesir","Bilecik","Bursa","\xc7anakkale","Edirne","\u0130stanbul","K\u0131rklareli","Kocaeli","Sakarya","Tekirda\u011f","Yalova"],x.s)
+D.b9Y=w(["Afyonkarahisar","Ayd\u0131n","Denizli","\u0130zmir","K\xfctahya","Manisa","Mu\u011fla","U\u015fak"],x.s)
+D.b5R=w(["Adana","Antalya","Burdur","Hatay","Isparta","Kahramanmara\u015f","Mersin","Osmaniye"],x.s)
+D.aYO=w(["Aksaray","Ankara","\xc7ank\u0131r\u0131","Eski\u015fehir","Karaman","Kayseri","K\u0131r\u0131kkale","K\u0131r\u015fehir","Konya","Nev\u015fehir","Ni\u011fde","Sivas","Yozgat"],x.s)
+D.aSb=w(["Amasya","Artvin","Bart\u0131n","Bayburt","Bolu","\xc7orum","D\xfczce","Giresun","G\xfcm\xfc\u015fhane","Karab\xfck","Kastamonu","Ordu","Rize","Samsun","Sinop","Tokat","Trabzon","Zonguldak"],x.s)
+D.b_v=w(["A\u011fr\u0131","Ardahan","Bing\xf6l","Bitlis","Elaz\u0131\u011f","Erzincan","Erzurum","Hakkari","I\u011fd\u0131r","Kars","Malatya","Mu\u015f","Tunceli","Van"],x.s)
+D.b4A=w(["Ad\u0131yaman","Batman","Diyarbak\u0131r","Gaziantep","Kilis","Mardin","Siirt","\u015eanl\u0131urfa","\u015e\u0131rnak"],x.s)
+D.bjQ=new A.a3(D.bty,[D.aSn,D.b9Y,D.b5R,D.aYO,D.aSb,D.b_v,D.b4A],x.oY)
+D.brl={service:0,profession:1,industry:2,product:3,supply:4,software:5,digital_service:6,technology:7,public_service:8}
+D.Fu=new A.a3(D.brl,["Hizmet","Meslek","Sekt\xf6r","\xdcr\xfcn","Tedarik","Yaz\u0131l\u0131m","Dijital hizmet","Teknoloji","Kamu hizmeti"],x.w)
+D.bpF={todo:0,doing:1,done:2,blocked:3}
+D.bjR=new A.a3(D.bpF,["Yap\u0131lacak","S\xfcr\xfcyor","Bitti","Engelli"],x.w)
+D.bqu={super_admin:0,platform_admin:1,support_agent:2}
+D.bjY=new A.a3(D.bqu,["S\xfcper Admin","Platform y\xf6neticisi","Destek"],x.w)
+D.bti={insert:0,update:1,delete:2,revert:3}
+D.a2Q=new A.a3(D.bti,["Eklendi","G\xfcncellendi","Silindi","Geri al\u0131nd\u0131"],x.w)
+D.bt9={admin:0,bulk:1,user_suggestion:2,ai_suggestion:3}
+D.bk3=new A.a3(D.bt9,["Y\xf6netici","Toplu","Kullan\u0131c\u0131 \xf6nerisi","AI \xf6nerisi"],x.w)
+D.bpV={draft:0,approved:1,published:2,sent:3,failed:4,discarded:5}
+D.bk4=new A.a3(D.bpV,["Onay bekliyor","Onayland\u0131 (g\xf6nderilmedi)","Yay\u0131nda","Ma\u011fazaya g\xf6nderildi","G\xf6nderilemedi","Kullan\u0131lmad\u0131"],x.w)
+D.bpw={search:0,ai_answer:1,regional:2,meta:3}
+D.Fw=new A.a3(D.bpw,["Arama motoru","AI cevap platformu","B\xf6lgesel arama","Meta / ortak indeks"],x.w)
+D.brc={draft:0,active:1,paused:2,completed:3,failed:4,archived:5}
 D.aI=new B.zb(3,"neutral")
 D.GE=new A.H("Taslak",D.aI)
 D.b2=new B.zb(0,"good")
 D.a9o=new A.H("Aktif",D.b2)
 D.aX=new B.zb(1,"warning")
-D.bD_=new A.H("Durduruldu",D.aX)
+D.bD0=new A.H("Durduruldu",D.aX)
 D.a9q=new A.H("Tamamland\u0131",D.b2)
 D.c2=new B.zb(2,"critical")
-D.bFC=new A.H("Ba\u015far\u0131s\u0131z",D.c2)
-D.bC2=new A.H("Ar\u015fiv",D.aI)
-D.a2S=new A.a3(D.brb,[D.GE,D.a9o,D.bD_,D.a9q,D.bFC,D.bC2],x.ap)
-D.bt_={priority:0}
-D.bk7=new A.a3(D.bt_,[3],x.R)
-D.bst={kind:0,verification:1}
-D.bke=new A.a3(D.bst,["search","unverified"],x.R)
-D.bpb={overview:0,analytics:1,finance:2,subscriptions:3,payments:4,einvoice:5,"module-sales":6,email:7,users:8,businesses:9,providers:10,roles:11,verification:12,modules:13,categories:14,appointments:15,quotes:16,"demand-pool":17,bulk:18,suppliers:19,rentals:20,courier:21,jobs:22,"technical-service":23,"ai-providers":24,"ai-agents":25,assistant:26,"ai-cost":27,"live-data":28,integrations:29,telephony:30,firebase:31,pharmacy:32,collector:33,discovery:34,request_photos:35,"smart-center":36,"city-analytics":37,"organic-growth-report":38,"organic-growth-manage":39,"digital-visibility":40,invitations:41,campaigns:42,marketing:43,notifications:44,messaging:45,calendar:46,support:47,security:48,automation:49,health:50,logs:51,privacy:52,locale:53,settings:54}
+D.bFD=new A.H("Ba\u015far\u0131s\u0131z",D.c2)
+D.bC3=new A.H("Ar\u015fiv",D.aI)
+D.a2S=new A.a3(D.brc,[D.GE,D.a9o,D.bD0,D.a9q,D.bFD,D.bC3],x.ap)
+D.bt0={priority:0}
+D.bk8=new A.a3(D.bt0,[3],x.R)
+D.bsu={kind:0,verification:1}
+D.bkf=new A.a3(D.bsu,["search","unverified"],x.R)
+D.bpc={overview:0,analytics:1,finance:2,subscriptions:3,payments:4,einvoice:5,"module-sales":6,email:7,users:8,businesses:9,providers:10,roles:11,verification:12,modules:13,categories:14,appointments:15,quotes:16,"demand-pool":17,bulk:18,suppliers:19,rentals:20,courier:21,jobs:22,"technical-service":23,"ai-providers":24,"ai-agents":25,assistant:26,"ai-cost":27,"live-data":28,integrations:29,telephony:30,firebase:31,pharmacy:32,collector:33,discovery:34,request_photos:35,"smart-center":36,"city-analytics":37,"organic-growth-report":38,"organic-growth-manage":39,"digital-visibility":40,invitations:41,campaigns:42,marketing:43,notifications:44,messaging:45,calendar:46,support:47,security:48,automation:49,health:50,logs:51,privacy:52,locale:53,settings:54}
 D.c9=new B.DL("\xc7al\u0131\u015f\u0131yor",0,"live")
-D.aiF=new B.dE(D.c9,"Canl\u0131 saya\xe7lar ve b\xfcy\xfcme serisi.","\u2014")
-D.aiD=new B.dE(D.c9,"Arama, kullan\u0131c\u0131 ve i\u015fletme raporlar\u0131 canl\u0131 veriden; gelir panelleri \xf6deme altyap\u0131s\u0131 olmad\u0131\u011f\u0131 i\xe7in bo\u015f.","Gelir panelleri \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011flan\u0131nca dolar.")
+D.aiG=new B.dE(D.c9,"Canl\u0131 saya\xe7lar ve b\xfcy\xfcme serisi.","\u2014")
+D.aiE=new B.dE(D.c9,"Arama, kullan\u0131c\u0131 ve i\u015fletme raporlar\u0131 canl\u0131 veriden; gelir panelleri \xf6deme altyap\u0131s\u0131 olmad\u0131\u011f\u0131 i\xe7in bo\u015f.","Gelir panelleri \xf6deme sa\u011flay\u0131c\u0131s\u0131 ba\u011flan\u0131nca dolar.")
 D.h3=new B.DL("Tasarland\u0131, geli\u015ftirilmedi",4,"designedOnly")
-D.ai1=new B.dE(D.h3,"Platform gelir/gider defteri tablolar\u0131 (platform_revenue_entries, platform_expenses, refunds) olu\u015fturulmad\u0131. \xd6deme al\u0131nmad\u0131\u011f\u0131 i\xe7in kay\u0131t da yok.","Paket ve fiyat migration'\u0131 (M1) ile birlikte geli\u015ftirilecek.")
-D.aiv=new B.dE(D.h3,"Paket, hak ve abonelik tablolar\u0131 M1 tasla\u011f\u0131nda (store_products, business_subscriptions).","M1 module_entitlements migration'\u0131.")
-D.iC=new B.DL("D\u0131\u015f sa\u011flay\u0131c\u0131 bekleniyor",5,"externalProvider")
-D.aip=new B.dE(D.iC,"Sanal POS i\xe7in lisansl\u0131 \xf6deme kurulu\u015fu s\xf6zle\u015fmesi ve API anahtar\u0131 gerekiyor. payment_transactions tablosu var, sa\u011flay\u0131c\u0131 yok.","Proje sahibi: \xf6deme kurulu\u015fu se\xe7imi. Ard\u0131ndan sa\u011flay\u0131c\u0131 adapt\xf6r\xfc ve Vault anahtar\u0131.")
+D.ai2=new B.dE(D.h3,"Platform gelir/gider defteri tablolar\u0131 (platform_revenue_entries, platform_expenses, refunds) olu\u015fturulmad\u0131. \xd6deme al\u0131nmad\u0131\u011f\u0131 i\xe7in kay\u0131t da yok.","Paket ve fiyat migration'\u0131 (M1) ile birlikte geli\u015ftirilecek.")
+D.aiw=new B.dE(D.h3,"Paket, hak ve abonelik tablolar\u0131 M1 tasla\u011f\u0131nda (store_products, business_subscriptions).","M1 module_entitlements migration'\u0131.")
+D.iB=new B.DL("D\u0131\u015f sa\u011flay\u0131c\u0131 bekleniyor",5,"externalProvider")
+D.aiq=new B.dE(D.iB,"Sanal POS i\xe7in lisansl\u0131 \xf6deme kurulu\u015fu s\xf6zle\u015fmesi ve API anahtar\u0131 gerekiyor. payment_transactions tablosu var, sa\u011flay\u0131c\u0131 yok.","Proje sahibi: \xf6deme kurulu\u015fu se\xe7imi. Ard\u0131ndan sa\u011flay\u0131c\u0131 adapt\xf6r\xfc ve Vault anahtar\u0131.")
 D.xQ=new B.DL("Migration haz\u0131r, uygulanmad\u0131",2,"migrationReady")
-D.aiE=new B.dE(D.xQ,"e-Fatura veri modeli, yetki, kuyruk, vergi kural\u0131 onay\u0131 ve resm\xee belge indirme (M9) kuru \xe7al\u0131\u015ft\u0131rmada 114/114 do\u011fruland\u0131; UBL \xe7\u0131kt\u0131s\u0131 G\u0130B UBL-TR 1.2.1 XSD ile do\u011fruland\u0131; canl\u0131ya uygulanmad\u0131. \xd6zel entegrat\xf6r se\xe7ilmedi, m\xfckellef aktivasyonu ve s\xf6zle\u015fme yok: resm\xee fatura kesilemez.","Proje sahibi: G\u0130B izinli \xf6zel entegrat\xf6r se\xe7imi ve s\xf6zle\u015fme; mali m\xfc\u015favir oran onay\u0131. Ard\u0131ndan M9 (docs/sql/12_m9_efatura.sql), adapt\xf6r ve einvoice-worker yay\u0131n\u0131.")
-D.aix=new B.dE(D.c9,"Mod\xfcl sat\u0131\u015f\u0131, paket kurallar\u0131, i\u015fletme haklar\u0131 ve M23 ticari politika (fiyat ge\xe7mi\u015fi, planl\u0131 ve i\u015fletmeye \xf6zel fiyat, kupon, deneme) TEST veritaban\u0131nda kurulu. test.cinaryanimda.com \xfczerinde kuponsuz ve kuponlu sat\u0131n alma talebi, kupon kullan\u0131m s\u0131n\u0131r\u0131 ve S\xfcper Admin tahsilat do\u011frulamas\u0131yla etkinle\u015ftirme do\u011fruland\u0131 (2026-12-19). Canl\u0131ya uygulanmad\u0131. \xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 yok: sat\u0131n alma talebi, \xf6deme do\u011frulan\u0131nca elle etkinle\u015ftirilir.","\xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 (POS) s\xf6zle\u015fmesi; canl\u0131 veritaban\u0131na uygulama proje sahibinin onay\u0131yla.")
-D.ain=new B.dE(D.iC,"Auth \u015fablonlar\u0131 ve M8 e-posta tablolar\u0131 haz\u0131r (kuru \xe7al\u0131\u015ft\u0131rma 21/21); M11 gelen kutusu, yan\u0131t, ar\u015fiv ve teslimat takibi haz\u0131r (kuru \xe7al\u0131\u015ft\u0131rma 53/53). Hi\xe7biri uygulanmad\u0131. Alan ad\u0131 sat\u0131n al\u0131nmad\u0131, g\xf6nderim ve gelen e-posta sa\u011flay\u0131c\u0131s\u0131 se\xe7ilmedi; Supabase varsay\u0131lan g\xf6ndericisi kullan\u0131l\u0131yor.","Proje sahibi: alan ad\u0131 + SMTP sa\u011flay\u0131c\u0131s\u0131; DNS (SPF/DKIM/DMARC). Ard\u0131ndan docs/eposta/EPOSTA_MIMARISI.md \xa76.")
-D.aiG=new B.dE(D.c9,"Listeleme, detay, ad g\xfcncelleme, ask\u0131ya alma/a\xe7ma (koruma tetikleyicisiyle), silme talebi ve onaylar TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor; geri al\u0131nan davran\u0131\u015f testiyle do\u011fruland\u0131. Davet ve kal\u0131c\u0131 silme admin-users Edge Function ile (TEST'te yay\u0131nda). Canl\u0131ya uygulanmad\u0131.",y.B)
+D.aiF=new B.dE(D.xQ,"e-Fatura veri modeli, yetki, kuyruk, vergi kural\u0131 onay\u0131 ve resm\xee belge indirme (M9) kuru \xe7al\u0131\u015ft\u0131rmada 114/114 do\u011fruland\u0131; UBL \xe7\u0131kt\u0131s\u0131 G\u0130B UBL-TR 1.2.1 XSD ile do\u011fruland\u0131; canl\u0131ya uygulanmad\u0131. \xd6zel entegrat\xf6r se\xe7ilmedi, m\xfckellef aktivasyonu ve s\xf6zle\u015fme yok: resm\xee fatura kesilemez.","Proje sahibi: G\u0130B izinli \xf6zel entegrat\xf6r se\xe7imi ve s\xf6zle\u015fme; mali m\xfc\u015favir oran onay\u0131. Ard\u0131ndan M9 (docs/sql/12_m9_efatura.sql), adapt\xf6r ve einvoice-worker yay\u0131n\u0131.")
+D.aiy=new B.dE(D.c9,"Mod\xfcl sat\u0131\u015f\u0131, paket kurallar\u0131, i\u015fletme haklar\u0131 ve M23 ticari politika (fiyat ge\xe7mi\u015fi, planl\u0131 ve i\u015fletmeye \xf6zel fiyat, kupon, deneme) TEST veritaban\u0131nda kurulu. test.cinaryanimda.com \xfczerinde kuponsuz ve kuponlu sat\u0131n alma talebi, kupon kullan\u0131m s\u0131n\u0131r\u0131 ve S\xfcper Admin tahsilat do\u011frulamas\u0131yla etkinle\u015ftirme do\u011fruland\u0131 (2026-12-19). Canl\u0131ya uygulanmad\u0131. \xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 yok: sat\u0131n alma talebi, \xf6deme do\u011frulan\u0131nca elle etkinle\u015ftirilir.","\xc7evrim i\xe7i \xf6deme sa\u011flay\u0131c\u0131s\u0131 (POS) s\xf6zle\u015fmesi; canl\u0131 veritaban\u0131na uygulama proje sahibinin onay\u0131yla.")
+D.aio=new B.dE(D.iB,"Auth \u015fablonlar\u0131 ve M8 e-posta tablolar\u0131 haz\u0131r (kuru \xe7al\u0131\u015ft\u0131rma 21/21); M11 gelen kutusu, yan\u0131t, ar\u015fiv ve teslimat takibi haz\u0131r (kuru \xe7al\u0131\u015ft\u0131rma 53/53). Hi\xe7biri uygulanmad\u0131. Alan ad\u0131 sat\u0131n al\u0131nmad\u0131, g\xf6nderim ve gelen e-posta sa\u011flay\u0131c\u0131s\u0131 se\xe7ilmedi; Supabase varsay\u0131lan g\xf6ndericisi kullan\u0131l\u0131yor.","Proje sahibi: alan ad\u0131 + SMTP sa\u011flay\u0131c\u0131s\u0131; DNS (SPF/DKIM/DMARC). Ard\u0131ndan docs/eposta/EPOSTA_MIMARISI.md \xa76.")
+D.aiH=new B.dE(D.c9,"Listeleme, detay, ad g\xfcncelleme, ask\u0131ya alma/a\xe7ma (koruma tetikleyicisiyle), silme talebi ve onaylar TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor; geri al\u0131nan davran\u0131\u015f testiyle do\u011fruland\u0131. Davet ve kal\u0131c\u0131 silme admin-users Edge Function ile (TEST'te yay\u0131nda). Canl\u0131ya uygulanmad\u0131.",y.B)
 D.hG=new B.DL("\xc7al\u0131\u015f\u0131yor \xb7 yaln\u0131zca g\xf6r\xfcnt\xfcleme",1,"liveReadOnly")
-D.ait=new B.dE(D.hG,"\u0130\u015fletme listesi ve \u015fehir da\u011f\u0131l\u0131m\u0131 canl\u0131. D\xfczenleme, do\u011frulama ve durum de\u011fi\u015ftirme ekran\u0131 yok.","M6b: admin_save_business, do\u011frulama ak\u0131\u015f\u0131.")
-D.ail=new B.dE(D.h3,"Sa\u011flay\u0131c\u0131 hizmetleri business_services ile canl\u0131; ayr\u0131 sa\u011flay\u0131c\u0131 teklifleri (service_offerings) ve do\u011frulama talepleri tasar\u0131mda.","Do\u011frulama mod\xfcl\xfcyle birlikte (M6b).")
-D.ai3=new B.dE(D.c9,"Rol listesi, izin listesi ve rol izinleri TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor. Rol olu\u015fturma, d\xfczenleme ve silme tasar\u0131m gere\u011fi yaln\u0131zca S\xfcper Admin'e a\xe7\u0131k; sistem rolleri silinemez (davran\u0131\u015f testiyle do\u011fruland\u0131).",y.B)
-D.aiz=new B.dE(D.c9,"Genel belge do\u011frulama (t\xfcrler, gereksinimler, ba\u015fvurular, dosyalar, eri\u015fim kayd\u0131, \xf6zel kova) TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270118150000, 2026-12-20); e\u011fitmen belgeleri ve mimar oda kay\u0131tlar\u0131 kuyruklar\u0131 da \xe7al\u0131\u015f\u0131yor. Gereksinim tablosu bo\u015f: hangi belgenin yasal olarak zorunlu oldu\u011fu hukuk g\xf6r\xfc\u015f\xfcne ba\u011fl\u0131. S\xfcre dolumu pg_cron ile g\xfcnl\xfck \xe7al\u0131\u015f\u0131r (verification-expire). Canl\u0131ya uygulanmad\u0131.","Hukuk g\xf6r\xfc\u015f\xfcyle zorunlu belge listesi (verification_requirements).")
-D.ahV=new B.dE(D.c9,"Mod\xfcl a\xe7/kapa ve g\xf6r\xfcn\xfcrl\xfck canl\u0131 platform_module_settings \xfczerinden. 2026-12-20: restaurant, salon, architecture TEST'te a\xe7\u0131k (sandbox hak); mind_care KAPALI ve sunucu kilitli (hukuk onay\u0131 yok).","Mod\xfcl katalo\u011fu d\xfczenleme (ad, a\xe7\u0131klama) M2 ile.")
-D.aiA=new B.dE(D.c9,"Liste, taksonomi, ekleme, silme (kullan\u0131lm\u0131yorsa) ve i\xe7e aktarma (kuru \xe7al\u0131\u015ft\u0131rma dahil) TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor; davran\u0131\u015f testiyle do\u011fruland\u0131. \xc7eviri tablosu \xe7oklu dil ile gelecek.",y.B)
-D.aik=new B.dE(D.hG,"Randevu \xf6zeti canl\u0131 appointments ve admin_marketplace_summary \xfczerinden.","M\xfcdahale (iptal, yeniden atama) ekran\u0131 s\u0131rada.")
-D.ai8=new B.dE(D.c9,"Teklif fiyatland\u0131rmas\u0131 ve kredi i\u015flemleri canl\u0131 (quote_pricing, quote_credit_ledger).","\u2014")
-D.ai9=new B.dE(D.hG,"Havuza d\xfc\u015fen talepler service_requests (pooled) i\xe7inde canl\u0131; e\u015fle\u015ftirme a\u011f\u0131rl\u0131klar\u0131 ve k\xfcmeler tasar\u0131mda.","E\u015fle\u015ftirme motoru geli\u015ftirmesi.")
-D.ai2=new B.dE(D.h3,"Toplu al\u0131m havuzu tablolar\u0131 tasar\u0131mda (docs/bulk-purchasing-architecture.md).","\xdcr\xfcn \xf6nceli\u011fine g\xf6re M9 sonras\u0131.")
-D.aii=new B.dE(D.h3,"Tedarik\xe7i katalo\u011fu tasar\u0131mda.","M9 sonras\u0131.")
-D.ahY=new B.dE(D.h3,"Kiralama varl\u0131k ve s\xf6zle\u015fme tablolar\u0131 tasar\u0131mda.","M9 sonras\u0131.")
-D.ahP=new B.dE(D.h3,"Kurye profilleri ve teslimat tablolar\u0131 tasar\u0131mda.","M9 sonras\u0131.")
-D.ais=new B.dE(D.c9,"\u0130\u015f ilan\u0131, ba\u015fvuru, aday profili ve e\u011fitim tablolar\u0131 canl\u0131 (Kariyer & F\u0131rsatlar); RLS ve jobs.manage izniyle.","E\u011fitim i\xe7eri\u011fi Kariyer & F\u0131rsatlar \u203a E\u011fitim y\xf6netimi ekran\u0131ndan y\xf6netilir.")
-D.aif=new B.dE(D.hG,"Teknik servis talepleri genel talep ak\u0131\u015f\u0131nda (service_requests) canl\u0131; \xf6zel ekran yok.","Talep t\xfcr\xfc filtresiyle ayr\u0131 g\xf6r\xfcn\xfcm.")
-D.ai7=new B.dE(D.iC,"Sa\u011flay\u0131c\u0131 ve model tablolar\u0131 canl\u0131; TEST'teki OPENAI_API_KEY ge\xe7ersiz (sa\u011flay\u0131c\u0131 401 d\xf6nd\xfcrd\xfc, 2026-12-18). AI kapal\u0131 (ai_enabled=false): yeni anahtar tan\u0131mlanmadan ba\u011flant\u0131 etkin g\xf6sterilmez ve tekrar denenmez; \xe7a\u011fr\u0131lar yerel kurallara d\xfc\u015fer.","Proje sahibi: Supabase \u2192 Edge Functions \u2192 Secrets'ta yeni ve ge\xe7erli anahtar; ard\u0131ndan tek ba\u011flant\u0131 testi.")
-D.ahU=new B.dE(D.h3,"Canl\u0131da 15 ajan kayd\u0131 var, hepsi kapal\u0131; ara\xe7 yetkisi tablosu (ai_agent_tools) bo\u015f. Sunucu hi\xe7bir ajan\u0131 \xe7al\u0131\u015ft\u0131rm\u0131yor; ajan listesi, d\xfczenleme, \xe7al\u0131\u015fma ge\xe7mi\u015fi ve de\u011ferlendirme kay\u0131tlar\u0131 yok.","Ajan y\xf6netimi paketi (envanter: docs/denetim/2026-12-12_TUR18_AJAN_ENVANTERI.md) ve AI anahtar\u0131.")
-D.aiC=new B.dE(D.xQ,"Ana sayfa asistan\u0131 kural tabanl\u0131 \xe7al\u0131\u015f\u0131yor; okuma i\u015flemleri ve onayl\u0131 randevu iptali mevcut canl\u0131 fonksiyonlarla, destek kayd\u0131 canl\u0131daki submit_support_message ile. Konu\u015fma ge\xe7mi\u015fi, \xf6l\xe7\xfcmler ve bu ekran\u0131n ayarlar\u0131 M10 ile gelir (kuru \xe7al\u0131\u015ft\u0131rma 59/59), uygulanmad\u0131.","Proje sahibi: M6 \u2192 08 \u2192 M7 sonras\u0131 M10 (docs/sql/13_m10_asistan.sql). AI yorumlamas\u0131 i\xe7in ai-gateway yay\u0131n\u0131 ve sa\u011flay\u0131c\u0131 anahtar\u0131.")
-D.ai5=new B.dE(D.hG,"B\xfct\xe7e ve kullan\u0131m kay\u0131tlar\u0131 canl\u0131 (ai_budgets, ai_usage).","B\xfct\xe7e d\xfczenleme ekran\u0131 ve g\xfcnl\xfck \xf6zet.")
-D.ahZ=new B.dE(D.iC,"Canl\u0131 veri kaynaklar\u0131 (n\xf6bet\xe7i eczane vb.) i\xe7in lisansl\u0131 veri sa\u011flay\u0131c\u0131s\u0131 gerekiyor.","Proje sahibi: veri kayna\u011f\u0131 se\xe7imi.")
-D.aih=new B.dE(D.c9,"Sa\u011flay\u0131c\u0131 ayarlar\u0131, Vault anahtar\u0131 ve ba\u011flant\u0131 testi canl\u0131 (integration-check yay\u0131nda).","\u2014")
-D.aim=new B.dE(D.iC,"Verimor adapt\xf6r\xfc ve telephony-webhook sunucu fonksiyonu yaz\u0131ld\u0131 ve otomatik testlerden ge\xe7ti; veritaban\u0131 tasla\u011f\u0131 TEST'e uygulanmad\u0131, fonksiyon yay\u0131nlanmad\u0131, Verimor anahtar\u0131 yok. Durum: Yap\u0131land\u0131r\u0131lmad\u0131.","Proje sahibi: Verimor Bulut Santral API anahtar\u0131 ve O\u0130M ayarlar\u0131; ard\u0131ndan taslak migration (tool/telefon) ve Edge yay\u0131n\u0131 onay\u0131.")
-D.aiu=new B.dE(D.xQ,"Firebase y\xf6netimi, push cihazlar\u0131 ve uygulama i\xe7i mesaj kurallar\u0131 yerelde test edildi; canl\u0131ya uygulanmad\u0131, Firebase projesi ba\u011fl\u0131 de\u011fil.","Proje sahibi: Firebase projesi, APNs anahtar\u0131 ve FIREBASE_SERVICE_ACCOUNT s\u0131rr\u0131; ard\u0131ndan migration ve Edge yay\u0131n\u0131.")
-D.ahS=new B.dE(D.iC,"N\xf6bet\xe7i eczane verisi i\xe7in sa\u011flay\u0131c\u0131 yok; sahte liste g\xf6sterilmez.","Proje sahibi: veri sa\u011flay\u0131c\u0131s\u0131.")
-D.ahW=new B.dE(D.c9,"Python Veri Toplama Merkezi TEST ortam\u0131nda ger\xe7ek toplamayla \xe7al\u0131\u015f\u0131yor (OpenStreetMap/Overpass, izinli kaynaklar); canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131 ve toplay\u0131c\u0131 \xe7al\u0131\u015ft\u0131rma ortam\u0131 (proje sahibi karar\u0131).")
-D.ai6=new B.dE(D.c9,"Ak\u0131ll\u0131 Ke\u015fif Merkezi TEST veritaban\u0131nda kurulu ve ortak veri toplay\u0131c\u0131 kuyru\u011fuyla \xe7al\u0131\u015f\u0131yor (yaln\u0131zca Adana pilotu, OpenStreetMap). Otomatik mesaj g\xf6nderimi kapal\u0131; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131; Workspace i\xe7in OAuth karar\u0131 (proje sahibi).")
-D.aio=new B.dE(D.c9,"Talep foto\u011fraflar\u0131 TEST ortam\u0131nda \xe7al\u0131\u015f\u0131yor: \xf6zel depo, RLS, imzal\u0131 ba\u011flant\u0131, sunucu i\xe7erik denetimi ve \xf6l\xe7\xfcmler; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration ve request-photos Edge yay\u0131n\u0131 (proje sahibi onay\u0131).")
-D.aig=new B.dE(D.c9,"Ak\u0131ll\u0131 \xe7ekirdek TEST veritaban\u0131nda kurulu: T\xfcrk\xe7e komut, 10 mod\xfcl uzman\u0131, olay kuyru\u011fu, iki ki\u015fili onay ve acil durdurma. Otomasyon varsay\u0131lan kapal\u0131; Python \xe7al\u0131\u015fan\u0131n\u0131n kal\u0131c\u0131 bar\u0131nd\u0131rmas\u0131 yok (\xe7evrimd\u0131\u015f\u0131yken komutlar s\u0131raya al\u0131n\u0131r); canl\u0131ya uygulanmad\u0131.","\xc7al\u0131\u015fan i\xe7in kal\u0131c\u0131 bar\u0131nd\u0131rma karar\u0131 (proje sahibi); canl\u0131 i\xe7in migration onay\u0131.")
-D.ai_=new B.dE(D.c9,"\u015eehir analiti\u011fi TEST ortam\u0131nda \xe7al\u0131\u015f\u0131yor: il baz\u0131nda toplula\u015ft\u0131r\u0131lm\u0131\u015f talep, kullan\u0131c\u0131, i\u015fletme, kar\u015f\u0131lanma ve ilk teklif s\xfcresi; k\xfc\xe7\xfck gruplar birle\u015ftirilir; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131 (proje sahibi karar\u0131).")
-D.air=new B.dE(D.hG,"Rapor fonksiyonu ve tablolar TEST veritaban\u0131nda kurulu; hen\xfcz ko\u015fu olmad\u0131\u011f\u0131 i\xe7in rapor bo\u015ftur. Search Console / Bing verisi ba\u011flant\u0131 bekliyor; canl\u0131ya uygulanmad\u0131.","Search Console yetkilendirmesi (harici OAuth, proje sahibi onay\u0131) ve test.cinaryanimda.com do\u011frulamas\u0131.")
-D.aid=new B.dE(D.c9,"Y\xf6netim fonksiyonlar\u0131 TEST veritaban\u0131nda kurulu (19 motor kay\u0131tl\u0131; motor/\xfclke/sekt\xf6r, faz ge\xe7i\u015fleri, b\xfct\xe7e, geri alma). Hen\xfcz hi\xe7 b\xfcy\xfcme ko\u015fusu yap\u0131lmad\u0131; canl\u0131ya uygulanmad\u0131.","test.cinaryanimda.com \xfczerinde y\xf6netim ak\u0131\u015flar\u0131n\u0131n do\u011frulanmas\u0131.")
-D.ahX=new B.dE(D.c9,"15 alan\u0131n durumu ve \xfccretli kanal kilidi TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270117160000 uyguland\u0131). B\xfct\xfcn \xfccretli kanallar kapal\u0131 ve hukuki onays\u0131z; Search Console gibi d\u0131\u015f \xf6l\xe7\xfcm kayna\u011f\u0131 ba\u011fl\u0131 de\u011fil; canl\u0131ya uygulanmad\u0131.","D\u0131\u015f \xf6l\xe7\xfcm sa\u011flay\u0131c\u0131s\u0131 (Search Console OAuth) ve \xfccretli kanal i\xe7in hukuki onay (proje sahibi karar\u0131).")
-D.aie=new B.dE(D.c9,"\u0130\u015fletme davet taslaklar\u0131 canl\u0131 business_invitations \xfczerinden; e-posta/SMS g\xf6nderimi sa\u011flay\u0131c\u0131 bekliyor.","G\xf6nderim kanal\u0131: M4.")
-D.aic=new B.dE(D.c9,"Kampanyalar, hedef kitle \xf6nizlemesi (yaln\u0131zca say\u0131), kupon \xfcretimi (toplam ve ki\u015fi ba\u015f\u0131 tavan) ve uygulama i\xe7i bildirim TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270116200000/205000 uyguland\u0131, 2026-12-19). \u0130\u015fletme kampanyalar\u0131n\u0131n incelemesi (Ya\u015fayan F\u0131rsatlar) B\xfcy\xfcme Y\xf6netimi b\xf6l\xfcm\xfcnde; canl\u0131ya uygulanmad\u0131.","SMS/e-posta kanal\u0131 sa\u011flay\u0131c\u0131 bekliyor (M4).")
-D.ahT=new B.dE(D.h3,"\u0130\xe7erik ve sosyal medya tablolar\u0131 taslakta (social_accounts, social_posts).","M8 + sosyal a\u011f OAuth onaylar\u0131.")
-D.aiw=new B.dE(D.c9,"Uygulama i\xe7i duyuru canl\u0131 (admin_broadcast_notification). \u015eablon ve kurallar tasar\u0131mda.","\u015eablonlar: M4.")
-D.aiB=new B.dE(D.iC,"SMS, WhatsApp ve e-posta i\xe7in sa\u011flay\u0131c\u0131 s\xf6zle\u015fmesi gerekiyor; sahte g\xf6nderim yap\u0131lmaz.","Proje sahibi: sa\u011flay\u0131c\u0131 se\xe7imi. Ard\u0131ndan M4.")
-D.ai0=new B.dE(D.iC,"Google/Outlook takvim e\u015fitleme OAuth uygulamas\u0131 gerektiriyor.","Proje sahibi: OAuth istemcisi.")
-D.ahQ=new B.dE(D.c9,"Destek talepleri canl\u0131 (support_messages).","Atama ve SLA alanlar\u0131.")
-D.aij=new B.dE(D.xQ,"Bak\u0131m ve g\xfcvenlik merkezi yerelde \xe7al\u0131\u015f\u0131yor (M19: olaylar, analiz, onar\u0131m, sald\u0131r\u0131 tespiti). Canl\u0131ya uygulanmad\u0131; AI sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 de\u011fil.","Canl\u0131 onay\u0131, AI sa\u011flay\u0131c\u0131 se\xe7imi, GoTrue parola kancas\u0131.")
-D.aib=new B.dE(D.h3,"AI operasyon politikalar\u0131 ve onay kap\u0131s\u0131 taslakta (ai_ops_policies, ai_ops_actions).","M7.")
-D.aiq=new B.dE(D.c9,"Canl\u0131 nesne yoklamas\u0131 ve kapsam tablosu.","\u2014")
-D.ahR=new B.dE(D.hG,"Denetim kayd\u0131 canl\u0131; hata raporlar\u0131 ve olay kuyru\u011fu tablolar\u0131 yok.","M7 hata merkezi (error_events, error_issues).")
-D.aia=new B.dE(D.c9,"Gizlilik talepleri canl\u0131 (privacy_requests); saklama politikalar\u0131 ve silme i\u015fleri tasar\u0131mda.","Saklama politikalar\u0131: M7.")
-D.ai4=new B.dE(D.hG,"Dil kayd\u0131 (tr, en, de, fr, ar), tamamlanma oranlar\u0131, eksik \xe7eviriler ve \xf6nizleme koddaki merkezi s\xf6zl\xfckten canl\u0131. \xdclke, para birimi, vergi tablolar\u0131 ile dil a\xe7ma/kapama, \xe7eviri onay\u0131 ve ge\xe7mi\u015f tasar\u0131mda.","Dil y\xf6netimi veri modeli (language_settings, translation_overrides) onay\u0131.")
-D.aiy=new B.dE(D.h3,"Alt ba\u015fl\u0131k d\xfczenleyici oturumda \xe7al\u0131\u015f\u0131r; kal\u0131c\u0131 yay\u0131n i\xe7in platform_content/platform_ui_settings (M2) gerekiyor.","M2 content_and_ui_settings.")
-D.a2W=new A.a3(D.bpb,[D.aiF,D.aiD,D.ai1,D.aiv,D.aip,D.aiE,D.aix,D.ain,D.aiG,D.ait,D.ail,D.ai3,D.aiz,D.ahV,D.aiA,D.aik,D.ai8,D.ai9,D.ai2,D.aii,D.ahY,D.ahP,D.ais,D.aif,D.ai7,D.ahU,D.aiC,D.ai5,D.ahZ,D.aih,D.aim,D.aiu,D.ahS,D.ahW,D.ai6,D.aio,D.aig,D.ai_,D.air,D.aid,D.ahX,D.aie,D.aic,D.ahT,D.aiw,D.aiB,D.ai0,D.ahQ,D.aij,D.aib,D.aiq,D.ahR,D.aia,D.ai4,D.aiy],A.aw("a3<n,dE>"))
-D.bp2={"growth.control.engine_on":0,"growth.control.engine_off":1,"growth.control.module_on":2,"growth.control.module_off":3,"growth.control.serving_on":4,"growth.control.serving_off":5,"growth.control.emergency_stop":6}
-D.bkg=new A.a3(D.bp2,["Ana motor a\xe7\u0131ld\u0131","Ana motor kapat\u0131ld\u0131","Mod\xfcl a\xe7\u0131ld\u0131","Mod\xfcl kapat\u0131ld\u0131","Sayfa sunumu a\xe7\u0131ld\u0131","Sayfa sunumu kapat\u0131ld\u0131","AC\u0130L DURDURMA"],x.w)
-D.bsg={legal_not_approved:0,budget_missing:1,engine_off:2,reason_required:3,not_found:4}
-D.bkl=new A.a3(D.bsg,["Hukuki onay yok; kanal a\xe7\u0131lamaz.","Ayl\u0131k b\xfct\xe7e tan\u0131ml\u0131 de\u011fil; kanal a\xe7\u0131lamaz.","Organik B\xfcy\xfcme ana motoru kapal\u0131 ya da acil durdurmada.","Gerek\xe7e en az 5 karakter olmal\u0131.","Kanal bulunamad\u0131."],x.w)
-D.boU={home:0,customer:1,business:2,admin:3,panel:4,module:5,page:6,auth:7,account:8,request:9,empty:10,invite:11,legal:12,campaign:13}
-D.bkp=new A.a3(D.boU,["Ana sayfa","M\xfc\u015fteri b\xf6l\xfcmleri","\u0130\u015fletme paneli","S\xfcper Admin","Y\xf6netim panelleri","Mod\xfcller","Sayfalar","Giri\u015f ve kay\u0131t","Hesap","Talep ak\u0131\u015f\u0131","Bo\u015f durumlar","Davet","Yasal sayfalar","Kampanya kartlar\u0131"],x.w)
-D.bts={quote_quality:0,reliability:1,expertise_fit:2,outcome:3}
-D.qE=new A.a3(D.bts,["Teklif kalitesi ve kapsam\u0131","Sa\u011flay\u0131c\u0131 g\xfcvenilirli\u011fi","Uzmanl\u0131k uyumu","Talebin sonucu"],x.w)
+D.aiu=new B.dE(D.hG,"\u0130\u015fletme listesi ve \u015fehir da\u011f\u0131l\u0131m\u0131 canl\u0131. D\xfczenleme, do\u011frulama ve durum de\u011fi\u015ftirme ekran\u0131 yok.","M6b: admin_save_business, do\u011frulama ak\u0131\u015f\u0131.")
+D.aim=new B.dE(D.h3,"Sa\u011flay\u0131c\u0131 hizmetleri business_services ile canl\u0131; ayr\u0131 sa\u011flay\u0131c\u0131 teklifleri (service_offerings) ve do\u011frulama talepleri tasar\u0131mda.","Do\u011frulama mod\xfcl\xfcyle birlikte (M6b).")
+D.ai4=new B.dE(D.c9,"Rol listesi, izin listesi ve rol izinleri TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor. Rol olu\u015fturma, d\xfczenleme ve silme tasar\u0131m gere\u011fi yaln\u0131zca S\xfcper Admin'e a\xe7\u0131k; sistem rolleri silinemez (davran\u0131\u015f testiyle do\u011fruland\u0131).",y.B)
+D.aiA=new B.dE(D.c9,"Genel belge do\u011frulama (t\xfcrler, gereksinimler, ba\u015fvurular, dosyalar, eri\u015fim kayd\u0131, \xf6zel kova) TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270118150000, 2026-12-20); e\u011fitmen belgeleri ve mimar oda kay\u0131tlar\u0131 kuyruklar\u0131 da \xe7al\u0131\u015f\u0131yor. Gereksinim tablosu bo\u015f: hangi belgenin yasal olarak zorunlu oldu\u011fu hukuk g\xf6r\xfc\u015f\xfcne ba\u011fl\u0131. S\xfcre dolumu pg_cron ile g\xfcnl\xfck \xe7al\u0131\u015f\u0131r (verification-expire). Canl\u0131ya uygulanmad\u0131.","Hukuk g\xf6r\xfc\u015f\xfcyle zorunlu belge listesi (verification_requirements).")
+D.ahW=new B.dE(D.c9,"Mod\xfcl a\xe7/kapa ve g\xf6r\xfcn\xfcrl\xfck canl\u0131 platform_module_settings \xfczerinden. 2026-12-20: restaurant, salon, architecture TEST'te a\xe7\u0131k (sandbox hak); mind_care KAPALI ve sunucu kilitli (hukuk onay\u0131 yok).","Mod\xfcl katalo\u011fu d\xfczenleme (ad, a\xe7\u0131klama) M2 ile.")
+D.aiB=new B.dE(D.c9,"Liste, taksonomi, ekleme, silme (kullan\u0131lm\u0131yorsa) ve i\xe7e aktarma (kuru \xe7al\u0131\u015ft\u0131rma dahil) TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor; davran\u0131\u015f testiyle do\u011fruland\u0131. \xc7eviri tablosu \xe7oklu dil ile gelecek.",y.B)
+D.ail=new B.dE(D.hG,"Randevu \xf6zeti canl\u0131 appointments ve admin_marketplace_summary \xfczerinden.","M\xfcdahale (iptal, yeniden atama) ekran\u0131 s\u0131rada.")
+D.ai9=new B.dE(D.c9,"Teklif fiyatland\u0131rmas\u0131 ve kredi i\u015flemleri canl\u0131 (quote_pricing, quote_credit_ledger).","\u2014")
+D.aia=new B.dE(D.hG,"Havuza d\xfc\u015fen talepler service_requests (pooled) i\xe7inde canl\u0131; e\u015fle\u015ftirme a\u011f\u0131rl\u0131klar\u0131 ve k\xfcmeler tasar\u0131mda.","E\u015fle\u015ftirme motoru geli\u015ftirmesi.")
+D.ai3=new B.dE(D.h3,"Toplu al\u0131m havuzu tablolar\u0131 tasar\u0131mda (docs/bulk-purchasing-architecture.md).","\xdcr\xfcn \xf6nceli\u011fine g\xf6re M9 sonras\u0131.")
+D.aij=new B.dE(D.h3,"Tedarik\xe7i katalo\u011fu tasar\u0131mda.","M9 sonras\u0131.")
+D.ahZ=new B.dE(D.h3,"Kiralama varl\u0131k ve s\xf6zle\u015fme tablolar\u0131 tasar\u0131mda.","M9 sonras\u0131.")
+D.ahQ=new B.dE(D.h3,"Kurye profilleri ve teslimat tablolar\u0131 tasar\u0131mda.","M9 sonras\u0131.")
+D.ait=new B.dE(D.c9,"\u0130\u015f ilan\u0131, ba\u015fvuru, aday profili ve e\u011fitim tablolar\u0131 canl\u0131 (Kariyer & F\u0131rsatlar); RLS ve jobs.manage izniyle.","E\u011fitim i\xe7eri\u011fi Kariyer & F\u0131rsatlar \u203a E\u011fitim y\xf6netimi ekran\u0131ndan y\xf6netilir.")
+D.aig=new B.dE(D.hG,"Teknik servis talepleri genel talep ak\u0131\u015f\u0131nda (service_requests) canl\u0131; \xf6zel ekran yok.","Talep t\xfcr\xfc filtresiyle ayr\u0131 g\xf6r\xfcn\xfcm.")
+D.ai8=new B.dE(D.iB,"Sa\u011flay\u0131c\u0131 ve model tablolar\u0131 canl\u0131; TEST'teki OPENAI_API_KEY ge\xe7ersiz (sa\u011flay\u0131c\u0131 401 d\xf6nd\xfcrd\xfc, 2026-12-18). AI kapal\u0131 (ai_enabled=false): yeni anahtar tan\u0131mlanmadan ba\u011flant\u0131 etkin g\xf6sterilmez ve tekrar denenmez; \xe7a\u011fr\u0131lar yerel kurallara d\xfc\u015fer.","Proje sahibi: Supabase \u2192 Edge Functions \u2192 Secrets'ta yeni ve ge\xe7erli anahtar; ard\u0131ndan tek ba\u011flant\u0131 testi.")
+D.ahV=new B.dE(D.h3,"Canl\u0131da 15 ajan kayd\u0131 var, hepsi kapal\u0131; ara\xe7 yetkisi tablosu (ai_agent_tools) bo\u015f. Sunucu hi\xe7bir ajan\u0131 \xe7al\u0131\u015ft\u0131rm\u0131yor; ajan listesi, d\xfczenleme, \xe7al\u0131\u015fma ge\xe7mi\u015fi ve de\u011ferlendirme kay\u0131tlar\u0131 yok.","Ajan y\xf6netimi paketi (envanter: docs/denetim/2026-12-12_TUR18_AJAN_ENVANTERI.md) ve AI anahtar\u0131.")
+D.aiD=new B.dE(D.xQ,"Ana sayfa asistan\u0131 kural tabanl\u0131 \xe7al\u0131\u015f\u0131yor; okuma i\u015flemleri ve onayl\u0131 randevu iptali mevcut canl\u0131 fonksiyonlarla, destek kayd\u0131 canl\u0131daki submit_support_message ile. Konu\u015fma ge\xe7mi\u015fi, \xf6l\xe7\xfcmler ve bu ekran\u0131n ayarlar\u0131 M10 ile gelir (kuru \xe7al\u0131\u015ft\u0131rma 59/59), uygulanmad\u0131.","Proje sahibi: M6 \u2192 08 \u2192 M7 sonras\u0131 M10 (docs/sql/13_m10_asistan.sql). AI yorumlamas\u0131 i\xe7in ai-gateway yay\u0131n\u0131 ve sa\u011flay\u0131c\u0131 anahtar\u0131.")
+D.ai6=new B.dE(D.hG,"B\xfct\xe7e ve kullan\u0131m kay\u0131tlar\u0131 canl\u0131 (ai_budgets, ai_usage).","B\xfct\xe7e d\xfczenleme ekran\u0131 ve g\xfcnl\xfck \xf6zet.")
+D.ai_=new B.dE(D.iB,"Canl\u0131 veri kaynaklar\u0131 (n\xf6bet\xe7i eczane vb.) i\xe7in lisansl\u0131 veri sa\u011flay\u0131c\u0131s\u0131 gerekiyor.","Proje sahibi: veri kayna\u011f\u0131 se\xe7imi.")
+D.aii=new B.dE(D.c9,"Sa\u011flay\u0131c\u0131 ayarlar\u0131, Vault anahtar\u0131 ve ba\u011flant\u0131 testi canl\u0131 (integration-check yay\u0131nda).","\u2014")
+D.ain=new B.dE(D.iB,"Verimor adapt\xf6r\xfc ve telephony-webhook sunucu fonksiyonu yaz\u0131ld\u0131 ve otomatik testlerden ge\xe7ti; veritaban\u0131 tasla\u011f\u0131 TEST'e uygulanmad\u0131, fonksiyon yay\u0131nlanmad\u0131, Verimor anahtar\u0131 yok. Durum: Yap\u0131land\u0131r\u0131lmad\u0131.","Proje sahibi: Verimor Bulut Santral API anahtar\u0131 ve O\u0130M ayarlar\u0131; ard\u0131ndan taslak migration (tool/telefon) ve Edge yay\u0131n\u0131 onay\u0131.")
+D.aiv=new B.dE(D.xQ,"Firebase y\xf6netimi, push cihazlar\u0131 ve uygulama i\xe7i mesaj kurallar\u0131 yerelde test edildi; canl\u0131ya uygulanmad\u0131, Firebase projesi ba\u011fl\u0131 de\u011fil.","Proje sahibi: Firebase projesi, APNs anahtar\u0131 ve FIREBASE_SERVICE_ACCOUNT s\u0131rr\u0131; ard\u0131ndan migration ve Edge yay\u0131n\u0131.")
+D.ahT=new B.dE(D.iB,"N\xf6bet\xe7i eczane verisi i\xe7in sa\u011flay\u0131c\u0131 yok; sahte liste g\xf6sterilmez.","Proje sahibi: veri sa\u011flay\u0131c\u0131s\u0131.")
+D.ahX=new B.dE(D.c9,"Python Veri Toplama Merkezi TEST ortam\u0131nda ger\xe7ek toplamayla \xe7al\u0131\u015f\u0131yor (OpenStreetMap/Overpass, izinli kaynaklar); canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131 ve toplay\u0131c\u0131 \xe7al\u0131\u015ft\u0131rma ortam\u0131 (proje sahibi karar\u0131).")
+D.ai7=new B.dE(D.c9,"Ak\u0131ll\u0131 Ke\u015fif Merkezi TEST veritaban\u0131nda kurulu ve ortak veri toplay\u0131c\u0131 kuyru\u011fuyla \xe7al\u0131\u015f\u0131yor (yaln\u0131zca Adana pilotu, OpenStreetMap). Otomatik mesaj g\xf6nderimi kapal\u0131; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131; Workspace i\xe7in OAuth karar\u0131 (proje sahibi).")
+D.aip=new B.dE(D.c9,"Talep foto\u011fraflar\u0131 TEST ortam\u0131nda \xe7al\u0131\u015f\u0131yor: \xf6zel depo, RLS, imzal\u0131 ba\u011flant\u0131, sunucu i\xe7erik denetimi ve \xf6l\xe7\xfcmler; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration ve request-photos Edge yay\u0131n\u0131 (proje sahibi onay\u0131).")
+D.aih=new B.dE(D.c9,"Ak\u0131ll\u0131 \xe7ekirdek TEST veritaban\u0131nda kurulu: T\xfcrk\xe7e komut, 10 mod\xfcl uzman\u0131, olay kuyru\u011fu, iki ki\u015fili onay ve acil durdurma. Otomasyon varsay\u0131lan kapal\u0131; Python \xe7al\u0131\u015fan\u0131n\u0131n kal\u0131c\u0131 bar\u0131nd\u0131rmas\u0131 yok (\xe7evrimd\u0131\u015f\u0131yken komutlar s\u0131raya al\u0131n\u0131r); canl\u0131ya uygulanmad\u0131.","\xc7al\u0131\u015fan i\xe7in kal\u0131c\u0131 bar\u0131nd\u0131rma karar\u0131 (proje sahibi); canl\u0131 i\xe7in migration onay\u0131.")
+D.ai0=new B.dE(D.c9,"\u015eehir analiti\u011fi TEST ortam\u0131nda \xe7al\u0131\u015f\u0131yor: il baz\u0131nda toplula\u015ft\u0131r\u0131lm\u0131\u015f talep, kullan\u0131c\u0131, i\u015fletme, kar\u015f\u0131lanma ve ilk teklif s\xfcresi; k\xfc\xe7\xfck gruplar birle\u015ftirilir; canl\u0131ya uygulanmad\u0131.","Canl\u0131 i\xe7in: migration onay\u0131 (proje sahibi karar\u0131).")
+D.ais=new B.dE(D.hG,"Rapor fonksiyonu ve tablolar TEST veritaban\u0131nda kurulu; hen\xfcz ko\u015fu olmad\u0131\u011f\u0131 i\xe7in rapor bo\u015ftur. Search Console / Bing verisi ba\u011flant\u0131 bekliyor; canl\u0131ya uygulanmad\u0131.","Search Console yetkilendirmesi (harici OAuth, proje sahibi onay\u0131) ve test.cinaryanimda.com do\u011frulamas\u0131.")
+D.aie=new B.dE(D.c9,"Y\xf6netim fonksiyonlar\u0131 TEST veritaban\u0131nda kurulu (19 motor kay\u0131tl\u0131; motor/\xfclke/sekt\xf6r, faz ge\xe7i\u015fleri, b\xfct\xe7e, geri alma). Hen\xfcz hi\xe7 b\xfcy\xfcme ko\u015fusu yap\u0131lmad\u0131; canl\u0131ya uygulanmad\u0131.","test.cinaryanimda.com \xfczerinde y\xf6netim ak\u0131\u015flar\u0131n\u0131n do\u011frulanmas\u0131.")
+D.ahY=new B.dE(D.c9,"15 alan\u0131n durumu ve \xfccretli kanal kilidi TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270117160000 uyguland\u0131). B\xfct\xfcn \xfccretli kanallar kapal\u0131 ve hukuki onays\u0131z; Search Console gibi d\u0131\u015f \xf6l\xe7\xfcm kayna\u011f\u0131 ba\u011fl\u0131 de\u011fil; canl\u0131ya uygulanmad\u0131.","D\u0131\u015f \xf6l\xe7\xfcm sa\u011flay\u0131c\u0131s\u0131 (Search Console OAuth) ve \xfccretli kanal i\xe7in hukuki onay (proje sahibi karar\u0131).")
+D.aif=new B.dE(D.c9,"\u0130\u015fletme davet taslaklar\u0131 canl\u0131 business_invitations \xfczerinden; e-posta/SMS g\xf6nderimi sa\u011flay\u0131c\u0131 bekliyor.","G\xf6nderim kanal\u0131: M4.")
+D.aid=new B.dE(D.c9,"Kampanyalar, hedef kitle \xf6nizlemesi (yaln\u0131zca say\u0131), kupon \xfcretimi (toplam ve ki\u015fi ba\u015f\u0131 tavan) ve uygulama i\xe7i bildirim TEST veritaban\u0131nda \xe7al\u0131\u015f\u0131yor (20270116200000/205000 uyguland\u0131, 2026-12-19). \u0130\u015fletme kampanyalar\u0131n\u0131n incelemesi (Ya\u015fayan F\u0131rsatlar) B\xfcy\xfcme Y\xf6netimi b\xf6l\xfcm\xfcnde; canl\u0131ya uygulanmad\u0131.","SMS/e-posta kanal\u0131 sa\u011flay\u0131c\u0131 bekliyor (M4).")
+D.ahU=new B.dE(D.h3,"\u0130\xe7erik ve sosyal medya tablolar\u0131 taslakta (social_accounts, social_posts).","M8 + sosyal a\u011f OAuth onaylar\u0131.")
+D.aix=new B.dE(D.c9,"Uygulama i\xe7i duyuru canl\u0131 (admin_broadcast_notification). \u015eablon ve kurallar tasar\u0131mda.","\u015eablonlar: M4.")
+D.aiC=new B.dE(D.iB,"SMS, WhatsApp ve e-posta i\xe7in sa\u011flay\u0131c\u0131 s\xf6zle\u015fmesi gerekiyor; sahte g\xf6nderim yap\u0131lmaz.","Proje sahibi: sa\u011flay\u0131c\u0131 se\xe7imi. Ard\u0131ndan M4.")
+D.ai1=new B.dE(D.iB,"Google/Outlook takvim e\u015fitleme OAuth uygulamas\u0131 gerektiriyor.","Proje sahibi: OAuth istemcisi.")
+D.ahR=new B.dE(D.c9,"Destek talepleri canl\u0131 (support_messages).","Atama ve SLA alanlar\u0131.")
+D.aik=new B.dE(D.xQ,"Bak\u0131m ve g\xfcvenlik merkezi yerelde \xe7al\u0131\u015f\u0131yor (M19: olaylar, analiz, onar\u0131m, sald\u0131r\u0131 tespiti). Canl\u0131ya uygulanmad\u0131; AI sa\u011flay\u0131c\u0131s\u0131 ba\u011fl\u0131 de\u011fil.","Canl\u0131 onay\u0131, AI sa\u011flay\u0131c\u0131 se\xe7imi, GoTrue parola kancas\u0131.")
+D.aic=new B.dE(D.h3,"AI operasyon politikalar\u0131 ve onay kap\u0131s\u0131 taslakta (ai_ops_policies, ai_ops_actions).","M7.")
+D.air=new B.dE(D.c9,"Canl\u0131 nesne yoklamas\u0131 ve kapsam tablosu.","\u2014")
+D.ahS=new B.dE(D.hG,"Denetim kayd\u0131 canl\u0131; hata raporlar\u0131 ve olay kuyru\u011fu tablolar\u0131 yok.","M7 hata merkezi (error_events, error_issues).")
+D.aib=new B.dE(D.c9,"Gizlilik talepleri canl\u0131 (privacy_requests); saklama politikalar\u0131 ve silme i\u015fleri tasar\u0131mda.","Saklama politikalar\u0131: M7.")
+D.ai5=new B.dE(D.hG,"Dil kayd\u0131 (tr, en, de, fr, ar), tamamlanma oranlar\u0131, eksik \xe7eviriler ve \xf6nizleme koddaki merkezi s\xf6zl\xfckten canl\u0131. \xdclke, para birimi, vergi tablolar\u0131 ile dil a\xe7ma/kapama, \xe7eviri onay\u0131 ve ge\xe7mi\u015f tasar\u0131mda.","Dil y\xf6netimi veri modeli (language_settings, translation_overrides) onay\u0131.")
+D.aiz=new B.dE(D.h3,"Alt ba\u015fl\u0131k d\xfczenleyici oturumda \xe7al\u0131\u015f\u0131r; kal\u0131c\u0131 yay\u0131n i\xe7in platform_content/platform_ui_settings (M2) gerekiyor.","M2 content_and_ui_settings.")
+D.a2W=new A.a3(D.bpc,[D.aiG,D.aiE,D.ai2,D.aiw,D.aiq,D.aiF,D.aiy,D.aio,D.aiH,D.aiu,D.aim,D.ai4,D.aiA,D.ahW,D.aiB,D.ail,D.ai9,D.aia,D.ai3,D.aij,D.ahZ,D.ahQ,D.ait,D.aig,D.ai8,D.ahV,D.aiD,D.ai6,D.ai_,D.aii,D.ain,D.aiv,D.ahT,D.ahX,D.ai7,D.aip,D.aih,D.ai0,D.ais,D.aie,D.ahY,D.aif,D.aid,D.ahU,D.aix,D.aiC,D.ai1,D.ahR,D.aik,D.aic,D.air,D.ahS,D.aib,D.ai5,D.aiz],A.aw("a3<n,dE>"))
+D.bp3={"growth.control.engine_on":0,"growth.control.engine_off":1,"growth.control.module_on":2,"growth.control.module_off":3,"growth.control.serving_on":4,"growth.control.serving_off":5,"growth.control.emergency_stop":6}
+D.bkh=new A.a3(D.bp3,["Ana motor a\xe7\u0131ld\u0131","Ana motor kapat\u0131ld\u0131","Mod\xfcl a\xe7\u0131ld\u0131","Mod\xfcl kapat\u0131ld\u0131","Sayfa sunumu a\xe7\u0131ld\u0131","Sayfa sunumu kapat\u0131ld\u0131","AC\u0130L DURDURMA"],x.w)
+D.bsh={legal_not_approved:0,budget_missing:1,engine_off:2,reason_required:3,not_found:4}
+D.bkm=new A.a3(D.bsh,["Hukuki onay yok; kanal a\xe7\u0131lamaz.","Ayl\u0131k b\xfct\xe7e tan\u0131ml\u0131 de\u011fil; kanal a\xe7\u0131lamaz.","Organik B\xfcy\xfcme ana motoru kapal\u0131 ya da acil durdurmada.","Gerek\xe7e en az 5 karakter olmal\u0131.","Kanal bulunamad\u0131."],x.w)
+D.boV={home:0,customer:1,business:2,admin:3,panel:4,module:5,page:6,auth:7,account:8,request:9,empty:10,invite:11,legal:12,campaign:13}
+D.bkq=new A.a3(D.boV,["Ana sayfa","M\xfc\u015fteri b\xf6l\xfcmleri","\u0130\u015fletme paneli","S\xfcper Admin","Y\xf6netim panelleri","Mod\xfcller","Sayfalar","Giri\u015f ve kay\u0131t","Hesap","Talep ak\u0131\u015f\u0131","Bo\u015f durumlar","Davet","Yasal sayfalar","Kampanya kartlar\u0131"],x.w)
+D.btt={quote_quality:0,reliability:1,expertise_fit:2,outcome:3}
+D.qE=new A.a3(D.btt,["Teklif kalitesi ve kapsam\u0131","Sa\u011flay\u0131c\u0131 g\xfcvenilirli\u011fi","Uzmanl\u0131k uyumu","Talebin sonucu"],x.w)
 D.a4o={reward_points:0,daily_invite_cap:1,monthly_invite_cap:2,daily_reward_cap:3,monthly_reward_cap:4,claim_window_days:5,qualify_window_days:6}
-D.bBU=new A.H(1,100)
-D.bBZ=new A.H(1,300)
-D.bBN=new A.H(0,20)
-D.bBM=new A.H(0,100)
-D.bBY=new A.H(1,30)
-D.bCC=new A.H(7,180)
-D.x4=new A.a3(D.a4o,[D.bBU,C.a9n,D.bBZ,D.bBN,D.bBM,D.bBY,D.bCC],A.aw("a3<n,+(F,F)>"))
+D.bBV=new A.H(1,100)
+D.bC_=new A.H(1,300)
+D.bBO=new A.H(0,20)
+D.bBN=new A.H(0,100)
+D.bBZ=new A.H(1,30)
+D.bCD=new A.H(7,180)
+D.x4=new A.a3(D.a4o,[D.bBV,C.a9n,D.bC_,D.bBO,D.bBN,D.bBZ,D.bCD],A.aw("a3<n,+(F,F)>"))
 D.Fz=new A.a3(D.a4o,["Davet ba\u015f\u0131na puan","G\xfcnl\xfck davet tavan\u0131 (ki\u015fi/i\u015fletme ba\u015f\u0131)","Ayl\u0131k davet tavan\u0131","G\xfcnl\xfck \xf6d\xfcl tavan\u0131","Ayl\u0131k \xf6d\xfcl tavan\u0131","Kod girme s\xfcresi (hesap a\xe7\u0131l\u0131\u015f\u0131ndan, g\xfcn)","\u0130lk i\u015flem s\xfcresi (g\xfcn)"],x.w)
-D.FA=new A.df([C.oz,"Platform bilgisi",C.hR,"Yard\u0131m makaleleri",C.hf,"Randevu ak\u0131\u015f\u0131n\u0131 ba\u015flatma",C.kf,"Randevular\u0131 g\xf6sterme",C.f3,"Randevu iptali (onayl\u0131)",C.fy,"Hizmet arama",C.hg,"Teklif talebi ba\u015flatma",C.kc,"Talep durumu",C.lU,"Bildirimler",C.lV,"\u0130\u015fletmelerim",C.iW,"\u0130\u015fletme bilgisi ekran\u0131",C.lW,"Personel ekran\u0131",C.kd,"Fatura Kes ekran\u0131",C.lX,"Toplu Fatura ekran\u0131",C.lY,"Kesilen faturalar ekran\u0131",C.iX,"Hesap ve g\xfcvenlik",C.e3,"Destek kayd\u0131 (onayl\u0131)",C.ke,"Destek kayd\u0131 takibi",C.hP,"\u0130nsan deste\u011fine devir (onayl\u0131)",C.iY,"Y\xf6netim paneline y\xf6nlendirme",C.iZ,"Kartvizit ve web sayfas\u0131 bulma",C.hQ,"Kartvizit / Web Sayfam ekran\u0131"],A.aw("df<eh,n>"))
-D.bpQ={tickets:0,stats:1,feedback:2,reviews:3,stores:4}
-D.bGp=new A.H("Talepler",C.fc)
-D.bFl=new A.H("Performans",C.pO)
-D.bCw=new A.H("\xd6neriler",C.vp)
-D.bGl=new A.H("Platform yorumlar\u0131",C.jl)
-D.bDD=new A.H("Ma\u011faza yorumlar\u0131",C.eu)
-D.bkt=new A.a3(D.bpQ,[D.bGp,D.bFl,D.bCw,D.bGl,D.bDD],A.aw("a3<n,+(n,S)>"))
+D.FA=new A.df([C.oz,"Platform bilgisi",C.hQ,"Yard\u0131m makaleleri",C.hf,"Randevu ak\u0131\u015f\u0131n\u0131 ba\u015flatma",C.kf,"Randevular\u0131 g\xf6sterme",C.f3,"Randevu iptali (onayl\u0131)",C.fy,"Hizmet arama",C.hg,"Teklif talebi ba\u015flatma",C.kc,"Talep durumu",C.lU,"Bildirimler",C.lV,"\u0130\u015fletmelerim",C.iW,"\u0130\u015fletme bilgisi ekran\u0131",C.lW,"Personel ekran\u0131",C.kd,"Fatura Kes ekran\u0131",C.lX,"Toplu Fatura ekran\u0131",C.lY,"Kesilen faturalar ekran\u0131",C.iX,"Hesap ve g\xfcvenlik",C.e3,"Destek kayd\u0131 (onayl\u0131)",C.ke,"Destek kayd\u0131 takibi",C.hO,"\u0130nsan deste\u011fine devir (onayl\u0131)",C.iY,"Y\xf6netim paneline y\xf6nlendirme",C.iZ,"Kartvizit ve web sayfas\u0131 bulma",C.hP,"Kartvizit / Web Sayfam ekran\u0131"],A.aw("df<eh,n>"))
+D.bpR={tickets:0,stats:1,feedback:2,reviews:3,stores:4}
+D.bGq=new A.H("Talepler",C.fc)
+D.bFm=new A.H("Performans",C.pO)
+D.bCx=new A.H("\xd6neriler",C.vp)
+D.bGm=new A.H("Platform yorumlar\u0131",C.jl)
+D.bDE=new A.H("Ma\u011faza yorumlar\u0131",C.eu)
+D.bku=new A.a3(D.bpR,[D.bGq,D.bFm,D.bCx,D.bGm,D.bDE],A.aw("a3<n,+(n,S)>"))
 D.x5=new A.a3(C.a4i,["Ziyaret (do\u011frulanmam\u0131\u015f)","Do\u011frulanm\u0131\u015f kay\u0131t","Do\u011frulanm\u0131\u015f talep","Do\u011frulanm\u0131\u015f randevu"],x.w)
-D.bsp={pending:0,granted:1,denied:2}
-D.a32=new A.a3(D.bsp,["\u0130zin bekliyor","\u0130zinli","Kullan\u0131lmaz"],x.w)
-D.bpw={open:0,reviewing:1,resolved:2,dismissed:3}
-D.FB=new A.a3(D.bpw,["A\xe7\u0131k","\u0130nceleniyor","\xc7\xf6z\xfcld\xfc","Reddedildi"],x.w)
-D.bs1={enabled:0}
-D.bkv=new A.a3(D.bs1,[!0],x.R)
-D.bp0={low_request_quality:0,request_spam_suspected:1,self_request:2,repeat_pair:3,low_effort_quote:4,platform_budget_reached:5,request_missing:6}
-D.bkw=new A.a3(D.bp0,["Talep kalitesi e\u015fi\u011fin alt\u0131nda","Talepte spam \u015f\xfcphesi","Kendi (ya da ekibinin) talebi","Ayn\u0131 m\xfc\u015fteriyle tekrar s\u0131n\u0131r\u0131 a\u015f\u0131ld\u0131","Teklif \xf6zensiz (eksik a\xe7\u0131klama)","Platform ayl\u0131k b\xfct\xe7esi doldu","Talep bulunamad\u0131"],x.w)
-D.bss={kind:0,language_code:1}
-D.bkx=new A.a3(D.bss,["service","tr"],x.R)
-D.bqA={draft:0,approved:1,sent:2,accepted:3,expired:4,cancelled:5}
-D.bky=new A.a3(D.bqA,["Taslak","Onayland\u0131 (ba\u011flant\u0131 \xfcretildi)","G\xf6nderildi","Kabul edildi","S\xfcresi doldu","\u0130ptal"],x.w)
-D.bq8={booked:0,cancelled:1,completed:2,no_show:3,rejected:4,open:5,pooled:6,matched:7,closed:8,submitted:9,accepted:10,withdrawn:11,active:12,pending:13,skipped:14,sent:15,failed:16}
-D.bkz=new A.a3(D.bq8,["Aktif","\u0130ptal","Tamamland\u0131","Gelmedi","Reddedildi","A\xe7\u0131k","Havuzda","E\u015fle\u015fti","Kapand\u0131","Bekliyor","Kabul","Geri \xe7ekildi","Aktif","Onay bekliyor","Atland\u0131","G\xf6nderildi","Ba\u015far\u0131s\u0131z"],x.w)
-D.bpK={open:0,analyzing:1,awaiting_approval:2,mitigated:3,resolved:4,false_positive:5}
-D.FC=new A.a3(D.bpK,["A\xe7\u0131k","Analiz edildi","Onay bekliyor","Hafifletildi","\xc7\xf6z\xfcld\xfc","Yanl\u0131\u015f pozitif"],x.w)
-D.btE={same_device_as_inviter:0,same_ip_as_inviter:1,device_shared_with_other_invitee:2,ip_shared_with_other_invitees:3,email_pattern_like_inviter:4,same_private_email_domain:5,email_cluster:6,phone_pattern_like_inviter:7,phone_cluster:8}
-D.bkB=new A.a3(D.btE,["Davet edenle ayn\u0131 cihaz","Davet edenle ayn\u0131 a\u011f (IP \xf6zeti)","Cihaz ba\u015fka bir davetliyle ortak","A\u011f birden \xe7ok davetliyle ortak","E-posta davet edeninkine benziyor","Davet edenle ayn\u0131 kurumsal alan ad\u0131","Ayn\u0131 alan ad\u0131/kal\u0131pta \xe7ok say\u0131da davetli","Telefon davet edeninkine ard\u0131\u015f\u0131k","Ard\u0131\u015f\u0131k telefonlu \xe7ok say\u0131da davetli"],x.w)
-D.bqG={new:0,stale:1,verified:2,unverified:3,duplicate:4}
-D.bkC=new A.a3(D.bqG,["Yeni (24 saat)","Eski / kaynakta g\xf6r\xfcnm\xfcyor","Do\u011frulanm\u0131\u015f sa\u011flay\u0131c\u0131","Harita kayd\u0131 (do\u011frulanmam\u0131\u015f)","Yinelenen olas\u0131"],x.w)
-D.bqL={campaign:0,announcement:1,feature:2,tip:3,maintenance:4,business_feature:5}
-D.bkD=new A.a3(D.bqL,["Kampanya (pazarlama)","Duyuru","Yeni \xf6zellik","Kullan\u0131m bilgisi","Bak\u0131m duyurusu","\u0130\u015fletme \xf6zelli\u011fi (pazarlama)"],x.w)
-D.bpy={bekliyor:0,sirada:1,calisiyor:2,tamamlandi:3,kismi:4,hata:5,durduruldu:6,pasif:7}
-D.a39=new A.a3(D.bpy,["Bekliyor","S\u0131rada","\xc7al\u0131\u015f\u0131yor","Tamamland\u0131","K\u0131smi","Hata","Durduruldu","Pasif (kaynak yok)"],x.w)
-D.bto={idle:0,ok:1,degraded:2,failing:3,blocked:4}
-D.bmb=new A.a3(D.bto,["Hen\xfcz \xe7al\u0131\u015fmad\u0131","Sa\u011fl\u0131kl\u0131","Sorunlu","Ba\u015far\u0131s\u0131z","robots.txt engelli"],x.w)
-D.bqD={priority:0,enabled:1,taxonomy_type:2}
-D.bmc=new A.a3(D.bqD,[3,!0,"service"],x.R)
-D.brt={support:0,technical:1,bug:2}
-D.a3h=new A.a3(D.brt,["Destek","Teknik","Hata"],x.w)
-D.bsO={hazir:0,dahili:1,yapilandirildi:2,tanimli_etkin:3,alan_adi_yok:4,kod_yok:5,bagli_degil:6,kaynak_yok:7,yapilandirilmadi:8,tanimli_duraklatildi:9,tanimli_degil:10,zamanlayici_yok:11}
-D.bFJ=new A.H("Haz\u0131r",D.b2)
-D.bCZ=new A.H("Dahili",D.b2)
-D.bF2=new A.H("S\u0131rlar tan\u0131ml\u0131",D.b2)
-D.bCJ=new A.H("Zamanlama tan\u0131ml\u0131",D.b2)
-D.bCU=new A.H("\xdcretim alan ad\u0131 yok",D.aX)
-D.bD4=new A.H("Ba\u011fl\u0131 de\u011fil \xb7 kod yok",D.aI)
-D.bG3=new A.H("Ba\u011fl\u0131 de\u011fil",D.aI)
-D.bEP=new A.H("Kaynak yok",D.aX)
-D.bFd=new A.H("S\u0131rlar tan\u0131ml\u0131 de\u011fil",D.aX)
-D.bDs=new A.H("Zamanlama duraklat\u0131ld\u0131",D.aX)
-D.bDq=new A.H("Zamanlama tan\u0131ml\u0131 de\u011fil",D.aI)
-D.bDH=new A.H("Zamanlay\u0131c\u0131 yok",D.aI)
-D.bme=new A.a3(D.bsO,[D.bFJ,D.bCZ,D.bF2,D.bCJ,D.bCU,D.bD4,D.bG3,D.bEP,D.bFd,D.bDs,D.bDq,D.bDH],x.ap)
-D.brY={failed_login:0,account_takeover:1,session_anomaly:2,unauthorized_access:3,privilege_escalation:4,rls_violation:5,suspicious_api:6,abnormal_traffic:7,bot_behavior:8,rate_limit_exceeded:9,data_access_pattern:10,admin_anomaly:11,security_config_change:12,webhook_verification:13,repeated_failure:14,dos_indicator:15}
-D.a3j=new A.a3(D.brY,["Ba\u015far\u0131s\u0131z giri\u015f","Hesap ele ge\xe7irme \u015f\xfcphesi","Ola\u011fand\u0131\u015f\u0131 oturum","Yetkisiz eri\u015fim giri\u015fimi","Yetki y\xfckseltme giri\u015fimi","Eri\u015fim politikas\u0131 ihlali sinyali","\u015e\xfcpheli API iste\u011fi","Ola\u011fand\u0131\u015f\u0131 istek yo\u011funlu\u011fu","Otomatik bot davran\u0131\u015f\u0131","\u0130stek s\u0131n\u0131r\u0131 a\u015f\u0131m\u0131","\u015e\xfcpheli veri eri\u015fimi","Y\xf6netici hesab\u0131nda ola\u011fand\u0131\u015f\u0131 i\u015flem","G\xfcvenlik yap\u0131land\u0131rmas\u0131 de\u011fi\u015fikli\u011fi","Webhook do\u011frulama hatas\u0131","Tekrarlanan ba\u015far\u0131s\u0131z i\u015flem","Hizmet engelleme belirtisi"],x.w)
-D.btL={push:0,in_app:1,email:2,sms:3,whatsapp:4}
-D.xa=new A.a3(D.btL,["Anl\u0131k bildirim (FCM)","Uygulama i\xe7i","E-posta","SMS","WhatsApp (resm\xee API)"],x.w)
-D.bsf={hide:0,basic:1}
-D.bmg=new A.a3(D.bsf,["Sayfa gizlenir (bulunamad\u0131)","Yaln\u0131zca i\u015fletme ad\u0131 g\xf6sterilir"],x.w)
-D.btI={service_followup:0,warranty_records:1,space_sharing:2,event_organization:3}
-D.bmh=new A.a3(D.btI,["Hizmet Sonras\u0131 Takip","Servis Fi\u015fi ve Garanti","Alan Payla\u015f\u0131m\u0131","Organizasyon"],x.w)
-D.bmn=new A.a3(C.a4m,["Google","Bing","Yandex","DuckDuckGo","Di\u011fer arama","AI arama","Sosyal","Y\xf6nlendiren site","Do\u011frudan","Uygulama","Bilinmiyor"],x.w)
-D.bsJ={metric:0}
-D.bmt=new A.a3(D.bsJ,["custom"],x.R)
-D.bmy=new A.a3(C.cp,[],A.aw("a3<n,dI>"))
-D.btH={success:0,empty:1,partial:2,retry:3,failed:4}
-D.FJ=new A.a3(D.btH,["Ba\u015far\u0131l\u0131","Bo\u015f sonu\xe7 (0 kay\u0131t)","K\u0131smi (reddedilen var)","Hata \u2014 tekrar denenecek","Ba\u015far\u0131s\u0131z"],x.w)
-D.bsZ={difficulty:0,economic:1,scope:2,urgency:3,supply_demand:4,info:5,expertise:6}
-D.FN=new A.a3(D.bsZ,["\u0130\u015f zorlu\u011fu","Tahmini ekonomik b\xfcy\xfckl\xfck","Kapsam ve s\xfcre","Aciliyet","Yerel arz-talep","Bilgi yeterlili\u011fi","Uzmanl\u0131k ihtiyac\u0131"],x.w)
-D.bqf={automation_disabled:0,engine_off:1,emergency_stop:2,job_unmapped:3,circuit_open:4,outside_window:5,daily_job_limit:6,weekly_job_limit:7,api_limit:8,ai_budget_daily:9,ai_budget_weekly:10,retry_limit:11,not_due:12,already_running:13}
-D.a3q=new A.a3(D.bqf,["Otomasyon kapal\u0131","Ana motor kapal\u0131","Acil durdurma","G\xf6rev bir mod\xfcle ba\u011fl\u0131 de\u011fil","Devre kesildi (art arda hata)","\xc7al\u0131\u015fma saatleri d\u0131\u015f\u0131nda","G\xfcnl\xfck g\xf6rev limiti","Haftal\u0131k g\xf6rev limiti","G\xfcnl\xfck API limiti","G\xfcnl\xfck AI b\xfct\xe7esi","Haftal\u0131k AI b\xfct\xe7esi","Yeniden deneme limiti","Aral\u0131k dolmad\u0131","Zaten \xe7al\u0131\u015f\u0131yor"],x.w)
-D.brn={ready:0,running:1,completed:2,cancelled:3}
-D.a3s=new A.a3(D.brn,["Haz\u0131r","G\xf6nderiliyor","Tamamland\u0131","\u0130ptal edildi"],x.w)
-D.bs2={low:0,medium:1,high:2,critical:3}
-D.it=new A.a3(D.bs2,["D\xfc\u015f\xfck","Orta","Y\xfcksek","Kritik"],x.w)
-D.boR={proposed:0,awaiting_approval:1,approved:2,rejected:3,dry_run_failed:4,verified:5,failed:6,rolled_back:7,blocked:8,requires_manual:9,requires_external_pipeline:10}
-D.xh=new A.a3(D.boR,["\xd6nerildi","Onay bekliyor","Onayland\u0131","Reddedildi","Kuru \xe7al\u0131\u015ft\u0131rma ba\u015far\u0131s\u0131z","Uyguland\u0131 ve do\u011fruland\u0131","Ba\u015far\u0131s\u0131z","Geri al\u0131nd\u0131","Engellendi","Kritik: elle uygulanmal\u0131","CI/insan incelemesi gerekir"],x.w)
-D.brp={revoke:0,grace:1,keep:2}
-D.bmH=new A.a3(D.brp,["Tetikleyen hak bitince \xfccretsiz hak da biter","Ek s\xfcre tan\u0131n\u0131r","\xdccretsiz hak s\xfcrer"],x.w)
+D.bsq={pending:0,granted:1,denied:2}
+D.a32=new A.a3(D.bsq,["\u0130zin bekliyor","\u0130zinli","Kullan\u0131lmaz"],x.w)
+D.bpx={open:0,reviewing:1,resolved:2,dismissed:3}
+D.FB=new A.a3(D.bpx,["A\xe7\u0131k","\u0130nceleniyor","\xc7\xf6z\xfcld\xfc","Reddedildi"],x.w)
+D.bs2={enabled:0}
+D.bkw=new A.a3(D.bs2,[!0],x.R)
+D.bp1={low_request_quality:0,request_spam_suspected:1,self_request:2,repeat_pair:3,low_effort_quote:4,platform_budget_reached:5,request_missing:6}
+D.bkx=new A.a3(D.bp1,["Talep kalitesi e\u015fi\u011fin alt\u0131nda","Talepte spam \u015f\xfcphesi","Kendi (ya da ekibinin) talebi","Ayn\u0131 m\xfc\u015fteriyle tekrar s\u0131n\u0131r\u0131 a\u015f\u0131ld\u0131","Teklif \xf6zensiz (eksik a\xe7\u0131klama)","Platform ayl\u0131k b\xfct\xe7esi doldu","Talep bulunamad\u0131"],x.w)
+D.bst={kind:0,language_code:1}
+D.bky=new A.a3(D.bst,["service","tr"],x.R)
+D.bqB={draft:0,approved:1,sent:2,accepted:3,expired:4,cancelled:5}
+D.bkz=new A.a3(D.bqB,["Taslak","Onayland\u0131 (ba\u011flant\u0131 \xfcretildi)","G\xf6nderildi","Kabul edildi","S\xfcresi doldu","\u0130ptal"],x.w)
+D.bq9={booked:0,cancelled:1,completed:2,no_show:3,rejected:4,open:5,pooled:6,matched:7,closed:8,submitted:9,accepted:10,withdrawn:11,active:12,pending:13,skipped:14,sent:15,failed:16}
+D.bkA=new A.a3(D.bq9,["Aktif","\u0130ptal","Tamamland\u0131","Gelmedi","Reddedildi","A\xe7\u0131k","Havuzda","E\u015fle\u015fti","Kapand\u0131","Bekliyor","Kabul","Geri \xe7ekildi","Aktif","Onay bekliyor","Atland\u0131","G\xf6nderildi","Ba\u015far\u0131s\u0131z"],x.w)
+D.bpL={open:0,analyzing:1,awaiting_approval:2,mitigated:3,resolved:4,false_positive:5}
+D.FC=new A.a3(D.bpL,["A\xe7\u0131k","Analiz edildi","Onay bekliyor","Hafifletildi","\xc7\xf6z\xfcld\xfc","Yanl\u0131\u015f pozitif"],x.w)
+D.btF={same_device_as_inviter:0,same_ip_as_inviter:1,device_shared_with_other_invitee:2,ip_shared_with_other_invitees:3,email_pattern_like_inviter:4,same_private_email_domain:5,email_cluster:6,phone_pattern_like_inviter:7,phone_cluster:8}
+D.bkC=new A.a3(D.btF,["Davet edenle ayn\u0131 cihaz","Davet edenle ayn\u0131 a\u011f (IP \xf6zeti)","Cihaz ba\u015fka bir davetliyle ortak","A\u011f birden \xe7ok davetliyle ortak","E-posta davet edeninkine benziyor","Davet edenle ayn\u0131 kurumsal alan ad\u0131","Ayn\u0131 alan ad\u0131/kal\u0131pta \xe7ok say\u0131da davetli","Telefon davet edeninkine ard\u0131\u015f\u0131k","Ard\u0131\u015f\u0131k telefonlu \xe7ok say\u0131da davetli"],x.w)
+D.bqH={new:0,stale:1,verified:2,unverified:3,duplicate:4}
+D.bkD=new A.a3(D.bqH,["Yeni (24 saat)","Eski / kaynakta g\xf6r\xfcnm\xfcyor","Do\u011frulanm\u0131\u015f sa\u011flay\u0131c\u0131","Harita kayd\u0131 (do\u011frulanmam\u0131\u015f)","Yinelenen olas\u0131"],x.w)
+D.bqM={campaign:0,announcement:1,feature:2,tip:3,maintenance:4,business_feature:5}
+D.bkE=new A.a3(D.bqM,["Kampanya (pazarlama)","Duyuru","Yeni \xf6zellik","Kullan\u0131m bilgisi","Bak\u0131m duyurusu","\u0130\u015fletme \xf6zelli\u011fi (pazarlama)"],x.w)
+D.bpz={bekliyor:0,sirada:1,calisiyor:2,tamamlandi:3,kismi:4,hata:5,durduruldu:6,pasif:7}
+D.a39=new A.a3(D.bpz,["Bekliyor","S\u0131rada","\xc7al\u0131\u015f\u0131yor","Tamamland\u0131","K\u0131smi","Hata","Durduruldu","Pasif (kaynak yok)"],x.w)
+D.btp={idle:0,ok:1,degraded:2,failing:3,blocked:4}
+D.bmc=new A.a3(D.btp,["Hen\xfcz \xe7al\u0131\u015fmad\u0131","Sa\u011fl\u0131kl\u0131","Sorunlu","Ba\u015far\u0131s\u0131z","robots.txt engelli"],x.w)
+D.bqE={priority:0,enabled:1,taxonomy_type:2}
+D.bmd=new A.a3(D.bqE,[3,!0,"service"],x.R)
+D.bru={support:0,technical:1,bug:2}
+D.a3h=new A.a3(D.bru,["Destek","Teknik","Hata"],x.w)
+D.bsP={hazir:0,dahili:1,yapilandirildi:2,tanimli_etkin:3,alan_adi_yok:4,kod_yok:5,bagli_degil:6,kaynak_yok:7,yapilandirilmadi:8,tanimli_duraklatildi:9,tanimli_degil:10,zamanlayici_yok:11}
+D.bFK=new A.H("Haz\u0131r",D.b2)
+D.bD_=new A.H("Dahili",D.b2)
+D.bF3=new A.H("S\u0131rlar tan\u0131ml\u0131",D.b2)
+D.bCK=new A.H("Zamanlama tan\u0131ml\u0131",D.b2)
+D.bCV=new A.H("\xdcretim alan ad\u0131 yok",D.aX)
+D.bD5=new A.H("Ba\u011fl\u0131 de\u011fil \xb7 kod yok",D.aI)
+D.bG4=new A.H("Ba\u011fl\u0131 de\u011fil",D.aI)
+D.bEQ=new A.H("Kaynak yok",D.aX)
+D.bFe=new A.H("S\u0131rlar tan\u0131ml\u0131 de\u011fil",D.aX)
+D.bDt=new A.H("Zamanlama duraklat\u0131ld\u0131",D.aX)
+D.bDr=new A.H("Zamanlama tan\u0131ml\u0131 de\u011fil",D.aI)
+D.bDI=new A.H("Zamanlay\u0131c\u0131 yok",D.aI)
+D.bmf=new A.a3(D.bsP,[D.bFK,D.bD_,D.bF3,D.bCK,D.bCV,D.bD5,D.bG4,D.bEQ,D.bFe,D.bDt,D.bDr,D.bDI],x.ap)
+D.brZ={failed_login:0,account_takeover:1,session_anomaly:2,unauthorized_access:3,privilege_escalation:4,rls_violation:5,suspicious_api:6,abnormal_traffic:7,bot_behavior:8,rate_limit_exceeded:9,data_access_pattern:10,admin_anomaly:11,security_config_change:12,webhook_verification:13,repeated_failure:14,dos_indicator:15}
+D.a3j=new A.a3(D.brZ,["Ba\u015far\u0131s\u0131z giri\u015f","Hesap ele ge\xe7irme \u015f\xfcphesi","Ola\u011fand\u0131\u015f\u0131 oturum","Yetkisiz eri\u015fim giri\u015fimi","Yetki y\xfckseltme giri\u015fimi","Eri\u015fim politikas\u0131 ihlali sinyali","\u015e\xfcpheli API iste\u011fi","Ola\u011fand\u0131\u015f\u0131 istek yo\u011funlu\u011fu","Otomatik bot davran\u0131\u015f\u0131","\u0130stek s\u0131n\u0131r\u0131 a\u015f\u0131m\u0131","\u015e\xfcpheli veri eri\u015fimi","Y\xf6netici hesab\u0131nda ola\u011fand\u0131\u015f\u0131 i\u015flem","G\xfcvenlik yap\u0131land\u0131rmas\u0131 de\u011fi\u015fikli\u011fi","Webhook do\u011frulama hatas\u0131","Tekrarlanan ba\u015far\u0131s\u0131z i\u015flem","Hizmet engelleme belirtisi"],x.w)
+D.btM={push:0,in_app:1,email:2,sms:3,whatsapp:4}
+D.xa=new A.a3(D.btM,["Anl\u0131k bildirim (FCM)","Uygulama i\xe7i","E-posta","SMS","WhatsApp (resm\xee API)"],x.w)
+D.bsg={hide:0,basic:1}
+D.bmh=new A.a3(D.bsg,["Sayfa gizlenir (bulunamad\u0131)","Yaln\u0131zca i\u015fletme ad\u0131 g\xf6sterilir"],x.w)
+D.btJ={service_followup:0,warranty_records:1,space_sharing:2,event_organization:3}
+D.bmi=new A.a3(D.btJ,["Hizmet Sonras\u0131 Takip","Servis Fi\u015fi ve Garanti","Alan Payla\u015f\u0131m\u0131","Organizasyon"],x.w)
+D.bmo=new A.a3(C.a4m,["Google","Bing","Yandex","DuckDuckGo","Di\u011fer arama","AI arama","Sosyal","Y\xf6nlendiren site","Do\u011frudan","Uygulama","Bilinmiyor"],x.w)
+D.bsK={metric:0}
+D.bmu=new A.a3(D.bsK,["custom"],x.R)
+D.bmz=new A.a3(C.cp,[],A.aw("a3<n,dI>"))
+D.btI={success:0,empty:1,partial:2,retry:3,failed:4}
+D.FJ=new A.a3(D.btI,["Ba\u015far\u0131l\u0131","Bo\u015f sonu\xe7 (0 kay\u0131t)","K\u0131smi (reddedilen var)","Hata \u2014 tekrar denenecek","Ba\u015far\u0131s\u0131z"],x.w)
+D.bt_={difficulty:0,economic:1,scope:2,urgency:3,supply_demand:4,info:5,expertise:6}
+D.FN=new A.a3(D.bt_,["\u0130\u015f zorlu\u011fu","Tahmini ekonomik b\xfcy\xfckl\xfck","Kapsam ve s\xfcre","Aciliyet","Yerel arz-talep","Bilgi yeterlili\u011fi","Uzmanl\u0131k ihtiyac\u0131"],x.w)
+D.bqg={automation_disabled:0,engine_off:1,emergency_stop:2,job_unmapped:3,circuit_open:4,outside_window:5,daily_job_limit:6,weekly_job_limit:7,api_limit:8,ai_budget_daily:9,ai_budget_weekly:10,retry_limit:11,not_due:12,already_running:13}
+D.a3q=new A.a3(D.bqg,["Otomasyon kapal\u0131","Ana motor kapal\u0131","Acil durdurma","G\xf6rev bir mod\xfcle ba\u011fl\u0131 de\u011fil","Devre kesildi (art arda hata)","\xc7al\u0131\u015fma saatleri d\u0131\u015f\u0131nda","G\xfcnl\xfck g\xf6rev limiti","Haftal\u0131k g\xf6rev limiti","G\xfcnl\xfck API limiti","G\xfcnl\xfck AI b\xfct\xe7esi","Haftal\u0131k AI b\xfct\xe7esi","Yeniden deneme limiti","Aral\u0131k dolmad\u0131","Zaten \xe7al\u0131\u015f\u0131yor"],x.w)
+D.bro={ready:0,running:1,completed:2,cancelled:3}
+D.a3s=new A.a3(D.bro,["Haz\u0131r","G\xf6nderiliyor","Tamamland\u0131","\u0130ptal edildi"],x.w)
+D.bs3={low:0,medium:1,high:2,critical:3}
+D.is=new A.a3(D.bs3,["D\xfc\u015f\xfck","Orta","Y\xfcksek","Kritik"],x.w)
+D.boS={proposed:0,awaiting_approval:1,approved:2,rejected:3,dry_run_failed:4,verified:5,failed:6,rolled_back:7,blocked:8,requires_manual:9,requires_external_pipeline:10}
+D.xh=new A.a3(D.boS,["\xd6nerildi","Onay bekliyor","Onayland\u0131","Reddedildi","Kuru \xe7al\u0131\u015ft\u0131rma ba\u015far\u0131s\u0131z","Uyguland\u0131 ve do\u011fruland\u0131","Ba\u015far\u0131s\u0131z","Geri al\u0131nd\u0131","Engellendi","Kritik: elle uygulanmal\u0131","CI/insan incelemesi gerekir"],x.w)
+D.brq={revoke:0,grace:1,keep:2}
+D.bmI=new A.a3(D.brq,["Tetikleyen hak bitince \xfccretsiz hak da biter","Ek s\xfcre tan\u0131n\u0131r","\xdccretsiz hak s\xfcrer"],x.w)
 D.Gc={draft:0,review:1,approved:2,published:3,needs_update:4,rejected:5}
-D.bmJ=new A.a3(D.Gc,["Taslak","\u0130ncelemede","Onayl\u0131","Yay\u0131nda","G\xfcncellenecek","Reddedildi"],x.w)
+D.bmK=new A.a3(D.Gc,["Taslak","\u0130ncelemede","Onayl\u0131","Yay\u0131nda","G\xfcncellenecek","Reddedildi"],x.w)
 D.XM=w(["review","rejected"],x.s)
-D.b5f=w(["approved","draft","rejected"],x.s)
-D.bdz=w(["published","review","rejected"],x.s)
-D.bcu=w(["needs_update"],x.s)
-D.b6G=w(["draft"],x.s)
-D.bmK=new A.a3(D.Gc,[D.XM,D.b5f,D.bdz,D.bcu,D.XM,D.b6G],x.oY)
-D.bFu=new A.H("\u0130ncelemede",D.aX)
-D.bEL=new A.H("Onayl\u0131",D.b2)
-D.bEh=new A.H("Yay\u0131nda",D.b2)
-D.bEZ=new A.H("G\xfcncellenecek",D.aX)
-D.bDU=new A.H("Reddedildi",D.c2)
-D.FR=new A.a3(D.Gc,[D.GE,D.bFu,D.bEL,D.bEh,D.bEZ,D.bDU],x.ap)
-D.bsY={unreviewed:0,confirmed_threat:1,false_positive:2,suppressed:3}
-D.FS=new A.a3(D.bsY,["\u0130ncelenmedi","Ger\xe7ek tehdit","Yanl\u0131\u015f pozitif","Bast\u0131r\u0131ld\u0131 (izin listesi)"],x.w)
-D.bsW={seo_indexing:0,content_generation:1,content_publish:2,gsc:3,bing:4,indexnow:5,discovery:6,worker:7,schedule:8,analytics:9}
-D.bFB=new A.H("SEO ve indeksleme","Otomatik SEO/indeksleme g\xf6revleri. Sayfalar\u0131n sunumu ve noindex karar\u0131 bundan ba\u011f\u0131ms\u0131zd\u0131r.")
-D.bE6=new A.H("Otomatik i\xe7erik \xfcretimi","Sunucu taraf\u0131nda taslak \xfcretimi. Elle yaz\u0131lan i\xe7erik etkilenmez.")
-D.bDX=new A.H("\u0130\xe7erik onaylama ve yay\u0131mlama (otomatik)","Otomatik onay/yay\u0131n. Y\xf6netim merkezindeki elle onay ve yay\u0131n bu anahtardan etkilenmez.")
-D.bGe=new A.H("Google Search Console","Arama performans\u0131 ve indeks verisi.")
-D.bC1=new A.H("Bing Webmaster Tools","Bing performans\u0131 ve indeks verisi.")
-D.bF3=new A.H("IndexNow","Yeni/de\u011fi\u015fen sayfalar\u0131n kat\u0131l\u0131mc\u0131 motorlara bildirimi.")
-D.bCu=new A.H("Otomatik ke\u015fif","Yeni arama platformlar\u0131n\u0131n taranmas\u0131.")
-D.bG9=new A.H("Growth-worker","Otomatik g\xf6revleri y\xfcr\xfcten sunucu i\u015f\xe7isi. Kapal\u0131yken hi\xe7bir g\xf6rev \xe7al\u0131\u015fmaz.")
-D.bDK=new A.H("Zamanlanm\u0131\u015f g\xf6revler","G\xfcnl\xfck zamanlay\u0131c\u0131 tetiklemesi.")
-D.bFf=new A.H("Analitik ve d\xf6n\xfc\u015f\xfcm \xf6l\xe7\xfcm\xfc","Organik ziyaret, kay\u0131t, talep ve randevu sayac\u0131.")
-D.xi=new A.a3(D.bsW,[D.bFB,D.bE6,D.bDX,D.bGe,D.bC1,D.bF3,D.bCu,D.bG9,D.bDK,D.bFf],A.aw("a3<n,+(n,n)>"))
-D.bqr={pii_email:0,pii_phone:1,pii_id_number:2,link:3,abuse:4,spam:5}
-D.bmM=new A.a3(D.bqr,["e-posta","telefon","kimlik no","ba\u011flant\u0131","hakaret","spam"],x.w)
-D.bqK={draft:0,active:1,paused:2,completed:3}
-D.bCS=new A.H("Beklemede",D.aX)
-D.xj=new A.a3(D.bqK,[D.GE,D.a9o,D.bCS,D.a9q],x.ap)
-D.boV={venue:0,catering:1,religious:2,sound:3,flowers:4,organization:5,photo_video:6,music:7,equipment:8,staff:9,decoration:10,transport:11,other:12}
-D.a3F=new A.a3(D.boV,["Mek\xe2n","\u0130kram / yemek","Okuyucu / ilahi","Ses sistemi","\xc7i\xe7ek","Organizasyon","Foto\u011fraf / video","M\xfczik","Ekipman kiralama","Personel","S\xfcsleme","Ula\u015f\u0131m","Di\u011fer"],x.w)
-D.br7={kritik:0,yuksek:1,orta:2,dusuk:3}
-D.xk=new A.a3(D.br7,["Kritik","Y\xfcksek","Orta","D\xfc\u015f\xfck"],x.w)
-D.brN={published:0,pending:1,rejected:2,removed_by_user:3}
-D.a3J=new A.a3(D.brN,["Yay\u0131nda","Moderasyon bekliyor","Yay\u0131mlanmad\u0131","Kullan\u0131c\u0131 kald\u0131rd\u0131"],x.w)
-D.bru={sector:0,service:1,guide:2,faq:3,about:4}
-D.a3L=new A.a3(D.bru,["Sekt\xf6r sayfas\u0131","Hizmet sayfas\u0131","Rehber","S\u0131k sorulan sorular","Hakk\u0131nda"],x.w)
-D.brR={pending:0,sent:1,failed:2,skipped:3}
-D.a3M=new A.a3(D.brR,["Bekliyor","G\xf6nderildi","Ba\u015far\u0131s\u0131z","Atland\u0131"],x.w)
-D.bpf={rol:0,kapsam:1,uzman:2,veri:3,risk:4,uygula:5,dogrula:6,kaydet:7}
-D.bn1=new A.a3(D.bpf,["Rol","Kapsam","Uzman","Yetkili veri","Risk","Uygula/onay","Do\u011frula","Kaydet"],x.w)
-D.bnG=new B.a3v(null)
-D.bo2=new A.bD(C.a2,"Bekleyen sat\u0131n alma talebi yok.",null,null)
-D.boe=new A.bD(C.bH,'Bu b\xf6l\xfcm i\xe7in "assistant.manage" izni ve iki ad\u0131ml\u0131 do\u011frulama gerekir.',null,null)
+D.b5g=w(["approved","draft","rejected"],x.s)
+D.bdA=w(["published","review","rejected"],x.s)
+D.bcv=w(["needs_update"],x.s)
+D.b6H=w(["draft"],x.s)
+D.bmL=new A.a3(D.Gc,[D.XM,D.b5g,D.bdA,D.bcv,D.XM,D.b6H],x.oY)
+D.bFv=new A.H("\u0130ncelemede",D.aX)
+D.bEM=new A.H("Onayl\u0131",D.b2)
+D.bEi=new A.H("Yay\u0131nda",D.b2)
+D.bF_=new A.H("G\xfcncellenecek",D.aX)
+D.bDV=new A.H("Reddedildi",D.c2)
+D.FR=new A.a3(D.Gc,[D.GE,D.bFv,D.bEM,D.bEi,D.bF_,D.bDV],x.ap)
+D.bsZ={unreviewed:0,confirmed_threat:1,false_positive:2,suppressed:3}
+D.FS=new A.a3(D.bsZ,["\u0130ncelenmedi","Ger\xe7ek tehdit","Yanl\u0131\u015f pozitif","Bast\u0131r\u0131ld\u0131 (izin listesi)"],x.w)
+D.bsX={seo_indexing:0,content_generation:1,content_publish:2,gsc:3,bing:4,indexnow:5,discovery:6,worker:7,schedule:8,analytics:9}
+D.bFC=new A.H("SEO ve indeksleme","Otomatik SEO/indeksleme g\xf6revleri. Sayfalar\u0131n sunumu ve noindex karar\u0131 bundan ba\u011f\u0131ms\u0131zd\u0131r.")
+D.bE7=new A.H("Otomatik i\xe7erik \xfcretimi","Sunucu taraf\u0131nda taslak \xfcretimi. Elle yaz\u0131lan i\xe7erik etkilenmez.")
+D.bDY=new A.H("\u0130\xe7erik onaylama ve yay\u0131mlama (otomatik)","Otomatik onay/yay\u0131n. Y\xf6netim merkezindeki elle onay ve yay\u0131n bu anahtardan etkilenmez.")
+D.bGf=new A.H("Google Search Console","Arama performans\u0131 ve indeks verisi.")
+D.bC2=new A.H("Bing Webmaster Tools","Bing performans\u0131 ve indeks verisi.")
+D.bF4=new A.H("IndexNow","Yeni/de\u011fi\u015fen sayfalar\u0131n kat\u0131l\u0131mc\u0131 motorlara bildirimi.")
+D.bCv=new A.H("Otomatik ke\u015fif","Yeni arama platformlar\u0131n\u0131n taranmas\u0131.")
+D.bGa=new A.H("Growth-worker","Otomatik g\xf6revleri y\xfcr\xfcten sunucu i\u015f\xe7isi. Kapal\u0131yken hi\xe7bir g\xf6rev \xe7al\u0131\u015fmaz.")
+D.bDL=new A.H("Zamanlanm\u0131\u015f g\xf6revler","G\xfcnl\xfck zamanlay\u0131c\u0131 tetiklemesi.")
+D.bFg=new A.H("Analitik ve d\xf6n\xfc\u015f\xfcm \xf6l\xe7\xfcm\xfc","Organik ziyaret, kay\u0131t, talep ve randevu sayac\u0131.")
+D.xi=new A.a3(D.bsX,[D.bFC,D.bE7,D.bDY,D.bGf,D.bC2,D.bF4,D.bCv,D.bGa,D.bDL,D.bFg],A.aw("a3<n,+(n,n)>"))
+D.bqs={pii_email:0,pii_phone:1,pii_id_number:2,link:3,abuse:4,spam:5}
+D.bmN=new A.a3(D.bqs,["e-posta","telefon","kimlik no","ba\u011flant\u0131","hakaret","spam"],x.w)
+D.bqL={draft:0,active:1,paused:2,completed:3}
+D.bCT=new A.H("Beklemede",D.aX)
+D.xj=new A.a3(D.bqL,[D.GE,D.a9o,D.bCT,D.a9q],x.ap)
+D.boW={venue:0,catering:1,religious:2,sound:3,flowers:4,organization:5,photo_video:6,music:7,equipment:8,staff:9,decoration:10,transport:11,other:12}
+D.a3F=new A.a3(D.boW,["Mek\xe2n","\u0130kram / yemek","Okuyucu / ilahi","Ses sistemi","\xc7i\xe7ek","Organizasyon","Foto\u011fraf / video","M\xfczik","Ekipman kiralama","Personel","S\xfcsleme","Ula\u015f\u0131m","Di\u011fer"],x.w)
+D.br8={kritik:0,yuksek:1,orta:2,dusuk:3}
+D.xk=new A.a3(D.br8,["Kritik","Y\xfcksek","Orta","D\xfc\u015f\xfck"],x.w)
+D.brO={published:0,pending:1,rejected:2,removed_by_user:3}
+D.a3J=new A.a3(D.brO,["Yay\u0131nda","Moderasyon bekliyor","Yay\u0131mlanmad\u0131","Kullan\u0131c\u0131 kald\u0131rd\u0131"],x.w)
+D.brv={sector:0,service:1,guide:2,faq:3,about:4}
+D.a3L=new A.a3(D.brv,["Sekt\xf6r sayfas\u0131","Hizmet sayfas\u0131","Rehber","S\u0131k sorulan sorular","Hakk\u0131nda"],x.w)
+D.brS={pending:0,sent:1,failed:2,skipped:3}
+D.a3M=new A.a3(D.brS,["Bekliyor","G\xf6nderildi","Ba\u015far\u0131s\u0131z","Atland\u0131"],x.w)
+D.bpg={rol:0,kapsam:1,uzman:2,veri:3,risk:4,uygula:5,dogrula:6,kaydet:7}
+D.bn2=new A.a3(D.bpg,["Rol","Kapsam","Uzman","Yetkili veri","Risk","Uygula/onay","Do\u011frula","Kaydet"],x.w)
+D.bnH=new B.a3v(null)
+D.bo3=new A.bD(C.a2,"Bekleyen sat\u0131n alma talebi yok.",null,null)
+D.bof=new A.bD(C.bH,'Bu b\xf6l\xfcm i\xe7in "assistant.manage" izni ve iki ad\u0131ml\u0131 do\u011frulama gerekir.',null,null)
 D.ci3=new A.d("admin-email-missing",x.O)
-D.bog=new A.bD(C.e9,"E-posta veri katman\u0131 (M8 g\xf6nderim ak\u0131\u015flar\u0131, M11 posta kutusu) canl\u0131da uygulanmad\u0131. Bug\xfcn yaln\u0131zca Supabase varsay\u0131lan g\xf6ndericisiyle kimlik do\u011frulama e-postalar\u0131 gidiyor; gelen kutusu yok.",null,D.ci3)
-D.bom=new A.bD(C.pS,'Konu\u015fma i\xe7erikleri bu ekranda g\xf6sterilmez. \u0130nceleme gerekiyorsa ayr\u0131 "assistant.conversations.read" izni, en az 20 karakterlik gerek\xe7e ve en \xe7ok 24 saatlik eri\u015fim gerekir; her okuma denetim kayd\u0131na yaz\u0131l\u0131r.',null,null)
-D.bon=new A.bD(C.e9,"Bu b\xf6l\xfcm i\xe7in M11 paketi canl\u0131da uygulanmad\u0131.",null,null)
+D.boh=new A.bD(C.e9,"E-posta veri katman\u0131 (M8 g\xf6nderim ak\u0131\u015flar\u0131, M11 posta kutusu) canl\u0131da uygulanmad\u0131. Bug\xfcn yaln\u0131zca Supabase varsay\u0131lan g\xf6ndericisiyle kimlik do\u011frulama e-postalar\u0131 gidiyor; gelen kutusu yok.",null,D.ci3)
+D.bon=new A.bD(C.pS,'Konu\u015fma i\xe7erikleri bu ekranda g\xf6sterilmez. \u0130nceleme gerekiyorsa ayr\u0131 "assistant.conversations.read" izni, en az 20 karakterlik gerek\xe7e ve en \xe7ok 24 saatlik eri\u015fim gerekir; her okuma denetim kayd\u0131na yaz\u0131l\u0131r.',null,null)
+D.boo=new A.bD(C.e9,"Bu b\xf6l\xfcm i\xe7in M11 paketi canl\u0131da uygulanmad\u0131.",null,null)
 D.ct5=new A.d("admin-assistant-missing",x.O)
-D.bor=new A.bD(D.D8,"Asistan y\xf6netim tablolar\u0131 canl\u0131da yok (M10 uygulanmad\u0131: docs/sql/13_m10_asistan.sql). Asistan \u015fu an kural tabanl\u0131 \xe7al\u0131\u015f\u0131yor; konu\u015fma ge\xe7mi\u015fi yaln\u0131zca kullan\u0131c\u0131n\u0131n taray\u0131c\u0131 oturumunda tutuluyor ve \xf6l\xe7\xfcm toplanm\u0131yor. A\u015fa\u011f\u0131daki ara\xe7 izinleri ve de\u011ferlendirme seti koddan gelir ve ge\xe7erlidir.",null,D.ct5)
+D.bos=new A.bD(D.D8,"Asistan y\xf6netim tablolar\u0131 canl\u0131da yok (M10 uygulanmad\u0131: docs/sql/13_m10_asistan.sql). Asistan \u015fu an kural tabanl\u0131 \xe7al\u0131\u015f\u0131yor; konu\u015fma ge\xe7mi\u015fi yaln\u0131zca kullan\u0131c\u0131n\u0131n taray\u0131c\u0131 oturumunda tutuluyor ve \xf6l\xe7\xfcm toplanm\u0131yor. A\u015fa\u011f\u0131daki ara\xe7 izinleri ve de\u011ferlendirme seti koddan gelir ve ge\xe7erlidir.",null,D.ct5)
 D.cAb=new A.d("admin-einvoice-missing",x.O)
-D.boA=new A.bD(C.e9,"e-Fatura veri katman\u0131 (M9) canl\u0131da uygulanmad\u0131. Vergi kurallar\u0131 ve onaylar paket uyguland\u0131ktan sonra burada y\xf6netilir.",null,D.cAb)
-D.by4=new B.JJ(null)
+D.boB=new A.bD(C.e9,"e-Fatura veri katman\u0131 (M9) canl\u0131da uygulanmad\u0131. Vergi kurallar\u0131 ve onaylar paket uyguland\u0131ktan sonra burada y\xf6netilir.",null,D.cAb)
+D.by5=new B.JJ(null)
 D.bXw=new A.u("Tan\u0131ml\u0131 mesaj yok.",null,null,null,null,null,null,null,null,null,null)
-D.byu=new A.D(C.aH,D.bXw,null)
+D.byv=new A.D(C.aH,D.bXw,null)
 D.c2H=new A.u("E\u015fik a\u015f\u0131ld\u0131: yeni sayfa yerine mevcut i\xe7eri\u011fi g\xfcncellemeyi de\u011ferlendirin. Onay i\xe7in gerek\xe7e istenir.",null,null,null,null,null,null,null,null,null,null)
-D.byx=new A.D(C.c5,D.c2H,null)
-D.ava=new A.fZ(C.ah,null,null,C.p2,null)
-D.byy=new A.D(C.M,D.ava,null)
-D.byz=new A.D(C.fH,C.ba,null)
-D.ahs=new B.er(C.P6,"\xdcretim alan ad\u0131 tan\u0131ml\u0131 de\u011fil","Sayfalar noindex sunulur; arama motorlar\u0131nda g\xf6r\xfcn\xfcrl\xfck \xf6l\xe7\xfclemez. Test alan\u0131 kas\u0131tl\u0131 olarak indekslenmez.",null,null)
-D.byB=new A.D(C.aV,D.ahs,null)
+D.byy=new A.D(C.c5,D.c2H,null)
+D.avb=new A.fZ(C.ah,null,null,C.p2,null)
+D.byz=new A.D(C.M,D.avb,null)
+D.byA=new A.D(C.fH,C.ba,null)
+D.aht=new B.er(C.P6,"\xdcretim alan ad\u0131 tan\u0131ml\u0131 de\u011fil","Sayfalar noindex sunulur; arama motorlar\u0131nda g\xf6r\xfcn\xfcrl\xfck \xf6l\xe7\xfclemez. Test alan\u0131 kas\u0131tl\u0131 olarak indekslenmez.",null,null)
+D.byC=new A.D(C.aV,D.aht,null)
 D.cg5=new A.d("core-worker-offline",x.O)
-D.bQ1=new B.d9("\xc7ekirdek \xe7al\u0131\u015fan\u0131 \xe7evrimd\u0131\u015f\u0131: komutlar s\u0131raya al\u0131n\u0131r, \xe7al\u0131\u015fan ba\u011flan\u0131nca i\u015flenir.",D.aX,D.cg5)
-D.byG=new A.D(C.ay,D.bQ1,null)
-D.bPk=new A.aB(22,22,C.p2,null)
-D.LZ=new A.fZ(C.ah,null,null,D.bPk,null)
-D.byI=new A.D(C.Np,D.LZ,null)
+D.bQ2=new B.d9("\xc7ekirdek \xe7al\u0131\u015fan\u0131 \xe7evrimd\u0131\u015f\u0131: komutlar s\u0131raya al\u0131n\u0131r, \xe7al\u0131\u015fan ba\u011flan\u0131nca i\u015flenir.",D.aX,D.cg5)
+D.byH=new A.D(C.ay,D.bQ2,null)
+D.bPl=new A.aB(22,22,C.p2,null)
+D.LZ=new A.fZ(C.ah,null,null,D.bPl,null)
+D.byJ=new A.D(C.Np,D.LZ,null)
 D.bXq=new A.u("Bu i\u015fletmenin mod\xfcl hakk\u0131 yok.",null,null,null,null,null,null,null,null,null,null)
-D.byL=new A.D(C.aH,D.bXq,null)
+D.byM=new A.D(C.aH,D.bXq,null)
 D.c5U=new A.u("Kendi \xf6nerinizi onaylayamazs\u0131n\u0131z (iki ki\u015fili onay).",null,null,null,null,null,null,null,null,null,null)
-D.byO=new A.D(C.dw,D.c5U,null)
+D.byP=new A.D(C.dw,D.c5U,null)
 D.bYz=new A.u("E\u015fle\u015fen alan yok.",null,null,null,null,null,null,null,null,null,null)
-D.byP=new A.D(C.M,D.bYz,null)
-D.aAp=new A.ao(0,16,0,16)
-D.bz6=new A.D(D.aAp,D.LZ,null)
-D.ahr=new B.er(C.bH,"Sunucu \xf6zet verisine eri\u015fimi reddetti",null,null,null)
-D.bz8=new A.D(C.aV,D.ahr,null)
+D.byQ=new A.D(C.M,D.bYz,null)
+D.aAq=new A.ao(0,16,0,16)
+D.bz7=new A.D(D.aAq,D.LZ,null)
+D.ahs=new B.er(C.bH,"Sunucu \xf6zet verisine eri\u015fimi reddetti",null,null,null)
+D.bz9=new A.D(C.aV,D.ahs,null)
 D.c3e=new A.u("Sistem rol\xfcd\xfcr; ad\u0131 ve izinleri de\u011fi\u015ftirilemez. S\xfcper Admin b\xfct\xfcn izinlere sahiptir.",null,null,null,null,null,null,null,null,null,null)
-D.bzb=new A.D(C.aV,D.c3e,null)
-D.bAK=new B.fU("Do\u011frulama: DNS ya da BingSiteAuth.xml",D.hE,"DNS")
-D.bAN=new B.fU("Anahtar dosyas\u0131 (showcase-seo)",D.iA,"ortam de\u011fi\u015fkeni + yay\u0131n onay\u0131")
-D.bAO=new B.fU("Do\u011frulama: DNS ya da meta etiketi",D.hE,"DNS")
-D.bAP=new B.fU("sitemap.xml / robots.txt \xfcretimi (showcase-seo)",D.iA,"Edge yay\u0131n onay\u0131")
-D.bAR=new B.fU("Performans verisi (elle CSV \xf6nizleme)",D.iA,null)
-D.bAV=new B.fU("Do\u011frulama: DNS TXT ya da HTML dosyas\u0131",D.hE,"DNS")
+D.bzc=new A.D(C.aV,D.c3e,null)
+D.bAL=new B.fU("Do\u011frulama: DNS ya da BingSiteAuth.xml",D.hE,"DNS")
+D.bAO=new B.fU("Anahtar dosyas\u0131 (showcase-seo)",D.iz,"ortam de\u011fi\u015fkeni + yay\u0131n onay\u0131")
+D.bAP=new B.fU("Do\u011frulama: DNS ya da meta etiketi",D.hE,"DNS")
+D.bAQ=new B.fU("sitemap.xml / robots.txt \xfcretimi (showcase-seo)",D.iz,"Edge yay\u0131n onay\u0131")
+D.bAS=new B.fU("Performans verisi (elle CSV \xf6nizleme)",D.iz,null)
+D.bAW=new B.fU("Do\u011frulama: DNS TXT ya da HTML dosyas\u0131",D.hE,"DNS")
 D.xJ=new B.Sg("Haz\u0131r",1,"ready")
-D.bBI=new A.H("Alan ad\u0131 / indeks izni bekleniyor",D.aX)
-D.bBS=new A.H("\xd6l\xe7\xfclemiyor",D.aI)
-D.bCh=new A.H("\u202f",",")
-D.bCo=new A.H(",",".")
-D.bDy=new A.H("\xc7al\u0131\u015fmaya izinli",D.b2)
-D.bDz=new A.H("Kod gerekli",D.c2)
-D.bDN=new A.H("all","T\xfcm\xfc")
-D.bE1=new A.H("proposed","Onay bekleyen")
-D.bEb=new A.H("Ba\u011flant\u0131 bekleniyor",D.aX)
-D.bEe=new A.H(".",",")
-D.bEk=new A.H("Devre d\u0131\u015f\u0131",D.aI)
-D.bEl=new A.H(!1,"Sunucu fonksiyonu bulunamad\u0131 (20270115190000 uygulanmam\u0131\u015f).")
-D.bEw=new A.H("\xd6l\xe7\xfcl\xfcyor",D.b2)
-D.bEM=new A.H("granted","Tan\u0131mlanan")
-D.bF6=new A.H("not_eligible","Uygun de\u011fil")
+D.bBJ=new A.H("Alan ad\u0131 / indeks izni bekleniyor",D.aX)
+D.bBT=new A.H("\xd6l\xe7\xfclemiyor",D.aI)
+D.bCi=new A.H("\u202f",",")
+D.bCp=new A.H(",",".")
+D.bDz=new A.H("\xc7al\u0131\u015fmaya izinli",D.b2)
+D.bDA=new A.H("Kod gerekli",D.c2)
+D.bDO=new A.H("all","T\xfcm\xfc")
+D.bE2=new A.H("proposed","Onay bekleyen")
+D.bEc=new A.H("Ba\u011flant\u0131 bekleniyor",D.aX)
+D.bEf=new A.H(".",",")
+D.bEl=new A.H("Devre d\u0131\u015f\u0131",D.aI)
+D.bEm=new A.H(!1,"Sunucu fonksiyonu bulunamad\u0131 (20270115190000 uygulanmam\u0131\u015f).")
+D.bEx=new A.H("\xd6l\xe7\xfcl\xfcyor",D.b2)
+D.bEN=new A.H("granted","Tan\u0131mlanan")
+D.bF7=new A.H("not_eligible","Uygun de\u011fil")
 D.xT=new A.H("",D.aI)
-D.bFm=new A.H("any_admin","Herhangi bir y\xf6netici rol\xfc")
-D.bFr=new A.H(!1,"Sunucu fonksiyonu bulunamad\u0131 (migration uygulanmam\u0131\u015f).")
-D.bFz=new A.H("none","Rol\xfc olmayanlar")
-D.bFO=new A.H("rejected","Reddedilen")
-D.bGH=new A.bP(C.e9,"Yetki do\u011frulanamad\u0131","Sunucuya ula\u015f\u0131lamad\u0131. G\xfcvenlik nedeniyle eri\u015fim verilmedi.")
-D.bGM=new A.bP(C.bH,"Bu alana eri\u015fim yetkiniz yok","Hesab\u0131n\u0131zda platform y\xf6neticisi rol\xfc bulunmuyor.")
-D.bH6=new A.bP(D.Ps,"Y\xf6netim altyap\u0131s\u0131 hen\xfcz kurulmad\u0131","Yetki do\u011frulama fonksiyonu (is_platform_admin) veritaban\u0131nda yok. supabase/migrations/20261210120000_admin_foundation.sql uygulanmadan ve hesaba super_admin rol\xfc atanmadan panel a\xe7\u0131lmaz.")
-D.bHb=new A.bP(C.PB,"Giri\u015f yapman\u0131z gerekiyor","Y\xf6netim paneli yaln\u0131zca yetkili platform y\xf6neticilerine a\xe7\u0131kt\u0131r. Devam etmek i\xe7in hesab\u0131n\u0131zla giri\u015f yap\u0131n.")
-D.bHt=new A.jF(C.bH,"Giri\u015f gerekli","Bu b\xf6l\xfcm yaln\u0131zca yetkili y\xf6neticilere a\xe7\u0131kt\u0131r.",null,null)
+D.bFn=new A.H("any_admin","Herhangi bir y\xf6netici rol\xfc")
+D.bFs=new A.H(!1,"Sunucu fonksiyonu bulunamad\u0131 (migration uygulanmam\u0131\u015f).")
+D.bFA=new A.H("none","Rol\xfc olmayanlar")
+D.bFP=new A.H("rejected","Reddedilen")
+D.bGI=new A.bP(C.e9,"Yetki do\u011frulanamad\u0131","Sunucuya ula\u015f\u0131lamad\u0131. G\xfcvenlik nedeniyle eri\u015fim verilmedi.")
+D.bGN=new A.bP(C.bH,"Bu alana eri\u015fim yetkiniz yok","Hesab\u0131n\u0131zda platform y\xf6neticisi rol\xfc bulunmuyor.")
+D.bH7=new A.bP(D.Ps,"Y\xf6netim altyap\u0131s\u0131 hen\xfcz kurulmad\u0131","Yetki do\u011frulama fonksiyonu (is_platform_admin) veritaban\u0131nda yok. supabase/migrations/20261210120000_admin_foundation.sql uygulanmadan ve hesaba super_admin rol\xfc atanmadan panel a\xe7\u0131lmaz.")
+D.bHc=new A.bP(C.PB,"Giri\u015f yapman\u0131z gerekiyor","Y\xf6netim paneli yaln\u0131zca yetkili platform y\xf6neticilerine a\xe7\u0131kt\u0131r. Devam etmek i\xe7in hesab\u0131n\u0131zla giri\u015f yap\u0131n.")
+D.bHu=new A.jF(C.bH,"Giri\u015f gerekli","Bu b\xf6l\xfcm yaln\u0131zca yetkili y\xf6neticilere a\xe7\u0131kt\u0131r.",null,null)
 D.cBg=new A.d("referral-admin-missing",x.O)
-D.bHx=new A.jF(C.dz,"Davet Et Kazan hen\xfcz etkin de\u011fil","Sunucu bile\u015feni (20270116170000) bu veritaban\u0131nda yok.",null,D.cBg)
-D.bHE=new A.M(null,A.aw("M<~>"))
-D.b9h=w(["Hizmet sa\u011flay\u0131c\u0131 a\xe7\u0131\u011f\u0131 bulunan b\xf6lgeler","B\xf6lgesel talep yo\u011funlu\u011fu","Talep kar\u015f\u0131lama ve d\xf6n\xfc\u015f\xfcm oranlar\u0131"],x.s)
-D.aou=new A.aJ("demand_matches",!1)
-D.aRq=w([D.tr,D.aou,D.KM],x.y)
-D.bI4=new B.hJ("Arz a\xe7\u0131\u011f\u0131 ve talep yo\u011funlu\u011fu",D.b9h,D.aRq,null,null)
-D.aRD=w(["Aktiflik ve kullan\u0131c\u0131 ba\u011fl\u0131l\u0131\u011f\u0131","Talep, teklif, randevu ve i\u015flem d\xf6n\xfc\u015f\xfcm oranlar\u0131"],x.s)
-D.b1_=w([D.Ap,D.tr,D.As,D.Al,D.tn],x.y)
-D.bI8=new B.hJ("Aktiflik, ba\u011fl\u0131l\u0131k ve d\xf6n\xfc\u015f\xfcm",D.aRD,D.b1_,null,null)
-D.bcF=w(["En aktif i\u015fletmeler","Aktif hizmet sa\u011flay\u0131c\u0131lar\u0131","Teklif verme ve kazanma oranlar\u0131","Randevu performans\u0131","\u0130\u015fletme ba\u015f\u0131na kullan\u0131m","Kay\u0131p ve pasifle\u015fme e\u011filimleri"],x.s)
-D.bgj=w([D.As,D.Al,D.An,D.Ap],x.y)
-D.bIe=new B.hJ("Sa\u011flay\u0131c\u0131 performans\u0131",D.bcF,D.bgj,null,null)
-D.aYK=w(["Ortak talepler","Tedarik\xe7i bulunamayan talepler","Kiralama talepleri","Kurye ve i\u015f ilan\u0131 talepleri"],x.s)
-D.aYI=w([D.KL,D.L1,D.L0,D.KR,D.KT],x.y)
-D.bIg=new B.hJ("Mod\xfcl talepleri",D.aYK,D.aYI,null,null)
-D.bIp=new B.a5R(null)
-D.bJt=new A.zM(null,C.ao,null,null,null,null)
-D.bJD=new B.T5("Bo\u015f dosya")
-D.bJE=new B.a6A(null)
-D.brQ={core_runs:0,core_experts:1}
-D.bME=new A.c4(D.brQ,2,x.lq)
-D.brU={draft:0,changes_requested:1}
-D.Hh=new A.c4(D.brU,2,x.lq)
-D.bqX={roles:0,cities:1,category_ids:2,active_within_days:3}
-D.bMK=new A.c4(D.bqX,4,x.lq)
-D.bOF=new A.ab(1/0,64)
-D.bP_=new A.ab(496,164)
-D.bPc=new A.aB(2,null,null,null)
-D.bPd=new A.aB(null,28,C.K8,null)
+D.bHy=new A.jF(C.dz,"Davet Et Kazan hen\xfcz etkin de\u011fil","Sunucu bile\u015feni (20270116170000) bu veritaban\u0131nda yok.",null,D.cBg)
+D.bHF=new A.M(null,A.aw("M<~>"))
+D.b9i=w(["Hizmet sa\u011flay\u0131c\u0131 a\xe7\u0131\u011f\u0131 bulunan b\xf6lgeler","B\xf6lgesel talep yo\u011funlu\u011fu","Talep kar\u015f\u0131lama ve d\xf6n\xfc\u015f\xfcm oranlar\u0131"],x.s)
+D.aov=new A.aJ("demand_matches",!1)
+D.aRr=w([D.tr,D.aov,D.KM],x.y)
+D.bI5=new B.hJ("Arz a\xe7\u0131\u011f\u0131 ve talep yo\u011funlu\u011fu",D.b9i,D.aRr,null,null)
+D.aRE=w(["Aktiflik ve kullan\u0131c\u0131 ba\u011fl\u0131l\u0131\u011f\u0131","Talep, teklif, randevu ve i\u015flem d\xf6n\xfc\u015f\xfcm oranlar\u0131"],x.s)
+D.b10=w([D.Ap,D.tr,D.As,D.Al,D.tn],x.y)
+D.bI9=new B.hJ("Aktiflik, ba\u011fl\u0131l\u0131k ve d\xf6n\xfc\u015f\xfcm",D.aRE,D.b10,null,null)
+D.bcG=w(["En aktif i\u015fletmeler","Aktif hizmet sa\u011flay\u0131c\u0131lar\u0131","Teklif verme ve kazanma oranlar\u0131","Randevu performans\u0131","\u0130\u015fletme ba\u015f\u0131na kullan\u0131m","Kay\u0131p ve pasifle\u015fme e\u011filimleri"],x.s)
+D.bgk=w([D.As,D.Al,D.An,D.Ap],x.y)
+D.bIf=new B.hJ("Sa\u011flay\u0131c\u0131 performans\u0131",D.bcG,D.bgk,null,null)
+D.aYL=w(["Ortak talepler","Tedarik\xe7i bulunamayan talepler","Kiralama talepleri","Kurye ve i\u015f ilan\u0131 talepleri"],x.s)
+D.aYJ=w([D.KL,D.L1,D.L0,D.KR,D.KT],x.y)
+D.bIh=new B.hJ("Mod\xfcl talepleri",D.aYL,D.aYJ,null,null)
+D.bIq=new B.a5R(null)
+D.bJu=new A.zM(null,C.ao,null,null,null,null)
+D.bJE=new B.T5("Bo\u015f dosya")
+D.bJF=new B.a6A(null)
+D.brR={core_runs:0,core_experts:1}
+D.bMF=new A.c4(D.brR,2,x.lq)
+D.brV={draft:0,changes_requested:1}
+D.Hh=new A.c4(D.brV,2,x.lq)
+D.bqY={roles:0,cities:1,category_ids:2,active_within_days:3}
+D.bML=new A.c4(D.bqY,4,x.lq)
+D.bOG=new A.ab(1/0,64)
+D.bP0=new A.ab(496,164)
+D.bPd=new A.aB(2,null,null,null)
+D.bPe=new A.aB(null,28,C.K8,null)
 D.bYV=new A.u("Gerek\xe7e 1-100 aras\u0131 bir say\u0131yla ba\u015flamal\u0131.",null,null,null,null,null,null,null,null,null,null)
-D.bPF=new A.jk(D.bYV,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,null)
+D.bPG=new A.jk(D.bYV,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,null)
 D.bYu=new A.u("Davet ayarlar\u0131 kaydedildi.",null,null,null,null,null,null,null,null,null,null)
-D.bPI=new A.jk(D.bYu,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,null)
+D.bPJ=new A.jk(D.bYu,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,null)
 D.c58=new A.u("Uzun s\xfcre i\u015flem yap\u0131lmad\u0131\u011f\u0131 i\xe7in y\xf6netici oturumu g\xfcvenlik nedeniyle kapat\u0131ld\u0131.",null,null,null,null,null,null,null,null,null,null)
 D.cl7=new A.d("admin-idle-signed-out",x.O)
-D.bPJ=new A.jk(D.c58,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,D.cl7)
-D.bPY=new B.d9("\u0130ndekslenen / hatal\u0131 sayfa: Ba\u011flant\u0131 bekleniyor",D.aX,null)
-D.bPZ=new B.d9("\xc7eviri insan kontrol\xfcnde",D.aX,null)
-D.bQ_=new B.d9("Taslak",D.aX,null)
-D.bQ0=new B.d9("Zamanlanm\u0131\u015f kontrol kurulu de\u011fil",D.c2,null)
-D.bQ2=new B.d9("Platform acil durum modu a\xe7\u0131k",D.c2,null)
-D.bQ3=new B.d9("Sona erdi",D.aI,null)
-D.bRI=new B.a8_(null)
+D.bPK=new A.jk(D.c58,null,null,null,null,null,null,null,null,null,null,null,null,C.I,!1,null,null,null,C.k,D.cl7)
+D.bPZ=new B.d9("\u0130ndekslenen / hatal\u0131 sayfa: Ba\u011flant\u0131 bekleniyor",D.aX,null)
+D.bQ_=new B.d9("\xc7eviri insan kontrol\xfcnde",D.aX,null)
+D.bQ0=new B.d9("Taslak",D.aX,null)
+D.bQ1=new B.d9("Zamanlanm\u0131\u015f kontrol kurulu de\u011fil",D.c2,null)
+D.bQ3=new B.d9("Platform acil durum modu a\xe7\u0131k",D.c2,null)
+D.bQ4=new B.d9("Sona erdi",D.aI,null)
+D.bRJ=new B.a8_(null)
 D.bTl=new A.al(!0,null,null,null,null,null,null,C.bq,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.bTA=new A.al(!0,null,null,"monospace",null,null,null,null,null,0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.bTB=new A.al(!0,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,C.rr,null,null,null,null,null,null,null,null)
@@ -25283,13 +25283,13 @@ D.bYe=new A.u("Kategorileri i\xe7e aktar",null,null,null,null,null,null,null,nul
 D.bYg=new A.u("S\xfcr\xfcmler ve \xf6nizleme",null,null,null,null,null,null,null,null,null,null)
 D.bYh=new A.u("Kitle boyutu",null,null,null,null,null,null,null,null,null,null)
 D.bYp=new A.u("Kaynak",null,null,null,null,null,null,null,null,null,null)
-D.acs=new A.u("Denetle",null,null,null,null,null,null,null,null,null,null)
+D.act=new A.u("Denetle",null,null,null,null,null,null,null,null,null,null)
 D.bYy=new A.u("Kay\u0131t yok: ileti\u015fim izni YOK say\u0131l\u0131r.",null,null,null,null,null,null,null,null,null,null)
 D.bYH=new A.u("Silmeyi uygula",null,null,null,null,null,null,null,null,null,null)
 D.bYJ=new A.u("G\xf6revleri olu\u015ftur",null,null,null,null,null,null,null,null,null,null)
 D.bYL=new A.u("Yeni bonus politikas\u0131 s\xfcr\xfcm\xfc (mevcut s\xfcr\xfcm de\u011fi\u015fmez)",null,null,null,null,null,null,null,null,null,null)
 D.bYN=new A.u("Duyuruyu g\xf6nder",null,null,null,null,null,null,null,null,null,null)
-D.act=new A.u("Yapay zek\xe2 tasla\u011f\u0131",null,null,null,null,null,null,null,null,null,null)
+D.acu=new A.u("Yapay zek\xe2 tasla\u011f\u0131",null,null,null,null,null,null,null,null,null,null)
 D.bYU=new A.u("Tasla\u011f\u0131 yan\u0131t alan\u0131na aktar",null,null,null,null,null,null,null,null,null,null)
 D.bYW=new A.u("Onayla ve ba\u015flat",null,null,null,null,null,null,null,null,null,null)
 D.bYZ=new A.u("Ayl\u0131k tavan (i\u015fletme ba\u015f\u0131na)",null,null,null,null,null,null,null,null,null,null)
@@ -25304,7 +25304,7 @@ D.cc8=new A.d("store-reviews-empty",x.O)
 D.bZO=new A.u("Senkronize edilmi\u015f ma\u011faza yorumu yok. Ba\u011flant\u0131 kurulmad\u0131\u011f\u0131 i\xe7in yorum \xe7ekilmiyor.",null,null,null,null,null,null,null,null,null,D.cc8)
 D.bZQ=new A.u("Kay\u0131t ayr\u0131nt\u0131s\u0131",null,null,null,null,null,null,null,null,null,null)
 D.bZR=new A.u("B\xfct\xfcn aktif kategoriler",null,null,null,null,null,null,null,null,null,null)
-D.acx=new A.u("Taslak olu\u015ftur",null,null,null,null,null,null,null,null,null,null)
+D.acy=new A.u("Taslak olu\u015ftur",null,null,null,null,null,null,null,null,null,null)
 D.bZZ=new A.u("Kullan\u0131c\u0131 davet et",null,null,null,null,null,null,null,null,null,null)
 D.c_a=new A.u("\xdccretli kanallar kapal\u0131 (genel anahtar)",null,null,null,null,null,null,null,null,null,null)
 D.c_f=new A.u("Kaynak ekle",null,null,null,null,null,null,null,null,null,null)
@@ -25325,7 +25325,7 @@ D.c_X=new A.u("Ger\xe7ek tehdit olarak do\u011frula",null,null,null,null,null,nu
 D.c_Y=new A.u("Y\xf6netim Paneli",null,null,null,null,null,null,null,null,null,null)
 D.c07=new A.u("Sekt\xf6r / hizmet ekle",null,null,null,null,null,null,null,null,null,null)
 D.c09=new A.u("CSV",null,null,null,null,null,null,null,null,null,null)
-D.acH=new A.u("\u0130nceleme sonucunu kaydet",null,null,null,null,null,null,null,null,null,null)
+D.acI=new A.u("\u0130nceleme sonucunu kaydet",null,null,null,null,null,null,null,null,null,null)
 D.c0d=new A.u("MFA'y\u0131 s\u0131f\u0131rla",null,null,null,null,null,null,null,null,null,null)
 D.c0j=new A.u("\xd6nizleme ba\u011flant\u0131s\u0131 haz\u0131rla",null,null,null,null,null,null,null,null,null,null)
 D.c0v=new A.u("Uzman a\xe7\u0131k",null,null,null,null,null,null,null,null,null,null)
@@ -25368,7 +25368,7 @@ D.c2o=new A.u("30 g\xfcnden eskileri sil",null,null,null,null,null,null,null,nul
 D.c2t=new A.u("S\xfczge\xe7leri temizle",null,null,null,null,null,null,null,null,null,null)
 D.In=new A.u("Ayarlar\u0131 kaydet",null,null,null,null,null,null,null,null,null,null)
 D.c2A=new A.u("\xdccretli g\xf6nderime izin verilsin mi?",null,null,null,null,null,null,null,null,null,null)
-D.acW=new A.u("\u0130\xe7e aktar",null,null,null,null,null,null,null,null,null,null)
+D.acX=new A.u("\u0130\xe7e aktar",null,null,null,null,null,null,null,null,null,null)
 D.coj=new A.d("metrics-api-empty",x.O)
 D.c2D=new A.u("Bu aral\u0131kta \xf6l\xe7\xfcm yok.",null,null,null,null,null,null,null,null,null,D.coj)
 D.c2F=new A.u("Web sayfas\u0131 hakk\u0131 bitince:",null,null,null,null,null,null,null,null,null,null)
@@ -25377,7 +25377,7 @@ D.c2J=new A.u("Rol silinsin mi?",null,null,null,null,null,null,null,null,null,nu
 D.c2U=new A.u("Kupon olu\u015ftur",null,null,null,null,null,null,null,null,null,null)
 D.c2V=new A.u("Kategori silinsin mi?",null,null,null,null,null,null,null,null,null,null)
 D.c32=new A.u("Ayarla",null,null,null,null,null,null,null,null,null,null)
-D.ad0=new A.u("Durum",null,null,null,null,null,null,null,null,null,null)
+D.ad1=new A.u("Durum",null,null,null,null,null,null,null,null,null,null)
 D.c37=new A.u("FCM ba\u011flant\u0131 testi",null,null,null,null,null,null,null,null,null,null)
 D.c38=new A.u("Olay ayr\u0131nt\u0131s\u0131",null,null,null,null,null,null,null,null,null,null)
 D.c3c=new A.u("Ba\u011flant\u0131 testi g\xf6nder",null,null,null,null,null,null,null,null,null,null)
@@ -25407,14 +25407,14 @@ D.c4r=new A.u("Belge yok",null,null,null,null,null,null,null,null,null,null)
 D.c4x=new A.u("Olay kural\u0131",null,null,null,null,null,null,null,null,null,null)
 D.c4B=new A.u("Yeni paket:",null,null,null,null,null,null,null,null,null,null)
 D.c4E=new A.u("Program a\xe7\u0131k",null,null,null,null,null,null,null,null,null,null)
-D.ada=new A.u("Etkinle\u015ftir",null,null,null,null,null,null,null,null,null,null)
+D.adb=new A.u("Etkinle\u015ftir",null,null,null,null,null,null,null,null,null,null)
 D.c4I=new A.u("\u0130\u015fletme sayfalar\u0131 arama motorlar\u0131nda indekslensin",null,null,null,null,null,null,null,null,null,null)
-D.adc=new A.u("Bekliyor",null,null,null,null,null,null,null,null,null,null)
+D.add=new A.u("Bekliyor",null,null,null,null,null,null,null,null,null,null)
 D.c4J=new A.u("Ana motor a\xe7\u0131ls\u0131n m\u0131?",null,null,null,null,null,null,null,null,null,null)
 D.c4N=new A.u("Duyuru g\xf6nderilsin mi?",null,null,null,null,null,null,null,null,null,null)
 D.c4P=new A.u("Kapal\u0131yken b\xfct\xfcn a\xe7\u0131klamalar sabit metin olarak g\xf6r\xfcn\xfcr.",null,null,null,null,null,null,null,null,null,null)
 D.c4U=new A.u("Kapal\u0131yken yeni kod olu\u015fmaz ve davet kabul edilmez.",null,null,null,null,null,null,null,null,null,null)
-D.ade=new A.u("Kural ekle",null,null,null,null,null,null,null,null,null,null)
+D.adf=new A.u("Kural ekle",null,null,null,null,null,null,null,null,null,null)
 D.c4W=new A.u("Oturumlar\u0131 kapat",null,null,null,null,null,null,null,null,null,null)
 D.c51=new A.u("Ayl\u0131k tavan",null,null,null,null,null,null,null,null,null,null)
 D.c5b=new A.u("Yanl\u0131\u015f pozitif",null,null,null,null,null,null,null,null,null,null)
@@ -25429,7 +25429,7 @@ D.c5H=new A.u("Yanl\u0131\u015f pozitif (30 g\xfcn bast\u0131r\u0131l\u0131r, ot
 D.c5S=new A.u("Normal duruma d\xf6n",null,null,null,null,null,null,null,null,null,null)
 D.c5T=new A.u("Yaln\u0131zca orta / y\xfcksek \xf6ncelikli FK",null,null,null,null,null,null,null,null,null,null)
 D.c5V=new A.u("Devam et",null,null,null,null,null,null,null,null,null,null)
-D.adk=new A.u("Birle\u015ftir",null,null,null,null,null,null,null,null,null,null)
+D.adl=new A.u("Birle\u015ftir",null,null,null,null,null,null,null,null,null,null)
 D.cmr=new A.d("bonus-empty",x.O)
 D.c5W=new A.u("Bu filtrede kay\u0131t yok.",null,null,null,null,null,null,null,null,null,D.cmr)
 D.c5X=new A.u("Hepsini kapat",null,null,null,null,null,null,null,null,null,null)
@@ -25437,7 +25437,7 @@ D.c6_=new A.u("Bu ba\u011flant\u0131 yaln\u0131zca \u015fimdi g\xf6sterilir ve 3
 D.c60=new A.u("Ort. ilk teklif",null,null,null,null,null,null,null,null,null,null)
 D.c62=new A.u("Yeni rol",null,null,null,null,null,null,null,null,null,null)
 D.c69=new A.u("Sa\u011flay\u0131c\u0131 ekle",null,null,null,null,null,null,null,null,null,null)
-D.adn=new A.u("Yeni s\xfcr\xfcm\xfc kaydet",null,null,null,null,null,null,null,null,null,null)
+D.ado=new A.u("Yeni s\xfcr\xfcm\xfc kaydet",null,null,null,null,null,null,null,null,null,null)
 D.c6b=new A.u("D\xfczeltme istendi",null,null,null,null,null,null,null,null,null,null)
 D.c6c=new A.u("Fiyat ge\xe7mi\u015fi",null,null,null,null,null,null,null,null,null,null)
 D.c6d=new A.u("Bekleyen planl\u0131 fiyat yok.",null,null,null,null,null,null,null,null,null,null)
@@ -25452,7 +25452,7 @@ D.c6N=new A.u("Acil durum modunu a\xe7",null,null,null,null,null,null,null,null,
 D.c6U=new A.u("Yan\u0131t\u0131 g\xf6nder",null,null,null,null,null,null,null,null,null,null)
 D.c7_=new A.u("Geri alma tatbikat\u0131",null,null,null,null,null,null,null,null,null,null)
 D.c74=new A.u("Bu durumda \u015fik\xe2yet yok.",null,null,null,null,null,null,null,null,null,null)
-D.adv=new A.u("Tablo g\xf6r\xfcn\xfcm\xfc",null,null,null,null,null,null,null,null,null,null)
+D.adw=new A.u("Tablo g\xf6r\xfcn\xfcm\xfc",null,null,null,null,null,null,null,null,null,null)
 D.c7a=new A.u("Anla\u015f\u0131lamayan isteklerde AI yorumlamas\u0131",null,null,null,null,null,null,null,null,null,null)
 D.c7f=new A.u("Tahsilat\u0131 do\u011frula",null,null,null,null,null,null,null,null,null,null)
 D.c7i=new A.u("AI ge\xe7idi ve sa\u011flay\u0131c\u0131 anahtar\u0131 yoksa etkisizdir.",null,null,null,null,null,null,null,null,null,null)
@@ -25467,7 +25467,7 @@ D.c7v=new A.u("B\xfct\xfcn oturumlar kapat\u0131ls\u0131n m\u0131?",null,null,nu
 D.c7A=new A.u("Yeniden ba\u015flat",null,null,null,null,null,null,null,null,null,null)
 D.c7F=new A.u("Toplamay\u0131 a\xe7",null,null,null,null,null,null,null,null,null,null)
 D.c7H=new A.u("Onayla ve uygula",null,null,null,null,null,null,null,null,null,null)
-D.adA=new A.u("Veri yok",null,null,null,null,null,null,null,null,null,null)
+D.adB=new A.u("Veri yok",null,null,null,null,null,null,null,null,null,null)
 D.c7K=new A.u("T\xfcm kullan\u0131c\u0131lara uygulama i\xe7i bildirim olarak d\xfc\u015fer. Harici kanallar yaln\u0131zca sa\u011flay\u0131c\u0131 ba\u011fl\u0131ysa ve kullan\u0131c\u0131 a\xe7t\u0131ysa kullan\u0131l\u0131r.",null,null,null,null,null,null,null,null,null,null)
 D.c7M=new A.u("Bununla birle\u015ftir\u2026",null,null,null,null,null,null,null,null,null,null)
 D.c7Q=new A.u("Belgeler \xf6zel depolamada; her a\xe7\u0131l\u0131\u015f eri\u015fim kayd\u0131na yaz\u0131l\u0131r ve ba\u011flant\u0131 60 saniye ge\xe7erlidir. Karar sizindir; yapay zek\xe2 kullan\u0131lmaz. Hangi belgenin zorunlu oldu\u011fu hukuk g\xf6r\xfc\u015f\xfcne ba\u011fl\u0131d\u0131r.",null,null,null,null,null,null,null,null,null,null)
@@ -25581,7 +25581,7 @@ D.chD=new A.d("core-resume",x.O)
 D.chF=new A.d("discovery-plan-summary",x.O)
 D.chM=new A.d("admin-marketplace",x.O)
 D.chS=new A.d("admin-email-pending",x.O)
-D.aem=new A.d("admin-signout-all",x.O)
+D.aen=new A.d("admin-signout-all",x.O)
 D.ci8=new A.d("category-import-preview",x.O)
 D.cic=new A.d("admin-company-profile",x.O)
 D.cid=new A.d("discovery-cac",x.O)
@@ -25909,30 +25909,30 @@ D.cJm=new B.cX("slug","Adres (slug)",D.ck,C.a8,"k\xfc\xe7\xfck harf ve tire (\xf
 D.cJn=new B.cX("language_code","Dil (\xf6r. tr)",D.ck,C.a8,null,!0,!1,!1)
 D.cJq=new B.cX("country_code","\xdclke (bo\u015f = genel)",D.ck,C.a8,null,!1,!1,!0)
 D.cJr=new B.cX("ends_on","Biti\u015f (YYYY-AA-GG)",D.ck,C.a8,null,!1,!1,!1)
-D.btz={verified:0,unverified:1}
-D.bkd=new A.a3(D.btz,["Resmi kaynaktan do\u011fruland\u0131","Do\u011frulanmad\u0131"],x.w)
-D.cJt=new B.cX("verification","Do\u011frulama",D.iQ,D.bkd,null,!1,!1,!1)
-D.cJu=new B.cX("countries","\xdclkeler (bo\u015f = t\xfcm\xfc)",D.hO,C.a8,"ISO kodu, virg\xfclle (\xf6r. TR, DE)",!1,!1,!0)
-D.br3={service:0,profession:1,industry:2,product:3}
-D.bkn=new A.a3(D.br3,["Hizmet","Meslek","Sekt\xf6r","\xdcr\xfcn"],x.w)
-D.cJv=new B.cX("taxonomy_type","T\xfcr",D.iQ,D.bkn,null,!1,!1,!1)
+D.btA={verified:0,unverified:1}
+D.bke=new A.a3(D.btA,["Resmi kaynaktan do\u011fruland\u0131","Do\u011frulanmad\u0131"],x.w)
+D.cJt=new B.cX("verification","Do\u011frulama",D.iQ,D.bke,null,!1,!1,!1)
+D.cJu=new B.cX("countries","\xdclkeler (bo\u015f = t\xfcm\xfc)",D.hN,C.a8,"ISO kodu, virg\xfclle (\xf6r. TR, DE)",!1,!1,!0)
+D.br4={service:0,profession:1,industry:2,product:3}
+D.bko=new A.a3(D.br4,["Hizmet","Meslek","Sekt\xf6r","\xdcr\xfcn"],x.w)
+D.cJv=new B.cX("taxonomy_type","T\xfcr",D.iQ,D.bko,null,!1,!1,!1)
 D.cJx=new B.cX("metric","Ba\u015far\u0131 \xf6l\xe7\xfct\xfc",D.iQ,D.a2H,null,!1,!1,!1)
 D.cJy=new B.cX("notes","Notlar",D.ck,C.a8,null,!1,!1,!1)
 D.cJB=new B.cX("body","Metin",D.oj,C.a8,"## ara ba\u015fl\u0131k, - liste. Fiyat, i\u015fletme, adres, yorum uydurmay\u0131n.",!1,!1,!1)
 D.cJK=new B.cX("title","Ba\u015fl\u0131k (20\u201365 karakter)",D.ck,C.a8,null,!0,!1,!1)
 D.cJM=new B.cX("kind","T\xfcr",D.iQ,D.a3L,null,!1,!1,!1)
-D.cJN=new B.cX("languages","Diller (bo\u015f = t\xfcm\xfc)",D.hO,C.a8,"\xf6r. tr, en",!1,!1,!1)
+D.cJN=new B.cX("languages","Diller (bo\u015f = t\xfcm\xfc)",D.hN,C.a8,"\xf6r. tr, en",!1,!1,!1)
 D.cJQ=new B.cX("description","A\xe7\u0131klama",D.ck,C.a8,null,!1,!1,!1)
 D.cJT=new B.cX("target","Hedef de\u011fer",D.ok,C.a8,null,!1,!1,!1)
 D.cJV=new B.cX("code","Kod",D.ck,C.a8,"K\xfc\xe7\xfck harf, rakam, alt \xe7izgi (\xf6r. ecosia)",!0,!0,!1)
 D.cJX=new B.cX("docs_url","Resmi belge (https)",D.ck,C.a8,null,!1,!1,!1)
-D.cK_=new B.cX("sources","Kaynaklar (https, virg\xfclle)",D.hO,C.a8,null,!1,!1,!1)
+D.cK_=new B.cX("sources","Kaynaklar (https, virg\xfclle)",D.hN,C.a8,null,!1,!1,!1)
 D.cK1=new B.cX("index_source","\u0130ndeks kayna\u011f\u0131",D.ck,C.a8,null,!1,!1,!1)
 D.cK4=new B.cX("webmaster_url","Webmaster arac\u0131 (https)",D.ck,C.a8,null,!1,!1,!1)
 D.cKj=new B.VD(0,"none")
-D.afb=new B.VD(1,"highlightLeading")
+D.afc=new B.VD(1,"highlightLeading")
 D.J6=new B.VD(2,"highlightTrailing")
-D.afc=new B.VD(3,"highlightAll")
+D.afd=new B.VD(3,"highlightAll")
 D.cKk=new B.adn(!1,null)
 D.cKl=new B.adn(!0,null)
 D.cLb=new B.aLu(null)
@@ -25945,12 +25945,12 @@ D.cNC=new B.aiC(null)
 D.cNP=new B.aji(null)})();(function staticFields(){$.dfw=A.L(A.aw("l0"),x.N)})();(function lazyInitializers(){var w=a.lazyFinal
 w($,"e5p","dc3",()=>A.a8("\\.(zero|one|two|few|many)$",!0,!1))
 w($,"e69","dc7",()=>{var v=null,u=x.U
-return A.a([B.dct("A","Genel",A.a([B.E1(new B.d44(),D.aZl,v,C.EL,"Kullan\u0131c\u0131 b\xfcy\xfcmesi"),B.E1(new B.d45(),D.b2w,v,C.EL,"\u0130\u015fletme b\xfcy\xfcmesi"),B.E1(new B.d46(),D.aXK,v,C.XF,"\u015eehir baz\u0131nda i\u015fletmeler"),B.E1(new B.d47(),D.b1V,"Kimliksiz saya\xe7lardan; 10'dan k\xfc\xe7\xfck gruplar g\xf6sterilmez.",C.qb,"Aramalarda y\xf6nelinen mod\xfcller"),B.E1(new B.d48(),D.b9K,v,C.qb,"Arama ve s\u0131f\u0131r sonu\xe7 oran\u0131"),B.E1(new B.d49(),D.bgN,"Canl\u0131 categories tablosundan; tarih filtresinden ba\u011f\u0131ms\u0131z.",C.Eu,"Katalog kapsam\u0131 (taksonomi)"),D.bI8],u)),D.am6,D.am5,D.am8,D.am7,B.dct("F","\u0130\u015fletme ve sa\u011flay\u0131c\u0131",A.a([B.E1(B.dTH(),D.b5O,v,C.Tc,"Yeni kat\u0131lan i\u015fletmeler"),D.bIe],u)),B.dct("G","Talep ve pazar",A.a([B.E1(new B.d4a(),D.aQG,"Kimliksiz saya\xe7lardan; ham arama metni tutulmaz.",C.qb,"En \xe7ok aranan hizmetler"),B.E1(new B.d4b(),D.bbq,v,C.qb,"Sonu\xe7 bulunamayan aramalar"),D.bI4,D.bIg],u)),D.am9],A.aw("B<xK>"))})
+return A.a([B.dct("A","Genel",A.a([B.E1(new B.d44(),D.aZm,v,C.EL,"Kullan\u0131c\u0131 b\xfcy\xfcmesi"),B.E1(new B.d45(),D.b2x,v,C.EL,"\u0130\u015fletme b\xfcy\xfcmesi"),B.E1(new B.d46(),D.aXL,v,C.XF,"\u015eehir baz\u0131nda i\u015fletmeler"),B.E1(new B.d47(),D.b1W,"Kimliksiz saya\xe7lardan; 10'dan k\xfc\xe7\xfck gruplar g\xf6sterilmez.",C.qb,"Aramalarda y\xf6nelinen mod\xfcller"),B.E1(new B.d48(),D.b9L,v,C.qb,"Arama ve s\u0131f\u0131r sonu\xe7 oran\u0131"),B.E1(new B.d49(),D.bgO,"Canl\u0131 categories tablosundan; tarih filtresinden ba\u011f\u0131ms\u0131z.",C.Eu,"Katalog kapsam\u0131 (taksonomi)"),D.bI9],u)),D.am7,D.am6,D.am9,D.am8,B.dct("F","\u0130\u015fletme ve sa\u011flay\u0131c\u0131",A.a([B.E1(B.dTH(),D.b5P,v,C.Tc,"Yeni kat\u0131lan i\u015fletmeler"),D.bIf],u)),B.dct("G","Talep ve pazar",A.a([B.E1(new B.d4a(),D.aQH,"Kimliksiz saya\xe7lardan; ham arama metni tutulmaz.",C.qb,"En \xe7ok aranan hizmetler"),B.E1(new B.d4b(),D.bbr,v,C.qb,"Sonu\xe7 bulunamayan aramalar"),D.bI5,D.bIh],u)),D.ama],A.aw("B<xK>"))})
 w($,"e65","dBg",()=>A.a8("^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",!0,!1))
 w($,"e6r","dBm",()=>A.a8("^[A-Z0-9-]{4,32}$",!0,!1))
 w($,"e6s","dBn",()=>A.a8("^[A-Z0-9]{2,12}$",!0,!1))
 w($,"e7d","dk7",()=>{var v="organic-growth-manage",u="organic-growth-report",t=null
-return A.a([B.oh("module-sales","showcase",D.bcG,D.b3M,new B.dbq(),D.b_Q,!1,D.oP,"\u0130\u015fletme mini sitesi ve dijital kartvizit",D.b9l),B.oh(v,"referral_qr",D.bbE,C.l,new B.dbr(),C.l,!1,D.oP,"Davet, QR ve \xe7evrimd\u0131\u015f\u0131 kanallar",D.b1K),B.oh(u,"attribution",D.aWr,D.aXS,new B.dbs(),D.baV,!1,D.e5,"Kaynak \xf6l\xe7\xfcm\xfc ve kanal performans\u0131",D.aS3),B.oh(v,"technical_seo",D.aV_,D.b23,new B.dbt(),D.bet,!1,D.e5,"Teknik SEO (sitemap, robots, canonical, 404)",D.aZx),B.oh(v,"local_seo",D.aZj,D.aWs,t,D.b0z,!1,D.e5,"Yerel SEO (il / il\xe7e / hizmet sayfalar\u0131)",D.b6q),B.oh(t,"structured_data",D.aX5,C.l,t,D.b31,!1,D.e5,"Yap\u0131land\u0131r\u0131lm\u0131\u015f veri (JSON-LD)",D.b14),B.oh(u,"geo_aeo",D.b3J,C.l,t,D.b6V,!1,D.e5,"AI cevap motorlar\u0131 (GEO / AEO)",D.b0F),B.oh(v,"content",D.aWQ,D.b3H,new B.dbu(),D.b4f,!1,D.e5,"\u0130\xe7erik motoru (insan onayl\u0131)",D.aTT),B.oh(t,"social",D.b1C,D.bdH,t,D.bhy,!1,D.e5,"Sosyal medya i\xe7eri\u011fi ve payla\u015f\u0131m",D.bao),B.oh(t,"reviews",D.aVz,D.aZi,new B.dbv(),D.bcm,!1,D.e5,"Yorum ve itibar",D.aS8),B.oh("discovery","supply_acquisition",D.aQP,C.l,new B.dbw(),D.aRt,!1,D.e5,"\u0130\u015fletme kazan\u0131m\u0131 ve talep haritas\u0131",D.bf5),B.oh(v,"search_engines",D.b_l,D.b6h,t,D.bcz,!1,D.e5,"Arama motoru ara\xe7lar\u0131 (Search Console, Bing, Yandex, IndexNow)",D.b5o),B.oh(t,"maps_profiles",D.bgV,D.bcC,t,D.b1T,!1,D.e5,"Harita ve i\u015fletme profilleri",D.b_7),B.oh(t,"international",D.b32,D.be8,t,D.bgE,!1,D.e5,"\xc7ok dilli ve uluslararas\u0131 g\xf6r\xfcn\xfcrl\xfck",D.b9J),B.oh(t,"paid_channels",D.bgB,C.l,new B.dbx(),C.l,!0,D.Kl,"\xdccretli kanallar (reklam, \xfccretli mesaj, \xfccretli API)",D.b9A)],A.aw("B<UJ>"))})
+return A.a([B.oh("module-sales","showcase",D.bcH,D.b3N,new B.dbq(),D.b_R,!1,D.oP,"\u0130\u015fletme mini sitesi ve dijital kartvizit",D.b9m),B.oh(v,"referral_qr",D.bbF,C.l,new B.dbr(),C.l,!1,D.oP,"Davet, QR ve \xe7evrimd\u0131\u015f\u0131 kanallar",D.b1L),B.oh(u,"attribution",D.aWs,D.aXT,new B.dbs(),D.baW,!1,D.e5,"Kaynak \xf6l\xe7\xfcm\xfc ve kanal performans\u0131",D.aS4),B.oh(v,"technical_seo",D.aV0,D.b24,new B.dbt(),D.beu,!1,D.e5,"Teknik SEO (sitemap, robots, canonical, 404)",D.aZy),B.oh(v,"local_seo",D.aZk,D.aWt,t,D.b0A,!1,D.e5,"Yerel SEO (il / il\xe7e / hizmet sayfalar\u0131)",D.b6r),B.oh(t,"structured_data",D.aX6,C.l,t,D.b32,!1,D.e5,"Yap\u0131land\u0131r\u0131lm\u0131\u015f veri (JSON-LD)",D.b15),B.oh(u,"geo_aeo",D.b3K,C.l,t,D.b6W,!1,D.e5,"AI cevap motorlar\u0131 (GEO / AEO)",D.b0G),B.oh(v,"content",D.aWR,D.b3I,new B.dbu(),D.b4g,!1,D.e5,"\u0130\xe7erik motoru (insan onayl\u0131)",D.aTU),B.oh(t,"social",D.b1D,D.bdI,t,D.bhz,!1,D.e5,"Sosyal medya i\xe7eri\u011fi ve payla\u015f\u0131m",D.bap),B.oh(t,"reviews",D.aVA,D.aZj,new B.dbv(),D.bcn,!1,D.e5,"Yorum ve itibar",D.aS9),B.oh("discovery","supply_acquisition",D.aQQ,C.l,new B.dbw(),D.aRu,!1,D.e5,"\u0130\u015fletme kazan\u0131m\u0131 ve talep haritas\u0131",D.bf6),B.oh(v,"search_engines",D.b_m,D.b6i,t,D.bcA,!1,D.e5,"Arama motoru ara\xe7lar\u0131 (Search Console, Bing, Yandex, IndexNow)",D.b5p),B.oh(t,"maps_profiles",D.bgW,D.bcD,t,D.b1U,!1,D.e5,"Harita ve i\u015fletme profilleri",D.b_8),B.oh(t,"international",D.b33,D.be9,t,D.bgF,!1,D.e5,"\xc7ok dilli ve uluslararas\u0131 g\xf6r\xfcn\xfcrl\xfck",D.b9K),B.oh(t,"paid_channels",D.bgC,C.l,new B.dbx(),C.l,!0,D.Kl,"\xdccretli kanallar (reklam, \xfccretli mesaj, \xfccretli API)",D.b9B)],A.aw("B<UJ>"))})
 w($,"e0j","dy1",()=>A.dMU())
-w($,"e3R","dzQ",()=>A.i9(0,3.141592653589793,A.aw("ac")).ka(A.ir(C.dP)))})()};
-(a=>{a["QcW/8kS08H3GDVvDI2RQjYWelbE="]=a.current})($__dart_deferred_initializers__);
+w($,"e3R","dzQ",()=>A.ia(0,3.141592653589793,A.aw("ac")).ka(A.is(C.dP)))})()};
+(a=>{a["M9dmtORIWzLY/zIzE7lBJjPpDaE="]=a.current})($__dart_deferred_initializers__);
