@@ -1,0 +1,24 @@
+{
+ "kaynak_politikasi": "yalnız resmî kaynak; ayrıntı resmî sayfada",
+ "olusturma": "2026-12-22T22:00:11Z",
+ "onceki": [],
+ "paketler": {
+  "gelisim_tr": {
+   "adet": 10,
+   "bayt": 7859,
+   "dosya": "paketler/gelisim_tr.46fc934e6d66.json",
+   "icerik_surumu": "46fc934e6d66",
+   "sha256": "46fc934e6d66bf232ca1f49a815a5ceb4f9099c084bf6d9e54890a6d33f15352"
+  },
+  "isletme_tr": {
+   "adet": 6,
+   "bayt": 4971,
+   "dosya": "paketler/isletme_tr.7bf3db296cb6.json",
+   "icerik_surumu": "7bf3db296cb6",
+   "sha256": "7bf3db296cb604f34f626984ea4c04751c0989a46c765a112d2221910576cd1c"
+  }
+ },
+ "saklama_gun": 30,
+ "sema": 1,
+ "surum": 1
+}
