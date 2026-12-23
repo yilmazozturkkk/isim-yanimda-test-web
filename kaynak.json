@@ -1,9 +1,9 @@
 {
  "tur": "anlik_goruntu",
  "temel_commit": "164ccb69eee2b7b53b7b3854de5624359cc1db43",
- "arsiv_sha256": "7594f7673d98b85690c495f257f3b15119264a8b9ebbaad65266da1147aa71f4",
- "olusturma": "2026-12-23T04:09:48Z",
+ "arsiv_sha256": "c0c8ce8119618403460730a16674971ff01622e5659a7d8c56d684e7a6465b20",
+ "olusturma": "2026-12-23T14:05:40Z",
  "supabase_test_ref": "drlgxmyrdjfftsxdgafl",
- "main_dart_js_sha256": "167fbe81dc5398cd90b6e7b02163c0ead578e045ad903086adbc8132b5d6442f",
- "derleme_utc": "2026-12-23T04:10:56Z"
+ "main_dart_js_sha256": "dcdafd0975721a0a66687e58fffa3eb6ae551d31732ef859a8c2515645eb653a",
+ "derleme_utc": "2026-12-23T14:06:36Z"
 }
