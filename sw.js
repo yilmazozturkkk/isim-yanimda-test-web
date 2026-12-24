@@ -6,7 +6,7 @@
 // - Yeni sürüm: derleme betiği SURUM değerini her derlemede değiştirir;
 //   tarayıcı yeni çalışanı "bekleyen" olarak kurar, uygulama "Yeni sürüm
 //   hazır · Yenile" gösterir; kullanıcı onaylayınca SKIP_WAITING ile geçilir.
-const SURUM = '2d423a1d2758';
+const SURUM = 'afda7d1c74ae';
 const ONBELLEK = 'iy-' + SURUM;
 // Sayfanın istediği adresle BİREBİR aynı olmalı: farklı sorgu ikinci indirme demektir (PERF-005).
 const ONCEDEN = ['offline.html', 'icons/Icon-192.png', 'favicon.svg?v=5', 'icons/cinar-mark-light.png', 'icons/cinar-mark-dark.png'];
@@ -41,6 +41,9 @@ self.addEventListener('fetch', (e) => {
       const yanit = r.mode === 'navigate'
         ? await fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' })
         : await fetch(r, { cache: 'no-cache' });
+      // REL-004: yeni yayından sonra eski modül parçası istenirse barındırma 200 ile
+      // index.html döndürür. HTML kod yerine verilmez ve önbelleğe yazılmaz.
+      if (r.destination === 'script' && /text\/html/i.test(yanit.headers.get('content-type') || '')) return Response.error();
       if (yanit.ok && yanit.type === 'basic') c.put(r, yanit.clone());
       return yanit;
     } catch (_) {
