@@ -2,6 +2,8 @@
   X-Robots-Tag: noindex, nofollow
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-V0ja0jaH1pn7RrJo8zYzhXf6QYwdzu6KmxTr4PcUs98=' 'sha256-/Wv3hgRvJAsI+NYn+XG0S1lxPkSKGzmSwR9v8B33Cjk=' 'sha256-+nm5/5c4zIisCC0/JFgNHIL59Gmf2iR5xa/C+IdgpJA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://drlgxmyrdjfftsxdgafl.supabase.co wss://drlgxmyrdjfftsxdgafl.supabase.co https://fonts.gstatic.com; media-src 'self' blob: https://drlgxmyrdjfftsxdgafl.supabase.co; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=31536000
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(self), microphone=(self), geolocation=(self)
 /
@@ -17,6 +19,8 @@
 /version.json
   Cache-Control: no-cache
 /manifest.json
+  Cache-Control: no-cache
+/canvaskit/*
   Cache-Control: no-cache
 /radar/manifest.json
   Cache-Control: no-cache

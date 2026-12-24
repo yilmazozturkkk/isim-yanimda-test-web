@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "2b984590edf3d2e1",
+ "ozet": "f9ca2050794c7694",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -2014,6 +2014,100 @@
     "kategori": [
      "çekici yol yardım"
     ]
+   },
+   {
+    "id": "mekanim",
+    "baslik": "Mekânım & Mimarım",
+    "aciklama": "İç mimar, mimar ve ev dekorasyonu firmaları; proje ve teklif süreci. Salonum (ev iç mekânı) bu modülün parçasıdır (V5, MEKAN-003).",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "mekanim"
+    },
+    "terimler": [
+     "iç mimar",
+     "iç mimarlık",
+     "iç mimari",
+     "mimar",
+     "mimarlık",
+     "mimarlık ofisi",
+     "ev dekorasyonu",
+     "dekorasyon",
+     "iç dekorasyon",
+     "dekoratör",
+     "salonum",
+     "salon dekorasyonu",
+     "mekan tasarımı",
+     "mekânım",
+     "interior design",
+     "interior designer",
+     "architect"
+    ],
+    "baglam": [
+     "proje",
+     "ev",
+     "daire",
+     "ofis"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "talep_durumu",
+    "baslik": "Taleplerim ve teklif durumu",
+    "aciklama": "Gönderdiğiniz taleplerin ve gelen tekliflerin durumunu izleyin (NAV-006).",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "taleplerim"
+    },
+    "terimler": [
+     "taleplerim",
+     "talebim",
+     "tekliflerim",
+     "teklifim",
+     "talep durumu",
+     "teklif durumu",
+     "işlemlerim",
+     "siparişim",
+     "my requests",
+     "my quotes",
+     "request status"
+    ],
+    "baglam": [
+     "durum",
+     "durumu",
+     "nerede",
+     "ne oldu",
+     "takip",
+     "durumda"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "randevu_durumu",
+    "baslik": "Randevularım",
+    "aciklama": "Yaklaşan ve geçmiş randevularınızı görün, iptal edin (NAV-006).",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "randevularim"
+    },
+    "terimler": [
+     "randevularım",
+     "randevum",
+     "randevu durumu",
+     "randevumu iptal",
+     "randevu iptal",
+     "my appointments",
+     "my bookings",
+     "randevumu iptal et"
+    ],
+    "baglam": [
+     "ne zaman",
+     "saat",
+     "iptal",
+     "durum",
+     "durumda",
+     "etmek"
+    ],
+    "kategori": []
    }
   ]
  }

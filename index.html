@@ -119,6 +119,48 @@
       #iy-acilis, #iy-acilis .ic { transition: none; animation: none; }
       #iy-acilis .cizgi::after { animation: none; width: 100%; opacity: .5; }
     }
+    /* Hafif HTML ilk kabuk (Tur 6, rapor 104). Yalnız kök adreste (/) ve
+       sorgu/hash yokken açılır: Flutter (~4 MB) inerken ana sayfanın kendisi
+       (başlık + arama alanı + Oturum Aç) HTML olarak hemen kullanılabilir.
+       Yazılan metin sessionStorage ile Flutter'a devredilir
+       (lib/core/platform/ilk_kabuk.dart). Web yazı tipi, görsel ya da
+       ek betik indirmez; sunucuya istek atmaz. */
+    #ck { position: fixed; inset: 0; z-index: 2147483001; display: flex;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #FFFFFF; color: #0D0D0D; transition: opacity .2s ease; -webkit-font-smoothing: antialiased; }
+    #ck[hidden] { display: none; }
+    #ck.koyu { background: #212121; color: #ECECEC; }
+    #ck.bitti { opacity: 0; pointer-events: none; }
+    #ck .yan { display: none; width: 260px; flex: none; background: #F9F9F9; padding: 14px 16px; box-sizing: border-box; }
+    #ck.koyu .yan { background: #181818; }
+    #ck .marka { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
+    #ck .marka img { width: 26px; height: 26px; }
+    #ck .gov { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+    #ck .ust { display: flex; align-items: center; gap: 8px; height: 56px; padding: 0 12px; }
+    #ck .ust .marka { flex: 1; }
+    #ck button { font: inherit; color: inherit; cursor: pointer; }
+    #ck .menu { width: 44px; height: 44px; border: 0; background: none; border-radius: 12px; display: grid; place-items: center; }
+    #ck .giris { height: 36px; padding: 0 16px; border: 0; border-radius: 18px; background: #0D0D0D; color: #FFFFFF; font-weight: 600; font-size: 14px; }
+    #ck.koyu .giris { background: #ECECEC; color: #0D0D0D; }
+    #ck .giris[hidden] { display: none; }
+    #ck main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 16px 12vh; }
+    #ck h1 { margin: 0 0 28px; font-size: clamp(24px, 6vw, 30px); font-weight: 400; letter-spacing: -.01em; text-align: center; }
+    #ck form { width: 100%; max-width: 768px; display: flex; align-items: center; gap: 8px; box-sizing: border-box;
+      border: 1px solid #8F8F8F; border-radius: 28px; padding: 6px 6px 6px 20px; background: inherit; }
+    #ck form:focus-within { border-color: #0D0D0D; box-shadow: 0 0 0 1px #0D0D0D; }
+    #ck.koyu form:focus-within { border-color: #ECECEC; box-shadow: 0 0 0 1px #ECECEC; }
+    #ck input { flex: 1; min-width: 0; height: 42px; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; font-size: 16px; }
+    #ck input::placeholder { color: #5D5D5D; opacity: 1; }
+    #ck.koyu input::placeholder { color: #B4B4B4; }
+    #ck .gonder { width: 40px; height: 40px; border: 0; border-radius: 20px; background: #E5E5E5; display: grid; place-items: center; }
+    #ck.koyu .gonder { background: #424242; }
+    #ck .durum { min-height: 20px; margin: 14px 0 0; font-size: 14px; color: #5D5D5D; text-align: center; }
+    #ck.koyu .durum { color: #B4B4B4; }
+    #ck .cizgi { width: 120px; height: 2px; margin-top: 10px; border-radius: 2px; overflow: hidden; background: rgba(143,143,143,.25); }
+    #ck .cizgi::after { content: ""; display: block; width: 40%; height: 100%; background: currentColor; animation: iyCizgi 1.4s ease-in-out infinite; }
+    #ck .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    @media (min-width: 1000px) { #ck .yan { display: block; } #ck .menu, #ck .ust .marka { visibility: hidden; } }
+    @media (prefers-reduced-motion: reduce) { #ck { transition: none; } #ck .cizgi::after { animation: none; width: 100%; opacity: .5; } }
   </style>
 
   <title>Çınar Yanımda — Güvenle keşfet. Özgürce ilerle.</title>
@@ -152,7 +194,7 @@
        yoksa yerel saat 07:00–18:59 açık, diğer saatler koyu. -->
   <div id="iy-acilis" role="status" aria-label="Çınar Yanımda yükleniyor">
     <div class="ic">
-      <div class="logo"><img class="koyu-isaret" src="icons/cinar-mark-dark.png?v=5" alt="" width="44" height="44"><img class="acik-isaret" src="icons/cinar-mark-light.png?v=5" alt="" width="44" height="44"><span>Çınar <b>Yanımda</b></span></div>
+      <div class="logo"><img class="koyu-isaret" data-src="icons/cinar-mark-dark.png?v=5" alt="" width="44" height="44"><img class="acik-isaret" data-src="icons/cinar-mark-light.png?v=5" alt="" width="44" height="44"><span>Çınar <b>Yanımda</b></span></div>
       <div class="ust"><i></i>GÜVEN · TEKNOLOJİ · ŞEFFAFLIK</div>
       <h1>Güvenle keşfet. <span>Özgürce ilerle.</span></h1>
       <p>İhtiyaçların, işin ve gelişimin için tasarlanmış akıllı bir ekosistem.</p>
@@ -171,6 +213,94 @@
         setTimeout(function () { if (el && el.parentNode) el.parentNode.removeChild(el); }, 360);
       }
       window.addEventListener('flutter-first-frame', kaldir, { once: true });
+    })();
+  </script>
+  <div id="ck" hidden aria-busy="true">
+    <aside class="yan" aria-hidden="true"><div class="marka"><img src="icons/favicon-48.png?v=5" alt="" width="26" height="26"><span>Çınar Yanımda</span></div></aside>
+    <div class="gov">
+      <header class="ust">
+        <button type="button" class="menu" data-k="menu" aria-label="Menü"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="marka"><img src="icons/favicon-48.png?v=5" alt="" width="26" height="26"><span>Çınar Yanımda</span></div>
+        <button type="button" class="giris" data-k="giris">Oturum Aç</button>
+      </header>
+      <main>
+        <h1 data-k="baslik">Aradığınız çözüm burada.</h1>
+        <form role="search" action="javascript:void 0">
+          <label class="gizli" for="ck-ara" data-k="etiket">Arama</label>
+          <input id="ck-ara" type="search" enterkeyhint="search" autocomplete="off" maxlength="500" placeholder="İhtiyacınızı veya yapmak istediğiniz işi anlatın...">
+          <button type="submit" class="gonder" data-k="ara" aria-label="Ara"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </form>
+        <p class="durum" id="ck-durum" role="status" aria-live="polite"></p>
+        <div class="cizgi" aria-hidden="true"></div>
+      </main>
+    </div>
+  </div>
+  <script id="ilk-kabuk-betik">
+    (function () {
+      var A = { taslak: 'cinar.ilkKabuk.taslak', gonder: 'cinar.ilkKabuk.gonder', hedef: 'cinar.ilkKabuk.hedef' };
+      var M = {
+        tr: { baslik: 'Aradığınız çözüm burada.', ipucu: 'İhtiyacınızı veya yapmak istediğiniz işi anlatın...', giris: 'Oturum Aç', menu: 'Menü', ara: 'Ara', etiket: 'Arama',
+              bekle: 'Uygulama hazırlanıyor; aramanız hazır olunca başlayacak.', bekleGiris: 'Uygulama hazırlanıyor; oturum açma ekranı hazır olunca açılacak.', bekleMenu: 'Menü, uygulama hazır olunca açılır.', yavas: 'Bağlantı yavaş; uygulama yüklenmeye devam ediyor.' },
+        en: { baslik: 'The solution you need is here.', ipucu: 'What would you like to do? Describe what you need…', giris: 'Log in', menu: 'Menu', ara: 'Search', etiket: 'Search',
+              bekle: 'The app is getting ready; your search will start as soon as it is.', bekleGiris: 'The app is getting ready; the sign-in screen will open as soon as it is.', bekleMenu: 'The menu opens when the app is ready.', yavas: 'Slow connection; the app is still loading.' },
+        de: { baslik: 'Die Lösung, die Sie suchen, ist hier.', ipucu: 'Was möchten Sie tun? Beschreiben Sie Ihren Bedarf…', giris: 'Anmelden', menu: 'Menü', ara: 'Suchen', etiket: 'Suche',
+              bekle: 'Die App wird vorbereitet; Ihre Suche startet, sobald sie bereit ist.', bekleGiris: 'Die App wird vorbereitet; die Anmeldung öffnet sich, sobald sie bereit ist.', bekleMenu: 'Das Menü öffnet sich, sobald die App bereit ist.', yavas: 'Langsame Verbindung; die App wird weiter geladen.' },
+        fr: { baslik: 'La solution que vous cherchez est ici.', ipucu: 'Que souhaitez-vous faire ? Décrivez votre besoin…', giris: 'Se connecter', menu: 'Menu', ara: 'Rechercher', etiket: 'Recherche',
+              bekle: 'L’application se prépare ; votre recherche démarrera dès qu’elle sera prête.', bekleGiris: 'L’application se prépare ; la connexion s’ouvrira dès qu’elle sera prête.', bekleMenu: 'Le menu s’ouvre quand l’application est prête.', yavas: 'Connexion lente ; l’application continue de se charger.' },
+        ar: { baslik: 'الحل الذي تبحث عنه هنا.', ipucu: 'ماذا تريد أن تفعل؟ صف ما تحتاج إليه…', giris: 'تسجيل الدخول', menu: 'القائمة', ara: 'بحث', etiket: 'بحث',
+              bekle: 'يجري تجهيز التطبيق؛ سيبدأ بحثك عندما يصبح جاهزًا.', bekleGiris: 'يجري تجهيز التطبيق؛ ستفتح شاشة تسجيل الدخول عندما يصبح جاهزًا.', bekleMenu: 'تفتح القائمة عندما يصبح التطبيق جاهزًا.', yavas: 'الاتصال بطيء؛ لا يزال التطبيق قيد التحميل.' }
+      };
+      function oku(d, k) { try { return d.getItem(k); } catch (e) { return null; } }
+      function yaz(d, k, v) { try { d.setItem(k, v); } catch (e) {} }
+      var L = window.localStorage, S = window.sessionStorage;
+      // Kabuk yalnız kök adreste: derin bağlantı, giriş dönüşü (?code=, #access_token) ve
+      // diğer rotalar mevcut açılış katmanıyla açılır (Flutter yönlendirmesi değişmez).
+      var kok = new URL(document.baseURI).pathname;
+      var yol = location.pathname.replace(/index\.html$/, '');
+      var kabukAcik = yol === kok && !location.search && !location.hash;
+      var acilis = document.getElementById('iy-acilis');
+      if (!kabukAcik) {
+        if (acilis) acilis.querySelectorAll('img[data-src]').forEach(function (i) { i.src = i.getAttribute('data-src'); });
+        return;
+      }
+      // Dil: kullanıcının seçimi (pref.locale), yoksa tarayıcı dili, yoksa Türkçe (AppLocale ile aynı kural).
+      var dil = oku(L, 'pref.locale');
+      if (!M[dil]) { dil = 'tr'; var ld = navigator.languages || [navigator.language || 'tr']; for (var i = 0; i < ld.length; i++) { var c = String(ld[i]).slice(0, 2).toLowerCase(); if (M[c]) { dil = c; break; } } }
+      var m = M[dil], ck = document.getElementById('ck');
+      document.documentElement.lang = dil; if (dil === 'ar') ck.dir = 'rtl';
+      ck.querySelectorAll('[data-k]').forEach(function (e) { var k = e.getAttribute('data-k'); if (e.tagName === 'BUTTON' && k !== 'giris') e.setAttribute('aria-label', m[k]); else e.textContent = m[k]; });
+      var ara = document.getElementById('ck-ara'), durum = document.getElementById('ck-durum');
+      ara.placeholder = m.ipucu;
+      // Tema: açılış katmanıyla aynı Otomatik kural.
+      var t = oku(L, 'pref.theme'), h = new Date().getHours();
+      if (!(t === 'light' || (t !== 'dark' && h >= 7 && h < 19))) ck.classList.add('koyu');
+      // Oturum ipucu: belirteç varsa "Oturum Aç" gösterilmez (yetki kararı DEĞİL; menü/rol Flutter'da).
+      // "Beni hatırla" kapalı ve tarayıcı oturumu bitmişse Flutter belirteci siler; kabuk da misafir sayar.
+      var belirtec = null;
+      try { for (var j = 0; j < L.length; j++) { var ad = L.key(j); if (/^sb-[a-z0-9]+-auth-token$/.test(ad) && L.getItem(ad)) { belirtec = ad; break; } } } catch (e) {}
+      var canli = document.cookie.indexOf('auth.session_alive=') >= 0 || oku(S, 'auth.session_alive') !== null;
+      if (belirtec && !(oku(L, 'auth.remember') === '0' && !canli)) ck.querySelector('.giris').hidden = true;
+      var onceki = oku(S, A.taslak); if (onceki) ara.value = onceki;
+      ck.hidden = false;
+      if (acilis && acilis.parentNode) acilis.parentNode.removeChild(acilis);
+      ara.addEventListener('input', function () { yaz(S, A.taslak, ara.value.slice(0, 500)); });
+      ck.querySelector('form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!ara.value.trim()) { ara.focus(); return; }
+        yaz(S, A.taslak, ara.value.slice(0, 500)); yaz(S, A.gonder, '1'); durum.textContent = m.bekle;
+      });
+      ck.querySelector('.giris').addEventListener('click', function () { yaz(S, A.hedef, 'giris'); durum.textContent = m.bekleGiris; });
+      ck.querySelector('.menu').addEventListener('click', function () { durum.textContent = m.bekleMenu; });
+      var yavas = setTimeout(function () { if (!durum.textContent) durum.textContent = m.yavas; }, 45000);
+      function bitir() {
+        clearTimeout(yavas);
+        ara.readOnly = true;
+        if (ara.value) yaz(S, A.taslak, ara.value.slice(0, 500));
+        ck.setAttribute('aria-busy', 'false'); ck.classList.add('bitti');
+        setTimeout(function () { if (ck.parentNode) ck.parentNode.removeChild(ck); }, 240);
+      }
+      window.addEventListener('flutter-first-frame', bitir, { once: true });
+      window.cinarIlkKabuk = { bitir: bitir };
     })();
   </script>
   <script src="pwa.js"></script>
