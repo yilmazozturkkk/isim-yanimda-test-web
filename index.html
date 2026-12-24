@@ -165,6 +165,14 @@
 
   <title>Çınar Yanımda — Güvenle keşfet. Özgürce ilerle.</title>
   <link rel="manifest" href="manifest.json?v=5">
+  <!-- Yazı tipleri ana betikle birlikte iner; yoksa motor ancak betik bitince ister (PERF-003). -->
+  <link rel="preload" href="assets/FontManifest.json" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/fonts/MaterialIcons-Regular.otf" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/assets/fonts/inter/Inter-Regular.ttf" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/assets/fonts/inter/Inter-Medium.ttf" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/assets/fonts/inter/Inter-SemiBold.ttf" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/assets/fonts/inter/Inter-Bold.ttf" as="fetch" crossorigin="anonymous" fetchpriority="low">
+  <link rel="preload" href="assets/assets/fonts/inter/Inter-ExtraBold.ttf" as="fetch" crossorigin="anonymous" fetchpriority="low">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script>if (window.top !== window.self) { document.documentElement.style.display = "none"; try { window.top.location = window.self.location.href; } catch (e) {} }</script>
