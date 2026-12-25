@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,G,A={
-drd(d,e){return new A.Dh(d,e)},
-lF(d,e,f,g){if(e<f||e>g)throw B.I(new A.Dh(d,""+f+" ile "+g+" aras\u0131nda olmal\u0131"))},
+dre(d,e){return new A.Di(d,e)},
+lF(d,e,f,g){if(e<f||e>g)throw B.I(new A.Di(d,""+f+" ile "+g+" aras\u0131nda olmal\u0131"))},
 a_o(d){var x,w,v,u,t=null,s=C.b.u(d)
 s=B.ax(s," ","")
 x=B.ax(s,"\u20ba","")
@@ -32,7 +32,7 @@ return u>1e6?t:u},
 I5(d){var x=C.b.u(d),w=B.ax(x,".","")
 x=B.aa("^\\d{1,7}$",!0,!1)
 return x.b.test(w)?B.cA(w,null,null):null},
-eet(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m=e.length
+eeu(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m=e.length
 if(m===0||m>10)throw B.I(D.alP)
 A.lF("Ayl\u0131k i\u015flem",d,0,1e7)
 A.lF("Ortalama sepet",f,0,1e10)
@@ -42,53 +42,53 @@ for(m=e.length,v=x===0,u="0 ile "+1e11+" aras\u0131nda olmal\u0131",t=0;t<e.leng
 r=s.a
 if(C.b.u(r).length===0)throw B.I(D.alQ)
 q=s.b
-if(q<0||q>1e6)B.aD(A.drd(r+" oran\u0131","0 ile 1000000 aras\u0131nda olmal\u0131"))
+if(q<0||q>1e6)B.aD(A.dre(r+" oran\u0131","0 ile 1000000 aras\u0131nda olmal\u0131"))
 p=s.c
-if(p<0||p>1e8)B.aD(A.drd(r+" i\u015flem ba\u015f\u0131","0 ile 100000000 aras\u0131nda olmal\u0131"))
+if(p<0||p>1e8)B.aD(A.dre(r+" i\u015flem ba\u015f\u0131","0 ile 100000000 aras\u0131nda olmal\u0131"))
 o=s.d
-if(o<0||o>1e11)B.aD(A.drd(r+" ayl\u0131k sabit",u))
+if(o<0||o>1e11)B.aD(A.dre(r+" ayl\u0131k sabit",u))
 n=d*(E.fN(B.cg(f).av(0,B.cg(q)),B.cg(1e6))+p)+o
 r=v?0:E.fN(B.cg(n).av(0,B.cg(1e6)),B.cg(x))
-w.push(new A.EE(s,n,x-n,r))}C.c.dj(w,new A.dll())
+w.push(new A.EF(s,n,x-n,r))}C.c.dj(w,new A.dlm())
 return w},
-eeg(d,e,f,g,h){var x,w,v,u,t=1e6
+eeh(d,e,f,g,h){var x,w,v,u,t=1e6
 A.lF("Haftal\u0131k randevu",e,0,t)
 A.lF("\u0130ptal/gelmeme oran\u0131",f,0,t)
 A.lF("Ortalama \xfccret",g,0,1e10)
 A.lF("Yeniden doldurma",h,0,t)
 A.lF("Azalma",d,0,t)
-x=new A.dl9(e,h)
-w=new A.dla(x,g)
+x=new A.dla(e,h)
+w=new A.dlb(x,g)
 v=E.fN(B.cg(f).av(0,B.cg(1e6-d)),B.cg(t))
 u=w.$1(f)
 return new A.bev(E.fN(B.cg(x.$1(f)),B.cg(t)),E.fN(B.cg(x.$1(f)).av(0,B.cg(g)),B.cg(t)),u,E.fN(B.cg(u),B.cg(12)),u-w.$1(v))},
-edM(d){var x,w,v,u=C.c.eo(D.Fk,0,new A.dkN()),t=B.a([],y.v)
+edN(d){var x,w,v,u=C.c.eo(D.Fk,0,new A.dkO()),t=B.a([],y.v)
 for(x=0,w=0;w<9;++w){v=D.Fk[w]
 if(d.l(0,v.a))x+=v.c
-else t.push(v)}C.c.dj(t,new A.dkO())
+else t.push(v)}C.c.dj(t,new A.dkP())
 return new A.bcD(E.fN(B.cg(x*100),B.cg(u)),t)},
-Dh:function Dh(d,e){this.a=d
+Di:function Di(d,e){this.a=d
 this.b=e},
 aC7:function aC7(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-EE:function EE(d,e,f,g){var _=this
+EF:function EF(d,e,f,g){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g},
-dll:function dll(){},
+dlm:function dlm(){},
 bev:function bev(d,e,f,g,h){var _=this
 _.a=d
 _.b=e
 _.c=f
 _.d=g
 _.e=h},
-dl9:function dl9(d,e){this.a=d
-this.b=e},
 dla:function dla(d,e){this.a=d
+this.b=e},
+dlb:function dlb(d,e){this.a=d
 this.b=e},
 lf:function lf(d,e,f,g){var _=this
 _.a=d
@@ -97,11 +97,11 @@ _.c=f
 _.d=g},
 bcD:function bcD(d,e){this.a=d
 this.b=e},
-dkN:function dkN(){},
 dkO:function dkO(){},
-dAf(d){return B.R(d,!1).bf(B.cq(new A.b3G(),!1,D.bCa,y.r))},
+dkP:function dkP(){},
+dAg(d){return B.R(d,!1).bf(B.cq(new A.b3G(),!1,D.bCa,y.r))},
 yB(d,e){return d==null?B.aD(new A.ahp(e)):d},
-DE:function DE(d){this.a=d},
+DF:function DF(d){this.a=d},
 b3G:function b3G(){},
 HF:function HF(d,e,f,g,h){var _=this
 _.c=d
@@ -122,8 +122,8 @@ aQK:function aQK(d){var _=this
 _.w=!0
 _.d=d
 _.c=_.a=null},
-cGL:function cGL(d){this.a=d},
-cGK:function cGK(d,e){this.a=d
+cGM:function cGM(d){this.a=d},
+cGL:function cGL(d,e){this.a=d
 this.b=e},
 a24:function a24(d){this.a=d},
 aJm:function aJm(d){this.d=d
@@ -134,9 +134,9 @@ this.c=this.a=null},
 abG:function abG(d){this.a=d},
 aXg:function aXg(d){this.d=d
 this.c=this.a=null},
-d7o:function d7o(d,e){this.a=d
+d7p:function d7p(d,e){this.a=d
 this.b=e},
-d7n:function d7n(d,e,f){this.a=d
+d7o:function d7o(d,e,f){this.a=d
 this.b=e
 this.c=f}},D,E,F,H,I
 B=c[0]
@@ -148,15 +148,15 @@ E=c[65]
 F=c[124]
 H=c[202]
 I=c[84]
-A.Dh.prototype={
+A.Di.prototype={
 m(d){return this.a+": "+this.b},
 $icw:1}
 A.aC7.prototype={}
-A.EE.prototype={}
+A.EF.prototype={}
 A.bev.prototype={}
 A.lf.prototype={}
 A.bcD.prototype={}
-A.DE.prototype={
+A.DF.prototype={
 p(d){var x,w,v,u,t=null,s=B.cJ(t,t,!0,t,t,t,t,t,t,t,t,D.acv,t,t),r=B.c("Hesaplar cihaz\u0131n\u0131zda yap\u0131l\u0131r; girdi\u011finiz de\u011ferler kaydedilmez ya da g\xf6nderilmez. Oranlar\u0131 kendiniz girersiniz; sonu\xe7lar senaryodur. Vergi ve muhasebe kararlar\u0131 i\xe7in mali m\xfc\u015favirinize dan\u0131\u015f\u0131n.",new B.d("bt-note",y.q),t,t,t,t,t,t,t,t),q=B.h(d).e
 q===$&&B.b()
 q=B.f(q,"business_tools.randevuKapasitesi",t)
@@ -176,20 +176,20 @@ A.HF.prototype={
 p(d){var x=this,w=null,v=B.aI(x.e,w,w,w,w),u=B.c(x.d,w,w,w,w,w,w,w,w,w)
 return B.bu(I.l9(B.a([x.f],y.u),H.O6,w,!1,new B.d("bt-"+x.c,y.q),v,w,w,w,u),w,w,w,w,w,w)}}
 A.adk.prototype={
-aI_(d,e){return this.d.cW(d,new A.bXG(e))},
-ia(d){return this.aI_(d,"")},
+aHZ(d,e){return this.d.cX(d,new A.bXG(e))},
+ia(d){return this.aHZ(d,"")},
 t4(d,e,f,g){var x=null
-return new B.G(C.au,B.Z(x,C.l,!1,x,!0,C.k,x,B.a_(),this.aI_(d,g),x,x,x,x,x,2,B.X(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,e,x,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,f,x,x),C.m,!0,x,x,!0,x,!1,x,C.u,x,x,x,new B.d("bt-f-"+d,y.q),x,C.c2,x,x,x,1,x,x,!1,"\u2022",x,new A.bXI(this),x,x,x,!1,x,x,!1,x,!0,x,C.t,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.o,x,C.q,x,x,x,x),x)},
+return new B.G(C.au,B.Z(x,C.l,!1,x,!0,C.k,x,B.a_(),this.aHZ(d,g),x,x,x,x,x,2,B.X(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,e,x,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,f,x,x),C.m,!0,x,x,!0,x,!1,x,C.u,x,x,x,new B.d("bt-f-"+d,y.q),x,C.c2,x,x,x,1,x,x,!1,"\u2022",x,new A.bXI(this),x,x,x,!1,x,x,!1,x,!0,x,C.t,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.o,x,C.q,x,x,x,x),x)},
 a2i(d,e,f){return this.t4(d,e,null,f)},
 vg(d,e,f){return this.t4(d,e,f,"")},
-ahy(d,e){return this.t4(d,e,null,"")},
+ahz(d,e){return this.t4(d,e,null,"")},
 n(){var x,w
 for(x=this.d,x=new B.eG(x,x.r,x.e);x.k();){w=x.d
 w.J$=$.D()
 w.H$=0}this.T()},
 a4Q(d){var x,w,v,u,t,s,r,q,p,o,n,m,l=null,k=null,j=null
 try{k=this.a1i()}catch(v){u=B.at(v)
-if(u instanceof A.Dh){x=u
+if(u instanceof A.Di){x=u
 k=C.FD
 j=x.a+": "+x.b}else if(u instanceof A.ahp){w=u
 k=C.FD
@@ -226,7 +226,7 @@ r=B.a([new B.H("G\xfcnl\xfck randevu kapasitesi",""+v),new B.H("Haftal\u0131k ka
 if(q>0)r.push(new B.H("Kapasiteyi a\u015fan",""+q))
 return r},
 p(d){var x=this,w="dk"
-return B.y(B.a([x.t4(w,"G\xfcnl\xfck \xe7al\u0131\u015fma s\xfcresi",w,"540"),x.a2i("kisi","Ayn\u0131 anda hizmet veren ki\u015fi/koltuk","1"),x.t4("hizmet","Ortalama hizmet s\xfcresi",w,"45"),x.t4("ara","\u0130ki randevu aras\u0131 haz\u0131rl\u0131k",w,"15"),x.a2i("gun","Haftada \xe7al\u0131\u015f\u0131lan g\xfcn","6"),x.ahy("randevu","Bu hafta al\u0131nan randevu"),x.a4Q("capacity")],y.u),C.v,null,C.d,C.e,0,C.h)}}
+return B.y(B.a([x.t4(w,"G\xfcnl\xfck \xe7al\u0131\u015fma s\xfcresi",w,"540"),x.a2i("kisi","Ayn\u0131 anda hizmet veren ki\u015fi/koltuk","1"),x.t4("hizmet","Ortalama hizmet s\xfcresi",w,"45"),x.t4("ara","\u0130ki randevu aras\u0131 haz\u0131rl\u0131k",w,"15"),x.a2i("gun","Haftada \xe7al\u0131\u015f\u0131lan g\xfcn","6"),x.ahz("randevu","Bu hafta al\u0131nan randevu"),x.a4Q("capacity")],y.u),C.v,null,C.d,C.e,0,C.h)}}
 A.a7m.prototype={
 B(){return new A.aQK(B.K(y.w,y.l))}}
 A.aQK.prototype={
@@ -243,14 +243,14 @@ A.lF("Birim maliyet",h,0,o)
 A.lF("Sabit gider",w,0,1e11)
 v=l==null
 if(!v)A.lF("Ayl\u0131k adet",l,0,1e7)
-u=j?E.dLQ(k,i):new E.awR(k,E.fN(B.cg(k).av(0,B.cg(i)),B.cg(n)))
+u=j?E.dLR(k,i):new E.awR(k,E.fN(B.cg(k).av(0,B.cg(i)),B.cg(n)))
 k=u.a
 j=u.b
 i=k+j
 t=E.fN(B.cg(i).av(0,B.cg(x)),B.cg(n))
 s=k-h-t
 h=k===0?0:E.fN(B.cg(s).av(0,B.cg(n)),B.cg(k))
-x=s>0?E.dxK(w,s):null
+x=s>0?E.dxL(w,s):null
 w=v?null:l*s-w
 k=E.fS(k,m)
 j=E.fS(j,m)
@@ -264,7 +264,7 @@ if(w!=null)x.push(new B.H("Ayl\u0131k sonu\xe7",E.fS(w,m)))
 return x},
 p(d){var x=this,w=null,v=x.t4("fiyat","Hizmet fiyat\u0131","\u20ba","1.200"),u=B.h(d).e
 u===$&&B.b()
-return B.y(B.a([v,B.dr(C.A,w,D.cq9,new A.cGL(x),w,B.c(B.f(u,"business_tools.fiyataKdvDahil",w),w,w,w,w,w,w,w,w,w),x.w),x.vg("kdv","KDV oran\u0131 (kendi oran\u0131n\u0131z\u0131 girin)","%"),x.vg("maliyet","Birim malzeme/do\u011frudan maliyet","\u20ba"),x.vg("kom","Komisyon/\xf6deme kesintisi","%"),x.vg("sabit","Ayl\u0131k sabit gider (kira, maa\u015f\u2026)","\u20ba"),x.ahy("adet","Ayl\u0131k beklenen sat\u0131\u015f adedi (iste\u011fe ba\u011fl\u0131)"),x.a4Q("price")],y.u),C.v,w,C.d,C.e,0,C.h)}}
+return B.y(B.a([v,B.dr(C.A,w,D.cq9,new A.cGM(x),w,B.c(B.f(u,"business_tools.fiyataKdvDahil",w),w,w,w,w,w,w,w,w,w),x.w),x.vg("kdv","KDV oran\u0131 (kendi oran\u0131n\u0131z\u0131 girin)","%"),x.vg("maliyet","Birim malzeme/do\u011frudan maliyet","\u20ba"),x.vg("kom","Komisyon/\xf6deme kesintisi","%"),x.vg("sabit","Ayl\u0131k sabit gider (kira, maa\u015f\u2026)","\u20ba"),x.ahz("adet","Ayl\u0131k beklenen sat\u0131\u015f adedi (iste\u011fe ba\u011fl\u0131)"),x.a4Q("price")],y.u),C.v,w,C.d,C.e,0,C.h)}}
 A.a24.prototype={
 B(){return new A.aJm(B.K(y.w,y.l))}}
 A.aJm.prototype={
@@ -277,14 +277,14 @@ if(u==null)u=0
 t=A.a_o(p.ia("islem"+w).a.a)
 if(t==null)t=0
 w=A.a_o(p.ia("sabit"+w).a.a)
-o.push(new A.aC7(v,u,t,w==null?0:w))}}s=A.eet(A.yB(A.I5(p.ia("adet").a.a),"ayl\u0131k i\u015flem"),o,A.yB(A.a_o(p.ia("sepet").a.a),"ortalama sepet"))
+o.push(new A.aC7(v,u,t,w==null?0:w))}}s=A.eeu(A.yB(A.I5(p.ia("adet").a.a),"ayl\u0131k i\u015flem"),o,A.yB(A.a_o(p.ia("sepet").a.a),"ortalama sepet"))
 o=B.a([],y.j)
 for(w=s.length,r=0;r<s.length;s.length===w||(0,B.x)(s),++r){q=s[r]
 o.push(new B.H(q.a.a,E.fS(q.b,"\u20ba")+" \xb7 "+E.b_g(q.d)+" \xb7 net "+E.fS(q.c,"\u20ba")))}return o},
 p(d){var x,w,v,u=this,t=null,s=y.u,r=B.a([u.a2i("adet","Ayl\u0131k i\u015flem say\u0131s\u0131","100"),u.t4("sepet","Ortalama sepet","\u20ba","500")],s)
 for(x=0;x<3;x=w){w=x+1
 v=""+x
-C.c.A(r,B.a([C.r,B.c("Kanal "+w,t,t,t,t,t,B.t(d).ok.as,t,t,t),u.ahy("ad"+v,"Kanal ad\u0131"),u.vg("oran"+v,"Komisyon oran\u0131","%"),u.vg("islem"+v,"\u0130\u015flem ba\u015f\u0131 sabit \xfccret","\u20ba"),u.vg("sabit"+v,"Ayl\u0131k sabit \xfccret","\u20ba")],s))}r.push(D.bsr)
+C.c.A(r,B.a([C.r,B.c("Kanal "+w,t,t,t,t,t,B.t(d).ok.as,t,t,t),u.ahz("ad"+v,"Kanal ad\u0131"),u.vg("oran"+v,"Komisyon oran\u0131","%"),u.vg("islem"+v,"\u0130\u015flem ba\u015f\u0131 sabit \xfccret","\u20ba"),u.vg("sabit"+v,"Ayl\u0131k sabit \xfccret","\u20ba")],s))}r.push(D.bsr)
 r.push(u.a4Q("commission"))
 return B.y(r,C.D,t,C.d,C.e,0,C.h)}}
 A.a1x.prototype={
@@ -293,7 +293,7 @@ A.aIO.prototype={
 a1i(){var x,w,v=this,u=A.yB(A.I5(v.ia("randevu").a.a),"haftal\u0131k randevu"),t=A.yB(A.apr(v.ia("iptal").a.a),"iptal oran\u0131"),s=A.yB(A.a_o(v.ia("ucret").a.a),"ortalama \xfccret"),r=A.apr(v.ia("dolum").a.a)
 if(r==null)r=0
 x=A.apr(v.ia("azalma").a.a)
-w=A.eeg(x==null?0:x,u,t,s,r)
+w=A.eeh(x==null?0:x,u,t,s,r)
 u=B.a([new B.H("Haftal\u0131k bo\u015f kalan randevu",""+w.a),new B.H("Haftal\u0131k kay\u0131p",E.fS(w.b,"\u20ba")),new B.H("Ayl\u0131k ortalama kay\u0131p",E.fS(w.d,"\u20ba")),new B.H("Y\u0131ll\u0131k kay\u0131p",E.fS(w.c,"\u20ba"))],y.j)
 t=w.e
 if(t>0)u.push(new B.H("\u0130ptal azal\u0131rsa y\u0131ll\u0131k kazan\u0131m",E.fS(t,"\u20ba")))
@@ -303,30 +303,30 @@ return B.y(B.a([x.a2i("randevu","Haftal\u0131k randevu","100"),x.t4("iptal","\u0
 A.abG.prototype={
 B(){return new A.aXg(B.aM(y.w))}}
 A.aXg.prototype={
-p(d){var x,w,v,u,t,s,r=null,q=this.d,p=A.edM(q),o=B.a([],y.u)
+p(d){var x,w,v,u,t,s,r=null,q=this.d,p=A.edN(q),o=B.a([],y.u)
 for(x=y.q,w=0;w<9;++w){v=D.Fk[w]
 u=v.a
 t=q.l(0,u)
 s=B.c(v.b,r,r,r,r,r,r,r,r,r)
-o.push(B.hg(C.A,r,r,new B.d("bt-v-"+u,x),new A.d7o(this,v),B.c(v.d,r,r,r,r,r,r,r,r,r),s,t))}o.push(B.c("Profil puan\u0131: "+p.a+"/100",D.crc,r,r,r,r,B.t(d).ok.w,r,r,r))
+o.push(B.hg(C.A,r,r,new B.d("bt-v-"+u,x),new A.d7p(this,v),B.c(v.d,r,r,r,r,r,r,r,r,r),s,t))}o.push(B.c("Profil puan\u0131: "+p.a+"/100",D.crc,r,r,r,r,B.t(d).ok.w,r,r,r))
 q=p.b
 if(q.length!==0)o.push(B.c("\xd6nce: "+C.c.gY(q).b,D.c8W,r,r,r,r,r,r,r,r))
 return B.y(o,C.D,r,C.d,C.e,0,C.h)}}
-var z=a.updateTypes(["A(EE,EE)","A(A,lf)","A(lf,lf)"])
-A.dll.prototype={
+var z=a.updateTypes(["A(EF,EF)","A(A,lf)","A(lf,lf)"])
+A.dlm.prototype={
 $2(d,e){var x=C.f.aT(d.b,e.b)
 return x!==0?x:C.b.aT(d.a.a,e.a.a)},
 $S:z+0}
-A.dl9.prototype={
+A.dla.prototype={
 $1(d){return E.fN(B.cg(this.a).av(0,B.cg(d)).av(0,B.cg(1e6-this.b)),B.cg(1e6))},
 $S:73}
-A.dla.prototype={
+A.dlb.prototype={
 $1(d){return E.fN(B.cg(this.a.$1(d)).av(0,B.cg(this.b)).av(0,B.cg(52)),B.cg(1e6))},
 $S:73}
-A.dkN.prototype={
+A.dkO.prototype={
 $2(d,e){return d+e.c},
 $S:z+1}
-A.dkO.prototype={
+A.dkP.prototype={
 $2(d,e){var x=C.f.aT(e.c,d.c)
 return x!==0?x:C.b.aT(d.a,e.a)},
 $S:z+2}
@@ -342,35 +342,35 @@ $S:3}
 A.bXH.prototype={
 $0(){},
 $S:0}
-A.cGL.prototype={
+A.cGM.prototype={
 $1(d){var x=this.a
-return x.j(new A.cGK(x,d))},
+return x.j(new A.cGL(x,d))},
 $S:2}
-A.cGK.prototype={
+A.cGL.prototype={
 $0(){return this.a.w=this.b},
 $S:0}
-A.d7o.prototype={
+A.d7p.prototype={
 $1(d){var x=this.a
-return x.j(new A.d7n(x,d,this.b))},
+return x.j(new A.d7o(x,d,this.b))},
 $S:21}
-A.d7n.prototype={
+A.d7o.prototype={
 $0(){var x=this.a.d,w=this.c.a
 return this.b===!0?x.L(0,w):x.S(0,w)},
 $S:0};(function inheritance(){var x=a.inheritMany
-x(B.U,[A.Dh,A.aC7,A.EE,A.bev,A.lf,A.bcD,A.ahp])
-x(B.em,[A.dll,A.dkN,A.dkO])
-x(B.dq,[A.dl9,A.dla,A.b3G,A.bXI,A.cGL,A.d7o])
-x(B.J,[A.DE,A.HF])
+x(B.U,[A.Di,A.aC7,A.EF,A.bev,A.lf,A.bcD,A.ahp])
+x(B.em,[A.dlm,A.dkO,A.dkP])
+x(B.dq,[A.dla,A.dlb,A.b3G,A.bXI,A.cGM,A.d7p])
+x(B.J,[A.DF,A.HF])
 x(B.F,[A.adk,A.aXg])
-x(B.dJ,[A.bXG,A.bXH,A.cGK,A.d7n])
+x(B.dJ,[A.bXG,A.bXH,A.cGL,A.d7o])
 x(B.C,[A.a1B,A.a7m,A.a24,A.a1x,A.abG])
 x(A.adk,[A.aIQ,A.aQK,A.aJm,A.aIO])})()
-B.dD(b.typeUniverse,JSON.parse('{"Dh":{"cw":[]},"a1B":{"C":[],"k":[]},"a7m":{"C":[],"k":[]},"a24":{"C":[],"k":[]},"a1x":{"C":[],"k":[]},"abG":{"C":[],"k":[]},"DE":{"J":[],"k":[]},"HF":{"J":[],"k":[]},"adk":{"F":["1"]},"ahp":{"cw":[]},"aIQ":{"F":["a1B"]},"aQK":{"F":["a7m"]},"aJm":{"F":["a24"]},"aIO":{"F":["a1x"]},"aXg":{"F":["abG"]}}'))
+B.dD(b.typeUniverse,JSON.parse('{"Di":{"cw":[]},"a1B":{"C":[],"k":[]},"a7m":{"C":[],"k":[]},"a24":{"C":[],"k":[]},"a1x":{"C":[],"k":[]},"abG":{"C":[],"k":[]},"DF":{"J":[],"k":[]},"HF":{"J":[],"k":[]},"adk":{"F":["1"]},"ahp":{"cw":[]},"aIQ":{"F":["a1B"]},"aQK":{"F":["a7m"]},"aJm":{"F":["a24"]},"aIO":{"F":["a1x"]},"aXg":{"F":["abG"]}}'))
 B.aWX(b.typeUniverse,JSON.parse('{"adk":1}'))
-var y={y:B.V("w<EE>"),v:B.V("w<lf>"),j:B.V("w<+(j,j)>"),x:B.V("w<aC7>"),u:B.V("w<k>"),w:B.V("j"),l:B.V("M"),q:B.V("d<j>"),r:B.V("~")};(function constants(){var x=a.makeConstList
-D.alP=new A.Dh("Kanal","1 ile 10 aras\u0131nda kanal girin")
-D.alQ=new A.Dh("Kanal ad\u0131","bo\u015f olamaz")
-D.aqW=new A.DE(null)
+var y={y:B.V("w<EF>"),v:B.V("w<lf>"),j:B.V("w<+(j,j)>"),x:B.V("w<aC7>"),u:B.V("w<k>"),w:B.V("j"),l:B.V("M"),q:B.V("d<j>"),r:B.V("~")};(function constants(){var x=a.makeConstList
+D.alP=new A.Di("Kanal","1 ile 10 aras\u0131nda kanal girin")
+D.alQ=new A.Di("Kanal ad\u0131","bo\u015f olamaz")
+D.aqW=new A.DF(null)
 D.aDt=new B.S(61258,"MaterialIcons",!1)
 D.aDw=new B.S(61296,"MaterialIcons",!1)
 D.aLA=new A.lf("ad_bolge","\u0130\u015fletme ad\u0131 ve hizmet b\xf6lgesi a\xe7\u0131k",15,"M\xfc\u015fteri do\u011fru i\u015fletmeyi ve size ula\u015f\u0131p ula\u015famayaca\u011f\u0131n\u0131 hemen anlar.")
@@ -391,4 +391,4 @@ D.bZV=new B.d("bt-list",y.q)
 D.c8W=new B.d("bt-visibility-next",y.q)
 D.cq9=new B.d("bt-price-dahil",y.q)
 D.crc=new B.d("bt-visibility-score",y.q)})()};
-(a=>{a["+ADruRVx6kC9JSbYBwCd/eutVqk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["hckSOLLqnAVaQiOzKFCVjT04K1k="]=a.current})($__dart_deferred_initializers__);
