@@ -442,10 +442,10 @@ l=A.e(l.$1(n))
 x=e.z==null?"":" ("+e.gSC()+" tarihine kadar)"
 m.push("Ge\xe7erlilik s\xfcresi: "+k+" \u2192 "+l+x)}else{l=e.z
 if(!J.r(d.z,l)&&l!=null)m.push("Ge\xe7erlilik: "+e.gSC()+" tarihine kadar")}return m},
-dy4(d,e){return new B.vS(e,d,null)},
+dy4(d,e){return new B.vR(e,d,null)},
 des:function des(){},
 df2:function df2(){},
-vS:function vS(d,e,f){this.f=d
+vR:function vR(d,e,f){this.f=d
 this.b=e
 this.a=f}},D,L,M,G,N,O
 J=c[1]
@@ -481,7 +481,7 @@ n=n==null?m:n.f
 n=(n==null?$.aS():n).e
 n===$&&A.b()
 o.push(A.c(A.f(n,"architecture.randevuTakvimeEklendi",m),m,m,m,m,m,m,m,m,m))}if(t)o.push(new A.dg(C.x,6,0,C.z,u.$1(p),m))
-k.push(new A.G(C.c4,A.y(o,C.n,m,C.d,C.e,0,C.h),new A.d("arch-meeting-"+p.a,s)))}return A.y(k,C.n,m,C.d,C.e,0,C.h)}}
+k.push(new A.G(C.c3,A.y(o,C.n,m,C.d,C.e,0,C.h),new A.d("arch-meeting-"+p.a,s)))}return A.y(k,C.n,m,C.d,C.e,0,C.h)}}
 B.OP.prototype={
 B(){return new B.aOv(new A.M(C.y,$.D()))}}
 B.aOv.prototype={
@@ -530,16 +530,16 @@ w.toString
 h.push(w)}if(o.ch)h.push("\xd6rnek kay\u0131t")
 w=y.p
 h=A.a([j,A.c(C.c.M(h," \xb7 "),p,p,p,p,p,p,p,p,p)],w)
-if(o.gamz().length!==0)h.push(new A.G(C.bD,A.c(C.c.M(o.gamz()," \xb7 "),new A.d("arch-scope-"+m,l),p,p,p,p,p,p,p,p),p))
+if(o.gamA().length!==0)h.push(new A.G(C.bD,A.c(C.c.M(o.gamA()," \xb7 "),new A.d("arch-scope-"+m,l),p,p,p,p,p,p,p,p),p))
 j=o.cx
 if(j.length!==0)h.push(new A.G(C.bD,A.c("\u0130stenen hizmetler: "+new A.a7(j,new B.b1M(),A.a1(j).i("a7<1,j>")).M(0,", "),new A.d("arch-services-"+m,l),p,p,p,p,p,p,p,p),p))
 h.push(C.a_)
 h.push(A.c(o.z,p,p,p,p,p,p,p,p,p))
 j=o.fr
-if(j!=null)h.push(new A.G(C.c4,A.c("Beklentiler: "+j,new A.d("arch-expect-"+m,l),p,p,p,p,p,p,p,p),p))
+if(j!=null)h.push(new A.G(C.c3,A.c("Beklentiler: "+j,new A.d("arch-expect-"+m,l),p,p,p,p,p,p,p,p),p))
 if(o.r)h.push(D.brI)
 else{j=o.f
-if(j!=null)h.push(new A.G(C.c4,A.c("Adres: "+j,p,p,p,p,p,p,p,p,p),p))}if(n!=null||o.k4.length!==0){j=q.d
+if(j!=null)h.push(new A.G(C.c3,A.c("Adres: "+j,p,p,p,p,p,p,p,p,p),p))}if(n!=null||o.k4.length!==0){j=q.d
 v=j==null
 u=v?p:j.a
 t=v?p:j.b
@@ -581,20 +581,20 @@ B.QM.prototype={}
 B.QN.prototype={}
 B.b1L.prototype={}
 B.bHT.prototype={
-aMc(d){return B.mW(y.m)},
+aMd(d){return B.mW(y.m)},
 yC(d,e,f){return B.mW(y.E)},
 ey(d,e){return B.mW(y.H)},
 aOR(d,e){return B.mW(y.H)},
 aPs(d,e){return B.mW(y.H)},
 aP3(d){return B.mW(y.H)},
-aGn(d){return B.mW(y.H)},
-aO6(d,e){return B.mW(y.H)},
+aGo(d){return B.mW(y.H)},
+aO7(d,e){return B.mW(y.H)},
 vb(d){return B.mW(y.H)},
-aGL(d,e){return B.mW(y.H)},
-aMw(){return B.mW(y.d)},
-aI8(d,e,f,g){return B.mW(y.H)},
+aGM(d,e){return B.mW(y.H)},
+aMx(){return B.mW(y.d)},
+aI9(d,e,f,g){return B.mW(y.H)},
 aPy(d){return B.mW(y.y)},
-aO2(d,e,f){return B.mW(y.R)},
+aO3(d,e,f){return B.mW(y.R)},
 Sa(d,e){return B.mW(y.H)},
 kP(d){return this.bKW(d)},
 bKW(d){var x=0,w=A.p(y.G),v
@@ -654,9 +654,9 @@ break
 case 6:case 1:return A.n(v,w)
 case 2:return A.m(t.at(-1),w)}})
 return A.o($async$KA,w)},
-aMc(d){return this.V6(new B.bwP(this,d),y.m)},
-yC(d,e,f){return this.bSl(d,e,f)},
-bSl(d,e,f){var x=0,w=A.p(y.e),v,u=2,t=[],s=this,r,q,p,o,n,m,l
+aMd(d){return this.V6(new B.bwP(this,d),y.m)},
+yC(d,e,f){return this.bSm(d,e,f)},
+bSm(d,e,f){var x=0,w=A.p(y.e),v,u=2,t=[],s=this,r,q,p,o,n,m,l
 var $async$yC=A.l(function(g,h){if(g===1){t.push(h)
 x=u}for(;;)switch(x){case 0:m=s.a
 if(m.gbW().e.a==null){v=new A.aY(y.Z)
@@ -701,14 +701,14 @@ ey(d,e){return this.rC("arch_portfolio_update",A.v(["p_item",d,"p",e],y.N,y.X))}
 aOR(d,e){return this.rC("arch_portfolio_reorder",A.v(["p_business",d,"p_ids",e],y.N,y.X))},
 aPs(d,e){return this.rC("arch_portfolio_review",A.v(["p_item",d,"p",e.aQ()],y.N,y.X))},
 aP3(d){return this.rC("arch_portfolio_request_consent",A.v(["p_item",d],y.N,y.X))},
-aGn(d){return this.rC("arch_portfolio_cancel_request",A.v(["p_item",d],y.N,y.X))},
-aO6(d,e){return this.rC("arch_portfolio_publish",A.v(["p_item",d,"p_publish",e],y.N,y.X))},
+aGo(d){return this.rC("arch_portfolio_cancel_request",A.v(["p_item",d],y.N,y.X))},
+aO7(d,e){return this.rC("arch_portfolio_publish",A.v(["p_item",d,"p_publish",e],y.N,y.X))},
 vb(d){return this.rC("arch_portfolio_delete",A.v(["p_item",d],y.N,y.X))},
-aGL(d,e){return this.rC("arch_portfolio_clear_report",A.v(["p_item",d,"p_note",e],y.N,y.X))},
-aMw(){return this.V6(new B.bwQ(this),y.d)},
-aI8(d,e,f,g){return this.rC("arch_portfolio_consent_decide",A.v(["p_item",d,"p_grant",e,"p_text_version",g,"p_no_other_people",f],y.N,y.X))},
+aGM(d,e){return this.rC("arch_portfolio_clear_report",A.v(["p_item",d,"p_note",e],y.N,y.X))},
+aMx(){return this.V6(new B.bwQ(this),y.d)},
+aI9(d,e,f,g){return this.rC("arch_portfolio_consent_decide",A.v(["p_item",d,"p_grant",e,"p_text_version",g,"p_no_other_people",f],y.N,y.X))},
 aPy(d){return this.V6(new B.bwS(this,d),y.y)},
-aO2(d,e,f){return this.KA(new B.bwR(this,d,e,f),!1,y.R)},
+aO3(d,e,f){return this.KA(new B.bwR(this,d,e,f),!1,y.R)},
 Sa(d,e){return this.rC("arch_portfolio_report",A.v(["p_item",d,"p_reason",e],y.N,y.X))},
 kP(d){return this.bKU(d)},
 bKU(d){var x=0,w=A.p(y.G),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h
@@ -800,7 +800,7 @@ p=v.r
 w=C.b.u(w.a.a).length>=5?new B.bPK(u,d):t
 return A.bh(A.a([x,A.au(!1,A.c(v.e,t,t,t,t,t,t,t,t,t),C.p,t,t,p,t,t,t,w,t,t)],r),q,t,t,s)}}
 B.aqa.prototype={
-p(a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="revision_requested",h="M\xfc\u015fteri revizyon istedi: ",g=this.c,f=A.t(a2),e=g.gaEd(),d=g.a,a0=y.O,a1=A.h(a2).e
+p(a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=null,i="revision_requested",h="M\xfc\u015fteri revizyon istedi: ",g=this.c,f=A.t(a2),e=g.gaEe(),d=g.a,a0=y.O,a1=A.h(a2).e
 a1===$&&A.b()
 x=f.ok
 w=y.p
@@ -880,7 +880,7 @@ var $async$zv=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:t=v.c
 t.toString
 x=2
-return A.i(E.hS(t).aMt(v.a.c.a),$async$zv)
+return A.i(E.hS(t).aMu(v.a.c.a),$async$zv)
 case 2:u=e
 if(v.c!=null)v.j(new B.bPB(v,u))
 return A.n(null,w)}})
@@ -919,7 +919,7 @@ p=E.hS(p)
 t=u.a.c
 o=o?null:q
 x=3
-return A.i(p.amK(t.a,o,d),$async$Ej)
+return A.i(p.amL(t.a,o,d),$async$Ej)
 case 3:s=f
 if(u.c==null){x=1
 break}u.j(new B.bPD(u))
@@ -1013,7 +1013,7 @@ if(p)u.push(q.r?"Okundu":"G\xf6nderildi")
 v.push(A.c(C.c.M(u," \xb7 "),new A.d("arch-msg-state-"+m,l),r,r,r,r,w.Q,r,r,r))
 return new A.bp(n,r,r,new A.bS(C.mu,A.bt(new A.G(C.fP,A.y(v,C.n,r,C.d,C.e,0,C.h),r),r,x,r,new A.d("arch-msg-"+m,l),r,r),r),r)}}
 B.aqd.prototype={
-p(a4){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=m.c,j=k.ax,i=A.t(a4),h=k.gaGA(),g=k.k4,f=g.length>1||k.ok.length!==0,e=k.a,d=y.O,a0=y.p,a1=A.a([C.d_],a0),a2=m.d,a3=B.e8o(k,a2)
+p(a4){var x,w,v,u,t,s,r,q,p,o,n,m=this,l=null,k=m.c,j=k.ax,i=A.t(a4),h=k.gaGB(),g=k.k4,f=g.length>1||k.ok.length!==0,e=k.a,d=y.O,a0=y.p,a1=A.a([C.d_],a0),a2=m.d,a3=B.e8o(k,a2)
 if(a3!=null){if(a3.c==="open"){x=m.e
 x=x==null?l:x.$1(a3)
 if(x==null)x=C.a7}else x=C.a7
@@ -1025,7 +1025,7 @@ for(w=A.a1(h).i("cG<1>"),v=new A.cG(h,w),v=new A.aI(v,v.gG(0),w.i("aI<aj.E>")),u
 if(t==null)t=w.a(t)
 s=u==null?l:u.$1(t)
 x.push(new A.G(D.aAd,new B.aiy(k,t,a2,s==null?C.a7:s,l),l))}C.c.A(a1,x)}x=m.r
-if(x.length!==0)a1.push(new A.G(C.c4,A.ai(C.x,x,C.z,l,6,6),l))
+if(x.length!==0)a1.push(new A.G(C.c3,A.ai(C.x,x,C.z,l,6,6),l))
 if(f){x=i.ok.as
 w=A.c("Teklif ge\xe7mi\u015fi ("+g.length+" s\xfcr\xfcm)",l,l,l,l,l,x,l,l,l)
 v=A.a([],a0)
@@ -1051,7 +1051,7 @@ s=u.bHL(a2)
 u=u.r
 a0.push(new A.G(C.io,new A.bp(C.aO,l,l,A.c(s+(u==null?"":"\nNot: "+u),l,l,l,l,l,l,l,l,l),l),new A.d("arch-proposal-event-"+t,d)))}C.c.A(v,a0)}a1.push(G.l3(v,C.aJ,l,!1,new A.d("arch-proposal-history-"+e,d),l,l,l,C.A,w))}return A.y(a1,C.n,new A.d("arch-proposal-"+e,d),C.d,C.e,0,C.h)}}
 B.aiy.prototype={
-p(d){var x,w,v,u=this,t=null,s=u.d,r=A.t(d),q=u.c.aNT(s),p=q==null?C.l:B.dII(q,s),o=s.gbLZ(),n=s.r==="change",m=n?"Ek teklif":"Teklif",l=s.x,k=l>1?" (s\xfcr\xfcm "+l+")":"",j=n?"+":"",i=E.nb(s.c),h=n&&s.d>0?"+":"",g=s.a,f=y.O
+p(d){var x,w,v,u=this,t=null,s=u.d,r=A.t(d),q=u.c.aNU(s),p=q==null?C.l:B.dII(q,s),o=s.gbLZ(),n=s.r==="change",m=n?"Ek teklif":"Teklif",l=s.x,k=l>1?" (s\xfcr\xfcm "+l+")":"",j=n?"+":"",i=E.nb(s.c),h=n&&s.d>0?"+":"",g=s.a,f=y.O
 h=A.a([A.c(m+k+" \xb7 "+j+i+" \xb7 "+h+s.d+" g\xfcn \xb7 "+s.gw7(),new A.d("arch-proposal-status-"+g,f),t,t,t,t,r.ok.x,t,t,t)],y.p)
 if(s.z!=null&&F.HB.l(0,s.f))h.push(A.c(s.f==="expired"?"Ge\xe7erlilik s\xfcresi "+s.gSC()+" tarihinde doldu.":"Ge\xe7erlilik: "+s.gSC()+" tarihine kadar",t,t,t,t,t,t,t,t,t))
 h.push(A.c(s.b,t,t,t,t,t,t,t,t,t))
@@ -1077,7 +1077,7 @@ n=u.f
 if(J.ec(n))h.push(new A.G(C.bD,A.ai(C.x,n,C.z,t,6,6),t))
 return A.y(h,C.n,t,C.d,C.e,0,C.h)}}
 B.Z3.prototype={
-p(d){var x,w,v,u,t,s,r=null,q=this.d,p=this.c.aNT(q),o=p==null?C.l:B.dII(p,q),n=A.c((q.r==="change"?"Ek teklif":"Teklif")+" \xb7 s\xfcr\xfcm "+q.x,r,r,r,r,r,r,r,r,r),m=y.p,l=A.a([A.c("Durum: "+q.gw7(),r,r,r,r,r,r,r,r,r),A.c(E.nb(q.c)+" \xb7 "+q.d+" g\xfcn",r,r,r,r,r,r,r,r,r)],m)
+p(d){var x,w,v,u,t,s,r=null,q=this.d,p=this.c.aNU(q),o=p==null?C.l:B.dII(p,q),n=A.c((q.r==="change"?"Ek teklif":"Teklif")+" \xb7 s\xfcr\xfcm "+q.x,r,r,r,r,r,r,r,r,r),m=y.p,l=A.a([A.c("Durum: "+q.gw7(),r,r,r,r,r,r,r,r,r),A.c(E.nb(q.c)+" \xb7 "+q.d+" g\xfcn",r,r,r,r,r,r,r,r,r)],m)
 if(q.z!=null)l.push(A.c("Ge\xe7erlilik: "+q.gSC(),r,r,r,r,r,r,r,r,r))
 x=E.qR(q.ay)
 w=this.e
@@ -1125,7 +1125,7 @@ r=A.c((h?"M\xfc\u015fterinin talebi":"Talebiniz")+": "+k.b,new A.d("arch-change-
 n=A.a([],y.s)
 m=k.e
 if(m!=null)n.push("G\xf6nderildi: "+E.qR(m))
-if(k.gaFx()!=null)n.push("\u0130lgili kabul edilen teklif: "+A.e(k.gaFx()))
+if(k.gaFy()!=null)n.push("\u0130lgili kabul edilen teklif: "+A.e(k.gaFy()))
 r=A.a([q,C.a_,r,A.c(C.c.M(n," \xb7 "),l,l,l,l,l,p.Q,l,l,l)],o)
 q=k.d
 if(q!=null&&!t){u=u==="offered"?"Ek teklif gerek\xe7esi":"B\xfcronun yan\u0131t\u0131"
@@ -1134,9 +1134,9 @@ r.push(new A.G(C.bD,A.c(u+": "+q+p,new A.d("arch-change-request-response-"+w,v),
 h=this.e
 if(J.ec(h))r.push(new A.G(C.au,A.ai(C.x,h,C.z,l,6,6),l))
 return A.bt(new A.G(C.ai,A.y(r,C.n,l,C.d,C.e,0,C.h),l),l,s,l,new A.d("arch-change-request-box-"+w,v),C.aJ,l)}}
-B.vS.prototype={
+B.vR.prototype={
 c9(d){return d.f!==this.f}}
-var z=a.updateTypes(["z<~>()","OP(u)","z<QL>()","z<QM>()","z<QN>()","vS(u)","Z3(u)"])
+var z=a.updateTypes(["z<~>()","OP(u)","z<QL>()","z<QM>()","z<QN>()","vR(u)","Z3(u)"])
 B.de2.prototype={
 $1(d){var x=this
 return new B.OP(x.a,x.b,x.c,x.d,x.e,x.f,null)},
@@ -1358,9 +1358,9 @@ x(A.F,[B.aOv,B.aHy,B.acb])
 x(A.dJ,[B.cvB,B.cvC,B.cvx,B.b1N,B.df6,B.bwP,B.bwN,B.bwQ,B.bwS,B.bwR,B.bPH,B.bPJ,B.bPK,B.deu,B.bPB,B.bPA,B.bPC,B.bPD,B.bPz,B.bPE,B.bPF,B.bUh,B.b1W,B.d6m])
 x(A.U,[B.Iy,B.of,B.a0i,B.QL,B.b1F,B.QM,B.QN,B.b1L])
 x(B.b1L,[B.bHT,B.bwM])
-x(A.bk,[B.yY,B.vS])
+x(A.bk,[B.yY,B.vR])
 w(B.b1J,A.em)})()
-A.dD(b.typeUniverse,JSON.parse('{"OP":{"C":[],"k":[]},"aq7":{"J":[],"k":[]},"aOv":{"F":["OP"]},"a0j":{"J":[],"k":[]},"yY":{"bk":[],"bn":[],"k":[]},"yX":{"C":[],"k":[]},"D9":{"J":[],"k":[]},"aHy":{"F":["yX"]},"a0e":{"C":[],"k":[]},"aqa":{"J":[],"k":[]},"acb":{"F":["a0e"]},"aIc":{"J":[],"k":[]},"Z3":{"J":[],"k":[]},"aqd":{"J":[],"k":[]},"aiy":{"J":[],"k":[]},"aq5":{"J":[],"k":[]},"vS":{"bk":[],"bn":[],"k":[]}}'))
+A.dD(b.typeUniverse,JSON.parse('{"OP":{"C":[],"k":[]},"aq7":{"J":[],"k":[]},"aOv":{"F":["OP"]},"a0j":{"J":[],"k":[]},"yY":{"bk":[],"bn":[],"k":[]},"yX":{"C":[],"k":[]},"D9":{"J":[],"k":[]},"aHy":{"F":["yX"]},"a0e":{"C":[],"k":[]},"aqa":{"J":[],"k":[]},"acb":{"F":["a0e"]},"aIc":{"J":[],"k":[]},"Z3":{"J":[],"k":[]},"aqd":{"J":[],"k":[]},"aiy":{"J":[],"k":[]},"aq5":{"J":[],"k":[]},"vR":{"bk":[],"bn":[],"k":[]}}'))
 var y=(function rtii(){var x=A.V
 return{I:x("fR"),u:x("D7"),P:x("oe"),E:x("of"),m:x("QL"),d:x("QM"),R:x("QN"),J:x("yY"),w:x("a0<j,j>"),M:x("by<j>"),k:x("w<D7>"),x:x("w<of>"),n:x("w<a0i>"),A:x("w<Iy>"),s:x("w<j>"),p:x("w<k>"),G:x("Q<j,j>"),f:x("Q<@,@>"),K:x("+note(j?)"),C:x("av<of>"),T:x("L<of>"),h:x("a3<of>"),Z:x("aY<of>"),e:x("T<of>"),N:x("j"),O:x("d<j>"),U:x("a8<j>"),q:x("hL"),y:x("B"),z:x("@"),g:x("q<@>?"),X:x("U?"),a:x("+note(j?)?"),v:x("j?"),H:x("~")}})();(function constants(){D.asI=new B.bHT()
 D.au0=new A.iF(C.am,null,null,C.Ei,null)
@@ -1385,7 +1385,7 @@ D.bm8={photo:0,plan:1,document:2}
 D.r4=new A.a0(D.bm8,["Foto\u011fraf","Plan / \xe7izim","Belge"],y.w)
 D.c9L=new A.d("arch-address-hidden",y.O)
 D.bT7=new A.a4("A\xe7\u0131k adres teklif kabul edilince g\xf6r\xfcn\xfcr.",null,null,null,null,null,null,null,null,null,D.c9L)
-D.brI=new A.G(C.c4,D.bT7,null)
+D.brI=new A.G(C.c3,D.bT7,null)
 D.bSu=new A.a4("B\xfcro yan\u0131tlayana kadar yeni ek de\u011fi\u015fiklik talebi g\xf6nderilemez; isterseniz talebinizi geri \xe7ekebilirsiniz.",null,null,null,null,null,null,null,null,null,null)
 D.bs1=new A.G(C.bD,D.bSu,null)
 D.cnX=new A.d("arch-msg-empty",y.O)
@@ -1406,4 +1406,4 @@ D.cea=new A.d("arch-version-dialog",y.O)
 D.cmn=new A.d("arch-msg-older",y.O)
 D.cnW=new A.d("arch-msg-input",y.O)
 D.csv=new A.d("arch-msg-refresh",y.O)})()};
-(a=>{a["q18G5wFRifUkKk4gUhZbHqFv0Ds="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["c3/Bhf/crXKSDT75Tla9viYRBRw="]=a.current})($__dart_deferred_initializers__);

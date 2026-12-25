@@ -189,7 +189,7 @@ _.c=d
 _.d=e
 _.a=f
 _.b=g},
-x3:function x3(d,e,f,g){var _=this
+x2:function x2(d,e,f,g){var _=this
 _.c=d
 _.d=e
 _.a=f
@@ -386,7 +386,7 @@ B.BM.prototype={
 gafO(){var w=this.at,v=A.N(w).i("bq<1,2>")
 return new A.a8(new A.bq(w,v),new B.bJm(),v.i("a8<ad.E>")).el(0,0,new B.bJn())}}
 B.y3.prototype={
-gaFa(){switch(this.d){case"approved":var w="Sa\u011flay\u0131c\u0131 onayl\u0131"
+gaFb(){switch(this.d){case"approved":var w="Sa\u011flay\u0131c\u0131 onayl\u0131"
 break
 case"pending":w="Sa\u011flay\u0131c\u0131 onay\u0131 bekleniyor"
 break
@@ -518,7 +518,7 @@ a13(d){return this.B4("whatsapp_drafts_business",A.v(["p_business",d],x.N,x.z),n
 xh(){return this.B4("admin_whatsapp_overview",null,new B.bFJ(),"WhatsApp \xf6zeti okunamad\u0131.",x.y)}}
 B.BN.prototype={
 P(){return"WhatsappIntent."+this.b}}
-B.x3.prototype={
+B.x2.prototype={
 P(){return"OutboxStatus."+this.b}}
 B.a4q.prototype={
 Rh(d,e){var w,v,u,t,s
@@ -659,7 +659,7 @@ v(B.Qp,A.C)
 v(B.aGM,A.F)
 w(A.J,[B.Pt,B.abq,B.adL])
 w(A.em,[B.bJn,B.bJl])
-w(A.jM,[B.BN,B.x3])
+w(A.jM,[B.BN,B.x2])
 v(B.a4q,E.qx)})()
 A.dD(b.typeUniverse,JSON.parse('{"Qp":{"C":[],"k":[]},"aGM":{"F":["Qp"]},"Pt":{"J":[],"k":[]},"abq":{"J":[],"k":[]},"adL":{"J":[],"k":[]},"e1f":{"bk":[],"bn":[],"k":[]},"a4q":{"qx":[]}}'))
 var y={a:"Sa\u011flay\u0131c\u0131 ba\u011fl\u0131 de\u011fil \u2014 g\xf6nderim yap\u0131lmaz."}
@@ -692,14 +692,14 @@ C.Qw=new A.aH(D.na,null,null,null,null)
 C.qn=new A.aH(C.OL,null,null,null,null)
 C.QR=new A.cd(null,null,null,"Gerek\xe7e (zorunlu)",null,null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null,null)
 C.R3=new B.a4q(null)
-C.brg=new B.x3("blocked_no_consent","R\u0131za yok",0,"blockedNoConsent")
-C.brb=new B.x3("blocked_channel_disabled","Kanal kapal\u0131",1,"blockedChannelDisabled")
-C.bre=new B.x3("blocked_no_provider","Sa\u011flay\u0131c\u0131 ba\u011fl\u0131 de\u011fil",2,"blockedNoProvider")
-C.brc=new B.x3("blocked_quiet_hours","Sessiz saat",3,"blockedQuietHours")
-C.brd=new B.x3("blocked_rate_limit","G\xfcnl\xfck tavan",4,"blockedRateLimit")
-C.brf=new B.x3("blocked_legal_pending","Hukuki onay bekliyor",5,"blockedLegalPending")
-C.brh=new B.x3("queued","Kuyrukta",6,"queued")
-C.aTs=w([C.brg,C.brb,C.bre,C.brc,C.brd,C.brf,C.brh],A.V("w<x3>"))
+C.brg=new B.x2("blocked_no_consent","R\u0131za yok",0,"blockedNoConsent")
+C.brb=new B.x2("blocked_channel_disabled","Kanal kapal\u0131",1,"blockedChannelDisabled")
+C.bre=new B.x2("blocked_no_provider","Sa\u011flay\u0131c\u0131 ba\u011fl\u0131 de\u011fil",2,"blockedNoProvider")
+C.brc=new B.x2("blocked_quiet_hours","Sessiz saat",3,"blockedQuietHours")
+C.brd=new B.x2("blocked_rate_limit","G\xfcnl\xfck tavan",4,"blockedRateLimit")
+C.brf=new B.x2("blocked_legal_pending","Hukuki onay bekliyor",5,"blockedLegalPending")
+C.brh=new B.x2("queued","Kuyrukta",6,"queued")
+C.aTs=w([C.brg,C.brb,C.bre,C.brc,C.brd,C.brf,C.brh],A.V("w<x2>"))
 C.ctu=new B.BN("appointment_request","Randevu iste\u011fi",0,"appointmentRequest")
 C.ctw=new B.BN("time_inquiry","Uygunluk sorusu",1,"timeInquiry")
 C.cts=new B.BN("reschedule_request","Erteleme iste\u011fi",2,"rescheduleRequest")
@@ -724,7 +724,7 @@ C.abS=new A.ao(!0,null,null,"monospace",null,null,13,null,null,null,null,null,nu
 C.c1p=new A.d("acq-empty",x.O)
 C.bTi=new A.a4("Bu d\xf6nemde kay\u0131t yok.",null,null,null,null,null,null,null,null,null,C.c1p)
 C.or=new A.a4("Reddet",null,null,null,null,null,null,null,null,null,null)
-C.c8=new A.a4("Vazge\xe7",null,null,null,null,null,null,null,null,null,null)
+C.c7=new A.a4("Vazge\xe7",null,null,null,null,null,null,null,null,null,null)
 C.bUS=new A.a4("G\xf6sterilecek h\xfccre yok.",null,null,null,null,null,null,null,null,null,null)
 C.c_a=new A.d("acq-missing",x.O)
 C.c16=new A.d("acquisition-panel",x.O)
@@ -732,4 +732,4 @@ C.cfO=new A.d("whatsapp-status-banner",x.O)
 C.cqp=new A.d("demand-missing",x.O)
 C.cAm=new B.Pt("WhatsApp altyap\u0131s\u0131 hen\xfcz etkin de\u011fil: sunucu tablolar\u0131 test veritaban\u0131na uygulanmad\u0131. G\xf6sterilecek ger\xe7ek kay\u0131t yok.","whatsapp-not-ready",D.e6,null)
 C.cAs=new B.Pt("Bu b\xf6l\xfcm i\xe7in giri\u015f yap\u0131n ya da yetkiniz yok.","whatsapp-sign-in",D.bx,null)})()};
-(a=>{a["l9a9GW1Edn08viPgXLtcuCBTX3g="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9cmSQljCZaKwSzpZvVpE8uRBu0g="]=a.current})($__dart_deferred_initializers__);
