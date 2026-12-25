@@ -1,24 +1,40 @@
 {
  "kaynak_politikasi": "yalnız resmî kaynak; ayrıntı resmî sayfada",
- "olusturma": "2026-12-22T22:00:11Z",
- "onceki": [],
+ "olusturma": "2026-12-25T07:24:08Z",
+ "onceki": [
+  {
+   "olusturma": "2026-12-22T22:00:11Z",
+   "paketler": {
+    "gelisim_tr": "paketler/gelisim_tr.46fc934e6d66.json",
+    "isletme_tr": "paketler/isletme_tr.7bf3db296cb6.json"
+   },
+   "surum": 1
+  }
+ ],
  "paketler": {
   "gelisim_tr": {
    "adet": 10,
-   "bayt": 7859,
-   "dosya": "paketler/gelisim_tr.46fc934e6d66.json",
-   "icerik_surumu": "46fc934e6d66",
-   "sha256": "46fc934e6d66bf232ca1f49a815a5ceb4f9099c084bf6d9e54890a6d33f15352"
+   "bayt": 8435,
+   "dosya": "paketler/gelisim_tr.af99dfe143cc.json",
+   "icerik_surumu": "af99dfe143cc",
+   "sha256": "af99dfe143cca920b2e2226a4c79ba981979729ea1b20aa59ccbe102f6715e05"
   },
   "isletme_tr": {
    "adet": 6,
-   "bayt": 4971,
-   "dosya": "paketler/isletme_tr.7bf3db296cb6.json",
-   "icerik_surumu": "7bf3db296cb6",
-   "sha256": "7bf3db296cb604f34f626984ea4c04751c0989a46c765a112d2221910576cd1c"
+   "bayt": 5309,
+   "dosya": "paketler/isletme_tr.1edb553593c4.json",
+   "icerik_surumu": "1edb553593c4",
+   "sha256": "1edb553593c4f45cd9ec762035d23fd51812ac749de3ec1c90cf6875b6668130"
+  },
+  "rehber_tr": {
+   "adet": 14,
+   "bayt": 11761,
+   "dosya": "paketler/rehber_tr.97288841f38a.json",
+   "icerik_surumu": "97288841f38a",
+   "sha256": "97288841f38aa619eb5c8c014991ec443639736c35683413d15a1b991ebd8d8a"
   }
  },
  "saklama_gun": 30,
  "sema": 1,
- "surum": 1
+ "surum": 2
 }

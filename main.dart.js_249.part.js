@@ -1,0 +1,8 @@
+((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
+B=c[0]
+C=c[2]
+A=c[95]
+var z=a.updateTypes([]);(function constants(){A.aAs=new B.aq(32,32,32,32)
+A.yd=new B.G(A.aAs,C.ak,null)})()};
+(a=>{a["RO/Glq6t8V6R2ofXUngRYd8XLVA="]=a.current})($__dart_deferred_initializers__);
