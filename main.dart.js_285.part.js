@@ -13,8 +13,8 @@ break A}if(d instanceof A.av){v="Bu i\u015flem hen\xfcz etkin de\u011fil."
 break A}if(d instanceof A.L){v=""
 break A}v=null}return v},
 ddH(d){var w
-A:{if(d instanceof A.av){w=D.cB7
-break A}if(d instanceof A.aY){w=D.cB1
+A:{if(d instanceof A.av){w=D.cB8
+break A}if(d instanceof A.aY){w=D.cB2
 break A}if(d instanceof A.a3){w=new B.tv(d.a,"surplus-failed",C.b5,null)
 break A}if(d instanceof A.L){w=C.ac
 break A}w=null}return w},
@@ -538,7 +538,7 @@ u===$&&A.b()
 u=A.eH(s,s,new A.d("surplus-tab-mine",w),A.f(u,"restaurant.rezervasyonlarim",s))
 t=A.h(d).e
 t===$&&A.b()
-return G.os(A.c6(A.cJ(s,s,!0,s,A.m8(s,!0,s,s,C.f4,A.a([v,u,A.eH(s,s,new A.d("surplus-tab-business",w),A.f(t,"restaurant.isletmem",s))],x.p)),s,s,s,s,s,s,r,s,s),s,D.bCw,s,s,D.c0h),this.c,3)}}
+return G.os(A.c6(A.cJ(s,s,!0,s,A.m8(s,!0,s,s,C.f4,A.a([v,u,A.eH(s,s,new A.d("surplus-tab-business",w),A.f(t,"restaurant.isletmem",s))],x.p)),s,s,s,s,s,s,r,s,s),s,D.bCw,s,s,D.c0i),this.c,3)}}
 B.tv.prototype={
 p(d){var w,v=null,u=A.t(d).ax,t=this.e
 if(t==null)t=C.a1
@@ -597,7 +597,7 @@ r=u.c
 q=u.d
 p=u.id
 p.toString
-w.push(new A.hk(s,r+" \xb7 "+q,t,p,u.dy,null,null,C.l,C.l))}}return new A.aB(null,280,A.bY(new B.d0k(this,w,o.ax.a===C.aL,$.ir().a),this.e,x.n),D.c1z)}}
+w.push(new A.hk(s,r+" \xb7 "+q,t,p,u.dy,null,null,C.l,C.l))}}return new A.aB(null,280,A.bY(new B.d0k(this,w,o.ax.a===C.aL,$.ir().a),this.e,x.n),D.c1A)}}
 B.ah0.prototype={
 p(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=l.c,i=A.t(d),h=i.ok,g=h.Q
 if(g==null)w=k
@@ -654,7 +654,7 @@ r=j.CW
 o=A.a([A.c(B.ZO(r),k,k,k,k,k,s,k,k,k)],o)
 s=j.cx
 if(s!=null&&s>r){s=B.ZO(s)
-o.push(A.c(s,k,k,k,k,k,w==null?k:w.bFX(C.tj),k,k,k))}s=j.dx==="published"&&q>0&&n&&p.du(new A.aC(Date.now(),0,!1))?l.d:k
+o.push(A.c(s,k,k,k,k,k,w==null?k:w.bFX(C.tk),k,k,k))}s=j.dx==="published"&&q>0&&n&&p.du(new A.aC(Date.now(),0,!1))?l.d:k
 r=A.h(d).e
 r===$&&A.b()
 o.push(A.au(!1,A.c(A.f(r,"restaurant.ayirt",k),k,k,k,k,k,k,k,k,k),C.p,k,k,new A.d("surplus-reserve-"+g,v),k,k,k,s,k,k))
@@ -701,14 +701,14 @@ v=q.k1
 if(v!=null)w.push(C.i.ag(v,1)+" km uzakta")
 m.push(A.c(C.c.M(w," \xb7 "),r,r,r,r,r,r,r,r,r))
 m.push(C.J)
-m.push(A.c(""+s.gXm().length+" aktif ilan \xb7 "+n+" porsiyon",D.c2O,r,r,r,r,r,r,r,r))
+m.push(A.c(""+s.gXm().length+" aktif ilan \xb7 "+n+" porsiyon",D.c2P,r,r,r,r,r,r,r,r))
 m.push(C.r)
 if(o!=null){w=A.h(d).e
 w===$&&A.b()
-m.push(A.cG(D.aGJ,D.ceo,A.c(A.f(w,"restaurant.yolTarifiAl",r),r,r,r,r,r,r,r,r,r),new B.d0w(o),r))}m=A.a([A.bu(new A.G(C.K,A.y(m,C.n,r,C.d,C.e,0,C.h),r),r,r,r,r,r,r),C.r],k)
-if(s.gXm().length===0)m.push(D.cB5)
+m.push(A.cG(D.aGJ,D.cep,A.c(A.f(w,"restaurant.yolTarifiAl",r),r,r,r,r,r,r,r,r,r),new B.d0w(o),r))}m=A.a([A.bu(new A.G(C.K,A.y(m,C.n,r,C.d,C.e,0,C.h),r),r,r,r,r,r,r),C.r],k)
+if(s.gXm().length===0)m.push(D.cB6)
 for(k=s.gXm(),w=k.length,u=0;u<k.length;k.length===w||(0,A.x)(k),++u){t=k[u]
-m.push(new B.ah0(t,new B.d0x(s,t),r,!1,r))}return A.c6(l,r,A.eP(!0,A.bz(m,r,r,C.K,r,r,!1),!0,C.A,!0,!1),r,r,D.c93)}}
+m.push(new B.ah0(t,new B.d0x(s,t),r,!1,r))}return A.c6(l,r,A.eP(!0,A.bz(m,r,r,C.K,r,r,!1),!0,C.A,!0,!1),r,r,D.c94)}}
 B.aau.prototype={
 B(){return new B.aVb(null,null,null)}}
 B.aVb.prototype={
@@ -889,7 +889,7 @@ if(v==null)v=w
 v=A.a([n,""+w+"/"+v+" porsiyon",B.ZO(d.CW)],x.s)
 n=d.ax
 if(n!=null)v.push("son t\xfcketim "+B.ZY(n))
-if(t==="expired"||t==="cancelled"){n=D.bhY.h(0,d.k2)
+if(t==="expired"||t==="cancelled"){n=D.bi1.h(0,d.k2)
 v.push("neden: "+(n==null?"\u2014":n))}n=A.c(C.c.M(v," \xb7 "),new A.d("surplus-own-status-"+q,p),u,u,u,u,u,u,u,u)
 w=!s&&t!=="draft"?u:A.qh(u,!0,u,new B.d_C(this,s,r,t),new A.d("surplus-own-menu-"+q,p),new B.d_D(this,d),u,x.N)
 return A.bu(A.d3(!1,u,u,u,!0,u,u,u,u,!0,u,u,new B.YG(d.w,48,u),u,u,u,u,u,!1,u,u,u,u,u,n,u,o,u,u,w,u),u,u,u,new A.d("surplus-own-"+q,p),u,u)}}
@@ -929,9 +929,9 @@ p(d){var w=null,v=A.t(d),u=new B.cN9(v),t=this.c,s=t.y,r=v.ok,q=A.c("Son "+t.Q+"
 u=A.ah(C.x,A.a([u.$3("ilan eklendi",""+t.a,"surplus-r-listings"),u.$3("porsiyon sunuldu",""+t.b,"surplus-r-offered"),u.$3("porsiyon kurtar\u0131ld\u0131",""+(p+o),"surplus-r-rescued"),u.$3("rezervasyonla teslim",""+p,"surplus-r-picked"),u.$3("tezg\xe2hta sat\u0131ld\u0131",""+o,"surplus-r-counter"),u.$3("teslim bekliyor",""+t.e,"surplus-r-reserved"),u.$3("s\xfcresi dolan ilan",""+t.w,"surplus-r-expired-listings"),u.$3("sat\u0131lmadan s\xfcresi doldu (porsiyon)",""+t.f,"surplus-r-expired"),u.$3("gelmeyen",""+t.r,"surplus-r-noshow"),u.$3("sat\u0131\u015f tutar\u0131",B.ZO(t.x),"surplus-r-sales")],n),C.z,w,0,0)
 if(s>0){p=C.i.ag(s,1)
 p="\xd6nlenen g\u0131da israf\u0131 (tahmini): "+A.ax(p,".",",")+" kg"}else p="\xd6nlenen g\u0131da israf\u0131 (tahmini): hen\xfcz hesaplanacak ger\xe7ekle\u015fen sat\u0131\u015f yok"
-p=A.c(p,D.cag,w,w,w,w,w,w,w,w)
+p=A.c(p,D.cah,w,w,w,w,w,w,w,w)
 t=t.z
-return A.bu(new A.G(C.K,A.y(A.a([q,C.r,u,C.d0,p,A.c("Tahmin; yaln\u0131zca ger\xe7ekle\u015fen sat\u0131\u015f ve teslimlerden, i\u015fletmenin beyan etti\u011fi porsiyon gramaj\u0131yla hesaplan\u0131r. Bekleyen rezervasyonlar ve sat\u0131lmayan porsiyonlar say\u0131lmaz."+(t>0?" Gramaj\u0131 girilmedi\u011fi i\xe7in "+t+" porsiyon hesaba kat\u0131lmad\u0131.":""),D.cja,w,w,w,w,r.Q,w,w,w)],n),C.n,w,C.d,C.e,0,C.h),w),w,w,w,D.cg6,w,w)}}
+return A.bu(new A.G(C.K,A.y(A.a([q,C.r,u,C.d0,p,A.c("Tahmin; yaln\u0131zca ger\xe7ekle\u015fen sat\u0131\u015f ve teslimlerden, i\u015fletmenin beyan etti\u011fi porsiyon gramaj\u0131yla hesaplan\u0131r. Bekleyen rezervasyonlar ve sat\u0131lmayan porsiyonlar say\u0131lmaz."+(t>0?" Gramaj\u0131 girilmedi\u011fi i\xe7in "+t+" porsiyon hesaba kat\u0131lmad\u0131.":""),D.cjb,w,w,w,w,r.Q,w,w,w)],n),C.n,w,C.d,C.e,0,C.h),w),w,w,w,D.cg7,w,w)}}
 B.Wd.prototype={
 p(d){return B.dFK(this.d,this.c)}}
 B.aas.prototype={
@@ -1114,7 +1114,7 @@ u=new B.d0b()
 a1=x.p
 e=A.a([],a1)
 h.a.toString
-e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_l(),g,g,g,g,g,2,u.$1("Yemek ad\u0131"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.c1o,g,g,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
+e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_l(),g,g,g,g,g,2,u.$1("Yemek ad\u0131"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.c1p,g,g,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
 e.push(C.r)
 a0=h.ga_h()
 a2=u.$1("Kategori")
@@ -1122,34 +1122,34 @@ t=x.I
 s=A.a([],t)
 for(r=D.a3i.gam(),r=r.gF(r),q=x.r;r.k();){p=r.gt()
 s.push(new A.ay(p.a,!0,A.c(p.b,g,g,C.a6,g,g,g,g,g,g),C.H,g,q))}r=x.N
-e.push(A.bV(a2,a0,!0,s,D.cpZ,new B.d02(h),r))
+e.push(A.bV(a2,a0,!0,s,D.cq_,new B.d02(h),r))
 e.push(C.r)
-e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_i(),g,g,g,g,g,2,u.$1("A\xe7\u0131klama (iste\u011fe ba\u011fl\u0131)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cfg,g,g,g,600,g,2,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
+e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_i(),g,g,g,g,g,2,u.$1("A\xe7\u0131klama (iste\u011fe ba\u011fl\u0131)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cfh,g,g,g,600,g,2,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
 a0=g
 if(!(h.gFB()==null)){a2=h.go0()
 s=a2==null
 p=s?g:a2.x
 if(p==h.gFB())a0=s?g:a2.w}if(h.gFB()==null)a2="Foto\u011fraf yok (iste\u011fe ba\u011fl\u0131, en fazla 2 MB)"
 else{a2=h.ax
-a2="Foto\u011fraf: "+(a2==null?"y\xfckl\xfc":a2)}a2=A.an(A.c(a2,D.coM,g,g,g,g,g,g,g,g),1)
+a2="Foto\u011fraf: "+(a2==null?"y\xfckl\xfc":a2)}a2=A.an(A.c(a2,D.coN,g,g,g,g,g,g,g,g),1)
 s=h.db?g:h.gbqt()
-e.push(A.ai(A.a([new B.YG(a0,56,g),C.ay,a2,A.dd(C.EO,D.ccG,A.c(h.gFB()==null?"Ekle":"De\u011fi\u015ftir",g,g,g,g,g,g,g,g,g),s,g)],a1),C.v,g,C.d,C.e,0,g))
+e.push(A.ai(A.a([new B.YG(a0,56,g),C.ay,a2,A.dd(C.EO,D.ccH,A.c(h.gFB()==null?"Ekle":"De\u011fi\u015ftir",g,g,g,g,g,g,g,g,g),s,g)],a1),C.v,g,C.d,C.e,0,g))
 a0=h.go0()
 a2=a0==null
 s=!a2
 if(s){if(a0.ax==null)a0="\u2014"
 else{a0=a0.ax
 a0.toString
-a0=B.ZY(a0)}C.c.A(e,A.a([C.r,A.c("Haz\u0131rlanma, saklama ve son t\xfcketim zaman\u0131 yay\u0131mdan sonra de\u011fi\u015ftirilemez (son t\xfcketim: "+a0+").",D.cb4,g,g,g,g,v.ok.Q,g,g,g)],a1))}else{a0=h.ay
+a0=B.ZY(a0)}C.c.A(e,A.a([C.r,A.c("Haz\u0131rlanma, saklama ve son t\xfcketim zaman\u0131 yay\u0131mdan sonra de\u011fi\u015ftirilemez (son t\xfcketim: "+a0+").",D.cb5,g,g,g,g,v.ok.Q,g,g,g)],a1))}else{a0=h.ay
 p=u.$1("Yemek t\xfcr\xfc (g\u0131da g\xfcvenli\u011fi)")
 o=A.a([],t)
 for(n=D.a3b.gam(),n=n.gF(n);n.k();){m=n.gt()
-o.push(new A.ay(m.a,!0,A.c(m.b,g,g,C.a6,g,g,g,g,g,g),C.H,g,q))}a0=A.bV(p,a0,!0,o,D.c5j,new B.d03(h),r)
+o.push(new A.ay(m.a,!0,A.c(m.b,g,g,C.a6,g,g,g,g,g,g),C.H,g,q))}a0=A.bV(p,a0,!0,o,D.c5k,new B.d03(h),r)
 p=h.ch
 o=u.$1("Saklama ko\u015fulu")
 t=A.a([],t)
 for(n=D.a43.gam(),n=n.gF(n);n.k();){m=n.gt()
-t.push(new A.ay(m.a,!0,A.c(m.b,g,g,C.a6,g,g,g,g,g,g),C.H,g,q))}t=A.bV(o,p,!0,t,D.bZJ,new B.d04(h),r)
+t.push(new A.ay(m.a,!0,A.c(m.b,g,g,C.a6,g,g,g,g,g,g),C.H,g,q))}t=A.bV(o,p,!0,t,D.bZK,new B.d04(h),r)
 r=h.adZ("Ne zaman haz\u0131rland\u0131?",D.aSZ,h.CW,"surplus-f-prep",new B.d05(h))
 q=x.f
 p=A.a([],q)
@@ -1157,13 +1157,13 @@ for(l=0;l<7;++l){k=D.b8L[l]
 p.push(new A.H(k,""+k+" sa"))}p=h.adZ("Sizce haz\u0131rland\u0131ktan sonra en \xe7ok ka\xe7 saat g\xfcvenli?",p,h.cx,"surplus-f-safe",new B.d06(h))
 q=A.a([],q)
 for(l=0;l<4;++l){k=D.aMR[l]
-q.push(new A.H(k,""+k+" saat"))}C.c.A(e,A.a([C.r,a0,C.r,t,r,p,h.adZ("Teslim alma: \u015fimdiden itibaren",q,h.cy,"surplus-f-pickup",new B.d07(h)),C.r,A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.r,g,g,g,g,g,2,u.$1("Porsiyon say\u0131s\u0131"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.crW,g,C.a5,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g)],a1))}e.push(C.r)
-e.push(A.ai(A.a([A.an(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_j(),g,g,g,g,g,2,u.$1("\u0130ndirimli fiyat (\u20ba)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.bZI,g,C.c2,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g),1),C.ab,A.an(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.gYg(),g,g,g,g,g,2,u.$1("Normal fiyat (\u20ba)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cpJ,g,C.c2,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g),1)],a1),C.v,g,C.d,C.e,0,g))
+q.push(new A.H(k,""+k+" saat"))}C.c.A(e,A.a([C.r,a0,C.r,t,r,p,h.adZ("Teslim alma: \u015fimdiden itibaren",q,h.cy,"surplus-f-pickup",new B.d07(h)),C.r,A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.r,g,g,g,g,g,2,u.$1("Porsiyon say\u0131s\u0131"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.crX,g,C.a5,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g)],a1))}e.push(C.r)
+e.push(A.ai(A.a([A.an(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.ga_j(),g,g,g,g,g,2,u.$1("\u0130ndirimli fiyat (\u20ba)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.bZJ,g,C.c2,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g),1),C.ab,A.an(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.gYg(),g,g,g,g,g,2,u.$1("Normal fiyat (\u20ba)"),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cpK,g,C.c2,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g),1)],a1),C.v,g,C.d,C.e,0,g))
 e.push(C.r)
-e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.gaap(),g,g,g,g,g,2,u.$2$helper("Porsiyon gramaj\u0131 (g, iste\u011fe ba\u011fl\u0131)","\xd6nlenen israf tahmini yaln\u0131zca bu beyanla hesaplan\u0131r."),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.c0y,g,C.a5,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
+e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.gaap(),g,g,g,g,g,2,u.$2$helper("Porsiyon gramaj\u0131 (g, iste\u011fe ba\u011fl\u0131)","\xd6nlenen israf tahmini yaln\u0131zca bu beyanla hesaplan\u0131r."),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.c0z,g,C.a5,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
 e.push(C.r)
 a0=h.gUk()
-e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),a0,g,g,g,g,g,2,u.$2$helper("Teslim alma adresi",s?g:"Bo\u015f b\u0131rak\u0131l\u0131rsa i\u015fletmenin kay\u0131tl\u0131 adresi kullan\u0131l\u0131r."),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cr5,g,g,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
+e.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),a0,g,g,g,g,g,2,u.$2$helper("Teslim alma adresi",s?g:"Bo\u015f b\u0131rak\u0131l\u0131rsa i\u015fletmenin kay\u0131tl\u0131 adresi kullan\u0131l\u0131r."),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cr6,g,g,g,g,g,1,g,g,!1,f,g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
 e.push(C.w)
 a0=A.h(a3).e
 a0===$&&A.b()
@@ -1173,24 +1173,24 @@ for(t=x.O,l=0;l<14;++l){j=D.bdt[l]
 a0.push(A.fl(g,new A.d("surplus-f-allergen-"+j,t),A.c(j,g,g,g,g,g,g,g,g,g),new B.d08(h,j),h.gKp().l(0,j),g))}e.push(A.ah(C.x,a0,C.z,g,0,6))
 e.push(C.w)
 if(a2){a0=w.a
-if(a0!=null)e.push(A.c("Son t\xfcketim "+B.Q2(a0)+" ("+C.b.hM(C.b.hM(w.b.c.toLowerCase()," doldu","")," bitti","")+"). Bu s\xfcre sonra uzat\u0131lamaz; s\xfcre dolunca ilan kendili\u011finden kalkar.",D.ciA,g,g,g,g,g,g,g,g))
+if(a0!=null)e.push(A.c("Son t\xfcketim "+B.Q2(a0)+" ("+C.b.hM(C.b.hM(w.b.c.toLowerCase()," doldu","")," bitti","")+"). Bu s\xfcre sonra uzat\u0131lamaz; s\xfcre dolunca ilan kendili\u011finden kalkar.",D.ciB,g,g,g,g,g,g,g,g))
 else{a0=w.c
 a0.toString
-e.push(A.c(a0,D.c_4,g,g,g,g,A.cr(g,g,v.ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))}}a0=h.dx
-if(a0!=null)C.c.A(e,A.a([C.r,A.c(a0,D.chl,g,g,g,g,A.cr(g,g,v.ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)],a1))
+e.push(A.c(a0,D.c_5,g,g,g,g,A.cr(g,g,v.ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g))}}a0=h.dx
+if(a0!=null)C.c.A(e,A.a([C.r,A.c(a0,D.chm,g,g,g,g,A.cr(g,g,v.ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)],a1))
 e.push(C.E)
 a0=A.a([],a1)
 if(a2){a1=h.db?g:new B.d09(h)
 t=A.h(a3).e
 t===$&&A.b()
-a0.push(A.ac(A.c(A.f(t,"restaurant.taslakKaydet",g),g,g,g,g,g,g,g,g,g),D.cbR,g,g,a1,g,g))}if(!h.db)a1=a2&&w.a==null
+a0.push(A.ac(A.c(A.f(t,"restaurant.taslakKaydet",g),g,g,g,g,g,g,g,g,g),D.cbS,g,g,a1,g,g))}if(!h.db)a1=a2&&w.a==null
 else a1=!0
 a1=a1?g:new B.d0a(h)
-a0.push(A.au(!1,A.c(s?"Kaydet":"Yay\u0131mla",g,g,g,g,g,g,g,g,g),C.p,g,g,D.cqC,g,g,g,a1,g,g))
+a0.push(A.au(!1,A.c(s?"Kaydet":"Yay\u0131mla",g,g,g,g,g,g,g,g,g),C.p,g,g,D.cqD,g,g,g,a1,g,g))
 e.push(A.F8(C.k0,a0,C.Hc,C.h,0,0))
 i=A.y(e,C.D,g,C.d,C.e,0,C.h)
 h.a.toString
-return new A.fm(i,D.caZ)}}
+return new A.fm(i,D.cb_)}}
 B.aov.prototype={
 a_(){var w,v,u=this
 u.ab()
@@ -1416,10 +1416,10 @@ o===$&&A.b()
 o=A.c(A.f(o,"restaurant.porsiyon",r),r,r,r,r,r,r,r,r,r)
 w=this.a
 v=w.a
-u=A.bb(r,r,r,D.aI9,r,r,D.cbk,v>1?new B.ddL(w,e):r,r,r,r,r,r,r)
-t=A.c(""+v,D.bYR,r,r,r,r,r,r,r,r)
+u=A.bb(r,r,r,D.aI9,r,r,D.cbl,v>1?new B.ddL(w,e):r,r,r,r,r,r,r)
+t=A.c(""+v,D.bYS,r,r,r,r,r,r,r,r)
 s=x.p
-t=A.a([A.ai(A.a([o,C.fI,u,t,A.bb(r,r,r,F.cj,r,r,D.cch,v<this.c?new B.ddM(w,e):r,r,r,r,r,r,r)],s),C.v,r,C.d,C.e,0,r),C.r,A.c("Toplam "+B.ZO(q.CW*w.a)+". \xd6deme teslim al\u0131rken do\u011frudan i\u015fletmeye yap\u0131l\u0131r; \xc7\u0131nar Yan\u0131mda \xf6deme almaz ve para tutmaz.",r,r,r,r,r,r,r,r,r),C.J,A.c("Teslim alma: "+B.Q2(q.as)+"\u2013"+B.Q2(q.at),r,r,r,r,r,r,r,r,r)],s)
+t=A.a([A.ai(A.a([o,C.fI,u,t,A.bb(r,r,r,F.cj,r,r,D.cci,v<this.c?new B.ddM(w,e):r,r,r,r,r,r,r)],s),C.v,r,C.d,C.e,0,r),C.r,A.c("Toplam "+B.ZO(q.CW*w.a)+". \xd6deme teslim al\u0131rken do\u011frudan i\u015fletmeye yap\u0131l\u0131r; \xc7\u0131nar Yan\u0131mda \xf6deme almaz ve para tutmaz.",r,r,r,r,r,r,r,r,r),C.J,A.c("Teslim alma: "+B.Q2(q.as)+"\u2013"+B.Q2(q.at),r,r,r,r,r,r,r,r,r)],s)
 q=q.db
 if(q.length!==0)t.push(A.c("Alerjen: "+C.c.M(q,", "),r,r,r,r,r,r,r,r,r))
 q=A.y(t,C.n,r,C.d,C.G,0,C.h)
@@ -1428,7 +1428,7 @@ o===$&&A.b()
 o=A.ac(A.c(A.f(o,"restaurant.vazgec",r),r,r,r,r,r,r,r,r,r),r,r,r,new B.ddN(d),r,r)
 v=A.h(d).e
 v===$&&A.b()
-return A.bh(A.a([o,A.au(!1,A.c(A.f(v,"restaurant.ayirt",r),r,r,r,r,r,r,r,r,r),C.p,r,r,D.c5R,r,r,r,new B.ddO(w,d),r,r)],s),q,r,D.cpS,p)},
+return A.bh(A.a([o,A.au(!1,A.c(A.f(v,"restaurant.ayirt",r),r,r,r,r,r,r,r,r,r),C.p,r,r,D.c5S,r,r,r,new B.ddO(w,d),r,r)],s),q,r,D.cpT,p)},
 $S:103}
 B.ddL.prototype={
 $0(){return this.b.$1(new B.ddK(this.a))},
@@ -1459,7 +1459,7 @@ w=this.a.a
 w=A.c("Teslim kodunuz: "+w.b+"\nSaat "+B.Q2(w.c)+'\'e kadar i\u015fletmeden teslim al\u0131n. \xd6demeyi teslimde i\u015fletmeye yapars\u0131n\u0131z. Kodu "Rezervasyonlar\u0131m" sekmesinde de g\xf6rebilirsiniz.',u,u,u,u,u,u,u,u,u)
 v=A.h(d).e
 v===$&&A.b()
-return A.bh(A.a([A.au(!1,A.c(A.f(v,"restaurant.tamam",u),u,u,u,u,u,u,u,u,u),C.p,u,u,u,u,u,u,new B.ddP(d),u,u)],x.p),w,u,D.css,t)},
+return A.bh(A.a([A.au(!1,A.c(A.f(v,"restaurant.tamam",u),u,u,u,u,u,u,u,u,u),C.p,u,u,u,u,u,u,new B.ddP(d),u,u)],x.p),w,u,D.cst,t)},
 $S:12}
 B.ddP.prototype={
 $0(){A.R(this.a,!1).W(null)
@@ -1490,12 +1490,12 @@ r=""+C.f.a6(s)
 v.push(A.dp(q,new A.d("surplus-radius-"+r,n),A.c(r+" km",q,q,q,q,q,q,q,q,q),q,q,new B.d0p(u,s),u.f===s,q,q,q))}n=this.a
 u=n.r
 r=u?"Liste":"Harita"
-v.push(A.bb(q,q,q,A.aI(u?C.EA:C.qx,q,q,q,q),q,q,D.clB,new B.d0q(n,d),q,q,q,q,r,q))
+v.push(A.bb(q,q,q,A.aI(u?C.EA:C.qy,q,q,q,q),q,q,D.clC,new B.d0q(n,d),q,q,q,q,r,q))
 v=A.a([A.ah(C.x,v,C.ao,q,8,8),D.auF,C.w],w)
 if(e.a!==C.cM&&p==null)v.push(E.eI)
 else if(p!=null&&o==null)v.push(B.ddH(p))
 else{u=o!=null
-if(u&&J.cc(o))v.push(D.cAZ)
+if(u&&J.cc(o))v.push(D.cB_)
 else if(u){w=A.a([],w)
 if(n.r)w.push(n.bll(o))
 for(u=J.O(o);u.k();){r=u.gt()
@@ -1523,7 +1523,7 @@ $0(){return this.a.boJ(this.b,this.c.b)},
 $S:0}
 B.d0k.prototype={
 $2(d,e){var w,v,u,t,s=this,r=null,q=e.b,p=q instanceof A.L?q.a:r
-if(p==null)return D.cB4
+if(p==null)return D.cB5
 w=s.a
 v=w.w
 u=s.d
@@ -1574,7 +1574,7 @@ v===$&&A.b()
 v=A.ac(A.c(A.f(v,"restaurant.vazgec",t),t,t,t,t,t,t,t,t,t),t,t,t,new B.d0c(d),t,t)
 u=A.h(d).e
 u===$&&A.b()
-return A.bh(A.a([v,A.au(!1,A.c(A.f(u,"restaurant.iptalEt",t),t,t,t,t,t,t,t,t,t),C.p,t,t,D.c3m,t,t,t,new B.d0d(d),t,t)],x.p),w,t,t,s)},
+return A.bh(A.a([v,A.au(!1,A.c(A.f(u,"restaurant.iptalEt",t),t,t,t,t,t,t,t,t,t),C.p,t,t,D.c3n,t,t,t,new B.d0d(d),t,t)],x.p),w,t,t,s)},
 $S:12}
 B.d0c.prototype={
 $0(){A.R(this.a,!1).W(!1)
@@ -1595,7 +1595,7 @@ t=A.a([],u)
 if(!(w instanceof A.L))t.push(B.ddH(w))
 else{w=w.a
 s=J.aG(w)
-if(s.ga5(w))t.push(D.cB2)
+if(s.ga5(w))t.push(D.cB3)
 else for(w=s.gF(w),s=x.O,r=v.ok,q=r.w,p=x.s,r=r.r,o=this.a,n=x.G;w.k();){m=w.gt()
 l=m.a
 k=A.c(m.b,g,g,g,g,g,q,g,g,g)
@@ -1606,7 +1606,7 @@ j.push(""+m.r+" porsiyon")
 i=m.w
 j.push(i===C.i.f9(i)?""+C.i.a6(i)+" \u20ba":C.i.ag(i,2)+" \u20ba")
 i=m.x
-h=D.bfM.h(0,i)
+h=D.bfQ.h(0,i)
 j.push(h==null?i:h)
 k=A.a([k,A.c(C.c.M(j," \xb7 "),g,g,g,g,g,g,g,g,g)],u)
 j=m.d
@@ -1618,7 +1618,7 @@ j=m.y
 if(j!=null)C.c.A(k,A.a([C.r,A.h6("Teslim kodu: "+j,new A.d("surplus-my-code-"+l,s),g,r,g),D.bRP],u))
 if(i==="reserved"){j=d.C(n)
 j=j==null?g:j.f
-j=(j==null?$.aP():j).e
+j=(j==null?$.aO():j).e
 j===$&&A.b()
 k.push(new A.bp(C.f9,g,g,A.ac(A.c(A.f(j,"restaurant.rezervasyonuIptalEt",g),g,g,g,g,g,g,g,g,g),new A.d("surplus-my-cancel-"+l,s),g,g,new B.d0g(o,m),g,g),g))}t.push(new A.ci(g,g,g,g,g,new A.G(C.K,A.y(k,C.n,g,C.d,C.e,0,C.h),g),new A.d("surplus-my-"+l,s)))}}return A.bz(t,g,g,C.K,g,g,!1)},
 $S:z+7}
@@ -1674,10 +1674,10 @@ t=A.a([],x.p)
 if(w.gG(v)>1){s=u.e
 r=A.a([],x.I)
 for(w=w.gF(v),q=x.r;w.k();){p=w.gt()
-r.push(new A.ay(p.a,!0,A.c(p.b,o,o,C.a6,o,o,o,o,o,o),C.H,o,q))}t.push(K.f6(o,!1,!0,r,D.ca2,new B.d_I(u),s,x.N))}w=u.e==null?o:new B.d_J(u)
+r.push(new A.ay(p.a,!0,A.c(p.b,o,o,C.a6,o,o,o,o,o,o),C.H,o,q))}t.push(K.f6(o,!1,!0,r,D.ca3,new B.d_I(u),s,x.N))}w=u.e==null?o:new B.d_J(u)
 s=A.h(d).e
 s===$&&A.b()
-t.push(A.cG(F.cj,D.bY8,A.c(A.f(s,"restaurant.artanYemekIlaniEkle",o),o,o,o,o,o,o,o,o,o),w,o))
+t.push(A.cG(F.cj,D.bY9,A.c(A.f(s,"restaurant.artanYemekIlaniEkle",o),o,o,o,o,o,o,o,o,o),w,o))
 t.push(C.w)
 t.push(A.bY(new B.d_K(u),u.f,x.T))
 return A.bz(t,o,o,C.K,o,o,!1)},
@@ -1717,7 +1717,7 @@ if(t.length===0)o.push(D.bsH)
 for(l=t.length,k=this.a,j=0;j<t.length;t.length===l||(0,A.x)(t),++j)o.push(k.bjm(t[j]))
 o.push(C.w)
 o.push(A.c("Aktif ilanlar ("+s.length+")",i,i,i,i,i,m,i,i,i))
-if(q.ga5(r))o.push(D.cB3)
+if(q.ga5(r))o.push(D.cB4)
 for(r=s.length,j=0;j<s.length;s.length===r||(0,A.x)(s),++j)o.push(k.axO(s[j]))
 if(h.length!==0){s=A.a([C.w,A.c("Ge\xe7mi\u015f (s\xfcresi dolan / iptal)",i,i,i,i,i,m,i,i,i)],p)
 for(r=h.length,j=0;j<h.length;h.length===r||(0,A.x)(h),++j)s.push(k.axO(h[j]))
@@ -2093,8 +2093,8 @@ D.byt=new A.H(60,"1 saat \xf6nce")
 D.bw7=new A.H(120,"2 saat \xf6nce")
 D.bxl=new A.H(240,"4 saat \xf6nce")
 D.aSZ=w([L.a9B,D.bzI,D.byt,D.bw7,D.bxl],x.f)
-D.cB8=new B.tv("Kay\u0131tl\u0131 i\u015fletmeniz yok. Artan yemek ilan\u0131 vermek i\xe7in \xf6nce yeme-i\xe7me kategorisinde i\u015fletmenizi kaydedin.","surplus-no-business",null,null)
-D.aTd=w([D.cB8],x.p)
+D.cB9=new B.tv("Kay\u0131tl\u0131 i\u015fletmeniz yok. Artan yemek ilan\u0131 vermek i\xe7in \xf6nce yeme-i\xe7me kategorisinde i\u015fletmenizi kaydedin.","surplus-no-business",null,null)
+D.aTd=w([D.cB9],x.p)
 D.b49=w([],x._)
 D.b8L=w([1,2,3,4,6,12,24],x.Z)
 D.bdt=w(["gluten","s\xfct","yumurta","yer f\u0131st\u0131\u011f\u0131","sert kabuklu meyve","soya","bal\u0131k","kabuklu deniz \xfcr\xfcn\xfc","yumu\u015fak\xe7a","susam","kereviz","hardal","ac\u0131 bakla","s\xfclfit"],x.s)
@@ -2111,20 +2111,20 @@ D.bzq=new A.H("tatli_sutlu","buzdolabi")
 D.bzp=new A.H("tatli_kuru","oda_sicakligi")
 D.bzo=new A.H("tatli_kuru","buzdolabi")
 D.a39=new A.dt([D.bzj,4,D.bzh,24,D.bzi,2,D.bzl,24,D.bzm,2,D.bze,12,D.bzf,2,D.bzx,24,D.bzw,48,D.bzq,24,D.bzp,48,D.bzo,72],A.V("dt<+(j,j),a6>"))
-D.bnf={sicak_yemek:0,soguk_meze:1,salata:2,unlu_mamul:3,tatli_sutlu:4,tatli_kuru:5}
-D.a3b=new A.a0(D.bnf,["S\u0131cak yemek","So\u011fuk meze","Salata","Unlu mamul","S\xfctl\xfc / kremal\u0131 tatl\u0131","\u015eerbetli / kuru tatl\u0131"],x.w)
-D.bkL={reserved:0,picked_up:1,cancelled:2,no_show:3,expired:4}
-D.bfM=new A.a0(D.bkL,["Teslim bekliyor","Teslim al\u0131nd\u0131","\u0130ptal edildi","Gelinmedi","S\xfcresi doldu"],x.w)
+D.bne={sicak_yemek:0,soguk_meze:1,salata:2,unlu_mamul:3,tatli_sutlu:4,tatli_kuru:5}
+D.a3b=new A.a0(D.bne,["S\u0131cak yemek","So\u011fuk meze","Salata","Unlu mamul","S\xfctl\xfc / kremal\u0131 tatl\u0131","\u015eerbetli / kuru tatl\u0131"],x.w)
+D.bkK={reserved:0,picked_up:1,cancelled:2,no_show:3,expired:4}
+D.bfQ=new A.a0(D.bkK,["Teslim bekliyor","Teslim al\u0131nd\u0131","\u0130ptal edildi","Gelinmedi","S\xfcresi doldu"],x.w)
 D.blQ={ana_yemek:0,corba:1,meze_salata:2,hamur_isi:3,tatli:4,kahvalti:5,diger:6}
 D.a3i=new A.a0(D.blQ,["Ana yemek","\xc7orba","Meze ve salata","Hamur i\u015fi ve unlu mamul","Tatl\u0131","Kahvalt\u0131l\u0131k","Di\u011fer"],x.w)
-D.bpt={safe_time:0,declared_limit:1,pickup_window:2,manual_cancel:3}
-D.bhY=new A.a0(D.bpt,["g\xfcvenli t\xfcketim s\xfcresi","beyan edilen s\xfcre","teslim alma s\xfcresi","i\u015fletme iptali"],x.w)
-D.boh={sicak_tutma:0,buzdolabi:1,oda_sicakligi:2}
-D.a43=new A.a0(D.boh,["S\u0131cak tutma (63 \xb0C \xfcst\xfc)","Buzdolab\u0131 (0\u20134 \xb0C)","Oda s\u0131cakl\u0131\u011f\u0131"],x.w)
-D.bnN={draft:0,published:1,paused:2,sold_out:3,expired:4,cancelled:5}
-D.biP=new A.a0(D.bnN,["Taslak","Yay\u0131nda","Duraklat\u0131ld\u0131","T\xfckendi","S\xfcresi doldu","\u0130ptal edildi"],x.w)
-D.cgT=new A.d("surplus-incoming-empty",x.O)
-D.bU4=new A.a4("Teslim bekleyen rezervasyon yok.",null,null,null,null,null,null,null,null,null,D.cgT)
+D.bps={safe_time:0,declared_limit:1,pickup_window:2,manual_cancel:3}
+D.bi1=new A.a0(D.bps,["g\xfcvenli t\xfcketim s\xfcresi","beyan edilen s\xfcre","teslim alma s\xfcresi","i\u015fletme iptali"],x.w)
+D.bof={sicak_tutma:0,buzdolabi:1,oda_sicakligi:2}
+D.a43=new A.a0(D.bof,["S\u0131cak tutma (63 \xb0C \xfcst\xfc)","Buzdolab\u0131 (0\u20134 \xb0C)","Oda s\u0131cakl\u0131\u011f\u0131"],x.w)
+D.bnM={draft:0,published:1,paused:2,sold_out:3,expired:4,cancelled:5}
+D.biP=new A.a0(D.bnM,["Taslak","Yay\u0131nda","Duraklat\u0131ld\u0131","T\xfckendi","S\xfcresi doldu","\u0130ptal edildi"],x.w)
+D.cgU=new A.d("surplus-incoming-empty",x.O)
+D.bU4=new A.a4("Teslim bekleyen rezervasyon yok.",null,null,null,null,null,null,null,null,null,D.cgU)
 D.bsH=new A.G(C.e5,D.bU4,null)
 D.bCs=new A.e1("/hizmet/restoranim/sifir-israf",null)
 D.bJD=new B.aav(null)
@@ -2133,62 +2133,62 @@ D.bJy=new B.aar(null)
 D.b6I=w([D.bJD,D.bJC,D.bJy],x.p)
 D.bJV=new H.Bz(null,D.b6I,null)
 D.bCw=new A.MV(!0,!1,!0,!0,C.A,D.bJV,null)
-D.bpg={restaurant_surplus_listings:0}
-D.bFA=new A.bx(D.bpg,1,x.M)
-D.bp5={published:0,paused:1}
-D.bFG=new A.bx(D.bp5,2,x.M)
-D.bns={restaurant_surplus_reservations:0,restaurant_surplus_listings:1}
-D.bG3=new A.bx(D.bns,2,x.M)
+D.bpf={restaurant_surplus_listings:0}
+D.bFA=new A.bx(D.bpf,1,x.M)
+D.bp4={published:0,paused:1}
+D.bFG=new A.bx(D.bp4,2,x.M)
+D.bnr={restaurant_surplus_reservations:0,restaurant_surplus_listings:1}
+D.bG3=new A.bx(D.bnr,2,x.M)
 D.bmw={published:0,paused:1,sold_out:2}
 D.bGB=new A.bx(D.bmw,3,x.M)
-D.bl3={draft:0,published:1,paused:2,sold_out:3}
-D.bGH=new A.bx(D.bl3,4,x.M)
+D.bl2={draft:0,published:1,paused:2,sold_out:3}
+D.bGH=new A.bx(D.bl2,4,x.M)
 D.bJz=new B.aat("\u0130\u015fletmenin beyan etti\u011fi s\xfcre doldu",1,"declaredLimit")
 D.bJA=new B.aat("G\xfcvenli t\xfcketim s\xfcresi doldu",0,"safeTime")
 D.bJB=new B.aat("Teslim alma s\xfcresi bitti",2,"pickupWindow")
 D.bRP=new A.a4("Kodu teslimde i\u015fletmeye s\xf6yleyin; \xf6deme teslimde i\u015fletmeye yap\u0131l\u0131r.",null,null,null,null,null,null,null,null,null,null)
-D.bY8=new A.d("surplus-new",x.O)
-D.bYR=new A.d("surplus-qty",x.O)
-D.bZI=new A.d("surplus-f-price",x.O)
-D.bZJ=new A.d("surplus-f-storage",x.O)
-D.c_4=new A.d("surplus-expiry-problem",x.O)
-D.c0h=new A.d("surplus-page",x.O)
-D.c0y=new A.d("surplus-f-grams",x.O)
-D.c1o=new A.d("surplus-f-title",x.O)
-D.c1z=new A.d("surplus-map",x.O)
-D.c2O=new A.d("surplus-restaurant-summary",x.O)
-D.c3m=new A.d("surplus-my-cancel-confirm",x.O)
-D.c5j=new A.d("surplus-f-food",x.O)
-D.c5R=new A.d("surplus-reserve-confirm",x.O)
-D.c93=new A.d("surplus-restaurant-page",x.O)
-D.ca2=new A.d("surplus-business-select",x.O)
-D.cag=new A.d("surplus-r-kg",x.O)
-D.caZ=new A.d("surplus-form",x.O)
-D.cb4=new A.d("surplus-f-locked",x.O)
-D.cbk=new A.d("surplus-qty-minus",x.O)
-D.cbR=new A.d("surplus-f-draft",x.O)
-D.cch=new A.d("surplus-qty-plus",x.O)
-D.ccG=new A.d("surplus-f-photo",x.O)
-D.ceo=new A.d("surplus-restaurant-directions",x.O)
-D.cfg=new A.d("surplus-f-description",x.O)
-D.cg6=new A.d("surplus-report",x.O)
-D.chl=new A.d("surplus-form-error",x.O)
-D.ciA=new A.d("surplus-expiry-preview",x.O)
-D.cja=new A.d("surplus-r-kg-note",x.O)
-D.clB=new A.d("surplus-view-toggle",x.O)
-D.coM=new A.d("surplus-f-photo-state",x.O)
-D.cpJ=new A.d("surplus-f-original",x.O)
-D.cpS=new A.d("surplus-reserve-dialog",x.O)
-D.cpZ=new A.d("surplus-f-category",x.O)
-D.cqC=new A.d("surplus-f-publish",x.O)
-D.cr5=new A.d("surplus-f-address",x.O)
-D.crW=new A.d("surplus-f-qty",x.O)
-D.css=new A.d("surplus-reserved",x.O)
-D.cAZ=new B.tv("Se\xe7ti\u011finiz b\xf6lgede \u015fu an artan yemek ilan\u0131 yok.","surplus-empty",null,null)
-D.cB1=new B.tv("Bu b\xf6l\xfcm i\xe7in giri\u015f yap\u0131n.","surplus-sign-in",C.bx,null)
-D.cB2=new B.tv("Hen\xfcz rezervasyonunuz yok.","surplus-my-empty",null,null)
-D.cB3=new B.tv("Hen\xfcz ilan\u0131n\u0131z yok.","surplus-business-empty",null,null)
-D.cB4=new B.tv("Harita yap\u0131land\u0131rmas\u0131 al\u0131namad\u0131; liste ve yol tarifi kullan\u0131labilir.","surplus-map-unavailable",null,null)
-D.cB5=new B.tv("Bu restoran\u0131n \u015fu an aktif ilan\u0131 kalmad\u0131.","surplus-restaurant-empty",null,null)
-D.cB7=new B.tv("S\u0131f\u0131r israf ilanlar\u0131 hen\xfcz etkin de\u011fil: sunucu tablolar\u0131 test veritaban\u0131na uygulanmad\u0131. G\xf6sterilecek ger\xe7ek ilan yok.","surplus-not-ready",C.e8,null)})()};
-(a=>{a["tOuUOWM5tSxGxreeGpHERZ1naVs="]=a.current})($__dart_deferred_initializers__);
+D.bY9=new A.d("surplus-new",x.O)
+D.bYS=new A.d("surplus-qty",x.O)
+D.bZJ=new A.d("surplus-f-price",x.O)
+D.bZK=new A.d("surplus-f-storage",x.O)
+D.c_5=new A.d("surplus-expiry-problem",x.O)
+D.c0i=new A.d("surplus-page",x.O)
+D.c0z=new A.d("surplus-f-grams",x.O)
+D.c1p=new A.d("surplus-f-title",x.O)
+D.c1A=new A.d("surplus-map",x.O)
+D.c2P=new A.d("surplus-restaurant-summary",x.O)
+D.c3n=new A.d("surplus-my-cancel-confirm",x.O)
+D.c5k=new A.d("surplus-f-food",x.O)
+D.c5S=new A.d("surplus-reserve-confirm",x.O)
+D.c94=new A.d("surplus-restaurant-page",x.O)
+D.ca3=new A.d("surplus-business-select",x.O)
+D.cah=new A.d("surplus-r-kg",x.O)
+D.cb_=new A.d("surplus-form",x.O)
+D.cb5=new A.d("surplus-f-locked",x.O)
+D.cbl=new A.d("surplus-qty-minus",x.O)
+D.cbS=new A.d("surplus-f-draft",x.O)
+D.cci=new A.d("surplus-qty-plus",x.O)
+D.ccH=new A.d("surplus-f-photo",x.O)
+D.cep=new A.d("surplus-restaurant-directions",x.O)
+D.cfh=new A.d("surplus-f-description",x.O)
+D.cg7=new A.d("surplus-report",x.O)
+D.chm=new A.d("surplus-form-error",x.O)
+D.ciB=new A.d("surplus-expiry-preview",x.O)
+D.cjb=new A.d("surplus-r-kg-note",x.O)
+D.clC=new A.d("surplus-view-toggle",x.O)
+D.coN=new A.d("surplus-f-photo-state",x.O)
+D.cpK=new A.d("surplus-f-original",x.O)
+D.cpT=new A.d("surplus-reserve-dialog",x.O)
+D.cq_=new A.d("surplus-f-category",x.O)
+D.cqD=new A.d("surplus-f-publish",x.O)
+D.cr6=new A.d("surplus-f-address",x.O)
+D.crX=new A.d("surplus-f-qty",x.O)
+D.cst=new A.d("surplus-reserved",x.O)
+D.cB_=new B.tv("Se\xe7ti\u011finiz b\xf6lgede \u015fu an artan yemek ilan\u0131 yok.","surplus-empty",null,null)
+D.cB2=new B.tv("Bu b\xf6l\xfcm i\xe7in giri\u015f yap\u0131n.","surplus-sign-in",C.bx,null)
+D.cB3=new B.tv("Hen\xfcz rezervasyonunuz yok.","surplus-my-empty",null,null)
+D.cB4=new B.tv("Hen\xfcz ilan\u0131n\u0131z yok.","surplus-business-empty",null,null)
+D.cB5=new B.tv("Harita yap\u0131land\u0131rmas\u0131 al\u0131namad\u0131; liste ve yol tarifi kullan\u0131labilir.","surplus-map-unavailable",null,null)
+D.cB6=new B.tv("Bu restoran\u0131n \u015fu an aktif ilan\u0131 kalmad\u0131.","surplus-restaurant-empty",null,null)
+D.cB8=new B.tv("S\u0131f\u0131r israf ilanlar\u0131 hen\xfcz etkin de\u011fil: sunucu tablolar\u0131 test veritaban\u0131na uygulanmad\u0131. G\xf6sterilecek ger\xe7ek ilan yok.","surplus-not-ready",C.e8,null)})()};
+(a=>{a["U5l/Z1U2W+yydG5DdnZnzUAYvF4="]=a.current})($__dart_deferred_initializers__);

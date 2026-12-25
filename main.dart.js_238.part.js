@@ -137,14 +137,14 @@ i=A.c(A.f(i,"restaurant.restoranlar",k),k,k,k,k,k,k,k,k,k)
 x=A.h(d).e
 x===$&&A.b()
 w=y.p
-i=A.cJ(A.a([A.dd(D.QM,D.ceb,A.c(A.f(x,"restaurant.rezervasyonlarim",k),k,k,k,k,k,k,k,k,k),new B.cOU(d),k)],w),k,!0,k,k,k,k,k,k,k,k,i,k,k)
+i=A.cJ(A.a([A.dd(D.QM,D.cec,A.c(A.f(x,"restaurant.rezervasyonlarim",k),k,k,k,k,k,k,k,k,k),new B.cOU(d),k)],w),k,!0,k,k,k,k,k,k,k,k,i,k,k)
 x=A.c("Men\xfcleri inceleyin, masa rezervasyonu talebi g\xf6nderin. Talebi restoran onaylar; rezervasyon \xfccretsizdir, kapora al\u0131nmaz.",k,k,k,k,k,A.t(d).ok.z,k,k,k)
 v=A.h(d).e
 v===$&&A.b()
 v=A.f(v,"restaurant.restoranMutfakYaDa",k)
 u=A.h(d).e
 u===$&&A.b()
-u=A.a([x,C.w,A.Z(k,C.l,!1,k,!0,C.k,k,A.a_(),l.d,k,k,k,k,k,2,A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,v,k,!0,!0,!1,k,C.dT,k,k,k,k,k,k,A.bb(k,k,k,C.ln,k,k,k,l.gbsV(),k,k,k,k,A.f(u,"restaurant.ara",k),k),k,k,k,k,k,k),C.m,!0,k,k,!0,k,!1,k,C.u,k,k,k,D.clu,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,new B.cOV(l),k,!1,k,k,!1,k,!0,k,C.t,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.o,k,C.q,k,C.fJ,k,k),C.E],w)
+u=A.a([x,C.w,A.Z(k,C.l,!1,k,!0,C.k,k,A.a_(),l.d,k,k,k,k,k,2,A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,v,k,!0,!0,!1,k,C.dT,k,k,k,k,k,k,A.bb(k,k,k,C.ln,k,k,k,l.gbsV(),k,k,k,k,A.f(u,"restaurant.ara",k),k),k,k,k,k,k,k),C.m,!0,k,k,!0,k,!1,k,C.u,k,k,k,D.clv,k,k,k,k,k,1,k,k,!1,"\u2022",k,k,k,new B.cOV(l),k,!1,k,k,!1,k,!0,k,C.t,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.o,k,C.q,k,C.fJ,k,k),C.E],w)
 if(j==null)u.push(C.ak)
 else if(j instanceof A.L){t=j.a
 x=A.a([],w)
@@ -209,15 +209,15 @@ s.push("Rezervasyon saatleri "+u.as+"\u2013"+u.at)
 r=e.ok
 s=A.a([A.c(C.c.M(s," \xb7 "),g,g,g,g,g,r.z,g,g,g)],x)
 q=u.a
-if(q.length!==0)C.c.A(s,A.a([C.a_,A.c(E.dMU(q),D.ceH,g,g,g,g,r.Q,g,g,g)],x))
+if(q.length!==0)C.c.A(s,A.a([C.a_,A.c(E.dMU(q),D.ceI,g,g,g,g,r.Q,g,g,g)],x))
 q=u.b
-if(q.length!==0)C.c.A(s,A.a([C.J,A.c("Kapal\u0131: "+new A.a7(q,E.eh3(),A.a1(q).i("a7<1,j>")).M(0,", "),D.cc1,g,g,g,g,r.Q,g,g,g)],x))
+if(q.length!==0)C.c.A(s,A.a([C.J,A.c("Kapal\u0131: "+new A.a7(q,E.eh3(),A.a1(q).i("a7<1,j>")).M(0,", "),D.cc2,g,g,g,g,r.Q,g,g,g)],x))
 q=u.ax
 if(q!=null)C.c.A(s,A.a([C.a_,A.c(q,g,g,g,g,g,r.Q,g,g,g)],x))
 s.push(C.w)
 q=u.w
 p=q?new B.cOZ(v,h):g
-s.push(A.cG(D.QM,D.cmX,A.c(q?"Masa ay\u0131rt":"Rezervasyon \u015fu anda kapal\u0131",g,g,g,g,g,g,g,g,g),p,g))
+s.push(A.cG(D.QM,D.cmY,A.c(q?"Masa ay\u0131rt":"Rezervasyon \u015fu anda kapal\u0131",g,g,g,g,g,g,g,g,g),p,g))
 s.push(C.bU)
 p=A.h(a0).e
 p===$&&A.b()
@@ -296,7 +296,7 @@ for(q=e.length,p=y.U,o=0;o<e.length;e.length===q||(0,A.x)(e),++o){n=e[o]
 m=C.b.O(C.f.m(A.af(n)),2,"0")
 l=C.b.O(C.f.m(A.a8(n)),2,"0")
 k=h.adA(n,!1).length===0?" \xb7 kapal\u0131":""
-r.push(new A.ay(n,!0,A.c(m+"."+l+"."+A.ae(n)+k,g,g,g,g,g,g,g,g,g),C.H,g,p))}v.push(A.bV(s,t,!1,r,D.chX,new B.cOz(h),y.k))
+r.push(new A.ay(n,!0,A.c(m+"."+l+"."+A.ae(n)+k,g,g,g,g,g,g,g,g,g),C.H,g,p))}v.push(A.bV(s,t,!1,r,D.chY,new B.cOz(h),y.k))
 v.push(C.r)
 e=h.f
 t=A.h(d).e
@@ -304,26 +304,26 @@ t===$&&A.b()
 t=A.X(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,A.f(t,"restaurant.kisiSayisi",g),g,!0,!0,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g)
 s=A.a([],y.I)
 for(r=f.x,q=y.c,w=1;w<=r;++w)s.push(new A.ay(w,!0,A.c(""+w+" ki\u015fi",g,g,g,g,g,g,g,g,g),C.H,g,q))
-v.push(A.bV(t,e,!1,s,D.ciC,new B.cOA(h),y.S))
+v.push(A.bV(t,e,!1,s,D.ciD,new B.cOA(h),y.S))
 v.push(C.w)
 e=A.h(d).e
 e===$&&A.b()
 v.push(A.c(A.f(e,"restaurant.saat",g),g,g,g,g,g,A.t(d).ok.x,g,g,g))
 v.push(C.a_)
-if(u.length===0)v.push(A.c(h.adA(h.d,!1).length===0?"Restoran bu g\xfcn kapal\u0131; ba\u015fka g\xfcn se\xe7in.":"Bu g\xfcn i\xe7in uygun saat kalmad\u0131; ba\u015fka g\xfcn se\xe7in.",D.cii,g,g,g,g,g,g,g,g))
+if(u.length===0)v.push(A.c(h.adA(h.d,!1).length===0?"Restoran bu g\xfcn kapal\u0131; ba\u015fka g\xfcn se\xe7in.":"Bu g\xfcn i\xe7in uygun saat kalmad\u0131; ba\u015fka g\xfcn se\xe7in.",D.cij,g,g,g,g,g,g,g,g))
 else{e=A.a([],x)
 for(x=u.length,t=y.O,o=0;o<u.length;u.length===x||(0,A.x)(u),++o){j=u[o]
 e.push(A.dp(g,new A.d("slot-"+j,t),A.c(j,g,g,g,g,g,g,g,g,g),g,g,new B.cOB(h,j),h.e===j,g,g,g))}v.push(A.ah(C.x,e,C.z,g,6,6))}v.push(C.w)
 e=A.h(d).e
 e===$&&A.b()
-v.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.r,g,g,g,g,g,2,A.X(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,A.f(e,"restaurant.notIstegeBagliOr",g),g,!0,!0,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cma,g,g,g,300,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
+v.push(A.Z(g,C.l,!1,g,!0,C.k,g,A.a_(),h.r,g,g,g,g,g,2,A.X(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,A.f(e,"restaurant.notIstegeBagliOr",g),g,!0,!0,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.cmb,g,g,g,300,g,1,g,g,!1,"\u2022",g,g,g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.q,g,g,g,g))
 e=h.x
-if(e!=null)v.push(new A.G(C.aI,A.c(e,D.ciD,g,g,g,g,A.cr(g,g,A.t(d).ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),g))
+if(e!=null)v.push(new A.G(C.aI,A.c(e,D.ciE,g,g,g,g,A.cr(g,g,A.t(d).ax.fy,g,g,g,g,g,g,g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),g))
 e=h.e==null||h.w?g:h.gbsW()
-v.push(new A.aB(1/0,g,A.au(!1,A.c(h.w?"G\xf6nderiliyor\u2026":"Rezervasyon talebi g\xf6nder",g,g,g,g,g,g,g,g,g),C.p,g,g,D.ceV,g,g,g,e,g,g),g))
+v.push(new A.aB(1/0,g,A.au(!1,A.c(h.w?"G\xf6nderiliyor\u2026":"Rezervasyon talebi g\xf6nder",g,g,g,g,g,g,g,g,g),C.p,g,g,D.ceW,g,g,g,e,g,g),g))
 v.push(C.a_)
 v.push(A.c("\xdccretsiz; kapora al\u0131nmaz. Restoran onaylay\u0131nca masa ayr\u0131l\u0131r.",g,g,g,g,g,A.t(d).ok.Q,g,g,g))
-i=A.y(v,C.n,D.cm_,C.d,C.e,0,C.h)
+i=A.y(v,C.n,D.cm0,C.d,C.e,0,C.h)
 h.a.toString
 return i}}
 B.Ak.prototype={
@@ -368,7 +368,7 @@ g=A.c(A.f(g,"restaurant.rezervasyonlarim",i),i,i,i,i,i,i,i,i,i)
 x=A.h(d).e
 x===$&&A.b()
 w=y.p
-g=A.cJ(A.a([A.bb(i,i,i,F.F1,i,i,D.cjf,new B.cuO(d),i,i,i,i,A.f(x,"restaurant.hatirlatmaTercihleri",i),i)],w),i,!0,i,i,i,i,i,i,i,i,g,i,i)
+g=A.cJ(A.a([A.bb(i,i,i,F.F1,i,i,D.cjg,new B.cuO(d),i,i,i,i,A.f(x,"restaurant.hatirlatmaTercihleri",i),i)],w),i,!0,i,i,i,i,i,i,i,i,g,i,i)
 if(h==null)x=C.ak
 else{x=A.a([],w)
 if(h instanceof A.L){v=h.a
@@ -397,7 +397,7 @@ if(k<=l)n=k===l&&n.b>0
 else n=!0}else n=!1
 if(n){n=d.C(r)
 n=n==null?i:n.f
-n=(n==null?$.aP():n).e
+n=(n==null?$.aO():n).e
 n===$&&A.b()
 q=A.ac(A.c(A.f(n,"restaurant.iptal",i),i,i,i,i,i,i,i,i,i),i,i,i,new B.cuP(this,q),i,i)}else q=i
 w.push(new A.ci(i,i,i,i,i,new A.bg(i,o,m,q,i,i,i,i,i,i,i,i,!0,i,i,!1,i,i,i,!1,i,i,i,i,i,i,i,i,!0,i,i),new A.d("reservation-"+p,s)))}C.c.A(x,w)}else{w=E.doa(h)
@@ -440,10 +440,10 @@ if(r==null)w.push(C.ak)
 else if(r instanceof A.L){v=r.a
 u=A.h(d).e
 u===$&&A.b()
-u=A.dr(C.A,s,D.c_P,new B.cP1(this),s,A.c(A.f(u,"restaurant.birGunOnce",s),s,s,s,s,s,s,s,s,s),v.a)
+u=A.dr(C.A,s,D.c_Q,new B.cP1(this),s,A.c(A.f(u,"restaurant.birGunOnce",s),s,s,s,s,s,s,s,s,s),v.a)
 t=A.h(d).e
 t===$&&A.b()
-C.c.A(w,A.a([u,A.dr(C.A,s,D.c_Q,new B.cP2(this),s,A.c(A.f(t,"restaurant.2SaatOnce",s),s,s,s,s,s,s,s,s,s),v.b),A.c("Hat\u0131rlatmalar uygulama i\xe7inde gelir. E-posta/SMS gibi d\u0131\u015f kanallar Hesab\u0131m \u203a Bildirimler \u203a Randevu tercihine uyar.",s,s,s,s,s,A.t(d).ok.Q,s,s,s)],x))}else w.push(A.c(E.b_6(r),s,s,s,s,s,s,s,s,s))
+C.c.A(w,A.a([u,A.dr(C.A,s,D.c_R,new B.cP2(this),s,A.c(A.f(t,"restaurant.2SaatOnce",s),s,s,s,s,s,s,s,s,s),v.b),A.c("Hat\u0131rlatmalar uygulama i\xe7inde gelir. E-posta/SMS gibi d\u0131\u015f kanallar Hesab\u0131m \u203a Bildirimler \u203a Randevu tercihine uyar.",s,s,s,s,s,A.t(d).ok.Q,s,s,s)],x))}else w.push(A.c(E.b_6(r),s,s,s,s,s,s,s,s,s))
 w=A.y(w,C.n,s,C.d,C.G,0,C.h)
 u=A.h(d).e
 u===$&&A.b()
@@ -533,7 +533,7 @@ u=u.c
 u.toString
 u=A.h(u).e
 u===$&&A.b()
-return A.bh(A.a([w,A.au(!1,A.c(A.f(u,"restaurant.iptalEt",v),v,v,v,v,v,v,v,v,v),C.p,v,v,D.c2P,v,v,v,new B.cuK(d),v,v)],y.p),x,v,v,t)},
+return A.bh(A.a([w,A.au(!1,A.c(A.f(u,"restaurant.iptalEt",v),v,v,v,v,v,v,v,v,v),C.p,v,v,D.c2Q,v,v,v,new B.cuK(d),v,v)],y.p),x,v,v,t)},
 $S:12}
 B.cuJ.prototype={
 $0(){A.R(this.a,!1).W(!1)
@@ -586,26 +586,26 @@ D.aIZ=new A.aH(C.hO,null,null,null,null)
 D.bjM=new B.Ak(null)
 D.bBJ=new B.B3(null)
 D.bBK=new B.a8K(null)
-D.caI=new A.d("restaurant-closed",y.O)
-D.bBO=new E.oY("Bu restoran\u0131n vitrini \u015fu anda a\xe7\u0131k de\u011fil.",null,D.caI)
-D.c0s=new A.d("restaurant-empty",y.O)
-D.bBP=new E.oY("\u015eu anda listelenen restoran yok. Restoranlar kat\u0131ld\u0131k\xe7a burada g\xf6r\xfcnecek.",C.cP,D.c0s)
-D.cf5=new A.d("reservations-empty",y.O)
-D.bBU=new E.oY("Hen\xfcz rezervasyonunuz yok.",null,D.cf5)
-D.c_P=new A.d("restaurant-rem-1d",y.O)
-D.c_Q=new A.d("restaurant-rem-2h",y.O)
-D.c2P=new A.d("reservation-cancel-confirm",y.O)
-D.cc1=new A.d("restaurant-closures",y.O)
-D.ceb=new A.d("restaurant-my",y.O)
-D.ceH=new A.d("restaurant-week",y.O)
-D.ceV=new A.d("reservation-submit",y.O)
-D.chX=new A.d("reservation-day",y.O)
-D.cii=new A.d("reservation-no-slot",y.O)
-D.ciD=new A.d("reservation-error",y.O)
-D.ciC=new A.d("reservation-party",y.O)
-D.cjf=new A.d("restaurant-reminder-prefs",y.O)
-D.clu=new A.d("restaurant-search",y.O)
-D.cm_=new A.d("reservation-sheet",y.O)
-D.cma=new A.d("reservation-note",y.O)
-D.cmX=new A.d("restaurant-reserve",y.O)})()};
-(a=>{a["LdKeEGG2KPOx3dxqG8AQfrtq2AE="]=a.current})($__dart_deferred_initializers__);
+D.caJ=new A.d("restaurant-closed",y.O)
+D.bBO=new E.oY("Bu restoran\u0131n vitrini \u015fu anda a\xe7\u0131k de\u011fil.",null,D.caJ)
+D.c0t=new A.d("restaurant-empty",y.O)
+D.bBP=new E.oY("\u015eu anda listelenen restoran yok. Restoranlar kat\u0131ld\u0131k\xe7a burada g\xf6r\xfcnecek.",C.cP,D.c0t)
+D.cf6=new A.d("reservations-empty",y.O)
+D.bBU=new E.oY("Hen\xfcz rezervasyonunuz yok.",null,D.cf6)
+D.c_Q=new A.d("restaurant-rem-1d",y.O)
+D.c_R=new A.d("restaurant-rem-2h",y.O)
+D.c2Q=new A.d("reservation-cancel-confirm",y.O)
+D.cc2=new A.d("restaurant-closures",y.O)
+D.cec=new A.d("restaurant-my",y.O)
+D.ceI=new A.d("restaurant-week",y.O)
+D.ceW=new A.d("reservation-submit",y.O)
+D.chY=new A.d("reservation-day",y.O)
+D.cij=new A.d("reservation-no-slot",y.O)
+D.ciE=new A.d("reservation-error",y.O)
+D.ciD=new A.d("reservation-party",y.O)
+D.cjg=new A.d("restaurant-reminder-prefs",y.O)
+D.clv=new A.d("restaurant-search",y.O)
+D.cm0=new A.d("reservation-sheet",y.O)
+D.cmb=new A.d("reservation-note",y.O)
+D.cmY=new A.d("restaurant-reserve",y.O)})()};
+(a=>{a["7h2p7PZfTR5lnUE6pSMGBTXYrhA="]=a.current})($__dart_deferred_initializers__);

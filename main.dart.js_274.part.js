@@ -171,7 +171,7 @@ v===$&&B.b()
 v=B.f(v,"business_tools.iptalVeGelmemeKaybi",t)
 u=B.h(d).e
 u===$&&B.b()
-return B.c6(s,t,B.bz(B.a([r,new B.aB(t,12,t,t),new A.HF("capacity",q,C.eO,new A.a1B(t),t),new A.HF("price",x,F.Ed,new A.a7m(t),t),new A.HF("commission",w,D.aDw,new A.a24(t),t),new A.HF("cancel",v,G.E4,new A.a1x(t),t),new A.HF("visibility",B.f(u,"business_tools.gorunurlukVeProfilKontrol",t),D.aDt,new A.abG(t),t)],y.u),t,D.bZT,C.K,t,t,!1),t,t,t)}}
+return B.c6(s,t,B.bz(B.a([r,new B.aB(t,12,t,t),new A.HF("capacity",q,C.eO,new A.a1B(t),t),new A.HF("price",x,F.Ed,new A.a7m(t),t),new A.HF("commission",w,D.aDw,new A.a24(t),t),new A.HF("cancel",v,G.E4,new A.a1x(t),t),new A.HF("visibility",B.f(u,"business_tools.gorunurlukVeProfilKontrol",t),D.aDt,new A.abG(t),t)],y.u),t,D.bZU,C.K,t,t,!1),t,t,t)}}
 A.HF.prototype={
 p(d){var x=this,w=null,v=B.aI(x.e,w,w,w,w),u=B.c(x.d,w,w,w,w,w,w,w,w,w)
 return B.bu(I.l9(B.a([x.f],y.u),H.O6,w,!1,new B.d("bt-"+x.c,y.q),v,w,w,w,u),w,w,w,w,w,w)}}
@@ -264,7 +264,7 @@ if(w!=null)x.push(new B.H("Ayl\u0131k sonu\xe7",E.fS(w,m)))
 return x},
 p(d){var x=this,w=null,v=x.t4("fiyat","Hizmet fiyat\u0131","\u20ba","1.200"),u=B.h(d).e
 u===$&&B.b()
-return B.y(B.a([v,B.dr(C.A,w,D.cq7,new A.cGL(x),w,B.c(B.f(u,"business_tools.fiyataKdvDahil",w),w,w,w,w,w,w,w,w,w),x.w),x.vg("kdv","KDV oran\u0131 (kendi oran\u0131n\u0131z\u0131 girin)","%"),x.vg("maliyet","Birim malzeme/do\u011frudan maliyet","\u20ba"),x.vg("kom","Komisyon/\xf6deme kesintisi","%"),x.vg("sabit","Ayl\u0131k sabit gider (kira, maa\u015f\u2026)","\u20ba"),x.ahy("adet","Ayl\u0131k beklenen sat\u0131\u015f adedi (iste\u011fe ba\u011fl\u0131)"),x.a4Q("price")],y.u),C.v,w,C.d,C.e,0,C.h)}}
+return B.y(B.a([v,B.dr(C.A,w,D.cq8,new A.cGL(x),w,B.c(B.f(u,"business_tools.fiyataKdvDahil",w),w,w,w,w,w,w,w,w,w),x.w),x.vg("kdv","KDV oran\u0131 (kendi oran\u0131n\u0131z\u0131 girin)","%"),x.vg("maliyet","Birim malzeme/do\u011frudan maliyet","\u20ba"),x.vg("kom","Komisyon/\xf6deme kesintisi","%"),x.vg("sabit","Ayl\u0131k sabit gider (kira, maa\u015f\u2026)","\u20ba"),x.ahy("adet","Ayl\u0131k beklenen sat\u0131\u015f adedi (iste\u011fe ba\u011fl\u0131)"),x.a4Q("price")],y.u),C.v,w,C.d,C.e,0,C.h)}}
 A.a24.prototype={
 B(){return new A.aJm(B.K(y.w,y.l))}}
 A.aJm.prototype={
@@ -308,9 +308,9 @@ for(x=y.q,w=0;w<9;++w){v=D.Fj[w]
 u=v.a
 t=q.l(0,u)
 s=B.c(v.b,r,r,r,r,r,r,r,r,r)
-o.push(B.hg(C.A,r,r,new B.d("bt-v-"+u,x),new A.d7o(this,v),B.c(v.d,r,r,r,r,r,r,r,r,r),s,t))}o.push(B.c("Profil puan\u0131: "+p.a+"/100",D.cra,r,r,r,r,B.t(d).ok.w,r,r,r))
+o.push(B.hg(C.A,r,r,new B.d("bt-v-"+u,x),new A.d7o(this,v),B.c(v.d,r,r,r,r,r,r,r,r,r),s,t))}o.push(B.c("Profil puan\u0131: "+p.a+"/100",D.crb,r,r,r,r,B.t(d).ok.w,r,r,r))
 q=p.b
-if(q.length!==0)o.push(B.c("\xd6nce: "+C.c.gY(q).b,D.c8U,r,r,r,r,r,r,r,r))
+if(q.length!==0)o.push(B.c("\xd6nce: "+C.c.gY(q).b,D.c8V,r,r,r,r,r,r,r,r))
 return B.y(o,C.D,r,C.d,C.e,0,C.h)}}
 var z=a.updateTypes(["A(ED,ED)","A(A,lf)","A(lf,lf)"])
 A.dll.prototype={
@@ -387,8 +387,8 @@ D.bUy=new B.a4("Haz\u0131r oran yoktur; s\xf6zle\u015fmenizdeki g\xfcncel oranla
 D.bsq=new B.G(C.au,D.bUy,null)
 D.bC9=new B.e1("/isletme-araclari",null)
 D.acv=new B.a4("\xdccretsiz i\u015fletme ara\xe7lar\u0131",null,null,null,null,null,null,null,null,null,null)
-D.bZT=new B.d("bt-list",y.q)
-D.c8U=new B.d("bt-visibility-next",y.q)
-D.cq7=new B.d("bt-price-dahil",y.q)
-D.cra=new B.d("bt-visibility-score",y.q)})()};
-(a=>{a["z+jfe7zMAnj6vPWLXxrCUwAgE+k="]=a.current})($__dart_deferred_initializers__);
+D.bZU=new B.d("bt-list",y.q)
+D.c8V=new B.d("bt-visibility-next",y.q)
+D.cq8=new B.d("bt-price-dahil",y.q)
+D.crb=new B.d("bt-visibility-score",y.q)})()};
+(a=>{a["1sC3rWezycMUG8uo/vx2irYwYFI="]=a.current})($__dart_deferred_initializers__);

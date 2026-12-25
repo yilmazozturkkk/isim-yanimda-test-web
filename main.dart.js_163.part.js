@@ -147,9 +147,9 @@ w=A.eH(t,t,new A.d("group-tab-open",x),A.f(w,"sharing.katilimaAcik",t))
 v=A.h(d).e
 v===$&&A.b()
 u=y.p
-return G.os(A.c6(A.cJ(t,t,!0,t,A.m8(t,!1,t,t,t,A.a([w,A.eH(t,t,new A.d("group-tab-mine",x),A.f(v,"sharing.taleplerim",t))],u)),t,t,t,t,t,t,s,t,t),t,A.eP(!0,H.xU(A.a([new B.a4f(t,t),new B.a4e(t,t)],u),t),!0,C.A,!0,!1),t,t,D.cp6),this.c,2)}}
+return G.os(A.c6(A.cJ(t,t,!0,t,A.m8(t,!1,t,t,t,A.a([w,A.eH(t,t,new A.d("group-tab-mine",x),A.f(v,"sharing.taleplerim",t))],u)),t,t,t,t,t,t,s,t,t),t,A.eP(!0,H.xU(A.a([new B.a4f(t,t),new B.a4e(t,t)],u),t),!0,C.A,!0,!1),t,t,D.cp7),this.c,2)}}
 B.ag_.prototype={
-p(d){var x,w,v,u,t,s,r,q,p,o=null,n=A.t(d).ok,m=this.c,l=m.w,k=l===0?0:C.i.d6(m.y/l,0,1),j=m.a,i=y.O,h=A.an(A.c(m.c,o,o,o,o,o,n.w,o,o,o),1),g=m.at,f=D.bfN.h(0,g)
+p(d){var x,w,v,u,t,s,r,q,p,o=null,n=A.t(d).ok,m=this.c,l=m.w,k=l===0?0:C.i.d6(m.y/l,0,1),j=m.a,i=y.O,h=A.an(A.c(m.c,o,o,o,o,o,n.w,o,o,o),1),g=m.at,f=D.bfR.h(0,g)
 g=f==null?g:f
 f=y.p
 g=A.ai(A.a([h,new E.nU(g,o,o,o)],f),C.v,o,C.d,C.e,0,o)
@@ -429,26 +429,26 @@ m===$&&A.b()
 m=A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(m,"sharing.hizmetTuru",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p)
 x=A.a([],y.I)
 for(w=D.a3I.gam(),w=w.gF(w),v=y.r;w.k();){u=w.gt()
-x.push(new A.ay(u.a,!0,A.c(u.b,p,p,p,p,p,p,p,p,p),C.H,p,v))}n=A.bV(m,n,!0,x,D.ck5,new B.cgT(q),y.N)
+x.push(new A.ay(u.a,!0,A.c(u.b,p,p,p,p,p,p,p,p,p),C.H,p,v))}n=A.bV(m,n,!0,x,D.ck6,new B.cgT(q),y.N)
 m=A.h(d).e
 m===$&&A.b()
-m=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.e,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(m,"sharing.baslik",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.c7g,p,p,p,120,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
+m=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.e,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(m,"sharing.baslik",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.c7h,p,p,p,120,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
 x=A.h(d).e
 x===$&&A.b()
 x=A.f(x,"sharing.ihtiyacinAciklamasi",p)
 w=A.h(d).e
 w===$&&A.b()
-x=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.f,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.kisiselBilgiVeyaAcik",p),p,p,p,p,p,p,p,p,p,p,p,p,p,x,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.cli,p,p,p,1000,p,4,2,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
+x=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.f,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.kisiselBilgiVeyaAcik",p),p,p,p,p,p,p,p,p,p,p,p,p,p,x,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.clj,p,p,p,1000,p,4,2,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
 w=A.h(d).e
 w===$&&A.b()
-w=A.an(A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.r,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.il",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.csR,p,p,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p),1)
+w=A.an(A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.r,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.il",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.csS,p,p,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p),1)
 v=A.h(d).e
 v===$&&A.b()
 u=y.p
 v=A.ai(A.a([w,C.ay,A.an(A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.w,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(v,"sharing.ilce",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,p,p,p,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p),1)],u),C.v,p,C.d,C.e,0,p)
 w=A.h(d).e
 w===$&&A.b()
-w=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.Q,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.enAzKatilimci2500",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.cnc,p,C.a5,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
+w=A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.Q,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(w,"sharing.enAzKatilimci2500",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.cnd,p,C.a5,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p)
 t=A.h(d).e
 t===$&&A.b()
 t=A.f(t,"sharing.birimIstegeBagli",p)
@@ -463,17 +463,17 @@ r===$&&A.b()
 r=A.ai(A.a([t,C.ay,s,C.ay,A.an(A.Z(p,C.l,!1,p,!0,C.k,p,A.a_(),q.z,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(r,"sharing.sizinMiktariniz",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,p,p,C.c2,p,p,p,1,p,p,!1,o,p,p,p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.q,p,p,p,p),1)],u),C.v,p,C.d,C.e,0,p)
 s=q.as
 s===$&&A.b()
-s=A.cD(M.dS,D.ce_,A.c("Kat\u0131l\u0131m son: "+(E.qY(s)+" "+(C.b.O(C.f.m(A.bP(s)),2,"0")+":"+C.b.O(C.f.m(A.cj(s)),2,"0"))),p,p,p,p,p,p,p,p,p),new B.cgU(q),p)
+s=A.cD(M.dS,D.ce0,A.c("Kat\u0131l\u0131m son: "+(E.qY(s)+" "+(C.b.O(C.f.m(A.bP(s)),2,"0")+":"+C.b.O(C.f.m(A.cj(s)),2,"0"))),p,p,p,p,p,p,p,p,p),new B.cgU(q),p)
 t=q.at
 t===$&&A.b()
-u=A.a([D.bSD,C.w,n,C.w,m,x,v,C.w,w,C.w,r,C.w,A.ah(C.x,A.a([s,A.cD(K.wf,D.c80,A.c("\xc7ekilme son: "+(E.qY(t)+" "+(C.b.O(C.f.m(A.bP(t)),2,"0")+":"+C.b.O(C.f.m(A.cj(t)),2,"0"))),p,p,p,p,p,p,p,p,p),new B.cgV(q),p)],u),C.z,p,8,8)],u)
+u=A.a([D.bSD,C.w,n,C.w,m,x,v,C.w,w,C.w,r,C.w,A.ah(C.x,A.a([s,A.cD(K.wg,D.c81,A.c("\xc7ekilme son: "+(E.qY(t)+" "+(C.b.O(C.f.m(A.bP(t)),2,"0")+":"+C.b.O(C.f.m(A.cj(t)),2,"0"))),p,p,p,p,p,p,p,p,p),new B.cgV(q),p)],u),C.z,p,8,8)],u)
 n=q.ay
-if(n!=null)u.push(new A.G(C.d2,A.c(n,D.ckw,p,p,p,p,A.cr(p,p,A.t(d).ax.fy,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p))
+if(n!=null)u.push(new A.G(C.d2,A.c(n,D.ckx,p,p,p,p,A.cr(p,p,A.t(d).ax.fy,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p))
 u.push(C.E)
 n=q.ax
 m=n?p:q.gbdH()
 u.push(A.au(!1,A.c(n?"A\xe7\u0131l\u0131yor\u2026":"Ortak talebi ba\u015flat",p,p,p,p,p,p,p,p,p),C.p,p,p,D.bXq,p,p,p,m,p,p))
-return A.bz(u,p,D.ct9,p,p,p,!0)}}
+return A.bz(u,p,D.cta,p,p,p,!0)}}
 B.bcI.prototype={
 pK(){var x=this
 return A.v(["service_kind",x.a,"title",C.b.u(x.b),"description",C.b.u(x.c),"city",C.b.u(x.d),"district",x.e,"unit_label",x.f,"min_participants",x.r,"min_volume",x.w,"my_volume",x.x,"join_deadline",x.y.bc().d_(),"withdraw_deadline",x.z.bc().d_(),"business_id",null],y.N,y.P)}}
@@ -491,12 +491,12 @@ $S:121}
 B.cgJ.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o,n=null,m=e.b,l=this.a,k=A.h(d).e
 k===$&&A.b()
-k=A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),l.d,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(k,"sharing.il",n),n,!0,!0,!1,n,A.aI(C.eP,n,n,n,n),n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,D.cec,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,new B.cgH(l),n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n)
+k=A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),l.d,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(k,"sharing.il",n),n,!0,!0,!1,n,A.aI(C.eP,n,n,n,n),n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,D.ced,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,new B.cgH(l),n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n)
 x=m instanceof A.av?n:l.gbdG()
 w=A.h(d).e
 w===$&&A.b()
 v=y.p
-x=A.a([D.axk,C.w,k,C.w,new A.bp(C.aP,n,n,A.cG(L.QR,D.cmc,A.c(A.f(w,"sharing.ortakTalepBaslat",n),n,n,n,n,n,n,n,n,n),x,n),n),C.w],v)
+x=A.a([D.axk,C.w,k,C.w,new A.bp(C.aP,n,n,A.cG(L.QR,D.cmd,A.c(A.f(w,"sharing.ortakTalepBaslat",n),n,n,n,n,n,n,n,n,n),x,n),n),C.w],v)
 if(m==null)x.push(C.dF)
 else if(!(m instanceof A.L))x.push(E.tQ(m,"Ortak talep","group"))
 else{k=m.a
@@ -515,7 +515,7 @@ if(r<=q)r=r===q&&p.b>o.b
 else r=!0}}if(r){r=t.a
 q=d.C(u)
 q=q==null?n:q.f
-q=(q==null?$.aP():q).e
+q=(q==null?$.aO():q).e
 q===$&&A.b()
 s.push(A.eE(A.c(A.f(q,"sharing.katil",n),n,n,n,n,n,n,n,n,n),new A.d("group-join-"+r,w),new B.cgI(l,t)))}x.push(new B.ag_(t,s,n))}}return A.bz(x,n,n,C.K,n,n,!1)},
 $S:1664}
@@ -562,24 +562,24 @@ else n=k
 if(n){n=q.a
 m=d.C(r)
 m=m==null?i:m.f
-m=(m==null?$.aP():m).e
+m=(m==null?$.aO():m).e
 m===$&&A.b()
 p.push(A.ac(A.c(A.f(m,"sharing.cekil",i),i,i,i,i,i,i,i,i,i),new A.d("group-withdraw-"+n,t),i,i,new B.cgy(x,s,q),i,i))}if(l&&D.bGn.l(0,o)){n=q.a
 m=d.C(r)
 m=m==null?i:m.f
-m=(m==null?$.aP():m).e
+m=(m==null?$.aO():m).e
 m===$&&A.b()
 p.push(A.ac(A.c(A.f(m,"sharing.iptalEt",i),i,i,i,i,i,i,i,i,i),new A.d("group-cancel-"+n,t),i,i,new B.cgz(x,d,s,q),i,i))}if(l&&o==="threshold_met"){n=q.a
 m=d.C(r)
 m=m==null?i:m.f
-m=(m==null?$.aP():m).e
+m=(m==null?$.aO():m).e
 m===$&&A.b()
 p.push(A.au(!1,A.c(A.f(m,"sharing.tedarikcilerdenTeklifIste",i),i,i,i,i,i,i,i,i,i),C.p,i,i,new A.d("group-open-quotes-"+n,t),i,i,i,new B.cgA(x,q),i,i))}o=o==="quoting"
 if(o&&q.ax){n=q.a
 p.push(A.eE(A.c("Teklifler ("+q.cx+")",i,i,i,i,i,i,i,i,i),new A.d("group-quotes-"+n,t),new B.cgB(x,q)))}if(l&&o){o=q.a
 n=d.C(r)
 n=n==null?i:n.f
-n=(n==null?$.aP():n).e
+n=(n==null?$.aO():n).e
 n===$&&A.b()
 p.push(A.ac(A.c(A.f(n,"sharing.kapat",i),i,i,i,i,i,i,i,i,i),new A.d("group-close-"+o,t),i,i,new B.cgC(x,s,q),i,i))}v.push(new B.ag_(q,p,i))}}return A.fD(A.bz(v,i,i,C.K,i,i,!1),new B.cgD(x))},
 $S:1665}
@@ -640,8 +640,8 @@ m.push(A.hg(o,o,o,new A.d("group-supplier-"+s,u),t,p,q,r))}}m.push(C.w)
 x=this.a
 w=x.e.a
 x=w===0?o:new B.d_m(x,d)
-m.push(A.au(!1,A.c("Teklif iste ("+w+")",o,o,o,o,o,o,o,o,o),C.p,o,o,D.c96,o,o,o,x,o,o))
-return A.bz(m,o,D.coh,o,o,o,!0)},
+m.push(A.au(!1,A.c("Teklif iste ("+w+")",o,o,o,o,o,o,o,o,o),C.p,o,o,D.c97,o,o,o,x,o,o))
+return A.bz(m,o,D.coi,o,o,o,!0)},
 $S:1666}
 B.d_l.prototype={
 $1(d){var x=this.a
@@ -665,7 +665,7 @@ $S:0}
 B.cgM.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p=null,o=e.b,n=A.a([D.axl],y.p),m=this.a,l=m.e
 if(l!=null){x=A.c(l.a,p,p,p,p,p,p,p,p,p)
-n.push(A.bu(A.d3(!1,p,p,p,!0,p,p,p,p,!0,p,p,D.aH8,p,p,p,p,p,!1,p,p,p,p,p,A.c(new A.cQ(A.a([l.b,l.c],y.m),y.y).M(0," \xb7 "),p,p,p,p,p,p,p,p,p),p,x,p,p,p,p),p,p,p,D.c37,p,p))}n.push(C.r)
+n.push(A.bu(A.d3(!1,p,p,p,!0,p,p,p,p,!0,p,p,D.aH8,p,p,p,p,p,!1,p,p,p,p,p,A.c(new A.cQ(A.a([l.b,l.c],y.m),y.y).M(0," \xb7 "),p,p,p,p,p,p,p,p,p),p,x,p,p,p,p),p,p,p,D.c38,p,p))}n.push(C.r)
 if(o==null)n.push(C.ak)
 else if(!(o instanceof A.L))n.push(E.tQ(o,"Ortak talep","group-quotes"))
 else{l=o.a
@@ -688,9 +688,9 @@ s=A.c(C.c.M(q," \xb7 "),p,p,p,p,p,p,p,p,p)
 if(u.y)u=D.bK1
 else{q=d.C(w)
 q=q==null?p:q.f
-q=(q==null?$.aP():q).e
+q=(q==null?$.aO():q).e
 q===$&&A.b()
-u=A.ac(A.c(A.f(q,"sharing.sec",p),p,p,p,p,p,p,p,p,p),new A.d("group-choose-"+t,x),p,p,new B.cgL(m,u),p,p)}n.push(new A.ci(p,p,p,p,p,new A.bg(p,r,s,u,p,p,p,p,p,p,p,p,!0,p,p,!1,p,p,p,!1,p,p,p,p,p,p,p,p,!0,p,p),new A.d("group-quote-"+t,x)))}}return A.bz(n,p,D.csh,p,p,p,!0)},
+u=A.ac(A.c(A.f(q,"sharing.sec",p),p,p,p,p,p,p,p,p,p),new A.d("group-choose-"+t,x),p,p,new B.cgL(m,u),p,p)}n.push(new A.ci(p,p,p,p,p,new A.bg(p,r,s,u,p,p,p,p,p,p,p,p,!0,p,p,!1,p,p,p,!1,p,p,p,p,p,p,p,p,!0,p,p),new A.d("group-quote-"+t,x)))}}return A.bz(n,p,D.csi,p,p,p,!0)},
 $S:1667}
 B.cgL.prototype={
 $0(){return this.a.WK(this.b)},
@@ -764,9 +764,9 @@ D.axl=new F.DT("Teklifi se\xe7ti\u011finizde tedarik\xe7inin ileti\u015fim bilgi
 D.aDy=new A.S(61307,"MaterialIcons",!1)
 D.aH8=new A.aH(D.aDy,null,null,null,null)
 D.blx={collecting:0,threshold_met:1,quoting:2,closed:3,failed:4,cancelled:5}
-D.bfN=new A.a0(D.blx,["Kat\u0131l\u0131mc\u0131 toplan\u0131yor","E\u015fik kar\u015f\u0131land\u0131","Teklif a\u015famas\u0131nda","Kapand\u0131","Ger\xe7ekle\u015fmedi","\u0130ptal edildi"],y.w)
-D.boM={ilaclama:0,temizlik:1,bakim_servis:2,baski_hizmeti:3,guvenlik:4,peyzaj:5,diger:6}
-D.a3I=new A.a0(D.boM,["Toplu ila\xe7lama","Site / bina temizli\u011fi","Ortak servis bak\u0131m\u0131","Toplu bask\u0131 hizmeti (men\xfc, ambalaj bask\u0131s\u0131)","G\xfcvenlik / kamera hizmeti","Peyzaj / bah\xe7e bak\u0131m\u0131","Di\u011fer hizmet"],y.w)
+D.bfR=new A.a0(D.blx,["Kat\u0131l\u0131mc\u0131 toplan\u0131yor","E\u015fik kar\u015f\u0131land\u0131","Teklif a\u015famas\u0131nda","Kapand\u0131","Ger\xe7ekle\u015fmedi","\u0130ptal edildi"],y.w)
+D.boL={ilaclama:0,temizlik:1,bakim_servis:2,baski_hizmeti:3,guvenlik:4,peyzaj:5,diger:6}
+D.a3I=new A.a0(D.boL,["Toplu ila\xe7lama","Site / bina temizli\u011fi","Ortak servis bak\u0131m\u0131","Toplu bask\u0131 hizmeti (men\xfc, ambalaj bask\u0131s\u0131)","G\xfcvenlik / kamera hizmeti","Peyzaj / bah\xe7e bak\u0131m\u0131","Di\u011fer hizmet"],y.w)
 D.bCi=new A.e1("/hizmet/ortak-talep",null)
 D.blL={collecting:0,threshold_met:1,quoting:2}
 D.bGn=new A.bx(D.blL,3,A.V("bx<j>"))
@@ -780,20 +780,20 @@ D.bK2=new E.nU("Kat\u0131ld\u0131n\u0131z",C.e6,null,null)
 D.bRa=new A.a4("Ayn\u0131 ildeki, bu hizmeti sunan ve listelenen i\u015fletmeler. Tedarik\xe7iler yaln\u0131zca kat\u0131l\u0131mc\u0131 say\u0131s\u0131n\u0131 ve toplam miktar\u0131 g\xf6r\xfcr; kat\u0131l\u0131mc\u0131 kimlikleri payla\u015f\u0131lmaz.",null,null,null,null,null,null,null,null,null,null)
 D.bSD=new A.a4("Ayn\u0131 hizmete ihtiyac\u0131 olanlar\u0131 bir araya getirin. \xdcr\xfcn sat\u0131\u015f\u0131 veya stok yoktur; teklif mevcut teklif ak\u0131\u015f\u0131yla tedarik\xe7ilerden istenir. Do\u011frulanm\u0131\u015f hesap gerekir.",null,null,null,null,null,null,null,null,null,null)
 D.bXq=new A.d("group-form-save",y.O)
-D.c37=new A.d("group-contact",y.O)
-D.c7g=new A.d("group-form-title",y.O)
-D.c80=new A.d("group-form-withdraw-deadline",y.O)
-D.c96=new A.d("group-supplier-submit",y.O)
-D.ce_=new A.d("group-form-join-deadline",y.O)
-D.cec=new A.d("group-city-filter",y.O)
-D.ck5=new A.d("group-form-kind",y.O)
-D.ckw=new A.d("group-form-error",y.O)
-D.cli=new A.d("group-form-desc",y.O)
-D.cmc=new A.d("group-create-open",y.O)
-D.cnc=new A.d("group-form-min",y.O)
-D.coh=new A.d("group-supplier-picker",y.O)
-D.cp6=new A.d("group-page",y.O)
-D.csh=new A.d("group-quotes-sheet",y.O)
-D.csR=new A.d("group-form-city",y.O)
-D.ct9=new A.d("group-form",y.O)})()};
-(a=>{a["dlRxSVuhHWz6Klb0l4qWwvONnMA="]=a.current})($__dart_deferred_initializers__);
+D.c38=new A.d("group-contact",y.O)
+D.c7h=new A.d("group-form-title",y.O)
+D.c81=new A.d("group-form-withdraw-deadline",y.O)
+D.c97=new A.d("group-supplier-submit",y.O)
+D.ce0=new A.d("group-form-join-deadline",y.O)
+D.ced=new A.d("group-city-filter",y.O)
+D.ck6=new A.d("group-form-kind",y.O)
+D.ckx=new A.d("group-form-error",y.O)
+D.clj=new A.d("group-form-desc",y.O)
+D.cmd=new A.d("group-create-open",y.O)
+D.cnd=new A.d("group-form-min",y.O)
+D.coi=new A.d("group-supplier-picker",y.O)
+D.cp7=new A.d("group-page",y.O)
+D.csi=new A.d("group-quotes-sheet",y.O)
+D.csS=new A.d("group-form-city",y.O)
+D.cta=new A.d("group-form",y.O)})()};
+(a=>{a["XV5EqkZxXymDSo1YeNHsk9YqJk8="]=a.current})($__dart_deferred_initializers__);

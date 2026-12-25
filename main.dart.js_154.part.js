@@ -217,7 +217,7 @@ v=y.p
 n=A.cJ(A.a([A.bb(r,r,r,C.cF,r,r,r,w,r,r,r,r,A.f(x,"followup.yenile",r),r)],v),r,!0,r,r,r,r,r,r,r,r,n,r,r)
 if(p){x=A.h(d).e
 x===$&&A.b()
-x=I.dsb(K.EG,D.ciM,A.c(A.f(x,"followup.kisiselGorev",r),r,r,r,r,r,r,r,r,r),new B.cfp(s,o))}else x=r
+x=I.dsb(K.EG,D.ciN,A.c(A.f(x,"followup.kisiselGorev",r),r,r,r,r,r,r,r,r,r),new B.cfp(s,o))}else x=r
 A:{if(q==null){p=C.ak
 break A}u={}
 u.a=null
@@ -235,7 +235,7 @@ if(g!==0){h.push(new B.XY("Tekrar zaman\u0131 gelenler",g,p))
 for(g=j.length,x=0;x<j.length;j.length===g||(0,A.x)(j),++x)h.push(this.atL(j[x],"repeat"))}for(x=0;x<6;++x){w=D.b8R[x]
 v=A.Y(new A.a9(m,new B.bTs(w),l),k)
 if(v.length===0)continue
-g=D.bfJ.h(0,w)
+g=D.bfN.h(0,w)
 g.toString
 h.push(new B.XY(g,v.length,p))
 g=w==="done"||w==="cancelled"?20:200
@@ -260,7 +260,7 @@ s=u.a
 u=u.c
 r=C.b.O(C.f.m(A.af(u)),2,"0")
 q=C.b.O(C.f.m(A.a8(u)),2,"0")
-k.push(new A.bg(L.we,t,A.c(s+" \xb7 "+(r+"."+q+"."+A.ae(u)),p,p,p,p,p,p,p,p,p),p,p,!0,p,p,p,p,p,p,!0,p,p,!1,p,p,p,!1,p,p,p,p,p,p,p,p,!0,p,p))}C.c.A(l,A.a([new B.XY("Hizmet ge\xe7mi\u015fim",m,p),A.bu(A.y(k,C.v,p,C.d,C.e,0,C.h),p,p,p,p,p,p)],i))}l.push(C.r)
+k.push(new A.bg(L.wf,t,A.c(s+" \xb7 "+(r+"."+q+"."+A.ae(u)),p,p,p,p,p,p,p,p,p),p,p,!0,p,p,p,p,p,p,!0,p,p,!1,p,p,p,!1,p,p,p,p,p,p,p,p,!0,p,p))}C.c.A(l,A.a([new B.XY("Hizmet ge\xe7mi\u015fim",m,p),A.bu(A.y(k,C.v,p,C.d,C.e,0,C.h),p,p,p,p,p,p)],i))}l.push(C.r)
 l.push(A.c("Ki\u015fisel g\xf6revleriniz yaln\u0131zca size g\xf6r\xfcn\xfcr; i\u015fletmeler g\xf6remez.",p,p,p,p,p,o.ok.Q,p,p,p))
 return A.bz(l,p,p,D.aA4,p,p,!1)},
 atL(d,e){var x=this
@@ -315,7 +315,7 @@ h===$&&A.b()
 h=A.c(A.f(h,"followup.kisiselGorev",k),k,k,k,k,k,k,k,k,k)
 x=A.h(d).e
 x===$&&A.b()
-x=A.Z(k,C.l,!1,k,!0,C.k,k,A.a_(),j,k,k,k,k,k,2,A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,A.f(x,"followup.neHatirlatilsin",k),k,!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),C.m,!0,k,k,!0,k,!1,k,C.u,k,k,k,D.cji,k,k,k,160,k,1,k,k,!1,"\u2022",k,new B.cCm(l),k,k,k,!1,k,k,!1,k,!0,k,C.t,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.o,k,C.q,k,k,k,k)
+x=A.Z(k,C.l,!1,k,!0,C.k,k,A.a_(),j,k,k,k,k,k,2,A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,A.f(x,"followup.neHatirlatilsin",k),k,!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k),C.m,!0,k,k,!0,k,!1,k,C.u,k,k,k,D.cjj,k,k,k,160,k,1,k,k,!1,"\u2022",k,new B.cCm(l),k,k,k,!1,k,k,!1,k,!0,k,C.t,k,k,k,k,k,k,k,k,k,k,k,k,!0,C.o,k,C.q,k,k,k,k)
 j=A.h(d).e
 j===$&&A.b()
 j=A.c(A.f(j,"followup.tarih",k),k,k,k,k,k,k,k,k,k)
@@ -327,7 +327,7 @@ v=A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k
 u=y.I
 t=A.a([],u)
 for(s=y.r,r=0;r<5;++r){q=D.b7P[r]
-p=G.rm.h(0,q)
+p=G.rn.h(0,q)
 p.toString
 t.push(new A.ay(q,!0,A.c(p,k,k,k,k,k,k,k,k,k),C.H,k,s))}p=y.N
 t=A.bV(v,w,!1,t,k,new B.cCo(l),p)
@@ -336,7 +336,7 @@ v=A.h(d).e
 v===$&&A.b()
 v=A.X(k,k,k,k,k,k,k,k,!0,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k,A.f(v,"followup.kategori",k),k,!0,!0,!1,k,k,k,k,k,k,k,k,k,k,k,k,k,k,k)
 u=A.a([],u)
-for(o=G.xw.gam(),o=o.gF(o);o.k();){n=o.gt()
+for(o=G.xx.gam(),o=o.gF(o);o.k();){n=o.gt()
 u.push(new A.ay(n.a,!0,A.c(n.b,k,k,k,k,k,k,k,k,k),C.H,k,s))}w=A.bV(v,w,!1,u,k,new B.cCp(l),p)
 v=l.x
 u=A.h(d).e
@@ -355,7 +355,7 @@ v=A.ac(A.c(A.f(v,"followup.vazgec",k),k,k,k,k,k,k,k,k,k),k,k,k,new B.cCr(d),k,k)
 j=i.length>=2?new B.cCs(l,d):k
 i=A.h(d).e
 i===$&&A.b()
-return A.bh(A.a([v,A.au(!1,A.c(A.f(i,"followup.kaydet",k),k,k,k,k,k,k,k,k,k),C.p,k,k,D.caU,k,k,k,j,k,k)],s),u,k,k,h)}}
+return A.bh(A.a([v,A.au(!1,A.c(A.f(i,"followup.kaydet",k),k,k,k,k,k,k,k,k,k),C.p,k,k,D.caV,k,k,k,j,k,k)],s),u,k,k,h)}}
 var z=a.updateTypes(["z<~>(wl)","z<~>()","Ph(u)"])
 B.bbh.prototype={
 $1(d){return D.aBF},
@@ -504,15 +504,15 @@ return{r:x("ay<j>"),c:x("ay<A>"),I:x("w<ay<j>>"),t:x("w<ay<A>>"),s:x("w<j>"),p:x
 D.aA4=new A.aq(16,8,16,96)
 D.aAy=new A.aq(4,18,4,6)
 D.aBF=new B.zS(null)
-D.cew=new A.d("followup-empty",y.O)
-D.aBK=new F.wC("Hen\xfcz g\xf6reviniz yok. Ki\u015fisel bir hat\u0131rlatma ekleyebilir ya da hizmet ald\u0131\u011f\u0131n\u0131z i\u015fletmenin takip hat\u0131rlatmalar\u0131n\u0131 burada g\xf6rebilirsiniz.",C.lk,D.cew)
+D.cex=new A.d("followup-empty",y.O)
+D.aBK=new F.wC("Hen\xfcz g\xf6reviniz yok. Ki\u015fisel bir hat\u0131rlatma ekleyebilir ya da hizmet ald\u0131\u011f\u0131n\u0131z i\u015fletmenin takip hat\u0131rlatmalar\u0131n\u0131 burada g\xf6rebilirsiniz.",C.lk,D.cex)
 D.aM6=x([0,1,2,3,7,14],A.V("w<A>"))
 D.b7P=x(["none","daily","weekly","monthly","yearly"],y.s)
 D.b8R=x(["today","overdue","needs_confirmation","upcoming","done","cancelled"],y.s)
 D.bm1={today:0,upcoming:1,overdue:2,needs_confirmation:3,done:4,cancelled:5}
-D.bfJ=new A.a0(D.bm1,["Bug\xfcn","Yakla\u015fan","Geciken","Onay bekleyen","Tamamlanan","\u0130ptal edilen"],A.V("a0<j,j>"))
+D.bfN=new A.a0(D.bm1,["Bug\xfcn","Yakla\u015fan","Geciken","Onay bekleyen","Tamamlanan","\u0130ptal edilen"],A.V("a0<j,j>"))
 D.bCf=new A.e1("/hizmet/gorevlerim",null)
-D.caU=new A.d("personal-save",y.O)
-D.ciM=new A.d("followup-add-personal",y.O)
-D.cji=new A.d("personal-title",y.O)})()};
-(a=>{a["rar4mQMwPQ+5eTKxw1umiim7rTs="]=a.current})($__dart_deferred_initializers__);
+D.caV=new A.d("personal-save",y.O)
+D.ciN=new A.d("followup-add-personal",y.O)
+D.cjj=new A.d("personal-title",y.O)})()};
+(a=>{a["YXbJVMrfny1a6s3PMyyVhhcW74I="]=a.current})($__dart_deferred_initializers__);

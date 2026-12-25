@@ -366,7 +366,7 @@ if(v===$){x=this.a
 x.toString
 w=$.jv()
 v=w.tx("radar."+x.c.c+".category",y.N)
-v=this.f=v!=null&&D.xV.an(v)?v:null}return v},
+v=this.f=v!=null&&D.xW.an(v)?v:null}return v},
 ga9L(d){var x,w,v=this,u=v.r
 if(u===$){x=v.a
 x.toString
@@ -376,7 +376,7 @@ x=v.gats()
 u=v.r=u!=null&&x.an(u)?u:null}return u},
 gauJ(){var x,w,v=this.w
 if(v===$){x=this.a.c
-if(x===C.ym){w=$.jv()
+if(x===C.yn){w=$.jv()
 x=w.tx("radar."+x.c+".grade",y.S)
 v=x!=null&&C.c.l(D.Wh,x)?x:null}else v=null
 v=this.w=v}return v},
@@ -454,7 +454,7 @@ t=A.c(p.a.c.d,o,o,o,o,o,o,o,o,o)
 s=A.h(d).e
 s===$&&A.b()
 s=A.f(s,"radar.yenile",o)
-t=A.cJ(A.a([A.bb(o,o,o,C.h3,o,o,D.c39,p.e?o:new B.cKi(p),o,o,o,o,s,o)],y.p),o,!0,o,o,o,o,o,o,o,o,t,o,o)
+t=A.cJ(A.a([A.bb(o,o,o,C.h3,o,o,D.c3a,p.e?o:new B.cKi(p),o,o,o,o,s,o)],y.p),o,!0,o,o,o,o,o,o,o,o,t,o,o)
 if(p.e&&p.d==null)n=C.ak
 else{s=p.a.c
 q=$.jv()
@@ -472,7 +472,7 @@ p=q.b
 q=""+q.a
 p=A.a([new A.G(C.e5,A.c(C.cI[p-1]+" "+q,new A.d("radar-cal-"+q+"-"+p,s),n,n,n,n,A.t(d).ok.x,n,n,n),n)],x)
 for(q=J.O(r.b);q.k();)p.push(o.a8c(q.gt(),l))
-C.c.A(u,p)}if(k.length!==0){x=A.a([new A.G(C.e5,A.c("Tarihi belirtilmemi\u015f",D.ctJ,n,n,n,n,A.t(d).ok.x,n,n,n),n)],x)
+C.c.A(u,p)}if(k.length!==0){x=A.a([new A.G(C.e5,A.c("Tarihi belirtilmemi\u015f",D.ctK,n,n,n,n,A.t(d).ok.x,n,n,n),n)],x)
 for(t=k.length,w=0;w<k.length;k.length===t||(0,A.x)(k),++w)x.push(o.a8c(k[w],l))
 C.c.A(u,x)}return u},
 boT(d,e){var x,w,v=d.Q
@@ -492,7 +492,7 @@ case 1:x="\u0130\u015fletmeler i\xe7in destek, te\u015fvik ve programlar; resm\x
 break
 case 2:x="Herkes, \xf6\u011frenciler ve i\u015fletmeler i\xe7in \xfccretsiz e\u011fitimler ve temel bilgiler; yaln\u0131z resm\xee kurumlardan. Genel bilgidir, dan\u0131\u015fmanl\u0131k yerine ge\xe7mez."
 break
-default:x=w}return A.c(x,D.coi,w,w,w,w,w,w,w,w)}}
+default:x=w}return A.c(x,D.coj,w,w,w,w,w,w,w,w)}}
 B.aRc.prototype={
 brU(d){var x=this.c,w=B.egG(A.a([x],y.b),this.d),v=A.h(d).e
 v===$&&A.b()
@@ -511,7 +511,7 @@ u=C.f.b_(B.Q1(x).dr(B.Q1(v)).a,864e8)
 t=j.a
 s=y.O
 r=w?l:D.a3P.h(0,j.db)
-if(r==null)r=D.xV.h(0,j.c)
+if(r==null)r=D.xW.h(0,j.c)
 q=y.p
 r=A.a([A.an(A.c((r==null?j.c:r)+" \xb7 "+j.f,l,l,l,l,l,k.at,l,l,l),1)],q)
 p=m.e
@@ -524,7 +524,10 @@ x=w?B.egE(j):B.egI(j,x)
 n=k.z
 n=n==null?l:n.kG(C.bk)
 n=A.a([r,C.J,p,C.r,o,C.r,A.c(x,new A.d("radar-validity-"+t,s),l,l,l,l,n,l,l,l)],q)
-if(h.length!==0)n.push(A.c("Kimler i\xe7in: "+C.c.M(h,", "),l,l,l,l,l,l,l,l,l))
+if(w){x=A.h(d).e
+x===$&&A.b()
+n.push(A.c(A.f(x,"guides.validity",l),new A.d("radar-term-"+t,s),l,l,l,l,k.Q,l,l,l))}x=h.length===0
+if(!x||w)n.push(A.c("Kimler i\xe7in: "+(x?"Herkes":C.c.M(h,", ")),l,l,l,l,l,l,l,l,l))
 h=k.Q
 n.push(A.c("Son kontrol: "+B.Ih(v),l,l,l,l,l,h,l,l,l))
 x=j.dy
@@ -612,7 +615,7 @@ q=A.K(n,y.s)
 for(k=s.b,k=new A.hj(k,k.r,k.e);k.k();){p=k.d
 if(o.b(J.aZ(r,p)))J.df(q,p,B.dth(p,A.aK(o.a(J.aZ(r,p)),n,m)))}v=new B.Fx(D.buL,q,l,d)
 x=1
-break}catch(h){}v=new B.Fx(D.a9r,D.bij,0,d)
+break}catch(h){}v=new B.Fx(D.a9r,D.bin,0,d)
 x=1
 break
 case 1:return A.n(v,w)}})
@@ -814,18 +817,18 @@ $0(){return this.a.Ms(!0)},
 $S:0}
 B.cKj.prototype={
 $2(d,e){var x,w,v,u,t,s,r,q,p,o=this,n=null,m="radar.tumu",l=o.a,k=l.a.c,j=y.O,i=y.p,h=A.a([new B.aNn(k,n)],i)
-if(l.a.c===C.Hq)h.push(new A.bp(C.aP,n,n,A.dd(D.aHb,D.crM,H.acv,new B.cKd(d),n),n))
+if(l.a.c===C.Hq)h.push(new A.bp(C.aP,n,n,A.dd(D.aHb,D.crN,H.acv,new B.cKd(d),n),n))
 x=l.d
 if((x==null?n:x.e)!=null){x=x.e
 x.toString
-h.push(new A.G(C.au,A.c(x,D.c4I,n,n,n,n,A.t(d).ok.Q,n,n,n),n))}h.push(C.w)
+h.push(new A.G(C.au,A.c(x,D.c4J,n,n,n,n,A.t(d).ok.Q,n,n,n),n))}h.push(C.w)
 x=o.b
 if(x.a>1){w=A.h(d).e
 w===$&&A.b()
 v=o.c
-w=A.a([A.dp(n,D.cqx,A.c(A.f(w,m,n),n,n,n,n,n,n,n,n,n),n,n,new B.cKe(l),v==null,n,n,n)],i)
-for(u=D.xV.gcN(),u=u.gF(u);u.k();){t=u.gt()
-if(x.l(0,t)){s=D.xV.h(0,t)
+w=A.a([A.dp(n,D.cqy,A.c(A.f(w,m,n),n,n,n,n,n,n,n,n,n),n,n,new B.cKe(l),v==null,n,n,n)],i)
+for(u=D.xW.gcN(),u=u.gF(u);u.k();){t=u.gt()
+if(x.l(0,t)){s=D.xW.h(0,t)
 s.toString
 w.push(A.dp(n,new A.d("radar-cat-"+t,j),A.c(s,n,n,n,n,n,n,n,n,n),n,n,new B.cKf(l,t),v===t,n,n,n))}}h.push(A.ah(C.x,w,C.z,n,4,8))}h.push(C.r)
 x=l.ga9L(0)
@@ -841,8 +844,8 @@ v===$&&A.b()
 u=y.T
 v=A.a([A.dK(A.c(A.f(v,m,n),n,n,n,n,n,n,n,n,n),!0,n,u)],y.u)
 for(t=l.gats().gam(),t=t.gF(t),s=y.d;t.k();){r=t.gt()
-v.push(new A.ay(r.a,!0,A.c(r.b,n,n,n,n,n,n,n,n,n),C.H,n,s))}x=A.a([A.an(A.bV(w,x,!0,v,D.bYx,l.gbwA(),u),1)],i)
-if(l.a.c===C.ym){w=l.gauJ()
+v.push(new A.ay(r.a,!0,A.c(r.b,n,n,n,n,n,n,n,n,n),C.H,n,s))}x=A.a([A.an(A.bV(w,x,!0,v,D.bYy,l.gbwA(),u),1)],i)
+if(l.a.c===C.yn){w=l.gauJ()
 v=A.h(d).e
 v===$&&A.b()
 v=A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(v,"radar.sinif",n),n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n)
@@ -851,23 +854,25 @@ u===$&&A.b()
 t=y.I
 u=A.a([A.dK(A.c(A.f(u,m,n),n,n,n,n,n,n,n,n,n),!0,n,t)],y.Y)
 for(s=y.n,q=0;q<12;++q){p=D.Wh[q]
-u.push(new A.ay(p,!0,A.c(""+p+". s\u0131n\u0131f",n,n,n,n,n,n,n,n,n),C.H,n,s))}C.c.A(x,A.a([C.ay,A.an(A.bV(v,w,!0,u,D.bXU,l.gbwC(),t),1)],i))}h.push(A.ai(x,C.n,n,C.d,C.e,0,n))
+u.push(new A.ay(p,!0,A.c(""+p+". s\u0131n\u0131f",n,n,n,n,n,n,n,n,n),C.H,n,s))}C.c.A(x,A.a([C.ay,A.an(A.bV(v,w,!0,u,D.bXV,l.gbwC(),t),1)],i))}h.push(A.ai(x,C.n,n,C.d,C.e,0,n))
 h.push(C.r)
 x=o.d
-i=A.a([A.fl(n,D.caF,A.c("Kaydedilenler ("+x.length+")",n,n,n,n,n,n,n,n,n),new B.cKg(l),l.x,n)],i)
-if(l.a.c!==C.yn){w=A.h(d).e
+i=A.a([A.fl(n,D.caG,A.c("Kaydedilenler ("+x.length+")",n,n,n,n,n,n,n,n,n),new B.cKg(l),l.x,n)],i)
+if(l.a.c!==C.rK){w=A.h(d).e
 w===$&&A.b()
-i.push(A.fl(D.aGX,D.cjC,A.c(A.f(w,"radar.basvuruTakvimi",n),n,n,n,n,n,n,n,n,n),new B.cKh(l),l.y,n))}h.push(A.ah(C.x,i,C.z,n,4,8))
+i.push(A.fl(D.aGX,D.cjD,A.c(A.f(w,"radar.basvuruTakvimi",n),n,n,n,n,n,n,n,n,n),new B.cKh(l),l.y,n))}h.push(A.ah(C.x,i,C.z,n,4,8))
 h.push(C.w)
 i=o.e
 if(i.length===0){w=l.d
 if((w==null?n:w.a)===D.a9r)w="Bilgiler \u015fu an y\xfcklenemedi. Ba\u011flant\u0131n\u0131z\u0131 kontrol edip yeniden deneyin."
-else if(o.f.length===0&&l.a.c===C.yn){w=A.h(d).e
+else if(o.f.length===0&&l.a.c===C.rK){w=A.h(d).e
 w===$&&A.b()
 w=A.f(w,"content.preparing",n)}else w="Bu se\xe7ime uygun g\xfcncel duyuru yok."
-h.push(new A.G(F.CN,A.c(w,n,n,n,n,n,n,C.bi,n,n),D.c5E))}if(l.y)C.c.A(h,l.b5r(d,i))
+h.push(new A.G(F.CN,A.c(w,n,n,n,n,n,n,C.bi,n,n),D.c5F))}if(l.y)C.c.A(h,l.b5r(d,i))
 else for(w=i.length,q=0;q<i.length;i.length===w||(0,A.x)(i),++q)h.push(l.a8c(i[q],x))
-h.push(C.E)
+if(l.a.c===C.rK){l=A.h(d).e
+l===$&&A.b()
+h.push(A.c(A.f(l,"guides.pendingTopics",n),D.bXJ,n,n,n,n,n,n,n,n))}h.push(C.E)
 h.push(A.c("Kaynak: yaln\u0131z resm\xee kurum sayfalar\u0131. \xd6zetler \xc7\u0131nar Yan\u0131mda taraf\u0131ndan yaz\u0131lm\u0131\u015ft\u0131r; ba\u011flay\u0131c\u0131 olan resm\xee duyurudur.",n,n,n,n,n,A.t(d).ok.Q,n,n,n))
 return A.bz(h,e,new A.d("radar-list-"+k.c,j),C.K,n,n,!1)},
 $S:442}
@@ -949,7 +954,7 @@ D.aCO=new A.S(57585,"MaterialIcons",!1)
 D.aCP=new A.S(57588,"MaterialIcons",!1)
 D.aGA=new A.S(984763,"MaterialIcons",!1)
 D.aGX=new A.aH(D.aGA,18,null,null,null)
-D.aHb=new A.aH(C.vU,null,null,null,null)
+D.aHb=new A.aH(C.vV,null,null,null,null)
 D.aCJ=new A.S(57458,"MaterialIcons",!1)
 D.aHE=new A.aH(D.aCJ,null,null,null,null)
 D.aQ0=x([7,1],y.t)
@@ -957,14 +962,14 @@ D.Wh=x([1,2,3,4,5,6,7,8,9,10,11,12],y.t)
 D.b3W=x([],y.b)
 D.bmr={kobi:0,mikro:1,kucuk:2,orta:3,imalat:4,yeni_girisim:5,isveren:6,kooperatif:7,esnaf:8}
 D.a2U=new A.a0(D.bmr,["KOB\u0130","Mikro i\u015fletme","K\xfc\xe7\xfck i\u015fletme","Orta \xf6l\xe7ekli","\u0130malat","Yeni giri\u015fim","\u0130\u015fveren","Kooperatif","Esnaf"],y.w)
-D.bnj={ogrenci:0,aile:1,is_arayan:2,girisimci:3,isletme:4}
-D.a3w=new A.a0(D.bnj,["\xd6\u011frenci","Aile","\u0130\u015f arayan","Giri\u015fimci aday\u0131","\u0130\u015fletme"],y.w)
+D.bni={ogrenci:0,aile:1,is_arayan:2,girisimci:3,isletme:4}
+D.a3w=new A.a0(D.bni,["\xd6\u011frenci","Aile","\u0130\u015f arayan","Giri\u015fimci aday\u0131","\u0130\u015fletme"],y.w)
 D.blo={ilkokul:0,ortaokul:1,lise:2,universite:3,yetiskin:4}
 D.a3y=new A.a0(D.blo,["\u0130lkokul","Ortaokul","Lise","\xdcniversite","Yeti\u015fkin"],y.w)
-D.bij=new A.a0(C.cl,[],A.V("a0<j,a7H>"))
+D.bin=new A.a0(C.cl,[],A.V("a0<j,a7H>"))
 D.a3P=new A.a0(E.a4H,["E\u011fitim ve geli\u015fim","Burs ve kurs","Resm\xee destek ve hibe","\u0130\u015fletme ve giri\u015fim","Kampanya","\xdccretsiz etkinlik","Ba\u015fvuru takvimi","Yerel","\u0130lgine uygun","\xc7\u0131nar Yan\u0131mda"],y.w)
-D.bp7={yarisma:0,burs:1,etkinlik:2,program:3,destek:4,dijital_guvenlik:5,istihdam:6,egitim:7,tuketici:8,saglik:9,finans:10,mevzuat:11,isletme_bilgi:12}
-D.xV=new A.a0(D.bp7,["Yar\u0131\u015fma","Burs","Etkinlik","Program","Destek","Dijital g\xfcvenlik","\u0130stihdam","\xdccretsiz e\u011fitim","T\xfcketici haklar\u0131","Sa\u011fl\u0131k","Finans","Mevzuat ve y\xfck\xfcml\xfcl\xfck","\u0130\u015fletme bilgisi"],y.w)
+D.bp6={yarisma:0,burs:1,etkinlik:2,program:3,destek:4,dijital_guvenlik:5,istihdam:6,egitim:7,tuketici:8,saglik:9,finans:10,mevzuat:11,isletme_bilgi:12}
+D.xW=new A.a0(D.bp6,["Yar\u0131\u015fma","Burs","Etkinlik","Program","Destek","Dijital g\xfcvenlik","\u0130stihdam","\xdccretsiz e\u011fitim","T\xfcketici haklar\u0131","Sa\u011fl\u0131k","Finans","Mevzuat ve y\xfck\xfcml\xfcl\xfck","\u0130\u015fletme bilgisi"],y.w)
 D.buK=new B.UH(0,"network")
 D.a9q=new B.UH(1,"cache")
 D.buL=new B.UH(2,"bundled")
@@ -975,16 +980,17 @@ D.a9u=new B.Mz(2,"noDate")
 D.Hr=new B.Mz(3,"closed")
 D.Hs=new B.Mz(4,"past")
 D.bRQ=new A.a4("\xd6nerilen hat\u0131rlatmalar (yaln\u0131z siz takviminize eklerseniz; \xc7\u0131nar Yan\u0131mda bildirim g\xf6ndermez):",null,null,null,null,null,null,null,null,null,null)
-D.bXU=new A.d("radar-grade",y.O)
-D.bYx=new A.d("radar-filter",y.O)
-D.c39=new A.d("radar-refresh",y.O)
-D.c4I=new A.d("radar-notice",y.O)
-D.c5E=new A.d("radar-empty",y.O)
-D.caF=new A.d("radar-saved-only",y.O)
-D.cjC=new A.d("radar-calendar-toggle",y.O)
-D.coi=new A.d("radar-intro",y.O)
-D.cqx=new A.d("radar-cat-all",y.O)
-D.crM=new A.d("radar-business-tools",y.O)
-D.ctJ=new A.d("radar-cal-undated",y.O)})();(function staticFields(){$.dEl=null})();(function lazyInitializers(){var x=a.lazyFinal
+D.bXJ=new A.d("guides-pending-topics",y.O)
+D.bXV=new A.d("radar-grade",y.O)
+D.bYy=new A.d("radar-filter",y.O)
+D.c3a=new A.d("radar-refresh",y.O)
+D.c4J=new A.d("radar-notice",y.O)
+D.c5F=new A.d("radar-empty",y.O)
+D.caG=new A.d("radar-saved-only",y.O)
+D.cjD=new A.d("radar-calendar-toggle",y.O)
+D.coj=new A.d("radar-intro",y.O)
+D.cqy=new A.d("radar-cat-all",y.O)
+D.crN=new A.d("radar-business-tools",y.O)
+D.ctK=new A.d("radar-cal-undated",y.O)})();(function staticFields(){$.dEl=null})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"enY","dyB",()=>A.aa("^[a-z0-9][a-z0-9-]{2,79}$",!0,!1))})()};
-(a=>{a["WFYxap4jY8pGWkRwpvBUhA6ZRZA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["tDFONCxPWGCOT0AOTSq/XSeQQo0="]=a.current})($__dart_deferred_initializers__);

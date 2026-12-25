@@ -21,7 +21,7 @@ aZs(d,e){var x=null,w=A.e9(d)
 if(w!=null)w.al(A.b_(x,x,x,x,x,D.k,x,A.c(e,x,x,x,x,x,x,x,x,x),x,D.I,x,x,x,x,x,x,x,x,x,x))},
 e2k(d){return new B.GT(d,null)},
 dGi(d,e){return A.R(d,!1).bf(A.cq(new B.bHW(e),!1,C.bCh,y.X))},
-dvq(d,e,f,g){var x,w=null,v=A.t(d),u=e.b==="courier",t=A.aI(u?D.vX:D.qw,w,w,w,w),s=A.c(e.f+" \u2192 "+e.r,w,w,w,w,w,w,w,w,w),r=e.c,q=C.rn.h(0,r)
+dvq(d,e,f,g){var x,w=null,v=A.t(d),u=e.b==="courier",t=A.aI(u?D.vY:D.qx,w,w,w,w),s=A.c(e.f+" \u2192 "+e.r,w,w,w,w,w,w,w,w,w),r=e.c,q=C.ro.h(0,r)
 q=A.a([q==null?r:q],y.s)
 x=!1
 if(u)if(!e.fx)u=!(r==="delivered"||r==="failed"||r==="completed"||r==="cancelled")
@@ -328,7 +328,7 @@ break A}if("unloading"===f){x="Bo\u015faltmaya ba\u015fla"
 break A}if("unloaded"===f){x="Bo\u015faltma tamamland\u0131"
 break A}if("completed"===f){x="\u0130\u015fi tamamla"
 break A}if("planning"===f){x="Planlamaya al"
-break A}x=C.rn.h(0,f)
+break A}x=C.ro.h(0,f)
 if(x==null)x=f
 break A}return x},
 hP(d){var x=d.C(y.V)
@@ -370,7 +370,7 @@ t===$&&A.b()
 t=A.eH(r,r,new A.d("tab-business",x),A.f(t,"tracking.isletmeOperasyonu",r))
 s=A.h(d).e
 s===$&&A.b()
-return G.os(A.c6(A.cJ(r,r,!0,r,A.m8(r,!0,r,r,r,A.a([w,v,u,t,A.eH(r,r,new A.d("tab-driver",x),A.f(s,"tracking.gorevlerim",r))],y.p)),r,r,r,r,r,r,p,r,r),r,C.bJS,r,r,C.cpM),q,5)}}
+return G.os(A.c6(A.cJ(r,r,!0,r,A.m8(r,!0,r,r,r,A.a([w,v,u,t,A.eH(r,r,new A.d("tab-driver",x),A.f(s,"tracking.gorevlerim",r))],y.p)),r,r,r,r,r,r,p,r,r),r,C.bJS,r,r,C.cpN),q,5)}}
 B.Cj.prototype={
 p(d){return A.bY(new B.cM1(this),this.c,this.$ti.i("T<q<1>>"))}}
 B.XA.prototype={
@@ -385,7 +385,7 @@ AT(){return this.j(new B.c4U(this))},
 p(d){var x,w=this,v=null,u=w.a.c==="courier",t=u&&A.dm8(A.jd(d),"courier",!1),s=w.d,r=u?"Hen\xfcz kurye talebiniz yok.":"Hen\xfcz nakliye talebiniz yok."
 if(t){x=A.h(d).e
 x===$&&A.b()
-x=A.c(A.f(x,"tracking.kuryemHazirlaniyor",v),C.cdj,v,v,v,v,v,v,v,v)}else{x=w.a.c
+x=A.c(A.f(x,"tracking.kuryemHazirlaniyor",v),C.cdk,v,v,v,v,v,v,v,v)}else{x=w.a.c
 x=A.cG(P.cj,new A.d("new-"+x,y.O),A.c(u?"Yeni kurye talebi":"Yeni nakliye / ta\u015f\u0131nma talebi",v,v,v,v,v,v,v,v,v),new B.c4X(w,d),v)}return new B.Cj(s,r,new B.c4Y(w),new A.G(D.aI,x,v),v,y.T)}}
 B.EC.prototype={
 B(){return new B.agM(new A.bS(null,y.o))}}
@@ -539,17 +539,17 @@ u===$&&A.b()
 u=A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(u,"tracking.paketTuru",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p)
 v=A.a([],v)
 for(t=C.biR.gam(),t=t.gF(t),s=y.r;t.k();){r=t.gt()
-v.push(new A.ay(r.a,!0,A.c(r.b,p,p,p,p,p,p,p,p,p),D.H,p,s))}w.push(A.bV(u,m,!1,v,C.bY3,new B.cns(q),y.N))}else{m=A.h(d).e
+v.push(new A.ay(r.a,!0,A.c(r.b,p,p,p,p,p,p,p,p,p),D.H,p,s))}w.push(A.bV(u,m,!1,v,C.bY4,new B.cns(q),y.N))}else{m=A.h(d).e
 m===$&&A.b()
 m=A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.f(m,"tracking.tasimaTuru",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p)
 v=A.a([],v)
-for(u=C.biq.gam(),u=u.gF(u),t=y.r;u.k();){s=u.gt()
-v.push(new A.ay(s.a,!0,A.c(s.b,p,p,p,p,p,p,p,p,p),D.H,p,t))}w.push(A.bV(m,l,!1,v,C.c1_,new B.cnt(q),y.N))}w.push(D.w)
+for(u=C.bis.gam(),u=u.gF(u),t=y.r;u.k();){s=u.gt()
+v.push(new A.ay(s.a,!0,A.c(s.b,p,p,p,p,p,p,p,p,p),D.H,p,t))}w.push(A.bV(m,l,!1,v,C.c10,new B.cnt(q),y.N))}w.push(D.w)
 w.push(A.c("Al\u0131nacak adres",p,p,p,p,p,A.t(d).ok.x,p,p,p))
 w.push(D.r)
 w.push(q.aCr(q.gYj(),o,"job-pickup-area"))
 w.push(q.aCs(q.gYi(),n,"job-pickup-address",2,5))
-w.push(new A.bp(D.H,p,p,A.dd(D.EW,C.cpq,A.c(q.at==null?"Al\u0131m noktas\u0131 i\xe7in konumumu kullan (iste\u011fe ba\u011fl\u0131)":"Al\u0131m konumu eklendi",p,p,p,p,p,p,p,p,p),q.gbAf(),p),p))
+w.push(new A.bp(D.H,p,p,A.dd(D.EW,C.cpr,A.c(q.at==null?"Al\u0131m noktas\u0131 i\xe7in konumumu kullan (iste\u011fe ba\u011fl\u0131)":"Al\u0131m konumu eklendi",p,p,p,p,p,p,p,p,p),q.gbAf(),p),p))
 w.push(A.c("Teslim edilecek adres",p,p,p,p,p,A.t(d).ok.x,p,p,p))
 w.push(D.r)
 w.push(q.aCr(q.gVN(),o,"job-dropoff-area"))
@@ -569,14 +569,14 @@ m.push(q.a_M("assembly","Montaj / demontaj gerekli"))
 m.push(q.EH("fragile","\xd6zel veya hassas e\u015fya"))
 D.c.A(w,m)}if(q.gGx()==null)m=q.a.c==="courier"?"Al\u0131m zaman\u0131 (iste\u011fe ba\u011fl\u0131)":"Ta\u015f\u0131nma tarihi se\xe7in"
 else m=B.ZX(q.gGx())
-w.push(A.d3(!1,D.A,p,p,!0,p,p,p,p,!0,p,C.cjF,O.dS,p,p,p,p,new B.cnu(q,d),!1,p,p,p,p,p,p,p,A.c(m,p,p,p,p,p,p,p,p,p),p,p,p,p))
+w.push(A.d3(!1,D.A,p,p,!0,p,p,p,p,!0,p,C.cjG,O.dS,p,p,p,p,new B.cnu(q,d),!1,p,p,p,p,p,p,p,A.c(m,p,p,p,p,p,p,p,p,p),p,p,p,p))
 w.push(q.bAc(q.ga0c(),"Tercih edilen saat aral\u0131\u011f\u0131 (\xf6r. 09:00-12:00)","job-window",!1))
 w.push(q.bAd(q.gYr(),"\u0130leti\u015fim telefonu (+90\u2026; i\u015fletme yaln\u0131zca anla\u015fmadan sonra g\xf6r\xfcr)","job-phone",D.dZ,!1))
 w.push(q.bAe(q.ga_L(),"A\xe7\u0131klama","job-note",3,!1))
 m=q.ay
-if(m!=null)w.push(new A.G(D.aW,A.c(m,C.c4R,p,p,p,p,A.cr(p,p,A.t(d).ax.fy,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p))
+if(m!=null)w.push(new A.G(D.aW,A.c(m,C.c4S,p,p,p,p,A.cr(p,p,A.t(d).ax.fy,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p),p))
 m=q.ax?p:q.gbAb()
-w.push(A.au(!1,A.c(q.a.d==null?"Talebi olu\u015ftur":"Kaydet",p,p,p,p,p,p,p,p,p),D.p,p,p,C.cfB,p,p,p,m,p,p))
+w.push(A.au(!1,A.c(q.a.d==null?"Talebi olu\u015ftur":"Kaydet",p,p,p,p,p,p,p,p,p),D.p,p,p,C.cfC,p,p,p,m,p,p))
 return K.dBX(p,A.mD(p,A.bz(w,p,p,D.K,p,p,!1),q.d),new B.cnv(q),p,1/0,!1,k)}}
 B.KL.prototype={
 B(){return new B.agL(null,null,null)}}
@@ -739,19 +739,19 @@ break A}x=B.CA(v)
 x=new A.G(D.K,A.c(x==null?"":x,w,w,w,w,w,w,w,w,w),w)
 break A}return A.c6(t,w,x,w,w,new A.d("job-detail-"+u,y.O))},
 bA9(a3,a4){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=null,a0=A.t(a3),a1=a4.d,a2=a1==="driver"
-if(a2){x=a4.b==="courier"?C.bfU:C.bin
+if(a2){x=a4.b==="courier"?C.bfY:C.bip
 x=x.h(0,a4.c)
 w=x==null?D.l:x}else w=a1==="business"?B.ebz(a4):D.l
 x=a4.c
-v=C.rn.h(0,x)
+v=C.ro.h(0,x)
 if(v==null)v=x
 u=a0.ok
 t=y.p
-v=A.a([A.c(v,C.bZA,d,d,d,d,u.f,d,d,d)],t)
+v=A.a([A.c(v,C.bZB,d,d,d,d,u.f,d,d,d)],t)
 s=a4.b
 if(s==="courier")r=!(x==="delivered"||x==="failed"||x==="completed"||x==="cancelled")
 else r=!1
-if(r)v.push(new A.G(D.bC,A.c(a4.fx?"Paket teslim al\u0131nd\u0131":"Paket hen\xfcz teslim al\u0131nmad\u0131",C.c5s,d,d,d,d,d,d,d,d),d))
+if(r)v.push(new A.G(D.bC,A.c(a4.fx?"Paket teslim al\u0131nd\u0131":"Paket hen\xfcz teslim al\u0131nmad\u0131",C.c5t,d,d,d,d,d,d,d,d),d))
 v.push(D.r)
 v.push(A.c(a4.f+" \u2192 "+a4.r,d,d,d,d,d,d,d,d,d))
 r=a4.w
@@ -777,11 +777,11 @@ q=a4.k2
 if(!q&&!C.bGA.l(0,x)){p=A.h(a3).e
 p===$&&A.b()
 p=A.c(A.f(p,"tracking.konumPaylasiminiBaslat",d),d,d,d,d,d,d,d,d,d)
-r.push(A.cG(C.aGZ,C.com,p,e.x?d:new B.cmD(e,a4),d))}if(q){q=A.h(a3).e
+r.push(A.cG(C.aGZ,C.con,p,e.x?d:new B.cmD(e,a4),d))}if(q){q=A.h(a3).e
 q===$&&A.b()
 q=A.c(A.f(q,"tracking.konumPaylasiminiDurdur",d),d,d,d,d,d,d,d,d,d)
-r.push(A.cD(C.aHI,C.c69,q,e.x?d:new B.cmE(e,a4),d))}q=e.w
-if(q!=null)r.push(new A.G(D.bC,A.c(q,C.c4U,d,d,d,d,d,d,d,d),d))
+r.push(A.cD(C.aHI,C.c6a,q,e.x?d:new B.cmE(e,a4),d))}q=e.w
+if(q!=null)r.push(new A.G(D.bC,A.c(q,C.c4V,d,d,d,d,d,d,d,d),d))
 D.c.A(v,r)}if(w.length!==0){r=A.a([],t)
 for(q=w.length,p=y.O,o=0;o<w.length;w.length===q||(0,A.x)(w),++o){n=w[o]
 m=e.x?d:new B.cmF(e,a4,n)
@@ -789,23 +789,23 @@ r.push(A.eE(A.c(B.ehR(s,x,n),d,d,d,d,d,d,d,d,d),new A.d("step-"+n,p),m))}D.c.A(v
 s=A.a([],t)
 r=a1==="business"
 if(r&&C.bFF.l(0,x)){q=e.x?d:new B.cmG(e,a4)
-s.push(A.cF(!1,A.c(a4.cx?"Atamay\u0131 de\u011fi\u015ftir":"S\xfcr\xfcc\xfc / kurye ata",d,d,d,d,d,d,d,d,d),d,d,d,C.c_Z,d,d,d,q,d,d))}if(a2||r)a2=!(x==="delivered"||x==="failed"||x==="completed"||x==="cancelled")&&x!=="issue"
+s.push(A.cF(!1,A.c(a4.cx?"Atamay\u0131 de\u011fi\u015ftir":"S\xfcr\xfcc\xfc / kurye ata",d,d,d,d,d,d,d,d,d),d,d,d,C.c0_,d,d,d,q,d,d))}if(a2||r)a2=!(x==="delivered"||x==="failed"||x==="completed"||x==="cancelled")&&x!=="issue"
 else a2=!1
 if(a2){a2=e.x?d:new B.cmH(e,a4)
 q=A.h(a3).e
 q===$&&A.b()
-s.push(A.cF(!1,A.c(A.f(q,"tracking.sorunGecikmeBildir",d),d,d,d,d,d,d,d,d,d),d,d,d,C.clq,d,d,d,a2,d,d))}a2=a1==="customer"
+s.push(A.cF(!1,A.c(A.f(q,"tracking.sorunGecikmeBildir",d),d,d,d,d,d,d,d,d,d),d,d,d,C.clr,d,d,d,a2,d,d))}a2=a1==="customer"
 if(a2&&a4.k1){q=e.x?d:new B.cmI(e,a4)
 p=A.h(a3).e
 p===$&&A.b()
-s.push(A.cF(!1,A.c(A.f(p,"tracking.talebiIptalEt",d),d,d,d,d,d,d,d,d,d),d,d,d,C.cno,d,d,d,q,d,d))}if(a2&&C.bFt.l(0,x)){a2=A.h(a3).e
+s.push(A.cF(!1,A.c(A.f(p,"tracking.talebiIptalEt",d),d,d,d,d,d,d,d,d,d),d,d,d,C.cnp,d,d,d,q,d,d))}if(a2&&C.bFt.l(0,x)){a2=A.h(a3).e
 a2===$&&A.b()
-s.push(A.cF(!1,A.c(A.f(a2,"tracking.talebiDuzenle",d),d,d,d,d,d,d,d,d,d),d,d,d,C.c2C,d,d,d,new B.cmJ(e,a3,a4),d,d))}if(r)a2=!(x==="delivered"||x==="failed"||x==="completed"||x==="cancelled")
+s.push(A.cF(!1,A.c(A.f(a2,"tracking.talebiDuzenle",d),d,d,d,d,d,d,d,d,d),d,d,d,C.c2D,d,d,d,new B.cmJ(e,a3,a4),d,d))}if(r)a2=!(x==="delivered"||x==="failed"||x==="completed"||x==="cancelled")
 else a2=!1
 if(a2){a2=e.x?d:new B.cmK(e,a4)
 r=A.h(a3).e
 r===$&&A.b()
-s.push(A.cF(!1,A.c(A.f(r,"tracking.isiIptalEt",d),d,d,d,d,d,d,d,d,d),d,d,d,C.cgm,d,d,d,a2,d,d))}v.push(A.ah(D.x,s,D.z,d,8,8))
+s.push(A.cF(!1,A.c(A.f(r,"tracking.isiIptalEt",d),d,d,d,d,d,d,d,d,d),d,d,d,C.cgn,d,d,d,a2,d,d))}v.push(A.ah(D.x,s,D.z,d,8,8))
 l=e.e
 if(l instanceof A.L){k=l.a
 a2=A.h(a3).e
@@ -834,14 +834,14 @@ break}h.push(f)
 h=A.c(D.c.M(h," \xb7 "),d,d,d,d,d,d,d,d,d)
 if(g==="pending"&&x){g=a3.C(p)
 g=g==null?d:g.f
-g=(g==null?$.aP():g).e
+g=(g==null?$.aO():g).e
 g===$&&A.b()
 g=A.bb(d,d,d,D.dC,d,d,new A.d("offer-reject-"+j,q),new B.cmL(e,m),d,d,d,d,A.f(g,"tracking.reddet",d),d)
 f=a3.C(p)
 f=f==null?d:f.f
-f=(f==null?$.aP():f).e
+f=(f==null?$.aO():f).e
 f===$&&A.b()
-f=new A.de(D.x,4,0,D.z,A.a([g,A.bb(d,d,d,D.qN,d,d,new A.d("offer-accept-"+j,q),new B.cmM(e,m),d,d,d,d,A.f(f,"tracking.kabulEt",d),d)],t),d)
+f=new A.de(D.x,4,0,D.z,A.a([g,A.bb(d,d,d,D.qO,d,d,new A.d("offer-accept-"+j,q),new B.cmM(e,m),d,d,d,d,A.f(f,"tracking.kabulEt",d),d)],t),d)
 m=f}else m=d
 a2.push(new A.ci(d,d,d,d,d,new A.bg(d,i,h,m,d,d,d,d,d,d,d,d,!0,d,d,!1,d,d,d,!1,d,d,d,d,d,d,d,d,!0,d,d),new A.d("offer-"+j,q)))}D.c.A(v,a2)}v.push(D.E)
 a2=A.h(a3).e
@@ -851,7 +851,7 @@ for(a2=a4.p2,x=A.a1(a2).i("cH<1>"),a2=new A.cH(a2,x),a2=new A.aJ(a2,a2.gG(0),x.i
 if(u==null)u=x.a(u)
 t=u.d
 if(t==null){t=u.b
-s=C.rn.h(0,t)
+s=C.ro.h(0,t)
 t=s==null?t:s}t=A.c(t,d,d,d,d,d,d,d,d,d)
 s=B.ZX(u.e)
 switch(u.c){case"customer":u="M\xfc\u015fteri"
@@ -865,22 +865,22 @@ break}v.push(new A.bg(C.aI2,t,A.c(s+" \xb7 "+u,d,d,d,d,d,d,d,d,d),d,d,!0,d,d,d,d
 B.ax9.prototype={
 p(d){var x,w,v=null,u=A.t(d),t=this.c,s=t.p1,r=t.c
 if(r==="delivered"||r==="failed"||r==="completed"||r==="cancelled")return C.bUu
-if(s==null||!s.a)return A.c(t.b==="courier"?"Kurye g\xf6revi kabul edip konum payla\u015f\u0131m\u0131n\u0131 ba\u015flatt\u0131\u011f\u0131nda kuryenin size do\u011fru geli\u015fini burada g\xf6receksiniz.":"S\xfcr\xfcc\xfc g\xf6reve ba\u015flay\u0131p konum payla\u015f\u0131m\u0131n\u0131 a\xe7t\u0131\u011f\u0131nda arac\u0131n konumunu burada g\xf6receksiniz.",C.c4O,v,v,v,v,v,v,v,v)
+if(s==null||!s.a)return A.c(t.b==="courier"?"Kurye g\xf6revi kabul edip konum payla\u015f\u0131m\u0131n\u0131 ba\u015flatt\u0131\u011f\u0131nda kuryenin size do\u011fru geli\u015fini burada g\xf6receksiniz.":"S\xfcr\xfcc\xfc g\xf6reve ba\u015flay\u0131p konum payla\u015f\u0131m\u0131n\u0131 a\xe7t\u0131\u011f\u0131nda arac\u0131n konumunu burada g\xf6receksiniz.",C.c4P,v,v,v,v,v,v,v,v)
 x=s.b
 if(x==null)return C.bR3
 r=s.e==="pickup"
 w=r?t.y:t.z
 t=s.c
-t=A.a([new A.aB(v,260,new B.ams(x,w,C.b4b,v),v),D.r,A.c("Son konum: "+B.ZX(t)+" ("+B.e65(t)+")",C.c9_,v,v,v,v,v,v,v,v)],y.p)
-if(s.d)t.push(A.c("Konum g\xfcncel de\u011fil: son g\xfcncellemeden bu yana yeni konum gelmedi.",C.coK,v,v,v,v,A.cr(v,v,u.ax.fy,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v))
+t=A.a([new A.aB(v,260,new B.ams(x,w,C.b4b,v),v),D.r,A.c("Son konum: "+B.ZX(t)+" ("+B.e65(t)+")",C.c90,v,v,v,v,v,v,v,v)],y.p)
+if(s.d)t.push(A.c("Konum g\xfcncel de\u011fil: son g\xfcncellemeden bu yana yeni konum gelmedi.",C.coL,v,v,v,v,A.cr(v,v,u.ax.fy,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v))
 t.push(A.c(r?"Hedef: al\u0131m adresi":"Hedef: teslimat adresi",v,v,v,v,v,v,v,v,v))
 r=s.f
 if(r!=null)t.push(A.c("Kalan ku\u015f u\xe7u\u015fu mesafe: "+A.e(r)+" km",v,v,v,v,v,v,v,v,v))
 r=s.r
-if(r!=null)t.push(A.c("Tahmini var\u0131\u015f: yakla\u015f\u0131k "+A.e(r)+" dk (kesin de\u011fildir)",C.cgW,v,v,v,v,v,v,v,v))
+if(r!=null)t.push(A.c("Tahmini var\u0131\u015f: yakla\u015f\u0131k "+A.e(r)+" dk (kesin de\u011fildir)",C.cgX,v,v,v,v,v,v,v,v))
 r=s.w
 if(r!=null)t.push(A.c(r,v,v,v,v,v,u.ok.Q,v,v,v))
-return A.y(t,D.n,C.crn,D.d,D.e,0,D.h)}}
+return A.y(t,D.n,C.cro,D.d,D.e,0,D.h)}}
 B.ams.prototype={
 p(d){return A.bY(new B.d5g(this),A.dj(d).a3w(),y.t)}}
 B.adG.prototype={
@@ -920,16 +920,16 @@ case 1:return A.n(v,w)}})
 return A.o($async$a_K,w)},
 p(d){var x,w=this,v=null,u=A.t(d),t=w.d,s=A.bY(new B.bZw(w),w.e,y.U),r=A.h(d).e
 r===$&&A.b()
-r=A.Z(v,D.l,!1,v,!0,D.k,v,A.a_(),w.r,v,v,v,v,v,2,A.X(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.f(r,"tracking.takipNumarasi",v),v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),D.m,!0,v,v,!0,v,!1,v,D.u,v,v,v,C.cte,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,D.t,v,v,v,v,v,v,v,v,v,v,v,v,!0,D.o,v,D.q,v,v,v,v)
+r=A.Z(v,D.l,!1,v,!0,D.k,v,A.a_(),w.r,v,v,v,v,v,2,A.X(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.f(r,"tracking.takipNumarasi",v),v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),D.m,!0,v,v,!0,v,!1,v,D.u,v,v,v,C.ctf,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,D.t,v,v,v,v,v,v,v,v,v,v,v,v,!0,D.o,v,D.q,v,v,v,v)
 x=A.h(d).e
 x===$&&A.b()
-x=A.a([C.bUX,s,r,A.Z(v,D.l,!1,v,!0,D.k,v,A.a_(),w.w,v,v,v,v,v,2,A.X(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.f(x,"tracking.adIstegeBagli",v),v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),D.m,!0,v,v,!0,v,!1,v,D.u,v,v,v,C.ckD,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,D.t,v,v,v,v,v,v,v,v,v,v,v,v,!0,D.o,v,D.q,v,v,v,v)],y.p)
+x=A.a([C.bUX,s,r,A.Z(v,D.l,!1,v,!0,D.k,v,A.a_(),w.w,v,v,v,v,v,2,A.X(v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v,A.f(x,"tracking.adIstegeBagli",v),v,!0,!0,!1,v,v,v,v,v,v,v,v,v,v,v,v,v,v,v),D.m,!0,v,v,!0,v,!1,v,D.u,v,v,v,C.ckE,v,v,v,v,v,1,v,v,!1,"\u2022",v,v,v,v,v,!1,v,v,!1,v,!0,v,D.t,v,v,v,v,v,v,v,v,v,v,v,v,!0,D.o,v,D.q,v,v,v,v)],y.p)
 s=w.x
-if(s!=null)x.push(A.c(s,C.chg,v,v,v,v,A.cr(v,v,u.ax.fy,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v))
+if(s!=null)x.push(A.c(s,C.chh,v,v,v,v,A.cr(v,v,u.ax.fy,v,v,v,v,v,v,v,v,v,v,v,v,v,v,!0,v,v,v,v,v,v,v,v),v,v,v))
 x.push(D.r)
 s=A.h(d).e
 s===$&&A.b()
-x.push(A.au(!1,A.c(A.f(s,"tracking.gonderiyiIzle",v),v,v,v,v,v,v,v,v,v),D.p,v,v,C.clY,v,v,v,w.gbA8(),v,v))
+x.push(A.au(!1,A.c(A.f(s,"tracking.gonderiyiIzle",v),v,v,v,v,v,v,v,v,v),D.p,v,v,C.clZ,v,v,v,w.gbA8(),v,v))
 return new B.Cj(t,"\u0130zledi\u011finiz g\xf6nderi yok.",new B.bZx(w),A.bu(new A.G(D.ai,A.y(x,D.n,v,D.d,D.e,0,D.h),v),v,v,v,v,v,v),v,y.R)}}
 B.adc.prototype={
 B(){return new B.add(null,null,null)}}
@@ -1001,7 +1001,7 @@ x=y.Q
 w=A.h(d).e
 w===$&&A.b()
 v=y.y
-return new B.Cj(r,q,new B.c8G(u),A.iZ(!1,C.cjb,new B.c8H(u),A.a([new A.cL(!0,t,p,x),new A.cL(!1,t,A.c(A.f(w,"tracking.gorevGecmisi",t),t,t,t,t,t,t,t,t,t),x)],y.Y),A.bM([u.d],v),!0,v),new A.d("driver-list-"+s,y.O),y.T)}}
+return new B.Cj(r,q,new B.c8G(u),A.iZ(!1,C.cjc,new B.c8H(u),A.a([new A.cL(!0,t,p,x),new A.cL(!1,t,A.c(A.f(w,"tracking.gorevGecmisi",t),t,t,t,t,t,t,t,t,t),x)],y.Y),A.bM([u.d],v),!0,v),new A.d("driver-list-"+s,y.O),y.T)}}
 B.anj.prototype={
 a_(){var x,w,v=this
 v.ab()
@@ -1150,9 +1150,9 @@ if(s!=null)u.push(s)
 if(v==null)u.push(D.aX)
 else if(v instanceof A.L){x=v.a
 s=J.aG(x)
-if(s.ga5(x))u.push(new A.G(D.K,A.c(t.d,C.cld,w,w,w,w,w,w,w,w),w))
+if(s.ga5(x))u.push(new A.G(D.K,A.c(t.d,C.cle,w,w,w,w,w,w,w,w),w))
 else D.c.A(u,s.eu(x,new B.cM0(t,d),y.j))}else{t=B.CA(v)
-u.push(new A.G(D.K,A.c(t==null?"":t,C.coP,w,w,w,w,w,w,w,w),w))}return A.bz(u,w,w,D.ai,w,w,!1)},
+u.push(new A.G(D.K,A.c(t==null?"":t,C.coQ,w,w,w,w,w,w,w,w),w))}return A.bz(u,w,w,D.ai,w,w,!1)},
 $S(){return this.a.$ti.i("jG(u,aQ<T<q<1>>>)")}}
 B.cM0.prototype={
 $1(d){return this.a.e.$2(this.b,d)},
@@ -1301,7 +1301,7 @@ B.cme.prototype={
 $0(){return this.a.x=!1},
 $S:0}
 B.cml.prototype={
-$1(d){var x=this,w=null,v=A.c(x.b,w,w,w,w,w,w,w,w,w),u=x.c,t=A.Z(w,D.l,!1,w,!0,D.k,w,A.a_(),u,w,w,w,w,w,2,A.X(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,x.d,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w),D.m,!0,w,w,!0,w,!1,w,D.u,w,w,w,C.c7s,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,D.t,w,w,w,w,w,w,w,w,w,w,w,w,!0,D.o,w,D.q,w,w,w,w),s=x.a,r=s.c
+$1(d){var x=this,w=null,v=A.c(x.b,w,w,w,w,w,w,w,w,w),u=x.c,t=A.Z(w,D.l,!1,w,!0,D.k,w,A.a_(),u,w,w,w,w,w,2,A.X(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,x.d,w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w),D.m,!0,w,w,!0,w,!1,w,D.u,w,w,w,C.c7t,w,w,w,w,w,1,w,w,!1,"\u2022",w,w,w,w,w,!1,w,w,!1,w,!0,w,D.t,w,w,w,w,w,w,w,w,w,w,w,w,!0,D.o,w,D.q,w,w,w,w),s=x.a,r=s.c
 r.toString
 r=A.h(r).e
 r===$&&A.b()
@@ -1343,7 +1343,7 @@ v===$&&A.b()
 v=A.X(l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,A.f(v,"tracking.surucuKurye",l),l,!0,!0,!1,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l)
 u=A.a([],y.I)
 for(t=this.c.a,s=t.a,r=s.length,q=y.r,p=0;p<s.length;s.length===r||(0,A.x)(s),++p){o=s[p]
-u.push(new A.ay(o.a,!0,A.c(o.b+" ("+o.c+" aktif i\u015f)",l,l,l,l,l,l,l,l,l),D.H,l,q))}w=A.bV(v,w,!1,u,C.c2x,new B.cmo(x,e),y.N)
+u.push(new A.ay(o.a,!0,A.c(o.b+" ("+o.c+" aktif i\u015f)",l,l,l,l,l,l,l,l,l),D.H,l,q))}w=A.bV(v,w,!1,u,C.c2y,new B.cmo(x,e),y.N)
 v=x.b
 u=k.c
 u.toString
@@ -1358,7 +1358,7 @@ r=y.x
 s=A.a([A.dK(A.c(A.f(s,"tracking.aracYok",l),l,l,l,l,l,l,l,l,l),!0,l,r)],y.u)
 for(t=t.b,q=t.length,n=y.d,p=0;p<t.length;t.length===q||(0,A.x)(t),++p){m=t[p]
 s.push(new A.ay(m.a,!0,A.c(m.c+" \xb7 "+m.b,l,l,l,l,l,l,l,l,l),D.H,l,n))}t=y.p
-r=A.y(A.a([w,A.bV(u,v,!1,s,C.c16,new B.cmp(x,e),r)],t),D.v,l,D.d,D.G,0,D.h)
+r=A.y(A.a([w,A.bV(u,v,!1,s,C.c17,new B.cmp(x,e),r)],t),D.v,l,D.d,D.G,0,D.h)
 s=k.c
 s.toString
 s=A.h(s).e
@@ -1369,7 +1369,7 @@ k=k.c
 k.toString
 k=A.h(k).e
 k===$&&A.b()
-return A.bh(A.a([s,A.au(!1,A.c(A.f(k,"tracking.ata",l),l,l,l,l,l,l,l,l,l),D.p,l,l,C.cnz,l,l,l,x,l,l)],t),r,l,l,j)},
+return A.bh(A.a([s,A.au(!1,A.c(A.f(k,"tracking.ata",l),l,l,l,l,l,l,l,l,l),D.p,l,l,C.cnA,l,l,l,x,l,l)],t),r,l,l,j)},
 $S:103}
 B.cmo.prototype={
 $1(d){return this.b.$1(new B.cmn(this.a,d))},
@@ -1524,7 +1524,7 @@ break A}if(w==null){w=A.t(d).ax
 v=w.p3
 w=v==null?w.k2:v
 v=this.a.c
-return A.bo(D.am,A.c("S\xfcr\xfcc\xfc konumu: "+D.i.ag(v.a,5)+", "+D.i.ag(v.b,5),p,p,p,p,p,p,p,p,p),D.p,w,p,p,p,p,C.chK,p,p,p,p,p)}v=A.t(d)
+return A.bo(D.am,A.c("S\xfcr\xfcc\xfc konumu: "+D.i.ag(v.a,5)+", "+D.i.ag(v.b,5),p,p,p,p,p,p,p,p,p),D.p,w,p,p,p,p,C.chL,p,p,p,p,p)}v=A.t(d)
 u=this.a
 t=u.c
 s=t.a
@@ -1533,7 +1533,7 @@ r=A.a([new A.hk("driver","S\xfcr\xfcc\xfc / kurye",s,t,!1,p,p,D.l,D.l)],y.e)
 q=u.d
 if(q!=null)r.push(new A.hk("target","Hedef adres",q.a,q.b,!1,p,p,D.l,D.l))
 D.c.A(r,u.e)
-return new A.M7(w,r,v.ax.a===D.aL,"driver",p,new A.EN(s,t),p,C.c5p)},
+return new A.M7(w,r,v.ax.a===D.aL,"driver",p,new A.EN(s,t),p,C.c5q)},
 $S:535}
 B.bZy.prototype={
 $0(){var x=this.a,w=x.c
@@ -1567,7 +1567,7 @@ for(w=J.O(w),r=y.r;w.k();){q=w.gt()
 p=q.a
 o=q.c
 q=q.b
-s.push(new A.ay(p,!0,A.c(o?q:q+" (ba\u011flant\u0131 yok)",n,n,n,n,n,n,n,n,n),D.H,n,r))}return A.bV(t,u,!1,s,C.c13,new B.bZv(v),y.N)},
+s.push(new A.ay(p,!0,A.c(o?q:q+" (ba\u011flant\u0131 yok)",n,n,n,n,n,n,n,n,n),D.H,n,r))}return A.bV(t,u,!1,s,C.c14,new B.bZv(v),y.N)},
 $S:1699}
 B.bZv.prototype={
 $1(d){var x=this.a
@@ -1634,7 +1634,7 @@ w.toString
 w=A.h(w).e
 w===$&&A.b()
 v=y.p
-w=A.y(A.a([x,A.Z(u,D.l,!1,u,!0,D.k,u,A.a_(),this.c,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(w,"tracking.kosullarPaketlemeMontaj",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),D.m,!0,u,u,!0,u,!1,u,D.u,u,u,u,C.ctf,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,D.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,D.o,u,D.q,u,u,u,u)],v),D.v,u,D.d,D.G,0,D.h)
+w=A.y(A.a([x,A.Z(u,D.l,!1,u,!0,D.k,u,A.a_(),this.c,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(w,"tracking.kosullarPaketlemeMontaj",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),D.m,!0,u,u,!0,u,!1,u,D.u,u,u,u,C.ctg,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,D.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,D.o,u,D.q,u,u,u,u)],v),D.v,u,D.d,D.G,0,D.h)
 x=t.c
 x.toString
 x=A.h(x).e
@@ -1670,7 +1670,7 @@ u=A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n
 t=A.a([],y.I)
 for(s=x.length,r=y.r,q=0;q<x.length;x.length===s||(0,A.x)(x),++q){p=x[q]
 t.push(new A.ay(p.a,!0,A.c(p.b,n,n,n,n,n,n,n,n,n),D.H,n,r))}x=y.N
-t=A.bV(u,v,!1,t,C.cpy,new B.bWo(w),x)
+t=A.bV(u,v,!1,t,C.cpz,new B.bWo(w),x)
 v=A.h(d).e
 v===$&&A.b()
 u=y.n
@@ -1683,7 +1683,7 @@ v.push(new A.cL("active",n,A.c(A.f(s,"tracking.aktifIsler",n),n,n,n,n,n,n,n,n,n)
 s=A.h(d).e
 s===$&&A.b()
 v.push(new A.cL("history",n,A.c(A.f(s,"tracking.gecmis",n),n,n,n,n,n,n,n,n,n),u))
-x=A.iZ(!1,C.csu,new B.bWp(w),v,A.bM([w.f],x),!0,x)
+x=A.iZ(!1,C.csv,new B.bWp(w),v,A.bM([w.f],x),!0,x)
 v=w.f
 u=w.e
 s=w.r
@@ -1783,11 +1783,11 @@ o=r.a
 n=r.cy
 if(n==null)n="S\xfcr\xfcc\xfc"
 m=r.c
-l=C.rn.h(0,m)
+l=C.ro.h(0,m)
 m=l==null?m:l
 r=r.p1.b
 t.push(new A.hk(o,n+" \xb7 "+m,r.a,r.b,!1,k,k,D.l,D.l))}w.push(new A.aB(k,240,new B.ams(u,k,t,k),k))}w.push(D.r)
-return A.y(w,D.n,C.bZP,D.d,D.e,0,D.h)},
+return A.y(w,D.n,C.bZQ,D.d,D.e,0,D.h)},
 $S:1703}
 B.czg.prototype={
 $1(d){return d.p1.d},
@@ -1858,7 +1858,7 @@ C.aG1=new A.S(983401,"MaterialIcons",!1)
 C.aGZ=new A.aH(C.aG1,null,null,null,null)
 C.aE3=new A.S(61842,"MaterialIcons",!1)
 C.aHI=new A.aH(C.aE3,null,null,null,null)
-C.aI2=new A.aH(Q.qH,18,null,null,null)
+C.aI2=new A.aH(Q.qI,18,null,null,null)
 C.b34=x([],A.V("w<u9>"))
 C.b32=x([],A.V("w<lh>"))
 C.b4b=x([],y.e)
@@ -1866,10 +1866,10 @@ C.b33=x([],y.l)
 C.b4B=x(["failed"],y.s)
 C.b9t=x(["planning"],y.s)
 C.blS={searching:0,accepted:1,near_pickup:2,picked_up:3,en_route_dropoff:4,delivering:5,delivered:6,failed:7,awaiting_offers:8,offered:9,customer_reviewing:10,agreed:11,planning:12,driver_started:13,loading:14,loaded:15,in_transit:16,unloading:17,unloaded:18,completed:19,assigned:20,en_route_pickup:21,at_pickup:22,at_dropoff:23,cancelled:24,issue:25}
-C.rn=new A.a0(C.blS,["Kurye aran\u0131yor","Kurye g\xf6revi kabul etti","Kurye al\u0131m adresine yakla\u015f\u0131yor","Paket teslim al\u0131nd\u0131","Kurye teslimat adresine ilerliyor","Teslimat yap\u0131l\u0131yor","Teslim edildi","Teslimat ba\u015far\u0131s\u0131z","Teklif bekleniyor","Teklif verildi","Teklifler inceleniyor","Anla\u015fma sa\u011fland\u0131","Planlama yap\u0131l\u0131yor","S\xfcr\xfcc\xfc g\xf6reve ba\u015flad\u0131","Y\xfckleme ba\u015flad\u0131","Y\xfckleme tamamland\u0131","Ta\u015f\u0131ma ba\u015flad\u0131","Bo\u015faltma ba\u015flad\u0131","Bo\u015faltma tamamland\u0131","\u0130\u015f tamamland\u0131","S\xfcr\xfcc\xfc/kurye ve ara\xe7 atand\u0131","Al\u0131nacak adrese ilerliyor","Al\u0131nacak adrese ula\u015ft\u0131","Var\u0131\u015f adresine ula\u015f\u0131ld\u0131","\u0130ptal edildi","Sorun / aksakl\u0131k bildirildi"],y.w)
-C.bl9={created:0,accepted:1,in_transit:2,at_branch:3,out_for_delivery:4,delivered:5,delivery_failed:6,returned:7,other:8}
-C.a3h=new A.a0(C.bl9,["G\xf6nderi olu\u015fturuldu","Kargoya verildi","Yolda","\u015eubede","Da\u011f\u0131t\u0131mda","Teslim edildi","Teslim edilemedi","\u0130ade","Di\u011fer"],y.w)
-C.bo2={assigned:0,accepted:1,en_route_pickup:2,near_pickup:3,at_pickup:4,picked_up:5,en_route_dropoff:6,at_dropoff:7,delivering:8}
+C.ro=new A.a0(C.blS,["Kurye aran\u0131yor","Kurye g\xf6revi kabul etti","Kurye al\u0131m adresine yakla\u015f\u0131yor","Paket teslim al\u0131nd\u0131","Kurye teslimat adresine ilerliyor","Teslimat yap\u0131l\u0131yor","Teslim edildi","Teslimat ba\u015far\u0131s\u0131z","Teklif bekleniyor","Teklif verildi","Teklifler inceleniyor","Anla\u015fma sa\u011fland\u0131","Planlama yap\u0131l\u0131yor","S\xfcr\xfcc\xfc g\xf6reve ba\u015flad\u0131","Y\xfckleme ba\u015flad\u0131","Y\xfckleme tamamland\u0131","Ta\u015f\u0131ma ba\u015flad\u0131","Bo\u015faltma ba\u015flad\u0131","Bo\u015faltma tamamland\u0131","\u0130\u015f tamamland\u0131","S\xfcr\xfcc\xfc/kurye ve ara\xe7 atand\u0131","Al\u0131nacak adrese ilerliyor","Al\u0131nacak adrese ula\u015ft\u0131","Var\u0131\u015f adresine ula\u015f\u0131ld\u0131","\u0130ptal edildi","Sorun / aksakl\u0131k bildirildi"],y.w)
+C.bl8={created:0,accepted:1,in_transit:2,at_branch:3,out_for_delivery:4,delivered:5,delivery_failed:6,returned:7,other:8}
+C.a3h=new A.a0(C.bl8,["G\xf6nderi olu\u015fturuldu","Kargoya verildi","Yolda","\u015eubede","Da\u011f\u0131t\u0131mda","Teslim edildi","Teslim edilemedi","\u0130ade","Di\u011fer"],y.w)
+C.bo1={assigned:0,accepted:1,en_route_pickup:2,near_pickup:3,at_pickup:4,picked_up:5,en_route_dropoff:6,at_dropoff:7,delivering:8}
 C.b0S=x(["accepted","searching"],y.s)
 C.WA=x(["en_route_pickup"],y.s)
 C.Fu=x(["at_pickup"],y.s)
@@ -1877,92 +1877,92 @@ C.b4c=x(["en_route_dropoff"],y.s)
 C.W_=x(["at_dropoff"],y.s)
 C.b2o=x(["delivering","delivered","failed"],y.s)
 C.b2n=x(["delivered","failed"],y.s)
-C.bfU=new A.a0(C.bo2,[C.b0S,C.WA,C.Fu,C.Fu,E.XY,C.b4c,C.W_,C.b2o,C.b2n],y.P)
-C.bo0={assigned:0,driver_started:1,en_route_pickup:2,at_pickup:3,loading:4,loaded:5,in_transit:6,at_dropoff:7,unloading:8,unloaded:9}
+C.bfY=new A.a0(C.bo1,[C.b0S,C.WA,C.Fu,C.Fu,E.XY,C.b4c,C.W_,C.b2o,C.b2n],y.P)
+C.bo_={assigned:0,driver_started:1,en_route_pickup:2,at_pickup:3,loading:4,loaded:5,in_transit:6,at_dropoff:7,unloading:8,unloaded:9}
 C.b2y=x(["driver_started","planning"],y.s)
 C.b7J=x(["loaded"],y.s)
 C.b5Y=x(["in_transit"],y.s)
 C.bbN=x(["unloading"],y.s)
 C.bbM=x(["unloaded"],y.s)
-C.bin=new A.a0(C.bo0,[C.b2y,C.WA,C.Fu,E.Xy,C.b7J,C.b5Y,C.W_,C.bbN,C.bbM,E.Fw],y.P)
+C.bip=new A.a0(C.bo_,[C.b2y,C.WA,C.Fu,E.Xy,C.b7J,C.b5Y,C.W_,C.bbN,C.bbM,E.Fw],y.P)
 C.blM={evden_eve:0,ofis:1,parca_esya:2,tek_parca:3,depolama:4}
-C.biq=new A.a0(C.blM,["Evden eve","Ofis ta\u015f\u0131ma","Par\xe7a e\u015fya","Tek par\xe7a ta\u015f\u0131ma","Depolama"],y.w)
-C.bpz={evrak:0,kucuk_paket:1,orta_paket:2,buyuk_paket:3,yiyecek:4,diger:5}
-C.biR=new A.a0(C.bpz,["Evrak","K\xfc\xe7\xfck paket","Orta paket","B\xfcy\xfck paket","Yiyecek","Di\u011fer"],y.w)
-C.c3V=new A.d("business-none",y.O)
-C.bTm=new A.a4('Lojistik yetkisi olan bir i\u015fletmeniz yok. \u0130\u015fletme sahibi ya da "Lojistik i\u015flemleri" yetkili \xe7al\u0131\u015fan bu sekmeyi kullan\u0131r.',null,null,null,null,null,null,null,null,null,C.c3V)
+C.bis=new A.a0(C.blM,["Evden eve","Ofis ta\u015f\u0131ma","Par\xe7a e\u015fya","Tek par\xe7a ta\u015f\u0131ma","Depolama"],y.w)
+C.bpy={evrak:0,kucuk_paket:1,orta_paket:2,buyuk_paket:3,yiyecek:4,diger:5}
+C.biR=new A.a0(C.bpy,["Evrak","K\xfc\xe7\xfck paket","Orta paket","B\xfcy\xfck paket","Yiyecek","Di\u011fer"],y.w)
+C.c3W=new A.d("business-none",y.O)
+C.bTm=new A.a4('Lojistik yetkisi olan bir i\u015fletmeniz yok. \u0130\u015fletme sahibi ya da "Lojistik i\u015flemleri" yetkili \xe7al\u0131\u015fan bu sekmeyi kullan\u0131r.',null,null,null,null,null,null,null,null,null,C.c3W)
 C.bsy=new A.G(D.K,C.bTm,null)
 C.bCh=new A.e1("/nakliye-kurye",null)
 C.bn_={tracking_jobs:0,tracking_job_offers:1,tracking_sessions:2,tracking_events:3}
 C.bFe=new A.bx(C.bn_,4,y.M)
 C.bm2={awaiting_offers:0,offered:1,customer_reviewing:2,searching:3}
 C.bFt=new A.bx(C.bm2,4,y.M)
-C.boD={tracking_jobs:0,tracking_job_offers:1}
-C.bFE=new A.bx(C.boD,2,y.M)
-C.bng={searching:0,assigned:1,agreed:2,planning:3}
-C.bFF=new A.bx(C.bng,4,y.M)
-C.bnH={cargo_shipments:0}
-C.bFL=new A.bx(C.bnH,1,y.M)
+C.boC={tracking_jobs:0,tracking_job_offers:1}
+C.bFE=new A.bx(C.boC,2,y.M)
+C.bnf={searching:0,assigned:1,agreed:2,planning:3}
+C.bFF=new A.bx(C.bnf,4,y.M)
+C.bnG={cargo_shipments:0}
+C.bFL=new A.bx(C.bnG,1,y.M)
 C.blD={tracking_jobs:0,tracking_job_offers:1,tracking_sessions:2}
 C.bGv=new A.bx(C.blD,3,y.M)
-C.bpx={tracking_jobs:0}
-C.bGx=new A.bx(C.bpx,1,y.M)
+C.bpw={tracking_jobs:0}
+C.bGx=new A.bx(C.bpw,1,y.M)
 C.bmC={offered:0,customer_reviewing:1,agreed:2}
 C.bGy=new A.bx(C.bmC,3,y.M)
-C.bnn={assigned:0}
-C.bGA=new A.bx(C.bnn,1,y.M)
-C.cwH=new B.XA("moving",null)
-C.cwG=new B.XA("courier",null)
-C.cwp=new B.adG(null)
-C.cwo=new B.adc(null)
-C.cwP=new B.af1(null)
-C.aOX=x([C.cwH,C.cwG,C.cwp,C.cwo,C.cwP],y.p)
+C.bnm={assigned:0}
+C.bGA=new A.bx(C.bnm,1,y.M)
+C.cwI=new B.XA("moving",null)
+C.cwH=new B.XA("courier",null)
+C.cwq=new B.adG(null)
+C.cwp=new B.adc(null)
+C.cwQ=new B.af1(null)
+C.aOX=x([C.cwI,C.cwH,C.cwq,C.cwp,C.cwQ],y.p)
 C.bJS=new H.Bz(null,C.aOX,null)
-C.cdp=new A.d("live-waiting",y.O)
-C.bR3=new A.a4("Konum payla\u015f\u0131m\u0131 a\xe7\u0131k; hen\xfcz konum al\u0131nmad\u0131.",null,null,null,null,null,null,null,null,null,C.cdp)
-C.c8p=new A.d("live-ended",y.O)
-C.bUu=new A.a4("\u0130\u015f kapand\u0131; konum payla\u015f\u0131m\u0131 sona erdi.",null,null,null,null,null,null,null,null,null,C.c8p)
-C.cl6=new A.d("cargo-no-gps",y.O)
-C.bUX=new A.a4("Kargo firmalar\u0131 canl\u0131 ara\xe7 konumu vermez: burada yaln\u0131zca firman\u0131n tarama olaylar\u0131 (son nokta ve zaman) g\xf6sterilir.",null,null,null,null,null,null,null,null,null,C.cl6)
-C.bY3=new A.d("job-package-type",y.O)
-C.bZA=new A.d("job-status",y.O)
-C.bZP=new A.d("ops-summary",y.O)
-C.c_Z=new A.d("job-assign",y.O)
-C.c1_=new A.d("job-move-type",y.O)
-C.c13=new A.d("cargo-carrier",y.O)
-C.c16=new A.d("assign-vehicle",y.O)
-C.c2x=new A.d("assign-driver",y.O)
-C.c2C=new A.d("job-edit",y.O)
-C.c4O=new A.d("live-not-sharing",y.O)
-C.c4R=new A.d("job-form-error",y.O)
-C.c4U=new A.d("share-note",y.O)
-C.c5p=new A.d("tracking-map",y.O)
-C.c5s=new A.d("package-state",y.O)
-C.c69=new A.d("share-stop",y.O)
-C.c7s=new A.d("ask-field",y.O)
-C.c9_=new A.d("live-last",y.O)
-C.cdj=new A.d("courier-preparing",y.O)
-C.cfB=new A.d("job-submit",y.O)
-C.cgm=new A.d("job-business-cancel",y.O)
-C.cgW=new A.d("live-eta",y.O)
-C.chg=new A.d("cargo-error",y.O)
-C.chK=new A.d("tracking-map-text",y.O)
-C.cjb=new A.d("driver-view",y.O)
-C.cjF=new A.d("job-date",y.O)
-C.ckD=new A.d("cargo-label",y.O)
-C.cld=new A.d("tracking-empty",y.O)
-C.clq=new A.d("job-issue",y.O)
-C.clY=new A.d("cargo-add",y.O)
-C.cno=new A.d("job-cancel",y.O)
-C.cnz=new A.d("assign-ok",y.O)
-C.com=new A.d("share-start",y.O)
-C.coK=new A.d("live-stale",y.O)
-C.coP=new A.d("tracking-error",y.O)
-C.cpq=new A.d("job-use-location",y.O)
-C.cpy=new A.d("business-pick",y.O)
-C.cpM=new A.d("tracking-hub",y.O)
-C.crn=new A.d("live-panel",y.O)
-C.csu=new A.d("business-view",y.O)
-C.cte=new A.d("cargo-no",y.O)
-C.ctf=new A.d("offer-note",y.O)})()};
-(a=>{a["2VNnEPnPCkgS4BmOa08W2Ug1abI="]=a.current})($__dart_deferred_initializers__);
+C.cdq=new A.d("live-waiting",y.O)
+C.bR3=new A.a4("Konum payla\u015f\u0131m\u0131 a\xe7\u0131k; hen\xfcz konum al\u0131nmad\u0131.",null,null,null,null,null,null,null,null,null,C.cdq)
+C.c8q=new A.d("live-ended",y.O)
+C.bUu=new A.a4("\u0130\u015f kapand\u0131; konum payla\u015f\u0131m\u0131 sona erdi.",null,null,null,null,null,null,null,null,null,C.c8q)
+C.cl7=new A.d("cargo-no-gps",y.O)
+C.bUX=new A.a4("Kargo firmalar\u0131 canl\u0131 ara\xe7 konumu vermez: burada yaln\u0131zca firman\u0131n tarama olaylar\u0131 (son nokta ve zaman) g\xf6sterilir.",null,null,null,null,null,null,null,null,null,C.cl7)
+C.bY4=new A.d("job-package-type",y.O)
+C.bZB=new A.d("job-status",y.O)
+C.bZQ=new A.d("ops-summary",y.O)
+C.c0_=new A.d("job-assign",y.O)
+C.c10=new A.d("job-move-type",y.O)
+C.c14=new A.d("cargo-carrier",y.O)
+C.c17=new A.d("assign-vehicle",y.O)
+C.c2y=new A.d("assign-driver",y.O)
+C.c2D=new A.d("job-edit",y.O)
+C.c4P=new A.d("live-not-sharing",y.O)
+C.c4S=new A.d("job-form-error",y.O)
+C.c4V=new A.d("share-note",y.O)
+C.c5q=new A.d("tracking-map",y.O)
+C.c5t=new A.d("package-state",y.O)
+C.c6a=new A.d("share-stop",y.O)
+C.c7t=new A.d("ask-field",y.O)
+C.c90=new A.d("live-last",y.O)
+C.cdk=new A.d("courier-preparing",y.O)
+C.cfC=new A.d("job-submit",y.O)
+C.cgn=new A.d("job-business-cancel",y.O)
+C.cgX=new A.d("live-eta",y.O)
+C.chh=new A.d("cargo-error",y.O)
+C.chL=new A.d("tracking-map-text",y.O)
+C.cjc=new A.d("driver-view",y.O)
+C.cjG=new A.d("job-date",y.O)
+C.ckE=new A.d("cargo-label",y.O)
+C.cle=new A.d("tracking-empty",y.O)
+C.clr=new A.d("job-issue",y.O)
+C.clZ=new A.d("cargo-add",y.O)
+C.cnp=new A.d("job-cancel",y.O)
+C.cnA=new A.d("assign-ok",y.O)
+C.con=new A.d("share-start",y.O)
+C.coL=new A.d("live-stale",y.O)
+C.coQ=new A.d("tracking-error",y.O)
+C.cpr=new A.d("job-use-location",y.O)
+C.cpz=new A.d("business-pick",y.O)
+C.cpN=new A.d("tracking-hub",y.O)
+C.cro=new A.d("live-panel",y.O)
+C.csv=new A.d("business-view",y.O)
+C.ctf=new A.d("cargo-no",y.O)
+C.ctg=new A.d("offer-note",y.O)})()};
+(a=>{a["LzyvbFm3nSdtdSfIJKAHTjZcoQw="]=a.current})($__dart_deferred_initializers__);
