@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "f9ca2050794c7694",
+ "ozet": "24e3a842e568df03",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -2047,6 +2047,68 @@
      "ev",
      "daire",
      "ofis"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "firsat_radari",
+    "baslik": "Fırsat Radarı",
+    "aciklama": "Öğrenci ve gençler için resmî kurumların burs, yarışma ve etkinlik duyuruları (RADAR-011).",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "firsat_radari"
+    },
+    "terimler": [
+     "fırsat radarı",
+     "burs",
+     "öğrenci bursu",
+     "üniversite bursu",
+     "yarışma",
+     "öğrenci yarışması",
+     "proje yarışması",
+     "tübitak",
+     "deneyap",
+     "bilim olimpiyatı",
+     "scholarship"
+    ],
+    "baglam": [
+     "öğrenci",
+     "lise",
+     "ortaokul",
+     "üniversite",
+     "başvuru"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "isletme_radar",
+    "baslik": "İşletme Radar",
+    "aciklama": "KOBİ ve esnaf için resmî kurumların destek, hibe, teşvik ve istihdam duyuruları (RADAR-011).",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "isletme_radar"
+    },
+    "terimler": [
+     "işletme radar",
+     "işletme radarı",
+     "kosgeb",
+     "kosgeb desteği",
+     "hibe",
+     "devlet desteği",
+     "devlet hibesi",
+     "teşvik",
+     "istihdam teşviki",
+     "işletme desteği",
+     "kobi desteği",
+     "esnaf desteği",
+     "grant"
+    ],
+    "baglam": [
+     "işletme",
+     "kobi",
+     "esnaf",
+     "girişimci",
+     "başvuru"
     ],
     "kategori": []
    },

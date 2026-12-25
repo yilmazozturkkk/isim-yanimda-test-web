@@ -9,8 +9,8 @@ D=a.updateHolder(c[57],D)
 B=c[169]
 var z=a.updateTypes([])
 var y={h:A.V("w<j>"),a:A.V("L5")};(function constants(){var x=a.makeConstList
-B.Fw=x(["completed"],y.h)
+B.Fx=x(["completed"],y.h)
 B.Xy=x(["loading"],y.h)
 B.XY=x(["picked_up"],y.h)
 B.adv=new A.d("offer-send",A.V("d<j>"))})()};
-(a=>{a["504zPdnx9rbcn3woFSchU7B58K0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["lsUbB2ImupiLhbSs98HIkrOdYvk="]=a.current})($__dart_deferred_initializers__);

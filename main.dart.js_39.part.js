@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,B={
-e_0(d,e){return new B.Fq(d,e,null)},
-Fq:function Fq(d,e,f){this.c=d
+e_2(d,e){return new B.Fr(d,e,null)},
+Fr:function Fr(d,e,f){this.c=d
 this.d=e
 this.a=f},
 aQZ:function aQZ(){this.c=this.a=this.d=null},
@@ -34,7 +34,7 @@ D=c[198]
 E=c[59]
 F=c[155]
 G=c[93]
-B.Fq.prototype={
+B.Fr.prototype={
 B(){return new B.aQZ()}}
 B.aQZ.prototype={
 a_(){var x,w,v,u=this
@@ -42,14 +42,14 @@ u.ab()
 if(u.d!=null)return
 x=u.c
 x.toString
-w=A.fn(x)
+w=A.fo(x)
 x=u.a
 v=x.c
 x=x.d
 x=v===C.hp?w.a4q(x):w.a4s(x)
 u.d=x.bV(new B.cII(u,w),y.o)},
 b2K(d,e){var x,w,v,u
-A:{x=e instanceof A.Mq
+A:{x=e instanceof A.Mr
 if(x){w=e.b
 v=e.a}else{w=null
 v=null}if(x){d.yl(C.hp,this.a.d)
@@ -58,7 +58,7 @@ u=v.d
 if(u==null)u=w.c
 if(u==null)u=x
 B.dxz(u,!1,x+" \xb7 Dijital Kartvizit")
-break A}if(e instanceof A.Mr){d.yl(C.z4,this.a.d)
+break A}if(e instanceof A.Ms){d.yl(C.z5,this.a.d)
 x=e.a.e
 if(x==null)x=e.b.b
 B.dxz(e.gaIF(),e.d,x+e.f)
@@ -72,7 +72,7 @@ x=A.c(this.c,v,v,v,v,v,r.r,C.bi,v,v)
 r=A.c(this.d,v,v,v,v,v,r.z,C.bi,v,v)
 w=A.h(d).e
 w===$&&A.b()
-return A.c6(t,v,A.cE(new A.G(C.cE,new A.bU(C.pA,A.y(A.a([s,C.w,x,C.r,r,C.bU,A.eE(A.c(A.f(w,"showcase.anaSayfayaGit",v),v,v,v,v,v,v,v,v,v),v,new B.caM(d))],y.e),C.v,v,C.d,C.G,0,C.h),v),v),v,v),v,v,D.clk)}}
+return A.c6(t,v,A.cE(new A.G(C.cE,new A.bU(C.pA,A.y(A.a([s,C.w,x,C.r,r,C.bU,A.eE(A.c(A.f(w,"showcase.anaSayfayaGit",v),v,v,v,v,v,v,v,v,v),v,new B.caM(d))],y.e),C.v,v,C.d,C.G,0,C.h),v),v),v,v),v,v,D.cll)}}
 B.aAI.prototype={
 p(d){var x=null,w=this.c,v=new E.a1i(w,!1,x),u=y.e,t=A.a([],u),s=w.b
 if(s.w)t.push(F.adW)
@@ -81,8 +81,8 @@ t.push(C.E)
 t.push(new E.VC(E.dxD("/kart/"+w.a.a),s.b,x))
 if(w.c!=null){w=A.h(d).e
 w===$&&A.b()
-C.c.A(t,A.a([C.r,A.ac(A.c(A.f(w,"showcase.webSayfasiniGoruntule",x),x,x,x,x,x,x,x,x,x),D.bXW,x,x,new B.bmF(this,d),x,x)],u))}t.push(F.aek)
-return A.c6(x,x,A.eP(!0,A.cu(A.cE(new A.bU(G.LG,A.y(t,C.v,x,C.d,C.e,0,C.h),x),x,x),x,C.m,x,x,D.azE,x,x,C.a3),!0,C.A,!0,!0),x,x,D.csp)}}
+C.c.A(t,A.a([C.r,A.ac(A.c(A.f(w,"showcase.webSayfasiniGoruntule",x),x,x,x,x,x,x,x,x,x),D.bXX,x,x,new B.bmF(this,d),x,x)],u))}t.push(F.aek)
+return A.c6(x,x,A.eP(!0,A.cu(A.cE(new A.bU(G.LG,A.y(t,C.v,x,C.d,C.e,0,C.h),x),x,x),x,C.m,x,x,D.azE,x,x,C.a3),!0,C.A,!0,!0),x,x,D.csq)}}
 var z=a.updateTypes([])
 B.cII.prototype={
 $1(d){this.a.b2K(this.b,d)
@@ -93,8 +93,8 @@ $2(d,e){var x,w,v=null,u=e.b
 A:{if(u==null){x=A.h(d).e
 x===$&&A.b()
 x=A.c6(v,v,A.cE(new A.ie(A.f(x,"showcase.sayfaAciliyor",v),v),v,v),v,v,v)
-break A}if(u instanceof A.Mq){x=new B.aAI(u,v)
-break A}if(u instanceof A.Mr){x=new E.UC(u,!1,v)
+break A}if(u instanceof A.Mr){x=new B.aAI(u,v)
+break A}if(u instanceof A.Ms){x=new E.UC(u,!1,v)
 break A}if(u instanceof A.UB){x=new B.XN(u.a,"Bu sayfa \u015fu anda yay\u0131nda de\u011fil. \u0130\u015fletmeye \xc7\u0131nar Yan\u0131mda \xfczerinden ula\u015fabilirsiniz.",v)
 break A}if(u instanceof A.a7v){x=A.h(d).e
 x===$&&A.b()
@@ -123,15 +123,15 @@ $0(){var x=A.R(this.b,!1),w=this.a.c.c
 w.toString
 return x.m7(w,y.h)},
 $S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.Fq,A.C)
+x(B.Fr,A.C)
 x(B.aQZ,A.F)
 w(A.dq,[B.cII,B.caL])
 x(B.cIH,A.em)
 w(A.J,[B.XN,B.aAI])
 w(A.dJ,[B.caM,B.bmF])})()
-A.dD(b.typeUniverse,JSON.parse('{"Fq":{"C":[],"k":[]},"aQZ":{"F":["Fq"]},"XN":{"J":[],"k":[]},"aAI":{"J":[],"k":[]}}'))
+A.dD(b.typeUniverse,JSON.parse('{"Fr":{"C":[],"k":[]},"aQZ":{"F":["Fr"]},"XN":{"J":[],"k":[]},"aAI":{"J":[],"k":[]}}'))
 var y={e:A.V("w<k>"),o:A.V("lj"),a:A.V("d<j>"),h:A.V("U?")};(function constants(){D.azE=new A.aq(12,16,12,8)
-D.bXW=new A.d("card-to-site",y.a)
-D.clk=new A.d("showcase-empty",y.a)
-D.csp=new A.d("public-card",y.a)})()};
-(a=>{a["xq6MKu3IRZvJzRet9eiVcnKr0sg="]=a.current})($__dart_deferred_initializers__);
+D.bXX=new A.d("card-to-site",y.a)
+D.cll=new A.d("showcase-empty",y.a)
+D.csq=new A.d("public-card",y.a)})()};
+(a=>{a["taQ64eO4Im8IbYTFJUdj9OKuB1Y="]=a.current})($__dart_deferred_initializers__);

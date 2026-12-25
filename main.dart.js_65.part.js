@@ -1,12 +1,12 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,K,I,B={
-eeB(d){var x=d==null?"":d,w=x.toLowerCase()
+eeD(d){var x=d==null?"":d,w=x.toLowerCase()
 if(w.length===0)return null
 x=A.aa("d\xf6n\xfc\u015f y\xfck|arac\u0131m|ara\xe7(\u0131m)? i\xe7in|y\xfck (bul|ar\u0131yorum)|ta\u015f\u0131y\u0131c\u0131y\u0131m|nakliyeciyim|bo\u015f (ara\xe7|d\xf6n\xfcyorum)",!0,!1)
 if(x.b.test(w))return D.a2L
-return D.xr},
-dXY(d,e,f){return new B.A9(e,d,f,null)},
-dCZ(d,e){return A.R(d,!1).bf(A.cq(new B.bfV(e,null),!1,D.bCb,y.H))},
+return D.xs},
+dY_(d,e,f){return new B.A9(e,d,f,null)},
+dCZ(d,e){return A.R(d,!1).bf(A.cq(new B.bfV(e,null),!1,D.bCc,y.H))},
 HQ(d){return C.b.O(C.f.m(A.af(d)),2,"0")+"."+C.b.O(C.f.m(A.a8(d)),2,"0")+"."+A.ae(d)},
 ddp(d,e){var x,w,v,u,t=(C.i.ac(d)===d?C.i.ag(d,0):C.i.ag(d,2)).split("."),s=new A.dP(""),r=t[0]
 for(x=r.length,w=0,v="";w<x;++w){if(w>0&&C.f.a8(x-w,3)===0)v=s.a=v+"."
@@ -27,7 +27,7 @@ break A}if(d instanceof A.aY){x="Oturumunuz sona erdi. L\xfctfen yeniden giri\u0
 break A}if(d instanceof A.a3){w=d.a
 x=w
 break A}}return x},
-dNe(d,e){return A.f0(d,null,new B.doL(e),!1,"Teklif ver: "+e.ga4S(),y.y)},
+dNg(d,e){return A.f0(d,null,new B.doL(e),!1,"Teklif ver: "+e.ga4S(),y.y)},
 aoJ(d,e,f){var x=0,w=A.p(y.y),v,u
 var $async$aoJ=A.l(function(g,h){if(g===1)return A.m(h,w)
 for(;;)switch(x){case 0:x=3
@@ -38,17 +38,17 @@ x=1
 break
 case 1:return A.n(v,w)}})
 return A.o($async$aoJ,w)},
-e98(d,e){var x=E.lZ(d),w=A.h(d).e
+e9a(d,e){var x=E.lZ(d),w=A.h(d).e
 w===$&&A.b()
 return A.f0(d,null,new B.ddx(x,e),!1,A.f(w,"logistics.uygunTasiyicilar",null),y.H)},
-e99(d,e,f){var x=E.lZ(d),w=A.h(d).e
+e9b(d,e,f){var x=E.lZ(d),w=A.h(d).e
 w===$&&A.b()
 return A.f0(d,null,new B.ddD(x,e,d,f),!1,A.f(w,"logistics.gelenTeklifler",null),y.H)},
 dvY(d,e,f,g){var x=E.lZ(d),w=f?"D\xf6n\xfc\u015f y\xfckleri":"Bana uygun y\xfckler"
 return A.f0(d,null,new B.deS(x,f,e,g),!1,w,y.H)},
-dKb(d,e){var x=E.lZ(d),w=e==null?"Ara\xe7 ekle":"Arac\u0131 d\xfczenle"
+dKc(d,e){var x=E.lZ(d),w=e==null?"Ara\xe7 ekle":"Arac\u0131 d\xfczenle"
 return A.f0(d,null,new B.deT(x,e),!1,w,y.y)},
-e80(d,e){var x=E.lZ(d),w=A.h(d).e
+e82(d,e){var x=E.lZ(d),w=A.h(d).e
 w===$&&A.b()
 return A.f0(d,null,new B.dcE(x,e,d),!1,A.f(w,"logistics.tasimaGecmisi",null),y.H)},
 dap:function dap(d){this.a=d},
@@ -101,7 +101,7 @@ _.c=_.a=null
 _.$ti=g},
 cLZ:function cLZ(d){this.a=d},
 cM_:function cM_(d){this.a=d},
-tm:function tm(d,e,f){this.c=d
+tn:function tn(d,e,f){this.c=d
 this.d=e
 this.a=f},
 o1:function o1(d,e,f,g){var _=this
@@ -114,7 +114,7 @@ _.c=d
 _.d=e
 _.e=f
 _.a=g},
-Pg:function Pg(d,e){this.c=d
+Ph:function Ph(d,e){this.c=d
 this.a=e},
 aPF:function aPF(){var _=this
 _.c=_.a=_.e=_.d=null},
@@ -124,7 +124,7 @@ this.b=e},
 cBz:function cBz(d){this.a=d},
 cBy:function cBy(d,e){this.a=d
 this.b=e},
-C3:function C3(d,e,f,g,h,i){var _=this
+C4:function C4(d,e,f,g,h,i){var _=this
 _.c=d
 _.d=e
 _.e=f
@@ -137,7 +137,7 @@ this.a=f},
 aUj:function aUj(d,e){this.c=d
 this.a=e},
 cWg:function cWg(d){this.a=d},
-C1:function C1(d,e){this.c=d
+C2:function C2(d,e){this.c=d
 this.a=e},
 aT6:function aT6(d,e,f,g,h){var _=this
 _.c=d
@@ -196,7 +196,7 @@ this.b=e
 this.c=f},
 cSy:function cSy(d){this.a=d},
 doL:function doL(d){this.a=d},
-Pb:function Pb(d,e){this.c=d
+Pc:function Pc(d,e){this.c=d
 this.a=e},
 aP9:function aP9(d,e,f,g,h,i,j){var _=this
 _.d=d
@@ -477,7 +477,7 @@ this.c=f},
 dcC:function dcC(d,e){this.a=d
 this.b=e},
 dcD:function dcD(){},
-Oi:function Oi(d,e){this.c=d
+Oj:function Oj(d,e){this.c=d
 this.a=e},
 aI6:function aI6(d){var _=this
 _.d=null
@@ -489,7 +489,7 @@ this.b=e},
 bRM:function bRM(d){this.a=d},
 bRN:function bRN(d,e){this.a=d
 this.b=e},
-P8:function P8(d,e,f){this.c=d
+P9:function P9(d,e,f){this.c=d
 this.d=e
 this.a=f},
 aP_:function aP_(d){this.d=d
@@ -539,11 +539,11 @@ B.ah8.prototype={
 gZg(){var x,w=this.d
 if(w===$){x=this.a
 A:{x=x.c
-if(x==null)x=D.xr
+if(x==null)x=D.xs
 break A}w=this.d=x}return w},
 gOx(){var x=this.e
 if(x===$){this.a.toString
-x=this.e=D.xs}return x},
+x=this.e=D.xt}return x},
 auG(d){var x=this
 x.j(new B.cql(x,C.c.l(x.gZg().ga4U(),d)?x.gZg():C.c.hF(D.XX,new B.cqm(d)),d))},
 Ex(d){this.j(new B.cqk(this,d))},
@@ -576,9 +576,9 @@ case 5:o=new B.aOJ(n.garg(),m)
 break
 case 6:o=new B.amN(new B.cqr(n),m)
 break
-case 7:o=D.cAE
+case 7:o=D.cAF
 break
-default:o=m}k=A.y(A.a([new B.aT6(x,w,new B.cqs(n),v,m),C.q6,D.bsF,A.an(A.cu(A.cE(new A.bU(D.aq2,new A.fm(o,new A.d(""+q+"-"+p.b,t)),m),m,m),m,C.m,new A.d("logistics-body-"+u.b,t),m,new A.aq(s,20,r,32+k.w.d),m,m,C.a3),1)],y.p),C.D,m,C.d,C.e,0,C.h)}return A.c6(i,m,A.eP(!0,k,!0,C.A,!0,!1),m,m,D.cqc)}}
+default:o=m}k=A.y(A.a([new B.aT6(x,w,new B.cqs(n),v,m),C.q6,D.bsG,A.an(A.cu(A.cE(new A.bU(D.aq2,new A.fn(o,new A.d(""+q+"-"+p.b,t)),m),m,m),m,C.m,new A.d("logistics-body-"+u.b,t),m,new A.aq(s,20,r,32+k.w.d),m,m,C.a3),1)],y.p),C.D,m,C.d,C.e,0,C.h)}return A.c6(i,m,A.eP(!0,k,!0,C.A,!0,!1),m,m,D.cqd)}}
 B.kW.prototype={
 B(){return new B.YS(null,null,null,this.$ti.i("YS<1>"))},
 qK(){return this.c.$0()}}
@@ -587,7 +587,7 @@ awB(){return this.j(new B.cLZ(this))},
 p(d){var x=this,w=x.d
 if(w===$)w=x.d=x.a.qK()
 return A.bY(new B.cM_(x),w,x.$ti.i("T<q<1>>"))}}
-B.tm.prototype={
+B.tn.prototype={
 p(d){var x,w,v=null,u=A.t(d).ax,t=u.p2
 if(t==null)t=u.k2
 x=A.b4(16)
@@ -621,7 +621,7 @@ else{if(p){p=q.as
 if(p==null)p=q.z}else p=r
 p=v.a0(p)}u.push(new A.f7(1,C.bq,A.c(this.c,r,r,r,r,r,p,r,r,r),r))
 return A.bo(r,A.ai(u,C.v,r,C.d,C.G,0,r),C.p,r,r,new A.bn(x,r,r,w,r,r,C.U),r,r,r,r,C.qh,r,r,r)}}
-B.Pg.prototype={
+B.Ph.prototype={
 B(){return new B.aPF()},
 kP(d){return this.c.$1(d)}}
 B.aPF.prototype={
@@ -639,12 +639,12 @@ w===$&&A.b()
 w=A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"logistics.kiminAdina",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r)
 v=A.a([],y.u)
 for(u=J.O(q),t=y.d;u.k();){s=u.gt()
-v.push(new A.ay(s.a,!0,A.c(s.b,r,r,r,r,r,r,r,r,r),C.H,r,t))}return new A.G(C.aW,A.bV(w,x,!1,v,D.cqG,new B.cBz(this),y.T),r)}}
-B.C3.prototype={
+v.push(new A.ay(s.a,!0,A.c(s.b,r,r,r,r,r,r,r,r,r),C.H,r,t))}return new A.G(C.aW,A.bV(w,x,!1,v,D.cqH,new B.cBz(this),y.T),r)}}
+B.C4.prototype={
 p(d){var x,w,v,u,t=this,s=null,r=A.X(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,t.c,s,!0,!0,!1,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s),q=A.a([],y.u)
 if(t.f){x=A.h(d).e
 x===$&&A.b()
-q.push(A.dK(A.c(A.f(x,"logistics.tumu",s),s,s,s,s,s,s,s,s,s),!0,s,y.T))}for(x=D.Ge.gam(),x=x.gF(x),w=y.d;x.k();){v=x.gt()
+q.push(A.dK(A.c(A.f(x,"logistics.tumu",s),s,s,s,s,s,s,s,s,s),!0,s,y.T))}for(x=D.Gf.gam(),x=x.gF(x),w=y.d;x.k();){v=x.gt()
 u=v.a
 q.push(new A.ay(u,!0,A.c(v.b+" ("+u+")",s,s,s,s,s,s,s,s,s),C.H,s,w))}return A.bV(r,t.d,!0,q,t.r,t.e,y.T)}}
 B.Yg.prototype={
@@ -661,11 +661,11 @@ if(u!=null)v.push(new B.i9(C.i.ag(u,1)+" m\xb3",s,!1,s))
 u=p.ax
 if(u!=null&&u>0)v.push(new B.i9(A.e(u)+" palet",s,!1,s))
 u=p.z
-t=D.xK.h(0,u)
+t=D.xL.h(0,u)
 v.push(new B.i9(t==null?u:t,s,!1,s))
 u=p.ay
 if(u!=null){t=C.hd.h(0,u)
-v.push(new B.i9(t==null?u:t,C.qx,!1,s))}if(p.b!==p.d)v.push(D.cz6)
+v.push(new B.i9(t==null?u:t,C.qx,!1,s))}if(p.b!==p.d)v.push(D.cz7)
 u=p.CW==="fixed"&&p.cx!=null
 t=p.cy
 if(u){u=p.cx
@@ -690,18 +690,18 @@ return A.y(v,C.n,s,C.d,C.e,0,C.h)}}
 B.aUj.prototype={
 p(d){var x=null,w=y.p,v=A.a([A.c("Y\xfck sahipleri ile ta\u015f\u0131y\u0131c\u0131lar\u0131 bulu\u015fturan komple y\xfck pazaryeri",x,x,x,x,x,A.t(d).ok.f,x,x,x),C.w],w),u=this.c
 if(u!=null&&C.b.u(u).length!==0)C.c.A(v,A.a([new A.bJ(C.Q4,"\u0130htiyac\u0131n\u0131z: \u201c"+C.b.u(u)+"\u201d. Devam etmek i\xe7in giri\u015f yap\u0131n; y\xfck ilanlar\u0131, teklifler ve ta\u015f\u0131ma kay\u0131tlar\u0131 hesab\u0131n\u0131za ba\u011fl\u0131 tutulur.",x,x),C.w],w))
-v.push(D.cwm)
-v.push(D.cwj)
-v.push(D.cwo)
 v.push(D.cwn)
 v.push(D.cwk)
+v.push(D.cwp)
+v.push(D.cwo)
 v.push(D.cwl)
+v.push(D.cwm)
 v.push(C.bU)
 w=A.h(d).e
 w===$&&A.b()
-v.push(A.cG(D.aHo,D.clD,A.c(A.f(w,"logistics.girisYapVeyaHesap",x),x,x,x,x,x,x,x,x,x),new B.cWg(d),x))
+v.push(A.cG(D.aHo,D.clE,A.c(A.f(w,"logistics.girisYapVeyaHesap",x),x,x,x,x,x,x,x,x,x),new B.cWg(d),x))
 return A.cu(A.cE(new A.bU(C.hC,A.y(v,C.n,x,C.d,C.e,0,C.h),x),x,x),x,C.m,x,x,C.cE,x,x,C.a3)}}
-B.C1.prototype={
+B.C2.prototype={
 p(d){var x=null
 return new A.G(C.iB,A.ai(A.a([A.aI(C.iG,A.t(d).ax.b,x,x,18),C.ab,A.an(A.c(this.c,x,x,x,x,x,x,x,x,x),1)],y.p),C.n,x,C.d,C.e,0,x),x)}}
 B.aT6.prototype={
@@ -709,22 +709,22 @@ p(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.a([],y.c)
 for(x=y.W,w=0;w<2;++w){v=D.XX[w]
 m.push(new A.cL(v,n,A.c(v.c,n,n,n,n,n,n,n,n,n),x))}x=o.c
 u=y.E
-u=A.iZ(!1,D.caR,new B.cPW(o),m,A.bM([x],u),!0,u)
+u=A.iZ(!1,D.caS,new B.cPW(o),m,A.bM([x],u),!0,u)
 m=y.p
 t=A.a([],m)
 for(x=x.ga4U(),s=x.length,r=y.O,q=o.d,w=0;w<s;++w){p=x[w]
-t.push(new A.G(K.vo,A.dp(A.aI(p.d,n,n,n,18),new A.d("logistics-tab-"+p.b,r),A.c(p.c,n,n,n,n,n,n,n,n,n),n,n,new B.cPX(o,p),p===q,n,n,n),n))}return new A.G(C.O9,A.y(A.a([u,C.ah,A.cu(A.ai(t,C.v,n,C.d,C.e,0,n),n,C.m,n,n,n,n,n,C.bA)],m),C.n,n,C.d,C.e,0,C.h),n)}}
+t.push(new A.G(K.vp,A.dp(A.aI(p.d,n,n,n,18),new A.d("logistics-tab-"+p.b,r),A.c(p.c,n,n,n,n,n,n,n,n,n),n,n,new B.cPX(o,p),p===q,n,n,n),n))}return new A.G(C.O9,A.y(A.a([u,C.ah,A.cu(A.ai(t,C.v,n,C.d,C.e,0,n),n,C.m,n,n,n,n,n,C.bA)],m),C.n,n,C.d,C.e,0,C.h),n)}}
 B.aPr.prototype={
 p(d){var x,w=this.c
-switch(w.a){case 0:x=A.a([D.bAu,D.bA7,D.bAg],y.b)
+switch(w.a){case 0:x=A.a([D.bAv,D.bA8,D.bAh],y.b)
 break
-case 1:x=A.a([D.bAi,D.bAe,D.bzX,D.bA5,D.bA2],y.b)
+case 1:x=A.a([D.bAj,D.bAf,D.bzY,D.bA6,D.bA3],y.b)
 break
-default:x=null}w=w===D.xr?"Y\xfck\xfcn\xfcz i\xe7in do\u011fru ta\u015f\u0131y\u0131c\u0131":"Arac\u0131n\u0131z i\xe7in do\u011fru y\xfck"
-return A.y(A.a([new B.o1(w,"\u0130lk s\xfcr\xfcm: yurti\xe7i ve uluslararas\u0131 komple (tam) y\xfck. E\u015fle\u015ftirme kural tabanl\u0131d\u0131r ve her \xf6neri gerek\xe7esiyle g\xf6sterilir.",!0,null),A.hi(new B.cB3(this,x)),C.bU,D.bkj],y.p),C.D,null,C.d,C.e,0,C.h)}}
+default:x=null}w=w===D.xs?"Y\xfck\xfcn\xfcz i\xe7in do\u011fru ta\u015f\u0131y\u0131c\u0131":"Arac\u0131n\u0131z i\xe7in do\u011fru y\xfck"
+return A.y(A.a([new B.o1(w,"\u0130lk s\xfcr\xfcm: yurti\xe7i ve uluslararas\u0131 komple (tam) y\xfck. E\u015fle\u015ftirme kural tabanl\u0131d\u0131r ve her \xf6neri gerek\xe7esiyle g\xf6sterilir.",!0,null),A.hi(new B.cB3(this,x)),C.bU,D.bkk],y.p),C.D,null,C.d,C.e,0,C.h)}}
 B.akz.prototype={
 B(){var x=$.D()
-return new B.aTu(new A.M(C.y,x),new A.M(C.y,x),new A.M(C.y,x),D.b3n)},
+return new B.aTu(new A.M(C.y,x),new A.M(C.y,x),new A.M(C.y,x),D.b3o)},
 bOa(){return this.c.$0()}}
 B.aTu.prototype={
 n(){var x=this,w=x.w,v=w.J$=$.D()
@@ -770,14 +770,14 @@ k=A.f(k,"logistics.yuklemeUlkesi",n)
 x=o.d
 w=A.h(d).e
 w===$&&A.b()
-w=l.$2(new B.C3(k,x,new B.cSq(o),!0,n,n),A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),o.w,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(w,"logistics.yuklemeSehri",n),n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n))
+w=l.$2(new B.C4(k,x,new B.cSq(o),!0,n,n),A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),o.w,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(w,"logistics.yuklemeSehri",n),n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n))
 x=A.h(d).e
 x===$&&A.b()
 x=A.f(x,"logistics.bosaltmaUlkesi",n)
 k=o.e
 v=A.h(d).e
 v===$&&A.b()
-v=l.$2(new B.C3(x,k,new B.cSr(o),!0,n,n),A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),o.x,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(v,"logistics.bosaltmaSehri",n),n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n))
+v=l.$2(new B.C4(x,k,new B.cSr(o),!0,n,n),A.Z(n,C.l,!1,n,!0,C.k,n,A.a_(),o.x,n,n,n,n,n,2,A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,A.f(v,"logistics.bosaltmaSehri",n),n,!0,!0,!1,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n),C.m,!0,n,n,!0,n,!1,n,C.u,n,n,n,n,n,n,n,n,n,1,n,n,!1,"\u2022",n,n,n,n,n,!1,n,n,!1,n,!0,n,C.t,n,n,n,n,n,n,n,n,n,n,n,n,!0,C.o,n,C.q,n,n,n,n))
 k=o.f
 x=A.h(d).e
 x===$&&A.b()
@@ -796,7 +796,7 @@ u=A.X(n,n,n,n,n,n,n,n,!0,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n
 r=A.h(d).e
 r===$&&A.b()
 s=A.a([A.dK(A.c(A.f(r,m,n),n,n,n,n,n,n,n,n,n),!0,n,t)],s)
-for(r=D.xK.gam(),r=r.gF(r);r.k();){p=r.gt()
+for(r=D.xL.gam(),r=r.gF(r);r.k();){p=r.gt()
 s.push(new A.ay(p.a,!0,A.c(p.b,n,n,n,n,n,n,n,n,n),C.H,n,q))}k=l.$2(k,A.bV(u,x,!0,s,n,new B.cSt(o),t))
 x=A.a([$.apA()],y.V)
 u=A.h(d).e
@@ -807,12 +807,12 @@ x=l.$2(x,A.cD(G.dS,n,A.c(u==null?"Y\xfckleme tarihi: t\xfcm\xfc":"Tarih: "+B.HQ(
 u=o.as?n:new B.cSv(o)
 t=A.h(d).e
 t===$&&A.b()
-u=A.cG(C.dT,D.c31,A.c(A.f(t,"logistics.ara",n),n,n,n,n,n,n,n,n,n),u,n)
+u=A.cG(C.dT,D.c32,A.c(A.f(t,"logistics.ara",n),n,n,n,n,n,n,n,n,n),u,n)
 t=o.as?n:new B.cSw(o)
 s=A.h(d).e
 s===$&&A.b()
 r=y.p
-t=A.a([D.cyc,w,C.w,v,C.w,k,C.w,x,C.w,A.ai(A.a([u,C.ab,A.ac(A.c(A.f(s,"logistics.filtreleriTemizle",n),n,n,n,n,n,n,n,n,n),n,n,n,t,n,n)],r),C.v,n,C.d,C.e,0,n),C.E],r)
+t=A.a([D.cyd,w,C.w,v,C.w,k,C.w,x,C.w,A.ai(A.a([u,C.ab,A.ac(A.c(A.f(s,"logistics.filtreleriTemizle",n),n,n,n,n,n,n,n,n,n),n,n,n,t,n,n)],r),C.v,n,C.d,C.e,0,n),C.E],r)
 k=o.ay
 if(k!=null)t.push(new A.bJ(C.b5,k,n,n))
 else if(o.as&&J.cc(o.Q)){k=A.h(d).e
@@ -823,16 +823,16 @@ t.push(new A.bJ(C.a1,A.f(k,"logistics.buOlcutlereUyanAcik",n),n,new A.d("logisti
 for(x=J.O(o.Q),w=y.f,v=y.O;x.k();){u=x.gt()
 s=u.a
 q=A.a([new B.Yg(u,!1,n),C.ah],r)
-if(u.dy)q.push(D.cz7)
+if(u.dy)q.push(D.cz8)
 else{p=d.C(w)
 p=p==null?n:p.f
 p=(p==null?$.aO():p).e
 p===$&&A.b()
-q.push(A.uu(I.qL,n,A.c(A.f(p,"logistics.teklifVer",n),n,n,n,n,n,n,n,n,n),new B.cSx(o,d,u)))}k.push(new B.tm(A.y(q,C.n,n,C.d,C.e,0,C.h),new A.d("load-"+s,v),n))}if(o.at){x=o.as?n:new B.cSy(o)
+q.push(A.uu(I.qL,n,A.c(A.f(p,"logistics.teklifVer",n),n,n,n,n,n,n,n,n,n),new B.cSx(o,d,u)))}k.push(new B.tn(A.y(q,C.n,n,C.d,C.e,0,C.h),new A.d("load-"+s,v),n))}if(o.at){x=o.as?n:new B.cSy(o)
 w=A.h(d).e
 w===$&&A.b()
 k.push(A.cE(A.cF(!1,A.c(A.f(w,"logistics.dahaFazlaYukle",n),n,n,n,n,n,n,n,n,n),n,n,n,n,n,n,n,x,n,n),n,n))}C.c.A(t,k)}return A.y(t,C.D,n,C.d,C.e,0,C.h)}}
-B.Pb.prototype={
+B.Pc.prototype={
 B(){var x=$.D()
 return new B.aP9(new A.bS(null,y.l),new A.M(C.y,x),new A.M(new A.as("3",C.C,C.B),x),new A.M(C.y,x),new A.M(C.y,x),D.Wo,A.aM(y.N))}}
 B.aP9.prototype={
@@ -908,7 +908,7 @@ w=A.an(A.cD(G.dS,i,A.c("Y\xfckleme: "+B.HQ(j.gacj()),i,i,i,i,i,i,i,i,i),new B.cx
 v=A.a([$.apA()],y.V)
 x=A.h(d).e
 x===$&&A.b()
-v=A.a([new B.Pg(new B.cxR(j),i),u,C.w,A.ai(A.a([w,C.ay,A.an(A.ew(i,!1,j.f,A.X(i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,A.f(x,"logistics.tahminiTeslimGun",i),i,!0,!0,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i),i,!1,i,i,v,D.c_4,C.a5,i,1,i,!1,i,i,i,i,i,i,C.o,C.q,i,new B.cxS()),1)],t),C.v,i,C.d,C.e,0,i),C.w],t)
+v=A.a([new B.Ph(new B.cxR(j),i),u,C.w,A.ai(A.a([w,C.ay,A.an(A.ew(i,!1,j.f,A.X(i,i,i,i,i,i,i,i,!0,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i,A.f(x,"logistics.tahminiTeslimGun",i),i,!0,!0,!1,i,i,i,i,i,i,i,i,i,i,i,i,i,i,i),i,!1,i,i,v,D.c_5,C.a5,i,1,i,!1,i,i,i,i,i,i,C.o,C.q,i,new B.cxS()),1)],t),C.v,i,C.d,C.e,0,i),C.w],t)
 if(h.length!==0){x=j.as
 w=A.h(d).e
 w===$&&A.b()
@@ -924,7 +924,7 @@ u.push(new A.ay(n.a,!0,A.c((l==null?m:l)+" \xb7 "+n.e,i,i,i,i,i,i,i,i,i),C.H,i,o
 v.push(A.c("Dahil hizmetler",i,i,i,i,i,A.t(d).ok.as,i,i,i))
 h=A.a([],t)
 for(x=j.ax,s=0;s<5;++s){k=D.aYX[s]
-h.push(A.fl(i,i,A.c(k,i,i,i,i,i,i,i,i,i),new B.cxU(j,k),x.l(0,k),i))}v.push(A.ah(C.x,h,C.z,i,0,6))
+h.push(A.fm(i,i,A.c(k,i,i,i,i,i,i,i,i,i),new B.cxU(j,k),x.l(0,k),i))}v.push(A.ah(C.x,h,C.z,i,0,6))
 v.push(C.w)
 h=A.h(d).e
 h===$&&A.b()
@@ -1042,9 +1042,9 @@ w===$&&A.b()
 w=A.f(w,"logistics.yukVeArac",t)
 v=A.h(d).e
 v===$&&A.b()
-v=A.a([D.cyb,new B.Pg(new B.cGi(u),t),H.dAy(r,"Y\xfck\xfc yay\u0131nla",D.cl6,t,"logistics-post-next","Devam",t,new B.cGj(u),A.a([new H.ub(x,new B.cGk(u),new B.cGl(u)),new H.ub(w,new B.cGm(u,s),new B.cGn(u)),new H.ub(A.f(v,"logistics.tarihVeFiyat",t),new B.cGo(u),new B.cGp(u))],y.A),t)],y.p)
+v=A.a([D.cyc,new B.Ph(new B.cGi(u),t),H.dAy(r,"Y\xfck\xfc yay\u0131nla",D.cl7,t,"logistics-post-next","Devam",t,new B.cGj(u),A.a([new H.ub(x,new B.cGk(u),new B.cGl(u)),new H.ub(w,new B.cGm(u,s),new B.cGn(u)),new H.ub(A.f(v,"logistics.tarihVeFiyat",t),new B.cGo(u),new B.cGp(u))],y.A),t)],y.p)
 r=u.go
-if(r!=null)v.push(new A.bJ(C.b5,r,t,D.c_a))
+if(r!=null)v.push(new A.bJ(C.b5,r,t,D.c_b))
 return A.y(v,C.D,t,C.d,C.e,0,C.h)}}
 B.aOI.prototype={
 p(d){var x,w=null,v=E.lZ(d),u=v.gaMK(),t=A.h(d).e
@@ -1052,11 +1052,11 @@ t===$&&A.b()
 t=A.f(t,"logistics.henuzYukIlaninizYok",w)
 x=A.h(d).e
 x===$&&A.b()
-return A.y(A.a([D.cya,new B.kW(u,new B.cut(this,v),new A.bJ(C.a1,t,A.ac(A.c(A.f(x,"logistics.yukYayinla",w),w,w,w,w,w,w,w,w,w),w,w,w,new B.cuu(this),w,w),D.bZo),"Y\xfckleriniz y\xfckleniyor\u2026",w,y.a)],y.p),C.D,w,C.d,C.e,0,C.h)}}
+return A.y(A.a([D.cyb,new B.kW(u,new B.cut(this,v),new A.bJ(C.a1,t,A.ac(A.c(A.f(x,"logistics.yukYayinla",w),w,w,w,w,w,w,w,w,w),w,w,w,new B.cuu(this),w,w),D.bZp),"Y\xfckleriniz y\xfckleniyor\u2026",w,y.a)],y.p),C.D,w,C.d,C.e,0,C.h)}}
 B.aOJ.prototype={
 p(d){var x=null,w=E.lZ(d),v=w.gaML(),u=A.h(d).e
 u===$&&A.b()
-return A.y(A.a([D.cyd,new B.kW(v,new B.cuy(this,w),new A.bJ(C.a1,A.f(u,"logistics.henuzTeklifinizYokYuk",x),x,new A.d("logistics-myoffers-empty",y.O)),"Y\xfckleniyor\u2026",x,y.R)],y.p),C.D,x,C.d,C.e,0,C.h)}}
+return A.y(A.a([D.cye,new B.kW(v,new B.cuy(this,w),new A.bJ(C.a1,A.f(u,"logistics.henuzTeklifinizYokYuk",x),x,new A.d("logistics-myoffers-empty",y.O)),"Y\xfckleniyor\u2026",x,y.R)],y.p),C.D,x,C.d,C.e,0,C.h)}}
 B.amN.prototype={
 B(){return new B.aXc()}}
 B.aXc.prototype={
@@ -1066,7 +1066,7 @@ q=A.an(new B.o1("Ara\xe7lar\u0131m ve filom",A.f(q,"logistics.plakaYalnizcaSizeV
 x=A.h(d).e
 x===$&&A.b()
 w=y.p
-x=A.ai(A.a([q,A.cG(N.cj,D.c12,A.c(A.f(x,"logistics.aracEkle",s),s,s,s,s,s,s,s,s,s),new B.d76(this,d),s)],w),C.v,s,C.d,C.e,0,s)
+x=A.ai(A.a([q,A.cG(N.cj,D.c13,A.c(A.f(x,"logistics.aracEkle",s),s,s,s,s,s,s,s,s,s),new B.d76(this,d),s)],w),C.v,s,C.d,C.e,0,s)
 q=this.d
 v=y.O
 u=r.gaji()
@@ -1079,7 +1079,7 @@ u===$&&A.b()
 u=A.f(u,"logistics.donusYukuIcinOnce",w)
 x=A.h(d).e
 x===$&&A.b()
-return A.y(A.a([D.cy8,new B.kW(v,new B.d70(this),new A.bJ(C.a1,u,A.ac(A.c(A.f(x,"logistics.aracEkle",w),w,w,w,w,w,w,w,w,w),w,w,w,new B.d71(this),w,w),w),"Y\xfckleniyor\u2026",w,y.L)],y.p),C.D,w,C.d,C.e,0,C.h)}}
+return A.y(A.a([D.cy9,new B.kW(v,new B.d70(this),new A.bJ(C.a1,u,A.ac(A.c(A.f(x,"logistics.aracEkle",w),w,w,w,w,w,w,w,w,w),w,w,w,new B.d71(this),w,w),w),"Y\xfckleniyor\u2026",w,y.L)],y.p),C.D,w,C.d,C.e,0,C.h)}}
 B.amL.prototype={
 B(){return new B.amM(new A.bS(null,y.l))}}
 B.amM.prototype={
@@ -1217,7 +1217,7 @@ A.R(s,!1).W(!0)
 case 1:return A.n(v,w)}})
 return A.o($async$XA,w)},
 p(d){var x,w,v,u,t,s,r,q,p,o,n=this,m=null,l="logistics.ulke",k=A.a([$.apA()],y.V),j=y.p,i=A.a([],j)
-if(n.glx()==null)i.push(new B.Pg(new B.d6N(n),m))
+if(n.glx()==null)i.push(new B.Ph(new B.d6N(n),m))
 x=n.gaCy()
 w=A.h(d).e
 w===$&&A.b()
@@ -1240,7 +1240,7 @@ w.push(new A.ay(o.a,!0,A.c(o.b,m,m,m,m,m,m,m,m,m),C.H,m,p))}i.push(A.bV(x,u,!1,w
 x=n.gack()
 w=A.h(d).e
 w===$&&A.b()
-i.push(A.ew(m,!1,x,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.plaka",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,m,D.clV,m,m,1,m,!1,m,m,m,m,m,m,C.o,C.m6,m,new B.d6R()))
+i.push(A.ew(m,!1,x,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.plaka",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,m,D.clW,m,m,1,m,!1,m,m,m,m,m,m,C.o,C.m6,m,new B.d6R()))
 w=n.gabm()
 x=A.h(d).e
 x===$&&A.b()
@@ -1252,7 +1252,7 @@ i.push(A.ai(A.a([x,C.ay,A.an(A.ew(m,!1,w,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,
 u=n.ga8a()
 w=A.h(d).e
 w===$&&A.b()
-w=A.an(A.ew(m,!1,u,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.kapasiteKg",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,k,D.cpa,C.a5,m,1,m,!1,m,m,m,m,m,m,C.o,C.q,m,new B.d6S()),1)
+w=A.an(A.ew(m,!1,u,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.kapasiteKg",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,k,D.cpb,C.a5,m,1,m,!1,m,m,m,m,m,m,C.o,C.q,m,new B.d6S()),1)
 u=n.gaf4()
 x=A.h(d).e
 x===$&&A.b()
@@ -1268,17 +1268,17 @@ i.push(C.w)
 i.push(A.c("Arac\u0131n bo\u015falaca\u011f\u0131 yer",m,m,m,m,m,A.t(d).ok.as,m,m,m))
 x=A.h(d).e
 x===$&&A.b()
-i.push(new B.C3(A.f(x,l,m),n.gapc(),new B.d6U(n),!1,m,m))
+i.push(new B.C4(A.f(x,l,m),n.gapc(),new B.d6U(n),!1,m,m))
 x=n.ga6O()
 w=A.h(d).e
 w===$&&A.b()
-i.push(A.ew(m,!1,x,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.sehir",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,m,D.cgt,m,m,1,m,!1,m,m,m,m,m,m,C.o,C.q,m,new B.d6V()))
+i.push(A.ew(m,!1,x,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,A.f(w,"logistics.sehir",m),m,!0,!0,!1,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m),m,!1,m,m,m,D.cgu,m,m,1,m,!1,m,m,m,m,m,m,C.o,C.q,m,new B.d6V()))
 i.push(A.cD(G.dS,m,A.c("M\xfcsait: "+B.HQ(n.gWu()),m,m,m,m,m,m,m,m,m),new B.d6W(n,d),m))
 i.push(C.w)
 i.push(A.c("D\xf6nmek istedi\u011fim yer (d\xf6n\xfc\u015f y\xfck\xfc i\xe7in)",m,m,m,m,m,A.t(d).ok.as,m,m,m))
 w=A.h(d).e
 w===$&&A.b()
-i.push(new B.C3(A.f(w,l,m),n.gavH(),new B.d6X(n),!0,m,m))
+i.push(new B.C4(A.f(w,l,m),n.gavH(),new B.d6X(n),!0,m,m))
 w=n.gaaP()
 x=A.h(d).e
 x===$&&A.b()
@@ -1286,30 +1286,30 @@ i.push(A.ew(m,!1,w,A.X(m,m,m,m,m,m,m,m,!0,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,
 i.push(C.w)
 i.push(A.c("Ta\u015f\u0131yabildi\u011fi \xfclkeler",m,m,m,m,m,A.t(d).ok.as,m,m,m))
 x=A.a([],j)
-for(w=D.Ge.gcN(),w=w.gF(w);w.k();){v=w.gt()
+for(w=D.Gf.gcN(),w=w.gF(w);w.k();){v=w.gt()
 u=A.c(v,m,m,m,m,m,m,m,m,m)
-t=D.Ge.h(0,v)
+t=D.Gf.h(0,v)
 if(t==null)t=v
-x.push(A.fl(m,m,u,new B.d6Y(n,v),n.gVG().l(0,v),t))}i.push(A.ah(C.x,x,C.z,m,0,6))
+x.push(A.fm(m,m,u,new B.d6Y(n,v),n.gVG().l(0,v),t))}i.push(A.ah(C.x,x,C.z,m,0,6))
 i.push(C.r)
 i.push(A.c("Uygun y\xfck t\xfcrleri",m,m,m,m,m,A.t(d).ok.as,m,m,m))
 x=A.a([],j)
-for(w=D.xK.gam(),w=w.gF(w);w.k();){v=w.gt()
-x.push(A.fl(m,m,A.c(v.b,m,m,m,m,m,m,m,m,m),new B.d6Q(n,v),n.gVl().l(0,v.a),m))}i.push(A.ah(C.x,x,C.z,m,0,6))
+for(w=D.xL.gam(),w=w.gF(w);w.k();){v=w.gt()
+x.push(A.fm(m,m,A.c(v.b,m,m,m,m,m,m,m,m,m),new B.d6Q(n,v),n.gVl().l(0,v.a),m))}i.push(A.ah(C.x,x,C.z,m,0,6))
 i.push(C.r)
-i.push(D.bkk)
+i.push(D.bkl)
 x=n.dy
 if(x!=null)C.c.A(i,A.a([C.w,new A.bJ(C.b5,x,m,m)],j))
 i.push(C.E)
 j=n.dx?m:n.gblb()
 x=A.h(d).e
 x===$&&A.b()
-i.push(A.au(!1,A.c(A.f(x,"logistics.kaydet",m),m,m,m,m,m,m,m,m,m),C.p,m,m,D.caL,m,m,m,j,m,m))
+i.push(A.au(!1,A.c(A.f(x,"logistics.kaydet",m),m,m,m,m,m,m,m,m,m),C.p,m,m,D.caM,m,m,m,j,m,m))
 return A.mD(m,A.y(i,C.D,m,C.d,C.e,0,C.h),n.d)}}
 B.aUc.prototype={
 p(d){var x=null,w=E.lZ(d).gaMV(),v=A.h(d).e
 v===$&&A.b()
-return A.y(A.a([D.cy9,new B.kW(w,new B.cVU(),new A.bJ(C.a1,A.f(v,"logistics.henuzTasimanizYokKabul",x),x,new A.d("logistics-shipments-empty",y.O)),"Y\xfckleniyor\u2026",x,y.x)],y.p),C.D,x,C.d,C.e,0,C.h)}}
+return A.y(A.a([D.cya,new B.kW(w,new B.cVU(),new A.bJ(C.a1,A.f(v,"logistics.henuzTasimanizYokKabul",x),x,new A.d("logistics-shipments-empty",y.O)),"Y\xfckleniyor\u2026",x,y.x)],y.p),C.D,x,C.d,C.e,0,C.h)}}
 B.aUb.prototype={
 uM(d,e){return this.byf(d,e)},
 byf(d,e){var x=0,w=A.p(y.H),v,u=this,t,s,r,q,p,o,n
@@ -1353,7 +1353,7 @@ B.I1(d,p==null?"Durum g\xfcncellendi: "+A.e(D.nU.h(0,e)):p)
 u.d.$0()
 case 1:return A.n(v,w)}})
 return A.o($async$uM,w)},
-p(d){var x,w,v,u,t,s,r,q,p=null,o=this.c,n=o.b,m=o.e,l=n==="planned"||n==="vehicle_assigned"?D.b1T:C.l,k=m?D.bfL.h(0,n):D.biE.h(0,n)
+p(d){var x,w,v,u,t,s,r,q,p=null,o=this.c,n=o.b,m=o.e,l=n==="planned"||n==="vehicle_assigned"?D.b1U:C.l,k=m?D.bfJ.h(0,n):D.biD.h(0,n)
 if(k==null)k=C.l
 k=A.Y(k,y.N)
 C.c.A(k,l)
@@ -1386,8 +1386,8 @@ t=A.eE(A.c(t==null?r:t,p,p,p,p,p,p,p,p,p),new A.d(q,w),new B.cVS(this,d,r))}n.pu
 k===$&&A.b()
 n.push(A.ac(A.c(A.f(k,"logistics.gecmis",p),p,p,p,p,p,p,p,p,p),p,p,p,new B.cVT(d,o),p,p))
 m.push(A.ah(C.x,n,C.z,p,8,8))
-return new B.tm(A.y(m,C.n,p,C.d,C.e,0,C.h),new A.d("shipment-"+x,w),p)}}
-B.Oi.prototype={
+return new B.tn(A.y(m,C.n,p,C.d,C.e,0,C.h),new A.d("shipment-"+x,w),p)}}
+B.Oj.prototype={
 B(){return new B.aI6(new A.M(C.y,$.D()))}}
 B.aI6.prototype={
 n(){var x=this.e
@@ -1397,7 +1397,7 @@ this.T()},
 p(d){var x,w,v,u,t,s,r,q,p,o=this,n=null,m=A.h(d).e
 m===$&&A.b()
 m=A.c(A.f(m,"logistics.aracVeSurucuAta",n),n,n,n,n,n,n,n,n,n)
-if(J.cc(o.a.c))x=D.bV_
+if(J.cc(o.a.c))x=D.bV0
 else{x=o.d
 w=A.h(d).e
 w===$&&A.b()
@@ -1419,20 +1419,20 @@ v=o.d==null?n:new B.bRN(o,d)
 u=A.h(d).e
 u===$&&A.b()
 return A.bh(A.a([w,A.au(!1,A.c(A.f(u,"logistics.ata",n),n,n,n,n,n,n,n,n,n),C.p,n,n,n,n,n,n,v,n,n)],y.p),x,n,n,m)}}
-B.P8.prototype={
+B.P9.prototype={
 B(){return new B.aP_(new A.M(C.y,$.D()))}}
 B.aP_.prototype={
 n(){var x=this.d
 x.J$=$.D()
 x.H$=0
 this.T()},
-p(d){var x=this,w=null,v=x.a,u=A.c(v.c,w,w,w,w,w,w,w,w,w),t=x.d,s=A.Z(w,C.l,!1,w,!0,C.k,w,A.a_(),t,w,w,w,w,w,2,A.X(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,v.d?"A\xe7\u0131klama (zorunlu)":"A\xe7\u0131klama (iste\u011fe ba\u011fl\u0131)",w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.m,!0,w,w,!0,w,!1,w,C.u,w,w,w,D.caQ,w,w,w,500,w,3,w,w,!1,"\u2022",w,new B.cwC(x),w,w,w,!1,w,w,!1,w,!0,w,C.t,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.o,w,C.q,w,w,w,w),r=A.h(d).e
+p(d){var x=this,w=null,v=x.a,u=A.c(v.c,w,w,w,w,w,w,w,w,w),t=x.d,s=A.Z(w,C.l,!1,w,!0,C.k,w,A.a_(),t,w,w,w,w,w,2,A.X(w,w,w,w,w,w,w,w,!0,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w,v.d?"A\xe7\u0131klama (zorunlu)":"A\xe7\u0131klama (iste\u011fe ba\u011fl\u0131)",w,!0,!0,!1,w,w,w,w,w,w,w,w,w,w,w,w,w,w,w),C.m,!0,w,w,!0,w,!1,w,C.u,w,w,w,D.caR,w,w,w,500,w,3,w,w,!1,"\u2022",w,new B.cwC(x),w,w,w,!1,w,w,!1,w,!0,w,C.t,w,w,w,w,w,w,w,w,w,w,w,w,!0,C.o,w,C.q,w,w,w,w),r=A.h(d).e
 r===$&&A.b()
 r=A.ac(A.c(A.f(r,"logistics.vazgec",w),w,w,w,w,w,w,w,w,w),w,w,w,new B.cwD(d),w,w)
 v=x.a.d&&C.b.u(t.a.a).length===0?w:new B.cwv(x,d)
 t=A.h(d).e
 t===$&&A.b()
-return A.bh(A.a([r,A.au(!1,A.c(A.f(t,"logistics.kaydet",w),w,w,w,w,w,w,w,w,w),C.p,w,w,D.c9I,w,w,w,v,w,w)],y.p),s,w,w,u)}}
+return A.bh(A.a([r,A.au(!1,A.c(A.f(t,"logistics.kaydet",w),w,w,w,w,w,w,w,w,w),C.p,w,w,D.c9J,w,w,w,v,w,w)],y.p),s,w,w,u)}}
 B.aoe.prototype={
 a_(){var x,w,v=this
 v.ab()
@@ -1452,10 +1452,10 @@ B.bfA.prototype={
 akH(){var x=this,w=x.e
 w=w==null?null:C.b.a9(w.d_(),0,10)
 return A.v(["p_origin_country",x.a,"p_origin_city",x.b,"p_dest_country",x.c,"p_dest_city",x.d,"p_date",w,"p_vehicle_type",x.f,"p_cargo_type",x.r,"p_max_weight",x.w,"p_min_price",null,"p_max_price",null],y.N,y.z)}}
-var z=a.updateTypes(["~(mJ)","~([mJ?])","B(oJ)","~(oJ)","~()","~(cb<oJ>)","Pb(u)","j?(j?)","z<~>()","Oi(u)","P8(u)"])
+var z=a.updateTypes(["~(mJ)","~([mJ?])","B(oJ)","~(oJ)","~()","~(cb<oJ>)","Pc(u)","j?(j?)","z<~>()","Oj(u)","P9(u)"])
 B.dap.prototype={
 $1(d){var x,w=d.a
-if(!(w==="*"||D.bFH.l(0,w)))return
+if(!(w==="*"||D.bFI.l(0,w)))return
 w=this.a
 x=w.aP$
 if(x!=null)x.a2()
@@ -1467,7 +1467,7 @@ if(x.c!=null)x.awB()},
 $S:0}
 B.bfV.prototype={
 $1(d){var x=this.a
-return new B.A9(B.eeB(x),x,this.b,null)},
+return new B.A9(B.eeD(x),x,this.b,null)},
 $S:357}
 B.cqm.prototype={
 $1(d){return C.c.l(d.ga4U(),this.a)},
@@ -1489,7 +1489,7 @@ $S:z+3}
 B.cqn.prototype={
 $0(){var x=this.a,w=this.b
 x.d=w
-if(!C.c.l(w.ga4U(),x.gOx()))x.e=D.xs},
+if(!C.c.l(w.ga4U(),x.gOx()))x.e=D.xt},
 $S:0}
 B.cqo.prototype={
 $0(){return this.a.Ex(D.rm)},
@@ -1498,7 +1498,7 @@ B.cqp.prototype={
 $0(){return this.a.Ex(D.rm)},
 $S:0}
 B.cqq.prototype={
-$0(){return this.a.Ex(D.G7)},
+$0(){return this.a.Ex(D.G8)},
 $S:0}
 B.cqr.prototype={
 $0(){return this.a.Ex(D.rm)},
@@ -1518,7 +1518,7 @@ return w?u.e:u.d.$3(d,x,v.gawA())}w=B.yx(s)
 w.toString
 v=A.h(d).e
 v===$&&A.b()
-return new A.bJ(C.b5,w,A.ac(A.c(A.f(v,"logistics.tekrarDene",t),t,t,t,t,t,t,t,t,t),t,t,t,this.a.gawA(),t,t),D.c84)},
+return new A.bJ(C.b5,w,A.ac(A.c(A.f(v,"logistics.tekrarDene",t),t,t,t,t,t,t,t,t,t),t,t,t,this.a.gawA(),t,t),D.c85)},
 $S(){return this.a.$ti.i("k(u,aQ<T<q<1>>>)")}}
 B.cBB.prototype={
 $1(d){var x=this.a
@@ -1564,7 +1564,7 @@ n=o.p3
 o=n==null?o.k2:n
 n=new A.bZ(16,16)
 m=new A.bZ(16,16)
-x.push(new A.aB(i,l,new A.Tl(A.dI(!1,new A.dQ(m,m,m,m),!0,new A.G(C.K,A.ai(A.a([A.aI(p.d,l,l,l,28),C.td,new A.ec(1,C.aT,A.y(A.a([A.c(q.b,l,l,l,l,l,A.t(d).ok.w,l,l,l),C.J,A.c(q.c,l,l,l,l,l,l,l,l,l)],k),C.n,l,C.d,C.e,0,C.h),l),C.d3],k),C.v,l,C.d,C.e,0,l),l),l,!0,l,l,l,l,new A.d("logistics-overview-"+p.b,u),l,l,l,l,l,l,new B.cAZ(r,t),l,l,l,l,l,l,l),C.b7,!1,0,o,l,l,l,l,!0,C.p,C.a4,new A.dQ(n,n,n,n),l),l))}return A.ah(C.x,x,C.z,l,12,12)},
+x.push(new A.aB(i,l,new A.Tm(A.dI(!1,new A.dQ(m,m,m,m),!0,new A.G(C.K,A.ai(A.a([A.aI(p.d,l,l,l,28),C.te,new A.ec(1,C.aT,A.y(A.a([A.c(q.b,l,l,l,l,l,A.t(d).ok.w,l,l,l),C.J,A.c(q.c,l,l,l,l,l,l,l,l,l)],k),C.n,l,C.d,C.e,0,C.h),l),C.d3],k),C.v,l,C.d,C.e,0,l),l),l,!0,l,l,l,l,new A.d("logistics-overview-"+p.b,u),l,l,l,l,l,l,new B.cAZ(r,t),l,l,l,l,l,l,l),C.b7,!1,0,o,l,l,l,l,!0,C.p,C.a4,new A.dQ(n,n,n,n),l),l))}return A.ah(C.x,x,C.z,l,12,12)},
 $S:136}
 B.cAZ.prototype={
 $0(){return this.b.d.$1(this.a.a)},
@@ -1658,7 +1658,7 @@ B.cSx.prototype={
 $0(){var x=0,w=A.p(y.H),v=this
 var $async$$0=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:x=2
-return A.i(B.dNe(v.b,v.c),$async$$0)
+return A.i(B.dNg(v.b,v.c),$async$$0)
 case 2:if(e===!0)v.a.a.bOa()
 return A.n(null,w)}})
 return A.o($async$$0,w)},
@@ -1667,7 +1667,7 @@ B.cSy.prototype={
 $0(){return this.a.NQ(!0)},
 $S:0}
 B.doL.prototype={
-$1(d){return new B.Pb(this.a,null)},
+$1(d){return new B.Pc(this.a,null)},
 $S:z+6}
 B.cxZ.prototype={
 $1(d){var x=this.a
@@ -1793,7 +1793,7 @@ x=n.f
 w=A.h(d).e
 w===$&&A.b()
 v=n.gbst()
-w=A.ew(o,!1,n.w,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(w,"logistics.yuklemeSehri",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,D.cq1,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,v)
+w=A.ew(o,!1,n.w,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(w,"logistics.yuklemeSehri",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,D.cq2,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,v)
 u=A.h(d).e
 u===$&&A.b()
 u=A.ew(o,!1,n.x,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(u,"logistics.yuklemeIlcesiIstegeBagli",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,o,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,o)
@@ -1806,13 +1806,13 @@ s=A.f(s,"logistics.bosaltmaUlkesi",o)
 r=n.r
 q=A.h(d).e
 q===$&&A.b()
-v=A.ew(o,!1,n.z,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(q,"logistics.bosaltmaSehri",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,D.ccj,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,v)
+v=A.ew(o,!1,n.z,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(q,"logistics.bosaltmaSehri",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,D.cck,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,v)
 q=A.h(d).e
 q===$&&A.b()
 q=A.ew(o,!1,n.Q,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(q,"logistics.bosaltmaIlcesiIstegeBagli",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,o,o,o,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,o)
 p=A.h(d).e
 p===$&&A.b()
-return A.mD(o,A.y(A.a([new B.C3(l,x,new B.cG8(n),!1,o,o),w,u,t,C.r,new B.C3(s,r,new B.cG9(n),!1,D.caq,o),v,q,A.ew(o,!1,n.as,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(p,"logistics.bosaltmaAdresiGizli",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,o,o,300,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,o)],y.p),C.v,o,C.d,C.e,0,C.h),m)},
+return A.mD(o,A.y(A.a([new B.C4(l,x,new B.cG8(n),!1,o,o),w,u,t,C.r,new B.C4(s,r,new B.cG9(n),!1,D.car,o),v,q,A.ew(o,!1,n.as,A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.f(p,"logistics.bosaltmaAdresiGizli",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o),o,!1,o,o,o,o,o,300,1,o,!1,o,o,o,o,o,o,C.o,C.q,o,o)],y.p),C.v,o,C.d,C.e,0,C.h),m)},
 $S:286}
 B.cG8.prototype={
 $1(d){var x=this.a
@@ -1840,12 +1840,12 @@ $1(d){var x,w,v,u,t,s,r=null,q=this.a,p=q.d[1],o=q.at,n=A.h(d).e
 n===$&&A.b()
 n=A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(n,"logistics.yukTuru",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r)
 x=A.a([],y.I)
-for(w=D.xK.gam(),w=w.gF(w),v=y.r;w.k();){u=w.gt()
+for(w=D.xL.gam(),w=w.gF(w),v=y.r;w.k();){u=w.gt()
 x.push(new A.ay(u.a,!0,A.c(u.b,r,r,r,r,r,r,r,r,r),C.H,r,v))}o=A.bV(n,o,!0,x,r,new B.cGd(q),y.N)
 n=this.b
 x=A.h(d).e
 x===$&&A.b()
-x=A.ew(r,!1,q.ay,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"logistics.agirlikKg",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),r,!1,r,r,n,D.csK,C.a5,r,1,r,!1,r,r,r,r,r,r,C.o,C.q,r,new B.cGe())
+x=A.ew(r,!1,q.ay,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"logistics.agirlikKg",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),r,!1,r,r,n,D.csL,C.a5,r,1,r,!1,r,r,r,r,r,r,C.o,C.q,r,new B.cGe())
 w=A.h(d).e
 w===$&&A.b()
 w=A.a([o,x,A.ew(r,!1,q.ch,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"logistics.hacimM3IstegeBagli",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),r,!1,r,r,r,r,C.c2,r,1,r,!1,r,r,r,r,r,r,C.o,C.q,r,r)],y.p)
@@ -1902,7 +1902,7 @@ $0(){return this.a.a_9(2)},
 $S:95}
 B.cGo.prototype={
 $1(d){var x,w,v,u,t,s,r,q,p,o,n=null,m=this.a,l=m.d[2],k=m.db
-k=A.cD(G.dS,D.c8x,A.c(k==null?"Y\xfckleme tarihi":"Y\xfckleme: "+B.HQ(k),n,n,n,n,n,n,n,n,n),new B.cG5(m),n)
+k=A.cD(G.dS,D.c8y,A.c(k==null?"Y\xfckleme tarihi":"Y\xfckleme: "+B.HQ(k),n,n,n,n,n,n,n,n,n),new B.cG5(m),n)
 x=m.db==null?n:new B.cG6(m)
 w=m.dx
 x=A.cD(D.aGD,n,A.c(w==null?"Son y\xfckleme g\xfcn\xfc (ops.)":"En ge\xe7: "+B.HQ(w),n,n,n,n,n,n,n,n,n),x,n)
@@ -1996,14 +1996,14 @@ x.toString
 return this.a.fx=x},
 $S:0}
 B.cuu.prototype={
-$0(){return this.a.c.$1(D.G6)},
+$0(){return this.a.c.$1(D.G7)},
 $S:0}
 B.cut.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=null,j=y.p,i=A.a([],j)
 for(x=J.O(e),w=y.O,v=this.b,u=y.f,t=this.a;x.k();){s=x.gt()
 r=s.a
 q=s.fy
-p=D.bgv.h(0,q)
+p=D.bgt.h(0,q)
 if(p==null)p=q
 if(p==null)p=""
 q=q==="open"
@@ -2020,13 +2020,13 @@ l=(l==null?$.aO():l).e
 l===$&&A.b()
 C.c.A(o,A.a([n,m,A.ac(A.c(A.f(l,"logistics.iptalEt",k),k,k,k,k,k,k,k,k,k),k,k,k,new B.cur(d,v,s,f),k,k)],j))}if(s.k1!=null){n=s.k2
 m=D.nU.h(0,n)
-o.push(A.cD(D.aHX,k,A.c("Ta\u015f\u0131ma: "+A.e(m==null?n:m),k,k,k,k,k,k,k,k,k),new B.cus(t),k))}i.push(new B.tm(A.y(A.a([new B.i9(p,k,q,k),C.r,new B.Yg(s,!0,k),C.ah,new A.de(C.x,8,8,C.z,o,k)],j),C.n,k,C.d,C.e,0,C.h),new A.d("myload-"+r,w),k))}return A.y(i,C.v,k,C.d,C.e,0,C.h)},
+o.push(A.cD(D.aHX,k,A.c("Ta\u015f\u0131ma: "+A.e(m==null?n:m),k,k,k,k,k,k,k,k,k),new B.cus(t),k))}i.push(new B.tn(A.y(A.a([new B.i9(p,k,q,k),C.r,new B.Yg(s,!0,k),C.ah,new A.de(C.x,8,8,C.z,o,k)],j),C.n,k,C.d,C.e,0,C.h),new A.d("myload-"+r,w),k))}return A.y(i,C.v,k,C.d,C.e,0,C.h)},
 $S:529}
 B.cup.prototype={
-$0(){return B.e99(this.b,this.c,this.a.d)},
+$0(){return B.e9b(this.b,this.c,this.a.d)},
 $S:0}
 B.cuq.prototype={
-$0(){return B.e98(this.a,this.b)},
+$0(){return B.e9a(this.a,this.b)},
 $S:0}
 B.cur.prototype={
 $0(){var x=0,w=A.p(y.H),v,u=this,t,s,r
@@ -2054,7 +2054,7 @@ t===$&&A.b()
 t=A.ac(A.c(A.f(t,"logistics.vazgec",x),x,x,x,x,x,x,x,x,x),x,x,x,new B.dbD(d),x,x)
 u=A.h(u).e
 u===$&&A.b()
-return A.bh(A.a([t,A.au(!1,A.c(A.f(u,"logistics.onayla",x),x,x,x,x,x,x,x,x,x),C.p,x,x,D.chp,x,x,x,new B.dbE(d),x,x)],y.p),v,x,x,w)},
+return A.bh(A.a([t,A.au(!1,A.c(A.f(u,"logistics.onayla",x),x,x,x,x,x,x,x,x,x),C.p,x,x,D.chq,x,x,x,new B.dbE(d),x,x)],y.p),v,x,x,w)},
 $S:12}
 B.dbD.prototype={
 $0(){A.R(this.a,!1).W(!1)
@@ -2066,7 +2066,7 @@ return null},
 $S:0}
 B.ddx.prototype={
 $1(d){var x=null,w=this.a,v=this.b
-return A.a5z(A.bz(A.a([new B.o1("Uygun ta\u015f\u0131y\u0131c\u0131lar",v.ga4S()+". S\u0131ralama, sa\u011flanan \xf6l\xe7\xfct say\u0131s\u0131na g\xf6redir; puan ya da g\xfcven skoru \xfcretilmez. Ta\u015f\u0131y\u0131c\u0131lar kendi ara\xe7lar\u0131yla bu y\xfck\xfc g\xf6r\xfcp teklif verebilir.",!1,x),new B.kW(new B.ddv(w,v),new B.ddw(),D.bkm,"Ta\u015f\u0131y\u0131c\u0131lar e\u015fle\u015ftiriliyor\u2026",x,y.U)],y.p),x,x,x,x,x,!0),w)},
+return A.a5z(A.bz(A.a([new B.o1("Uygun ta\u015f\u0131y\u0131c\u0131lar",v.ga4S()+". S\u0131ralama, sa\u011flanan \xf6l\xe7\xfct say\u0131s\u0131na g\xf6redir; puan ya da g\xfcven skoru \xfcretilmez. Ta\u015f\u0131y\u0131c\u0131lar kendi ara\xe7lar\u0131yla bu y\xfck\xfc g\xf6r\xfcp teklif verebilir.",!1,x),new B.kW(new B.ddv(w,v),new B.ddw(),D.bkn,"Ta\u015f\u0131y\u0131c\u0131lar e\u015fle\u015ftiriliyor\u2026",x,y.U)],y.p),x,x,x,x,x,!0),w)},
 $S:150}
 B.ddv.prototype={
 $0(){return this.a.aMs(this.b.a)},
@@ -2092,7 +2092,7 @@ q=A.a([],m)
 for(t=v.x,r=t.length,o=0;o<t.length;t.length===r||(0,A.x)(t),++o)q.push(new B.i9(t[o],C.e6,!1,n))
 v=v.y
 v=v===0?"Platformda tamamlanm\u0131\u015f ta\u015f\u0131mas\u0131 hen\xfcz yok.":"Platformda "+v+" tamamlanm\u0131\u015f ta\u015f\u0131ma."
-l.push(new B.tm(A.y(A.a([s,C.J,p,C.r,new A.de(C.x,6,6,C.z,q,n),C.a_,A.c(v,n,n,n,n,n,A.t(d).ok.Q,n,n,n)],m),C.n,n,C.d,C.e,0,C.h),new A.d("match-"+u,w),n))}return A.y(l,C.v,n,C.d,C.e,0,C.h)},
+l.push(new B.tn(A.y(A.a([s,C.J,p,C.r,new A.de(C.x,6,6,C.z,q,n),C.a_,A.c(v,n,n,n,n,n,A.t(d).ok.Q,n,n,n)],m),C.n,n,C.d,C.e,0,C.h),new A.d("match-"+u,w),n))}return A.y(l,C.v,n,C.d,C.e,0,C.h)},
 $S:1630}
 B.ddD.prototype={
 $1(d){var x=this,w=null,v=x.a,u=x.b,t=u.ga4S(),s=A.h(x.c).e
@@ -2138,7 +2138,7 @@ p=d.C(u)
 p=p==null?k:p.f
 p=(p==null?$.aO():p).e
 p===$&&A.b()
-C.c.A(m,A.a([C.r,new A.de(C.x,8,0,C.z,A.a([q,A.cF(!1,A.c(A.f(p,"logistics.reddet",k),k,k,k,k,k,k,k,k,k),k,k,k,k,k,k,k,new B.ddA(v,s,d,f),k,k)],j),k)],j))}i.push(new B.tm(A.y(m,C.n,k,C.d,C.e,0,C.h),new A.d("offer-"+r,w),k))}return A.y(i,C.v,k,C.d,C.e,0,C.h)},
+C.c.A(m,A.a([C.r,new A.de(C.x,8,0,C.z,A.a([q,A.cF(!1,A.c(A.f(p,"logistics.reddet",k),k,k,k,k,k,k,k,k,k),k,k,k,k,k,k,k,new B.ddA(v,s,d,f),k,k)],j),k)],j))}i.push(new B.tn(A.y(m,C.n,k,C.d,C.e,0,C.h),new A.d("offer-"+r,w),k))}return A.y(i,C.v,k,C.d,C.e,0,C.h)},
 $S:531}
 B.ddz.prototype={
 $0(){var x=0,w=A.p(y.H),v,u=this,t,s,r,q
@@ -2205,7 +2205,7 @@ m.push(A.ac(A.c(A.f(q,"logistics.geriCek",i),i,i,i,i,i,i,i,i,i),i,i,i,new B.cuw(
 s=s==null?i:s.f
 s=(s==null?$.aO():s).e
 s===$&&A.b()
-m.push(A.ac(A.c(A.f(s,"logistics.tasimayaGit",i),i,i,i,i,i,i,i,i,i),i,i,i,new B.cux(t),i,i))}g.push(new B.tm(A.y(A.a([o,C.J,j,new A.de(C.x,8,0,C.z,m,i)],h),C.n,i,C.d,C.e,0,C.h),new A.d("myoffer-"+r,w),i))}return A.y(g,C.v,i,C.d,C.e,0,C.h)},
+m.push(A.ac(A.c(A.f(s,"logistics.tasimayaGit",i),i,i,i,i,i,i,i,i,i),i,i,i,new B.cux(t),i,i))}g.push(new B.tn(A.y(A.a([o,C.J,j,new A.de(C.x,8,0,C.z,m,i)],h),C.n,i,C.d,C.e,0,C.h),new A.d("myoffer-"+r,w),i))}return A.y(g,C.v,i,C.d,C.e,0,C.h)},
 $S:531}
 B.cuv.prototype={
 $0(){var x=0,w=A.p(y.H),v,u=this,t,s,r
@@ -2242,7 +2242,7 @@ B.d76.prototype={
 $0(){var x=0,w=A.p(y.H),v=this,u
 var $async$$0=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:x=2
-return A.i(B.dKb(v.b,null),$async$$0)
+return A.i(B.dKc(v.b,null),$async$$0)
 case 2:if(e===!0){u=v.a
 u.j(new B.d75(u))}return A.n(null,w)}})
 return A.o($async$$0,w)},
@@ -2289,7 +2289,7 @@ k.push(new B.i9("Bo\u015falaca\u011f\u0131 yer: "+m+" ("+l+"), "+(C.b.O(C.f.m(A.
 m=p.ch
 l=m!=null
 if(l){j=p.CW
-k.push(new B.i9("D\xf6n\xfc\u015f: "+(j==null?"":j)+" ("+m+")",C.ED,!1,i))}m=p.as
+k.push(new B.i9("D\xf6n\xfc\u015f: "+(j==null?"":j)+" ("+m+")",C.EE,!1,i))}m=p.as
 if(m.length!==0)k.push(new B.i9("\xdclkeler: "+C.c.M(m,", "),i,!1,i))
 m=p.cx
 if(m>0)k.push(new B.i9(""+m+" etkin ta\u015f\u0131ma",i,!1,i))
@@ -2307,7 +2307,7 @@ l=l==null?i:l.f
 l=(l==null?$.aO():l).e
 l===$&&A.b()
 m.push(A.ac(A.c(A.f(l,"logistics.duzenle",i),i,i,i,i,i,i,i,i,i),i,i,i,new B.d74(d,p,f),i,i))
-q.push(new B.tm(A.y(A.a([n,C.a_,new A.de(C.x,6,6,C.z,k,i),C.r,new A.de(C.x,8,8,C.z,m,i)],x),C.n,i,C.d,C.e,0,C.h),new A.d("vehicle-"+o,t),i))}C.c.A(w,q)}return A.y(w,C.D,i,C.d,C.e,0,C.h)},
+q.push(new B.tn(A.y(A.a([n,C.a_,new A.de(C.x,6,6,C.z,k,i),C.r,new A.de(C.x,8,8,C.z,m,i)],x),C.n,i,C.d,C.e,0,C.h),new A.d("vehicle-"+o,t),i))}C.c.A(w,q)}return A.y(w,C.D,i,C.d,C.e,0,C.h)},
 $S:1632}
 B.d72.prototype={
 $0(){return B.dvY(this.b,this.c,!1,this.a.a.c)},
@@ -2319,13 +2319,13 @@ B.d74.prototype={
 $0(){var x=0,w=A.p(y.H),v=this
 var $async$$0=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:x=2
-return A.i(B.dKb(v.a,v.b),$async$$0)
+return A.i(B.dKc(v.a,v.b),$async$$0)
 case 2:if(e===!0)v.c.$0()
 return A.n(null,w)}})
 return A.o($async$$0,w)},
 $S:1}
 B.d71.prototype={
-$0(){return this.a.d.$1(D.xt)},
+$0(){return this.a.d.$1(D.xu)},
 $S:0}
 B.d70.prototype={
 $3(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m=null,l=A.a([],y.B)
@@ -2350,10 +2350,10 @@ o=d.C(s)
 o=o==null?m:o.f
 o=(o==null?$.aO():o).e
 o===$&&A.b()
-w.push(new B.tm(A.y(A.a([p,n,C.r,A.eE(A.c(A.f(o,"logistics.donusYukleriniGoster",m),m,m,m,m,m,m,m,m,m),new A.d("return-loads-"+q.a,u),new B.d7_(t,d,q))],x),C.n,m,C.d,C.e,0,C.h),m,m))}return A.y(w,C.v,m,C.d,C.e,0,C.h)},
+w.push(new B.tn(A.y(A.a([p,n,C.r,A.eE(A.c(A.f(o,"logistics.donusYukleriniGoster",m),m,m,m,m,m,m,m,m,m),new A.d("return-loads-"+q.a,u),new B.d7_(t,d,q))],x),C.n,m,C.d,C.e,0,C.h),m,m))}return A.y(w,C.v,m,C.d,C.e,0,C.h)},
 $S:1633}
 B.d6Z.prototype={
-$0(){return this.a.d.$1(D.xt)},
+$0(){return this.a.d.$1(D.xu)},
 $S:0}
 B.d7_.prototype={
 $0(){return B.dvY(this.b,this.c,!0,this.a.e)},
@@ -2375,14 +2375,14 @@ q=d.C(v)
 q=q==null?n:q.f
 q=(q==null?$.aO():q).e
 q===$&&A.b()
-l.push(new B.tm(A.y(A.a([new B.Yg(t,!1,n),C.r,new A.de(C.x,6,6,C.z,r,n),C.r,A.uu(I.qL,n,A.c(A.f(q,"logistics.teklifVer",n),n,n,n,n,n,n,n,n,n),new B.deP(d,t,w))],m),C.n,n,C.d,C.e,0,C.h),new A.d("vload-"+s,u),n))}return A.y(l,C.v,n,C.d,C.e,0,C.h)},
+l.push(new B.tn(A.y(A.a([new B.Yg(t,!1,n),C.r,new A.de(C.x,6,6,C.z,r,n),C.r,A.uu(I.qL,n,A.c(A.f(q,"logistics.teklifVer",n),n,n,n,n,n,n,n,n,n),new B.deP(d,t,w))],m),C.n,n,C.d,C.e,0,C.h),new A.d("vload-"+s,u),n))}return A.y(l,C.v,n,C.d,C.e,0,C.h)},
 $S:529}
 B.deP.prototype={
 $0(){var x=0,w=A.p(y.H),v=this,u
 var $async$$0=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:u=v.a
 x=2
-return A.i(B.dNe(u,v.b),$async$$0)
+return A.i(B.dNg(u,v.b),$async$$0)
 case 2:if(e===!0&&u.e!=null){A.R(u,!1).da()
 v.c.$0()}return A.n(null,w)}})
 return A.o($async$$0,w)},
@@ -2493,12 +2493,12 @@ for(x=J.O(e);x.k();)w.push(new B.aUb(x.gt(),f,null))
 return A.y(w,C.v,null,C.d,C.e,0,C.h)},
 $S:1634}
 B.cVP.prototype={
-$1(d){return new B.Oi(this.a,null)},
+$1(d){return new B.Oj(this.a,null)},
 $S:z+9}
 B.cVQ.prototype={
 $1(d){var x=this.a,w=D.nU.h(0,x)
 if(w==null)w=x
-return new B.P8(w,x==="cancelled"||x==="failed"||x==="disputed",null)},
+return new B.P9(w,x==="cancelled"||x==="failed"||x==="disputed",null)},
 $S:z+10}
 B.cVR.prototype={
 $0(){return this.a.uM(this.b,this.c)},
@@ -2507,7 +2507,7 @@ B.cVS.prototype={
 $0(){return this.a.uM(this.b,this.c)},
 $S:0}
 B.cVT.prototype={
-$0(){return B.e80(this.a,this.b)},
+$0(){return B.e82(this.a,this.b)},
 $S:0}
 B.dcE.prototype={
 $1(d){var x=null,w=this.a,v=this.b,u=A.h(this.c).e
@@ -2532,7 +2532,7 @@ u=C.b.O(C.f.m(A.cj(u.aF())),2,"0")
 p=w.d?" \xb7 siz":" \xb7 kar\u015f\u0131 taraf"
 w=w.c
 w=w==null?"":"\n"+w
-n.push(new A.bg(O.wf,v,A.c(s+"."+r+"."+A.ae(t)+" "+q+":"+u+p+w,o,o,o,o,o,o,o,o,o),o,o,o,o,o,o,o,o,C.A,!0,o,o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,o))}return A.y(n,C.v,o,C.d,C.e,0,C.h)},
+n.push(new A.bg(O.wg,v,A.c(s+"."+r+"."+A.ae(t)+" "+q+":"+u+p+w,o,o,o,o,o,o,o,o,o),o,o,o,o,o,o,o,o,C.A,!0,o,o,!1,o,o,o,!1,o,o,o,o,o,o,o,o,!0,o,o))}return A.y(n,C.v,o,C.d,C.e,0,C.h)},
 $S:1636}
 B.bRL.prototype={
 $1(d){var x=this.a
@@ -2576,122 +2576,122 @@ v(B.amM.prototype,"gblb","XA",8)})();(function inheritance(){var x=a.mixinHard,w
 w(A.dq,[B.dap,B.bfV,B.cqm,B.cqs,B.cBB,B.cBz,B.cPW,B.cPX,B.cSA,B.cSq,B.cSr,B.cSs,B.cSt,B.doL,B.cxZ,B.cxR,B.cxO,B.cxP,B.cxS,B.cxT,B.cxU,B.cxV,B.cFW,B.cGi,B.cGk,B.cG8,B.cG9,B.cGm,B.cGd,B.cGe,B.cGf,B.cGg,B.cGh,B.cGo,B.cGa,B.cGb,B.cGc,B.cut,B.dbG,B.ddx,B.ddw,B.ddD,B.ddC,B.cuy,B.d77,B.d70,B.deS,B.deR,B.deT,B.d6N,B.d6O,B.d6P,B.d6R,B.d6S,B.d6T,B.d6U,B.d6V,B.d6X,B.d6Y,B.d6Q,B.cVU,B.cVP,B.cVQ,B.dcE,B.dcD,B.bRL,B.cwC])
 w(A.dJ,[B.dao,B.cql,B.cqk,B.cqn,B.cqo,B.cqp,B.cqq,B.cqr,B.cLZ,B.cBA,B.cBy,B.cWg,B.cAZ,B.cSi,B.cSj,B.cSp,B.cSo,B.cSn,B.cSm,B.cSu,B.cSl,B.cSv,B.cSw,B.cSk,B.cSx,B.cSy,B.cxY,B.cxG,B.cxH,B.cxL,B.cxN,B.cxQ,B.cxM,B.cxK,B.cxJ,B.cxI,B.cxW,B.cxX,B.cFU,B.cFV,B.cGj,B.cGl,B.cG4,B.cG3,B.cGn,B.cG2,B.cG1,B.cGp,B.cG5,B.cG0,B.cG6,B.cG_,B.cG7,B.cFZ,B.cFY,B.cFX,B.cuu,B.cup,B.cuq,B.cur,B.cus,B.dbD,B.dbE,B.ddv,B.ddB,B.ddz,B.ddA,B.cuv,B.cuw,B.cux,B.d76,B.d75,B.d72,B.d73,B.d74,B.d71,B.d6Z,B.d7_,B.deQ,B.deP,B.d6D,B.d6E,B.d6M,B.d6L,B.d6K,B.d6J,B.d6W,B.d6I,B.d6H,B.d6G,B.d6F,B.cVR,B.cVS,B.cVT,B.dcC,B.bRK,B.bRM,B.bRN,B.cwr,B.cwD,B.cwv])
 w(A.jS,[B.mJ,B.oJ])
-w(A.C,[B.A9,B.kW,B.Pg,B.akz,B.Pb,B.aiH,B.amN,B.amL,B.Oi,B.P8])
+w(A.C,[B.A9,B.kW,B.Ph,B.akz,B.Pc,B.aiH,B.amN,B.amL,B.Oj,B.P9])
 w(A.F,[B.ah8,B.aoe,B.aPF,B.aTu,B.aP9,B.aiI,B.aXc,B.amM,B.aI6,B.aP_])
 v(B.YS,B.aoe)
 w(A.em,[B.cM_,B.cB3,B.cSz])
-w(A.J,[B.tm,B.o1,B.i9,B.C3,B.Yg,B.aUj,B.C1,B.aT6,B.aPr,B.aOI,B.aOJ,B.aXb,B.aUc,B.aUb])
+w(A.J,[B.tn,B.o1,B.i9,B.C4,B.Yg,B.aUj,B.C2,B.aT6,B.aPr,B.aOI,B.aOJ,B.aXb,B.aUc,B.aUb])
 v(B.bfA,A.U)
 x(B.aoe,A.ff)})()
-A.dD(b.typeUniverse,JSON.parse('{"kW":{"C":[],"k":[]},"Pg":{"C":[],"k":[]},"akz":{"C":[],"k":[]},"Pb":{"C":[],"k":[]},"aiH":{"C":[],"k":[]},"amN":{"C":[],"k":[]},"amL":{"C":[],"k":[]},"Oi":{"C":[],"k":[]},"P8":{"C":[],"k":[]},"A9":{"C":[],"k":[]},"ah8":{"F":["A9"]},"YS":{"F":["kW<1>"]},"tm":{"J":[],"k":[]},"o1":{"J":[],"k":[]},"i9":{"J":[],"k":[]},"aPF":{"F":["Pg"]},"C3":{"J":[],"k":[]},"Yg":{"J":[],"k":[]},"aUj":{"J":[],"k":[]},"C1":{"J":[],"k":[]},"aT6":{"J":[],"k":[]},"aPr":{"J":[],"k":[]},"aTu":{"F":["akz"]},"aP9":{"F":["Pb"]},"aiI":{"F":["aiH"]},"aOI":{"J":[],"k":[]},"aOJ":{"J":[],"k":[]},"aXc":{"F":["amN"]},"aXb":{"J":[],"k":[]},"amM":{"F":["amL"]},"aUc":{"J":[],"k":[]},"aUb":{"J":[],"k":[]},"aI6":{"F":["Oi"]},"aP_":{"F":["P8"]}}'))
+A.dD(b.typeUniverse,JSON.parse('{"kW":{"C":[],"k":[]},"Ph":{"C":[],"k":[]},"akz":{"C":[],"k":[]},"Pc":{"C":[],"k":[]},"aiH":{"C":[],"k":[]},"amN":{"C":[],"k":[]},"amL":{"C":[],"k":[]},"Oj":{"C":[],"k":[]},"P9":{"C":[],"k":[]},"A9":{"C":[],"k":[]},"ah8":{"F":["A9"]},"YS":{"F":["kW<1>"]},"tn":{"J":[],"k":[]},"o1":{"J":[],"k":[]},"i9":{"J":[],"k":[]},"aPF":{"F":["Ph"]},"C4":{"J":[],"k":[]},"Yg":{"J":[],"k":[]},"aUj":{"J":[],"k":[]},"C2":{"J":[],"k":[]},"aT6":{"J":[],"k":[]},"aPr":{"J":[],"k":[]},"aTu":{"F":["akz"]},"aP9":{"F":["Pc"]},"aiI":{"F":["aiH"]},"aOI":{"J":[],"k":[]},"aOJ":{"J":[],"k":[]},"aXc":{"F":["amN"]},"aXb":{"J":[],"k":[]},"amM":{"F":["amL"]},"aUc":{"J":[],"k":[]},"aUb":{"J":[],"k":[]},"aI6":{"F":["Oj"]},"aP_":{"F":["P9"]}}'))
 A.aWX(b.typeUniverse,JSON.parse('{"aoe":1}'))
 var y=(function rtii(){var x=A.V
-return{f:x("fT"),q:x("u0"),W:x("cL<oJ>"),n:x("cL<j>"),w:x("a0<j,j>"),M:x("a0<j,q<j>>"),r:x("ay<j>"),d:x("ay<j?>"),c:x("w<cL<oJ>>"),i:x("w<cL<j>>"),A:x("w<ub>"),I:x("w<ay<j>>"),t:x("w<ay<A>>"),u:x("w<ay<j?>>"),C:x("w<ku<ry>>"),D:x("w<lh>"),v:x("w<mJ>"),b:x("w<+(mJ,j,j)>"),s:x("w<j>"),V:x("w<y6>"),B:x("w<lA>"),p:x("w<k>"),l:x("bS<ry>"),e:x("q<lA>"),K:x("oH"),E:x("oJ"),m:x("i0"),P:x("bN"),X:x("+(j,j)"),N:x("j"),O:x("d<j>"),U:x("kW<ri>"),R:x("kW<rz>"),a:x("kW<oH>"),x:x("kW<t3>"),o:x("kW<t4>"),L:x("kW<lA>"),y:x("B"),z:x("@"),S:x("A"),T:x("j?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{f:x("fT"),q:x("u1"),W:x("cL<oJ>"),n:x("cL<j>"),w:x("a0<j,j>"),M:x("a0<j,q<j>>"),r:x("ay<j>"),d:x("ay<j?>"),c:x("w<cL<oJ>>"),i:x("w<cL<j>>"),A:x("w<ub>"),I:x("w<ay<j>>"),t:x("w<ay<A>>"),u:x("w<ay<j?>>"),C:x("w<ku<rz>>"),D:x("w<lh>"),v:x("w<mJ>"),b:x("w<+(mJ,j,j)>"),s:x("w<j>"),V:x("w<y6>"),B:x("w<lA>"),p:x("w<k>"),l:x("bS<rz>"),e:x("q<lA>"),K:x("oH"),E:x("oJ"),m:x("i0"),P:x("bN"),X:x("+(j,j)"),N:x("j"),O:x("d<j>"),U:x("kW<ri>"),R:x("kW<rA>"),a:x("kW<oH>"),x:x("kW<t4>"),o:x("kW<t5>"),L:x("kW<lA>"),y:x("B"),z:x("@"),S:x("A"),T:x("j?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.aq2=new A.aT(0,980,0,1/0)
 D.azm=new A.aq(0,4,0,8)
 D.Qy=new A.S(984667,"MaterialIcons",!1)
 D.aDz=new A.S(61349,"MaterialIcons",!1)
 D.aGD=new A.aH(D.aDz,null,null,null,null)
-D.aHo=new A.aH(C.Eo,null,null,null,null)
-D.aHX=new A.aH(C.wc,null,null,null,null)
-D.xs=new B.mJ("Genel bak\u0131\u015f",C.qt,0,"overview")
+D.aHo=new A.aH(C.Ep,null,null,null,null)
+D.aHX=new A.aH(C.wd,null,null,null,null)
+D.xt=new B.mJ("Genel bak\u0131\u015f",C.qt,0,"overview")
 D.a2N=new B.mJ("Y\xfck ara",C.fn,1,"search")
-D.a2M=new B.mJ("D\xf6n\xfc\u015f y\xfckleri",C.ED,2,"returnLoads")
-D.xt=new B.mJ("Ara\xe7lar\u0131m ve filom",C.qx,6,"vehicles")
+D.a2M=new B.mJ("D\xf6n\xfc\u015f y\xfckleri",C.EE,2,"returnLoads")
+D.xu=new B.mJ("Ara\xe7lar\u0131m ve filom",C.qx,6,"vehicles")
 D.rm=new B.mJ("G\xf6nderdi\u011fim teklifler",C.h2,5,"myOffers")
-D.lH=new B.mJ("Ta\u015f\u0131malar\u0131m",C.wc,7,"shipments")
-D.aON=x([D.xs,D.a2N,D.a2M,D.xt,D.rm,D.lH],y.v)
-D.G6=new B.mJ("Y\xfck yay\u0131nla",C.Pm,3,"post")
-D.G7=new B.mJ("Y\xfcklerim",C.E8,4,"myLoads")
-D.aWU=x([D.xs,D.G6,D.G7,D.lH],y.v)
+D.lH=new B.mJ("Ta\u015f\u0131malar\u0131m",C.wd,7,"shipments")
+D.aON=x([D.xt,D.a2N,D.a2M,D.xu,D.rm,D.lH],y.v)
+D.G7=new B.mJ("Y\xfck yay\u0131nla",C.Pm,3,"post")
+D.G8=new B.mJ("Y\xfcklerim",C.E9,4,"myLoads")
+D.aWU=x([D.xt,D.G7,D.G8,D.lH],y.v)
 D.Vh=x(["TRY","EUR","USD","GBP"],y.s)
 D.aYX=x(["Nakliye sigortas\u0131","Y\xfckleme","Bo\u015faltma","G\xfcmr\xfck i\u015flemleri takibi","Spanzet/ba\u011flama"],y.s)
-D.b1T=x(["cancelled"],y.s)
-D.b3n=x([],A.V("w<oH>"))
+D.b1U=x(["cancelled"],y.s)
+D.b3o=x([],A.V("w<oH>"))
 D.Wo=x([],y.B)
-D.xr=new B.oJ("Y\xfck sahibiyim",0,"shipper")
+D.xs=new B.oJ("Y\xfck sahibiyim",0,"shipper")
 D.a2L=new B.oJ("Ta\u015f\u0131y\u0131c\u0131y\u0131m",1,"carrier")
-D.XX=x([D.xr,D.a2L],A.V("w<oJ>"))
-D.bl_={vehicle_assigned:0,loading:1,picked_up:2,in_transit:3,delayed:4,delivered:5,confirmed:6,completed:7,cancelled:8,disputed:9,failed:10}
-D.a2T=new A.a0(D.bl_,["Ara\xe7 ve s\xfcr\xfcc\xfc ata","Y\xfckleme ba\u015flad\u0131","Y\xfck\xfc teslim ald\u0131m","Yola \xe7\u0131kt\u0131","Gecikme bildir","Teslim ettim","Teslimat\u0131 do\u011frula","\u0130\u015flemi tamamla","Ta\u015f\u0131may\u0131 iptal et","\u0130tiraz a\xe7","Teslimat ba\u015far\u0131s\u0131z"],y.w)
-D.bkM={planned:0,vehicle_assigned:1,loading:2,picked_up:3,in_transit:4,delayed:5,delivered:6,confirmed:7,completed:8,cancelled:9,disputed:10,failed:11}
-D.nU=new A.a0(D.bkM,["Planland\u0131","Ara\xe7 ve s\xfcr\xfcc\xfc belirlendi","Y\xfckleme ba\u015flad\u0131","Y\xfck teslim al\u0131nd\u0131","Yolda","Gecikme bildirildi","Teslim edildi","Teslimat do\u011fruland\u0131","Tamamland\u0131","\u0130ptal edildi","\u0130tiraz a\xe7\u0131ld\u0131","Teslimat ba\u015far\u0131s\u0131z"],y.w)
-D.bpJ={draft:0,sent:1,viewed:2,accepted:3,rejected:4,withdrawn:5,expired:6}
-D.a2Z=new A.a0(D.bpJ,["Taslak","G\xf6nderildi","G\xf6r\xfcnt\xfclendi","Kabul edildi","Reddedildi","Geri \xe7ekildi","S\xfcresi doldu"],y.w)
-D.bkS={TR:0,DE:1,NL:2,FR:3,IT:4,AT:5,BG:6,RO:7,GR:8,PL:9,GB:10,ES:11,BE:12,GE:13,AZ:14,IQ:15,IR:16}
-D.Ge=new A.a0(D.bkS,["T\xfcrkiye","Almanya","Hollanda","Fransa","\u0130talya","Avusturya","Bulgaristan","Romanya","Yunanistan","Polonya","Birle\u015fik Krall\u0131k","\u0130spanya","Bel\xe7ika","G\xfcrcistan","Azerbaycan","Irak","\u0130ran"],y.w)
+D.XX=x([D.xs,D.a2L],A.V("w<oJ>"))
+D.bl0={vehicle_assigned:0,loading:1,picked_up:2,in_transit:3,delayed:4,delivered:5,confirmed:6,completed:7,cancelled:8,disputed:9,failed:10}
+D.a2T=new A.a0(D.bl0,["Ara\xe7 ve s\xfcr\xfcc\xfc ata","Y\xfckleme ba\u015flad\u0131","Y\xfck\xfc teslim ald\u0131m","Yola \xe7\u0131kt\u0131","Gecikme bildir","Teslim ettim","Teslimat\u0131 do\u011frula","\u0130\u015flemi tamamla","Ta\u015f\u0131may\u0131 iptal et","\u0130tiraz a\xe7","Teslimat ba\u015far\u0131s\u0131z"],y.w)
+D.bkN={planned:0,vehicle_assigned:1,loading:2,picked_up:3,in_transit:4,delayed:5,delivered:6,confirmed:7,completed:8,cancelled:9,disputed:10,failed:11}
+D.nU=new A.a0(D.bkN,["Planland\u0131","Ara\xe7 ve s\xfcr\xfcc\xfc belirlendi","Y\xfckleme ba\u015flad\u0131","Y\xfck teslim al\u0131nd\u0131","Yolda","Gecikme bildirildi","Teslim edildi","Teslimat do\u011fruland\u0131","Tamamland\u0131","\u0130ptal edildi","\u0130tiraz a\xe7\u0131ld\u0131","Teslimat ba\u015far\u0131s\u0131z"],y.w)
+D.bpL={draft:0,sent:1,viewed:2,accepted:3,rejected:4,withdrawn:5,expired:6}
+D.a2Z=new A.a0(D.bpL,["Taslak","G\xf6nderildi","G\xf6r\xfcnt\xfclendi","Kabul edildi","Reddedildi","Geri \xe7ekildi","S\xfcresi doldu"],y.w)
+D.bkT={TR:0,DE:1,NL:2,FR:3,IT:4,AT:5,BG:6,RO:7,GR:8,PL:9,GB:10,ES:11,BE:12,GE:13,AZ:14,IQ:15,IR:16}
+D.Gf=new A.a0(D.bkT,["T\xfcrkiye","Almanya","Hollanda","Fransa","\u0130talya","Avusturya","Bulgaristan","Romanya","Yunanistan","Polonya","Birle\u015fik Krall\u0131k","\u0130spanya","Bel\xe7ika","G\xfcrcistan","Azerbaycan","Irak","\u0130ran"],y.w)
 D.bmA={planned:0,vehicle_assigned:1,loading:2,picked_up:3,in_transit:4,delayed:5}
-D.bc7=x(["vehicle_assigned"],y.s)
-D.b5Z=x(["in_transit","delayed","failed"],y.s)
-D.b2m=x(["delivered","delayed","failed"],y.s)
-D.b6_=x(["in_transit","delivered","failed"],y.s)
-D.bfL=new A.a0(D.bmA,[D.bc7,F.Xy,F.XY,D.b5Z,D.b2m,D.b6_],y.M)
+D.bc8=x(["vehicle_assigned"],y.s)
+D.b6_=x(["in_transit","delayed","failed"],y.s)
+D.b2n=x(["delivered","delayed","failed"],y.s)
+D.b60=x(["in_transit","delivered","failed"],y.s)
+D.bfJ=new A.a0(D.bmA,[D.bc8,F.Xy,F.XY,D.b6_,D.b2n,D.b60],y.M)
 D.blE={available:0,busy:1,maintenance:2,inactive:3}
 D.a3n=new A.a0(D.blE,["M\xfcsait","Me\u015fgul","Bak\u0131mda","Pasif"],y.w)
-D.bn2={open:0,assigned:1,in_progress:2,completed:3,cancelled:4}
-D.bgv=new A.a0(D.bn2,["Teklife a\xe7\u0131k","Ta\u015f\u0131y\u0131c\u0131 atand\u0131","Ta\u015f\u0131n\u0131yor","Tamamland\u0131","\u0130ptal edildi"],y.w)
-D.bo8={tenteli:0,kapali_kasa:1,acik_kasa:2,frigorifik:3,lowbed:4,konteyner:5,tanker:6,mega:7}
-D.a3E=new A.a0(D.bo8,["Tenteli","Kapal\u0131 kasa","A\xe7\u0131k kasa","Frigorifik","Lowbed","Konteyner","Tanker","Mega"],y.w)
-D.bnx={genel:0,paletli:1,dokme:2,soguk_zincir:3,tehlikeli:4,agir_proje:5,konteyner:6,canli_hayvan:7,diger:8}
-D.xK=new A.a0(D.bnx,["Genel kargo","Paletli","D\xf6kme","So\u011fuk zincir","Tehlikeli madde (ADR)","A\u011f\u0131r / proje y\xfck\xfc","Konteyner","Canl\u0131 hayvan","Di\u011fer"],y.w)
+D.bn3={open:0,assigned:1,in_progress:2,completed:3,cancelled:4}
+D.bgt=new A.a0(D.bn3,["Teklife a\xe7\u0131k","Ta\u015f\u0131y\u0131c\u0131 atand\u0131","Ta\u015f\u0131n\u0131yor","Tamamland\u0131","\u0130ptal edildi"],y.w)
+D.boa={tenteli:0,kapali_kasa:1,acik_kasa:2,frigorifik:3,lowbed:4,konteyner:5,tanker:6,mega:7}
+D.a3E=new A.a0(D.boa,["Tenteli","Kapal\u0131 kasa","A\xe7\u0131k kasa","Frigorifik","Lowbed","Konteyner","Tanker","Mega"],y.w)
+D.bny={genel:0,paletli:1,dokme:2,soguk_zincir:3,tehlikeli:4,agir_proje:5,konteyner:6,canli_hayvan:7,diger:8}
+D.xL=new A.a0(D.bny,["Genel kargo","Paletli","D\xf6kme","So\u011fuk zincir","Tehlikeli madde (ADR)","A\u011f\u0131r / proje y\xfck\xfc","Konteyner","Canl\u0131 hayvan","Di\u011fer"],y.w)
 D.blA={delivered:0,disputed:1,confirmed:2}
-D.b1Z=x(["confirmed","disputed"],y.s)
-D.b1Y=x(["confirmed"],y.s)
-D.biE=new A.a0(D.blA,[D.b1Z,D.b1Y,F.Fw],y.M)
-D.bkj=new A.bJ(C.hQ,'Bu s\xfcr\xfcmde ta\u015f\u0131y\u0131c\u0131 ve i\u015fletme belgeleri (ruhsat, yetki belgesi, sigorta) do\u011frulanmaz; hi\xe7bir ta\u015f\u0131y\u0131c\u0131 "do\u011frulanm\u0131\u015f" olarak g\xf6sterilmez. G\xfcmr\xfck ve s\u0131n\u0131r \xf6tesi mevzuat kontrol\xfc yap\u0131lmaz. \xd6deme platform \xfczerinden al\u0131nmaz.',null,null)
-D.bkk=new A.bJ(C.vZ,'Ruhsat, yetki belgesi ve sigorta y\xfckleme/do\u011frulama bu s\xfcr\xfcmde yok; belge do\u011frulamas\u0131 yap\u0131lmad\u0131\u011f\u0131 i\xe7in ara\xe7 "do\u011frulanm\u0131\u015f" olarak g\xf6sterilmez.',null,null)
-D.bkm=new A.bJ(C.a1,"\u015eu anda bu y\xfck\xfcn zorunlu \xf6l\xe7\xfctlerini (ara\xe7 tipi, kapasite, \xfclke, tarih) kar\u015f\u0131layan m\xfcsait ara\xe7 yok. \u0130lan\u0131n\u0131z yay\u0131nda kal\u0131r; ta\u015f\u0131y\u0131c\u0131lar aramada g\xf6rebilir.",null,null)
-D.b7K=x(["logistics"],y.s)
-D.auD=new A.RG(D.b7K,null)
-D.bsF=new A.G(C.dz,D.auD,null)
-D.bzX=new A.bD(D.a2M,"D\xf6n\xfc\u015f y\xfckleri","Arac\u0131n bo\u015falaca\u011f\u0131 yerden d\xf6nmek istedi\u011finiz yere giden y\xfckler.")
-D.bA2=new A.bD(D.lH,"Ta\u015f\u0131malar\u0131m","Ara\xe7/s\xfcr\xfcc\xfc atay\u0131n, y\xfckleme ve teslimat ad\u0131mlar\u0131n\u0131 kaydedin.")
-D.bA5=new A.bD(D.rm,"G\xf6nderdi\u011fim teklifler","Taslak, g\xf6nderilen, kabul edilen ve s\xfcresi dolan teklifler.")
-D.bA7=new A.bD(D.G7,"Y\xfcklerim ve gelen teklifler","Uygun ta\u015f\u0131y\u0131c\u0131lar\u0131 gerek\xe7eleriyle g\xf6r\xfcn, teklifleri kar\u015f\u0131la\u015ft\u0131r\u0131n.")
-D.bAe=new A.bD(D.a2N,"Y\xfck ara","\xdclke, \u015fehir, tarih, ara\xe7 ve y\xfck t\xfcr\xfcne g\xf6re filtreleyin.")
-D.bAg=new A.bD(D.lH,"Ta\u015f\u0131malar\u0131m","Y\xfckleme, yol ve teslimat ad\u0131mlar\u0131n\u0131 izleyin; teslimat\u0131 do\u011frulay\u0131n.")
-D.bAi=new A.bD(D.xt,"Ara\xe7lar\u0131m ve filom","Ara\xe7 ekleyin, arac\u0131n\u0131za uygun y\xfckleri g\xf6r\xfcn.")
-D.bAu=new A.bD(D.G6,"Y\xfck yay\u0131nla","G\xfczerg\xe2h, y\xfck ve tarih bilgisini ad\u0131m ad\u0131m girin.")
-D.bCb=new A.e1("/lojistik",null)
-D.bpF={logistics_loads:0,logistics_offers:1,logistics_shipments:2}
-D.bFH=new A.bx(D.bpF,3,A.V("bx<j>"))
-D.bV_=new A.a4('Kay\u0131tl\u0131 arac\u0131n\u0131z yok. \xd6nce "Ara\xe7lar\u0131m" b\xf6l\xfcm\xfcnden ara\xe7 ekleyin.',null,null,null,null,null,null,null,null,null,null)
-D.bZo=new A.d("logistics-myloads-empty",y.O)
-D.c_4=new A.d("offer-days",y.O)
-D.c_a=new A.d("logistics-post-error",y.O)
-D.c12=new A.d("vehicle-add",y.O)
-D.c31=new A.d("logistics-search",y.O)
-D.c84=new A.d("logistics-error",y.O)
-D.c8x=new A.d("post-pickup-from",y.O)
-D.c9I=new A.d("logistics-note-save",y.O)
-D.caq=new A.d("post-dest-country",y.O)
-D.caL=new A.d("vehicle-save",y.O)
-D.caQ=new A.d("logistics-note",y.O)
-D.caR=new A.d("logistics-role",y.O)
-D.ccj=new A.d("post-dest-city",y.O)
-D.cgt=new A.d("vehicle-city",y.O)
-D.chp=new A.d("logistics-confirm",y.O)
-D.cl6=new A.d("logistics-post-stepper",y.O)
-D.clD=new A.d("logistics-sign-in",y.O)
-D.clV=new A.d("vehicle-plate",y.O)
-D.cpa=new A.d("vehicle-capacity",y.O)
-D.cq1=new A.d("post-origin-city",y.O)
-D.cqc=new A.d("logistics-page",y.O)
-D.cqG=new A.d("logistics-party",y.O)
-D.csK=new A.d("post-weight",y.O)
-D.cwj=new B.C1("Ara\xe7 ve filo kayd\u0131, arac\u0131n\u0131za uygun y\xfckler",null)
-D.cwk=new B.C1("Teklif kar\u015f\u0131la\u015ft\u0131rma ve tek ta\u015f\u0131y\u0131c\u0131ya atama",null)
-D.cwl=new B.C1("Y\xfcklemeden teslimata kay\u0131tl\u0131 ta\u015f\u0131ma ad\u0131mlar\u0131",null)
-D.cwm=new B.C1("Yurti\xe7i ve uluslararas\u0131 komple (tam) y\xfck ilan\u0131",null)
-D.cwn=new B.C1("Gerek\xe7esi a\xe7\u0131klanan kural tabanl\u0131 e\u015fle\u015ftirme",null)
-D.cwo=new B.C1("D\xf6n\xfc\u015f y\xfck\xfc arama",null)
-D.cy8=new B.o1("D\xf6n\xfc\u015f y\xfckleri","Arac\u0131n bo\u015falaca\u011f\u0131 yerden (\xfclke) d\xf6nmek istedi\u011finiz yere giden, tarihi ve kapasitesi uygun a\xe7\u0131k y\xfckler.",!0,null)
-D.cy9=new B.o1("Ta\u015f\u0131malar\u0131m","Her ad\u0131m kim taraf\u0131ndan ve ne zaman yap\u0131ld\u0131\u011f\u0131yla kaydedilir.",!0,null)
-D.cya=new B.o1("Y\xfcklerim",null,!0,null)
-D.cyb=new B.o1("Y\xfck yay\u0131nla","A\xe7\u0131k adresler yaln\u0131zca siz ve kabul etti\u011finiz ta\u015f\u0131y\u0131c\u0131 taraf\u0131ndan g\xf6r\xfcl\xfcr; ilan aramas\u0131nda \u015fehir ve il\xe7e g\xf6r\xfcn\xfcr.",!0,null)
-D.cyc=new B.o1("Y\xfck ara","Yaln\u0131zca teklife a\xe7\u0131k y\xfckler. A\xe7\u0131k adres ve ileti\u015fim bilgisi, teklifiniz kabul edilene kadar g\xf6sterilmez.",!0,null)
-D.cyd=new B.o1("G\xf6nderdi\u011fim teklifler",null,!0,null)
-D.cz6=new B.i9("Uluslararas\u0131",C.wa,!1,null)
-D.cz7=new B.i9("Sizin ilan\u0131n\u0131z",null,!1,null)
-D.cAE=new B.aUc(null)})()};
-(a=>{a["17Tukuanlggq9/YNQIrm6t1hcKI="]=a.current})($__dart_deferred_initializers__);
+D.b2_=x(["confirmed","disputed"],y.s)
+D.b1Z=x(["confirmed"],y.s)
+D.biD=new A.a0(D.blA,[D.b2_,D.b1Z,F.Fx],y.M)
+D.bkk=new A.bJ(C.hQ,'Bu s\xfcr\xfcmde ta\u015f\u0131y\u0131c\u0131 ve i\u015fletme belgeleri (ruhsat, yetki belgesi, sigorta) do\u011frulanmaz; hi\xe7bir ta\u015f\u0131y\u0131c\u0131 "do\u011frulanm\u0131\u015f" olarak g\xf6sterilmez. G\xfcmr\xfck ve s\u0131n\u0131r \xf6tesi mevzuat kontrol\xfc yap\u0131lmaz. \xd6deme platform \xfczerinden al\u0131nmaz.',null,null)
+D.bkl=new A.bJ(C.w_,'Ruhsat, yetki belgesi ve sigorta y\xfckleme/do\u011frulama bu s\xfcr\xfcmde yok; belge do\u011frulamas\u0131 yap\u0131lmad\u0131\u011f\u0131 i\xe7in ara\xe7 "do\u011frulanm\u0131\u015f" olarak g\xf6sterilmez.',null,null)
+D.bkn=new A.bJ(C.a1,"\u015eu anda bu y\xfck\xfcn zorunlu \xf6l\xe7\xfctlerini (ara\xe7 tipi, kapasite, \xfclke, tarih) kar\u015f\u0131layan m\xfcsait ara\xe7 yok. \u0130lan\u0131n\u0131z yay\u0131nda kal\u0131r; ta\u015f\u0131y\u0131c\u0131lar aramada g\xf6rebilir.",null,null)
+D.b7L=x(["logistics"],y.s)
+D.auD=new A.RH(D.b7L,null)
+D.bsG=new A.G(C.dz,D.auD,null)
+D.bzY=new A.bD(D.a2M,"D\xf6n\xfc\u015f y\xfckleri","Arac\u0131n bo\u015falaca\u011f\u0131 yerden d\xf6nmek istedi\u011finiz yere giden y\xfckler.")
+D.bA3=new A.bD(D.lH,"Ta\u015f\u0131malar\u0131m","Ara\xe7/s\xfcr\xfcc\xfc atay\u0131n, y\xfckleme ve teslimat ad\u0131mlar\u0131n\u0131 kaydedin.")
+D.bA6=new A.bD(D.rm,"G\xf6nderdi\u011fim teklifler","Taslak, g\xf6nderilen, kabul edilen ve s\xfcresi dolan teklifler.")
+D.bA8=new A.bD(D.G8,"Y\xfcklerim ve gelen teklifler","Uygun ta\u015f\u0131y\u0131c\u0131lar\u0131 gerek\xe7eleriyle g\xf6r\xfcn, teklifleri kar\u015f\u0131la\u015ft\u0131r\u0131n.")
+D.bAf=new A.bD(D.a2N,"Y\xfck ara","\xdclke, \u015fehir, tarih, ara\xe7 ve y\xfck t\xfcr\xfcne g\xf6re filtreleyin.")
+D.bAh=new A.bD(D.lH,"Ta\u015f\u0131malar\u0131m","Y\xfckleme, yol ve teslimat ad\u0131mlar\u0131n\u0131 izleyin; teslimat\u0131 do\u011frulay\u0131n.")
+D.bAj=new A.bD(D.xu,"Ara\xe7lar\u0131m ve filom","Ara\xe7 ekleyin, arac\u0131n\u0131za uygun y\xfckleri g\xf6r\xfcn.")
+D.bAv=new A.bD(D.G7,"Y\xfck yay\u0131nla","G\xfczerg\xe2h, y\xfck ve tarih bilgisini ad\u0131m ad\u0131m girin.")
+D.bCc=new A.e1("/lojistik",null)
+D.bpH={logistics_loads:0,logistics_offers:1,logistics_shipments:2}
+D.bFI=new A.bx(D.bpH,3,A.V("bx<j>"))
+D.bV0=new A.a4('Kay\u0131tl\u0131 arac\u0131n\u0131z yok. \xd6nce "Ara\xe7lar\u0131m" b\xf6l\xfcm\xfcnden ara\xe7 ekleyin.',null,null,null,null,null,null,null,null,null,null)
+D.bZp=new A.d("logistics-myloads-empty",y.O)
+D.c_5=new A.d("offer-days",y.O)
+D.c_b=new A.d("logistics-post-error",y.O)
+D.c13=new A.d("vehicle-add",y.O)
+D.c32=new A.d("logistics-search",y.O)
+D.c85=new A.d("logistics-error",y.O)
+D.c8y=new A.d("post-pickup-from",y.O)
+D.c9J=new A.d("logistics-note-save",y.O)
+D.car=new A.d("post-dest-country",y.O)
+D.caM=new A.d("vehicle-save",y.O)
+D.caR=new A.d("logistics-note",y.O)
+D.caS=new A.d("logistics-role",y.O)
+D.cck=new A.d("post-dest-city",y.O)
+D.cgu=new A.d("vehicle-city",y.O)
+D.chq=new A.d("logistics-confirm",y.O)
+D.cl7=new A.d("logistics-post-stepper",y.O)
+D.clE=new A.d("logistics-sign-in",y.O)
+D.clW=new A.d("vehicle-plate",y.O)
+D.cpb=new A.d("vehicle-capacity",y.O)
+D.cq2=new A.d("post-origin-city",y.O)
+D.cqd=new A.d("logistics-page",y.O)
+D.cqH=new A.d("logistics-party",y.O)
+D.csL=new A.d("post-weight",y.O)
+D.cwk=new B.C2("Ara\xe7 ve filo kayd\u0131, arac\u0131n\u0131za uygun y\xfckler",null)
+D.cwl=new B.C2("Teklif kar\u015f\u0131la\u015ft\u0131rma ve tek ta\u015f\u0131y\u0131c\u0131ya atama",null)
+D.cwm=new B.C2("Y\xfcklemeden teslimata kay\u0131tl\u0131 ta\u015f\u0131ma ad\u0131mlar\u0131",null)
+D.cwn=new B.C2("Yurti\xe7i ve uluslararas\u0131 komple (tam) y\xfck ilan\u0131",null)
+D.cwo=new B.C2("Gerek\xe7esi a\xe7\u0131klanan kural tabanl\u0131 e\u015fle\u015ftirme",null)
+D.cwp=new B.C2("D\xf6n\xfc\u015f y\xfck\xfc arama",null)
+D.cy9=new B.o1("D\xf6n\xfc\u015f y\xfckleri","Arac\u0131n bo\u015falaca\u011f\u0131 yerden (\xfclke) d\xf6nmek istedi\u011finiz yere giden, tarihi ve kapasitesi uygun a\xe7\u0131k y\xfckler.",!0,null)
+D.cya=new B.o1("Ta\u015f\u0131malar\u0131m","Her ad\u0131m kim taraf\u0131ndan ve ne zaman yap\u0131ld\u0131\u011f\u0131yla kaydedilir.",!0,null)
+D.cyb=new B.o1("Y\xfcklerim",null,!0,null)
+D.cyc=new B.o1("Y\xfck yay\u0131nla","A\xe7\u0131k adresler yaln\u0131zca siz ve kabul etti\u011finiz ta\u015f\u0131y\u0131c\u0131 taraf\u0131ndan g\xf6r\xfcl\xfcr; ilan aramas\u0131nda \u015fehir ve il\xe7e g\xf6r\xfcn\xfcr.",!0,null)
+D.cyd=new B.o1("Y\xfck ara","Yaln\u0131zca teklife a\xe7\u0131k y\xfckler. A\xe7\u0131k adres ve ileti\u015fim bilgisi, teklifiniz kabul edilene kadar g\xf6sterilmez.",!0,null)
+D.cye=new B.o1("G\xf6nderdi\u011fim teklifler",null,!0,null)
+D.cz7=new B.i9("Uluslararas\u0131",C.wb,!1,null)
+D.cz8=new B.i9("Sizin ilan\u0131n\u0131z",null,!1,null)
+D.cAF=new B.aUc(null)})()};
+(a=>{a["jiDgmsbFYyRKqH/UGJc4wHNH5Pw="]=a.current})($__dart_deferred_initializers__);

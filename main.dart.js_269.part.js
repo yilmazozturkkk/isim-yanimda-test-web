@@ -7,19 +7,19 @@ _.d=g
 _.e=h
 _.f=i
 _.r=j},
-e2U(d){return new B.H4(d,null)},
-dGB(d,e){return A.R(d,!1).bf(A.cq(new B.bJw(e),!1,D.bCp,y.H))},
-e9c(){var x,w,v
+e2W(d){return new B.H4(d,null)},
+dGB(d,e){return A.R(d,!1).bf(A.cq(new B.bJw(e),!1,D.bCq,y.H))},
+e9e(){var x,w,v
 try{x=A.i7()
 w=x.geU()==="http"||x.geU()==="https"?x.gqQ():null
 return w}catch(v){return null}},
-dJZ(d,e){var x,w=A.t(d).ax
-A:{if(C.zU===e){x=w.b
+dK_(d,e){var x,w=A.t(d).ax
+A:{if(C.zV===e){x=w.b
 break A}if(C.Jv===e||C.Jw===e){x=w.CW
 if(x==null)x=w.y
-break A}if(C.zT===e||C.oW===e){x=w.fy
+break A}if(C.zU===e||C.oW===e){x=w.fy
 break A}x=null}return x},
-e9r(d){var x
+e9t(d){var x
 switch(d){case"in_review":x="\u0130ncelemeye al"
 break
 case"accepted":x="Kabul et"
@@ -69,7 +69,7 @@ this.b=e},
 aF7:function aF7(d,e){this.c=d
 this.a=e},
 bJv:function bJv(d){this.a=d},
-PY:function PY(d,e,f){this.c=d
+PZ:function PZ(d,e,f){this.c=d
 this.d=e
 this.a=f},
 amU:function amU(){this.c=this.a=this.d=null},
@@ -94,7 +94,7 @@ _.a=d
 _.b=e
 _.c=f
 _.d=g},
-MD:function MD(d,e){this.c=d
+ME:function ME(d,e){this.c=d
 this.a=e},
 boI:function boI(d){this.a=d},
 a7R:function a7R(d,e,f,g){var _=this
@@ -128,7 +128,7 @@ this.b=e},
 cLj:function cLj(d){this.a=d},
 cLg:function cLg(d,e){this.a=d
 this.b=e},
-eiR(d,e){var x,w,v,u
+eiS(d,e){var x,w,v,u
 if(e<=0)return null
 x=A.a8(d)-1+e
 w=A.ae(d)+C.f.b_(x,12)
@@ -138,15 +138,15 @@ return A.b5(w,v,A.af(d)>u?u:A.af(d),0,0,0,0).aL(-864e8)},
 dwK(d){var x,w,v=A.aa("[^A-Za-z0-9]",!0,!1),u=A.ax(d,v,"").toUpperCase(),t=A.a([],y.s)
 for(v=u.length,x=0;x<v;x=w){w=x+4
 t.push(C.b.a9(u,x,w>v?v:w))}return C.c.M(t,"-")},
-eiT(d,e){var x=A.aa("[^A-Za-z0-9]",!0,!1),w=A.ax(e,x,"").toUpperCase()
+eiU(d,e){var x=A.aa("[^A-Za-z0-9]",!0,!1),w=A.ax(e,x,"").toUpperCase()
 if(d==null||!C.b.ao(d,"http"))return w
 return d+"/servis-fisi-dogrula?kod="+w},
-eiQ(d){var x
-switch(d){case"open":x=D.b5X
+eiR(d){var x
+switch(d){case"open":x=D.b5Y
 break
 case"in_review":x=D.b0R
 break
-case"accepted":x=D.bag
+case"accepted":x=D.bah
 break
 default:x=C.l
 break}return x}},D,I,K
@@ -183,7 +183,7 @@ v=A.eH(s,s,new A.d("warranty-tab-business",x),A.f(v,"sharing.isletmem",s))
 u=A.h(d).e
 u===$&&A.b()
 t=y.p
-return G.os(A.c6(A.cJ(s,s,!0,s,A.m8(s,!0,s,s,C.f4,A.a([w,v,A.eH(s,s,new A.d("warranty-tab-verify",x),A.f(u,"sharing.dogrula",s))],t)),s,s,s,s,s,s,r,s,s),s,A.eP(!0,H.xU(A.a([new B.abI(s,s),new B.aF7(s,s),D.bHS],t),s),!0,C.A,!0,!1),s,s,D.cht),this.c,3)}}
+return G.os(A.c6(A.cJ(s,s,!0,s,A.m8(s,!0,s,s,C.f4,A.a([w,v,A.eH(s,s,new A.d("warranty-tab-verify",x),A.f(u,"sharing.dogrula",s))],t)),s,s,s,s,s,s,r,s,s),s,A.eP(!0,H.xU(A.a([new B.abI(s,s),new B.aF7(s,s),D.bHT],t),s),!0,C.A,!0,!1),s,s,D.chu),this.c,3)}}
 B.X9.prototype={
 B(){return new B.amW()}}
 B.amW.prototype={
@@ -226,22 +226,22 @@ o===$&&A.b()
 o=A.f(o,"sharing.dogrulamaKodu",s)
 x=A.h(d).e
 x===$&&A.b()
-o=A.Z(s,C.l,!1,s,!0,C.k,s,A.a_(),p,s,s,s,s,s,2,A.X(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.f(x,"sharing.abcdEfghJklm",s),s,s,s,s,s,s,s,s,o,s,!0,!0,!1,s,A.aI(C.hP,s,s,s,s),s,s,s,s,s,s,s,s,s,s,s,s,s),C.m,!0,s,s,!0,s,!1,s,C.u,s,s,s,D.ctG,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.d8D(t),s,!1,s,s,!1,s,!0,s,C.t,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.o,s,C.m6,s,s,s,s)
+o=A.Z(s,C.l,!1,s,!0,C.k,s,A.a_(),p,s,s,s,s,s,2,A.X(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,A.f(x,"sharing.abcdEfghJklm",s),s,s,s,s,s,s,s,s,o,s,!0,!0,!1,s,A.aI(C.hP,s,s,s,s),s,s,s,s,s,s,s,s,s,s,s,s,s),C.m,!0,s,s,!0,s,!1,s,C.u,s,s,s,D.ctH,s,s,s,s,s,1,s,s,!1,"\u2022",s,s,s,new B.d8D(t),s,!1,s,s,!1,s,!0,s,C.t,s,s,s,s,s,s,s,s,s,s,s,s,!0,C.o,s,C.m6,s,s,s,s)
 p=t.f
 x=p?s:t.gbCk()
 w=y.p
-x=A.a([D.bRm,C.w,o,C.w,A.au(!1,A.c(p?"Kontrol ediliyor\u2026":"Do\u011frula",s,s,s,s,s,s,s,s,s),C.p,s,s,D.cgk,s,s,s,x,s,s),C.E],w)
+x=A.a([D.bRn,C.w,o,C.w,A.au(!1,A.c(p?"Kontrol ediliyor\u2026":"Do\u011frula",s,s,s,s,s,s,s,s,s),C.p,s,s,D.cgl,s,s,s,x,s,s),C.E],w)
 if(q instanceof A.L){p=q.a
 o=p.a
-v=o!==C.zT
+v=o!==C.zU
 u=v&&o!==C.oW?C.jQ:D.aDR
-r=A.a([A.ai(A.a([A.aI(u,B.dJZ(d,o),s,s,s),C.ab,A.an(A.c(o.d,s,s,s,s,s,r.ok.w,s,s,s),1)],w),C.v,s,C.d,C.e,0,s)],w)
+r=A.a([A.ai(A.a([A.aI(u,B.dK_(d,o),s,s,s),C.ab,A.an(A.c(o.d,s,s,s,s,s,r.ok.w,s,s,s),1)],w),C.v,s,C.d,C.e,0,s)],w)
 u=p.b
 if(u!=null)C.c.A(r,A.a([C.r,A.c("\u0130\u015fletme: "+u,s,s,s,s,s,s,s,s,s)],w))
 w=p.c
 if(w!=null)r.push(A.c("Hizmet tarihi: "+E.qY(w),s,s,s,s,s,s,s,s,s))
 if(o!==C.oW&&v){p=p.d
-r.push(A.c(p==null?"Garanti: yok":"Garanti biti\u015fi: "+E.qY(p),s,s,s,s,s,s,s,s,s))}x.push(A.bu(new A.G(C.K,A.y(r,C.n,s,C.d,C.e,0,C.h),s),s,s,s,new A.d("warranty-verify-result-"+o.c,y.O),s,s))}else if(q!=null)x.push(E.tQ(q,"Servis fi\u015fi do\u011frulama","warranty-verify"))
+r.push(A.c(p==null?"Garanti: yok":"Garanti biti\u015fi: "+E.qY(p),s,s,s,s,s,s,s,s,s))}x.push(A.bu(new A.G(C.K,A.y(r,C.n,s,C.d,C.e,0,C.h),s),s,s,s,new A.d("warranty-verify-result-"+o.c,y.O),s,s))}else if(q!=null)x.push(E.tR(q,"Servis fi\u015fi do\u011frulama","warranty-verify"))
 return A.y(x,C.D,s,C.d,C.e,0,C.h)}}
 B.abI.prototype={
 B(){return new B.amV()}}
@@ -270,7 +270,7 @@ return A.i(t.aGN(s.a.a,r.a.a),$async$P4)
 case 4:q=e
 o=u.c
 if(o==null){x=1
-break}p=q instanceof A.L?"Fi\u015f hesab\u0131n\u0131za eklendi.":E.tO(q)
+break}p=q instanceof A.L?"Fi\u015f hesab\u0131n\u0131za eklendi.":E.tP(q)
 o.C(y.q).f.al(A.b_(null,null,null,null,null,C.k,null,A.c(p,null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
 u.B2()
 case 1:return A.n(v,w)}})
@@ -291,7 +291,7 @@ r.toString
 r=A.h(r).e
 r===$&&A.b()
 x=3
-return A.i(E.Qe(o,"Ba\u015fvur","\u0130\u015fletme ba\u015fvurunuzu g\xf6r\xfcr ve yan\u0131tlar.",A.f(r,"sharing.sorunuAnlatin",null),2000,10,s),$async$MO)
+return A.i(E.Qf(o,"Ba\u015fvur","\u0130\u015fletme ba\u015fvurunuzu g\xf6r\xfcr ve yan\u0131tlar.",A.f(r,"sharing.sorunuAnlatin",null),2000,10,s),$async$MO)
 case 3:q=f
 if(q==null||u.c==null){x=1
 break}x=4
@@ -299,7 +299,7 @@ return A.i(t.aNo(d.a,q),$async$MO)
 case 4:p=f
 o=u.c
 if(o==null){x=1
-break}s=p instanceof A.L?"Ba\u015fvurunuz i\u015fletmeye iletildi.":E.tO(p)
+break}s=p instanceof A.L?"Ba\u015fvurunuz i\u015fletmeye iletildi.":E.tP(p)
 o.C(y.q).f.al(A.b_(null,null,null,null,null,C.k,null,A.c(s,null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
 u.B2()
 case 1:return A.n(v,w)}})
@@ -307,7 +307,7 @@ return A.o($async$MO,w)},
 p(d){return A.bY(new B.d8z(this,A.t(d).ok),this.d,y.n)}}
 B.aF7.prototype={
 p(d){return new F.U5(new B.bJv(this),"warranty-business","Dijital servis fi\u015fi",null)}}
-B.PY.prototype={
+B.PZ.prototype={
 B(){return new B.amU()}}
 B.amU.prototype={
 a_(){var x=this
@@ -358,30 +358,30 @@ return A.i(d,$async$P3)
 case 3:s=g
 r=u.c
 if(r==null){x=1
-break}t=s instanceof A.L?e:E.tO(s)
+break}t=s instanceof A.L?e:E.tP(s)
 r.C(y.q).f.al(A.b_(null,null,null,null,null,C.k,null,A.c(t,null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
 u.B2()
 case 1:return A.n(v,w)}})
 return A.o($async$P3,w)},
 p(d){return A.bY(new B.d8o(this,A.t(d).ok,E.h_(d)),this.d,y.S)}}
-B.MD.prototype={
-p(d){var x,w,v=null,u=A.t(d),t=this.c,s=t.c,r=B.eiT(B.e9c(),s),q=A.c(t.b,v,v,v,v,v,v,v,v,v)
+B.ME.prototype={
+p(d){var x,w,v=null,u=A.t(d),t=this.c,s=t.c,r=B.eiU(B.e9e(),s),q=A.c(t.b,v,v,v,v,v,v,v,v,v)
 u=u.ok.w
 s=A.h6(B.dwK(s),v,v,u,v)
 x=A.h(d).e
 x===$&&A.b()
 w=y.p
-x=A.a([new A.Fr(r,180,"Servis fi\u015fi do\u011frulama QR kodu",v),C.r,s,A.c(A.f(x,"sharing.dogrulamaKoduHerkeseAcik",v),v,v,v,v,v,v,v,v,v)],w)
+x=A.a([new A.Fs(r,180,"Servis fi\u015fi do\u011frulama QR kodu",v),C.r,s,A.c(A.f(x,"sharing.dogrulamaKoduHerkeseAcik",v),v,v,v,v,v,v,v,v,v)],w)
 s=t.e
 if(s!=null)C.c.A(x,A.a([C.r,A.c("Garanti biti\u015fi: "+E.qY(s),v,v,v,v,v,v,v,v,v)],w))
 s=t.d
-if(s!=null)C.c.A(x,A.a([I.dx,A.h6(B.dwK(s),D.cmz,v,u,v),D.bQp],w))
+if(s!=null)C.c.A(x,A.a([I.dx,A.h6(B.dwK(s),D.cmA,v,u,v),D.bQq],w))
 else if(t.f){u=A.h(d).e
 u===$&&A.b()
 x.push(new A.G(new A.aq(0,8,0,0),A.c(A.f(u,"sharing.fisMusterininHesabinaBagli",v),v,v,v,v,v,v,v,v,v),v))}u=A.cu(A.y(x,C.v,v,C.d,C.G,0,C.h),v,C.m,v,v,v,v,v,C.a3)
 t=A.h(d).e
 t===$&&A.b()
-return A.bh(A.a([A.ac(A.c(A.f(t,"sharing.kapat",v),v,v,v,v,v,v,v,v,v),v,v,v,new B.boI(d),v,v)],w),u,v,D.c_o,q)}}
+return A.bh(A.a([A.ac(A.c(A.f(t,"sharing.kapat",v),v,v,v,v,v,v,v,v,v),v,v,v,new B.boI(d),v,v)],w),u,v,D.c_p,q)}}
 B.a7R.prototype={
 B(){var x=$.D()
 return new B.ajb(new A.M(C.y,x),new A.M(C.y,x),new A.M(C.y,x),new A.M(C.y,x),new A.M(C.y,x))}}
@@ -436,11 +436,11 @@ case 1:return A.n(v,w)}})
 return A.o($async$a08,w)},
 p(d){var x,w=this,v=A.t(d),u=w.x
 u===$&&A.b()
-x=B.eiR(u,w.y)
+x=B.eiS(u,w.y)
 w.a.toString
-v=A.y(new B.cLf(w,v.ok,x).$1(d),C.D,D.cbm,C.d,C.e,0,C.h)
+v=A.y(new B.cLf(w,v.ok,x).$1(d),C.D,D.cbn,C.d,C.e,0,C.h)
 return v}}
-var z=a.updateTypes(["z<~>()","MD(u)","PY(u,hl)"])
+var z=a.updateTypes(["z<~>()","ME(u)","PZ(u,hl)"])
 B.bJw.prototype={
 $1(d){return new B.H4(this.a,null)},
 $S:340}
@@ -448,7 +448,7 @@ B.d8E.prototype={
 $1(d){return this.a.GH()},
 $S:7}
 B.d8A.prototype={
-$0(){return this.a.e=D.bBd},
+$0(){return this.a.e=D.bBe},
 $S:0}
 B.d8B.prototype={
 $0(){return this.a.f=!0},
@@ -476,13 +476,13 @@ x=t.c
 x.toString
 x=A.h(x).e
 x===$&&A.b()
-x=A.Z(u,C.l,!1,u,!0,C.k,u,A.a_(),this.b,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(x,"sharing.dogrulamaKodu",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.m,!0,u,u,!0,u,!1,u,C.u,u,u,u,D.cj1,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.o,u,C.q,u,u,u,u)
+x=A.Z(u,C.l,!1,u,!0,C.k,u,A.a_(),this.b,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(x,"sharing.dogrulamaKodu",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.m,!0,u,u,!0,u,!1,u,C.u,u,u,u,D.cj2,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.o,u,C.q,u,u,u,u)
 w=t.c
 w.toString
 w=A.h(w).e
 w===$&&A.b()
 v=y.p
-w=A.y(A.a([D.bU_,C.r,x,A.Z(u,C.l,!1,u,!0,C.k,u,A.a_(),this.c,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(w,"sharing.hesapBaglamaKodu",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.m,!0,u,u,!0,u,!1,u,C.u,u,u,u,D.ckW,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.o,u,C.q,u,u,u,u)],v),C.v,u,C.d,C.G,0,C.h)
+w=A.y(A.a([D.bU0,C.r,x,A.Z(u,C.l,!1,u,!0,C.k,u,A.a_(),this.c,u,u,u,u,u,2,A.X(u,u,u,u,u,u,u,u,!0,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u,A.f(w,"sharing.hesapBaglamaKodu",u),u,!0,!0,!1,u,u,u,u,u,u,u,u,u,u,u,u,u,u,u),C.m,!0,u,u,!0,u,!1,u,C.u,u,u,u,D.ckX,u,u,u,u,u,1,u,u,!1,"\u2022",u,u,u,u,u,!1,u,u,!1,u,!0,u,C.t,u,u,u,u,u,u,u,u,u,u,u,u,!0,C.o,u,C.q,u,u,u,u)],v),C.v,u,C.d,C.G,0,C.h)
 x=t.c
 x.toString
 x=A.h(x).e
@@ -492,7 +492,7 @@ t=t.c
 t.toString
 t=A.h(t).e
 t===$&&A.b()
-return A.bh(A.a([x,A.au(!1,A.c(A.f(t,"sharing.ekle",u),u,u,u,u,u,u,u,u,u),C.p,u,u,D.coU,u,u,u,new B.d8q(d),u,u)],v),w,u,u,s)},
+return A.bh(A.a([x,A.au(!1,A.c(A.f(t,"sharing.ekle",u),u,u,u,u,u,u,u,u,u),C.p,u,u,D.coV,u,u,u,new B.d8q(d),u,u)],v),w,u,u,s)},
 $S:12}
 B.d8p.prototype={
 $0(){A.R(this.a,!1).W(!1)
@@ -513,11 +513,11 @@ v=a1 instanceof A.av?a0:x.gbCi()
 u=A.h(a2).e
 u===$&&A.b()
 t=y.p
-v=A.a([new F.v5("Servis fi\u015flerim",w,A.dd(D.aIA,D.cpf,A.c(A.f(u,"sharing.fisEkle",a0),a0,a0,a0,a0,a0,a0,a0,a0,a0),v,a0),a0)],t)
-if(!(a1 instanceof A.L))v.push(E.tQ(a1,"Dijital servis fi\u015fi","warranty-mine"))
+v=A.a([new F.v5("Servis fi\u015flerim",w,A.dd(D.aIA,D.cpg,A.c(A.f(u,"sharing.fisEkle",a0),a0,a0,a0,a0,a0,a0,a0,a0,a0),v,a0),a0)],t)
+if(!(a1 instanceof A.L))v.push(E.tR(a1,"Dijital servis fi\u015fi","warranty-mine"))
 else{w=a1.a
 u=J.aG(w)
-if(u.ga5(w))v.push(D.bGM)
+if(u.ga5(w))v.push(D.bGN)
 else for(w=u.gF(w),u=y.f,s=this.b,r=s.Q,q=y.O,s=s.w;w.k();){p=w.gt()
 o=p.a
 n=A.c(p.x,a0,a0,a0,a0,a0,s,a0,a0,a0)
@@ -527,7 +527,7 @@ l=p.ax==="active"
 k=p.as
 m=C.c.gY(A.dq8(l,k,m).d.split(" \u2014 "))
 x.a.toString
-n=A.ai(A.a([new A.ec(1,C.aT,n,a0),new E.nU(m,a0,B.dJZ(a2,A.dq8(l,k,A.k3())),a0)],t),C.v,a0,C.d,C.e,0,a0)
+n=A.ai(A.a([new A.ec(1,C.aT,n,a0),new E.nU(m,a0,B.dK_(a2,A.dq8(l,k,A.k3())),a0)],t),C.v,a0,C.d,C.e,0,a0)
 m=p.d
 if(m==null)m=""
 j=p.b
@@ -543,7 +543,7 @@ if(n!=null)i.push(A.c("\u0130ptal gerek\xe7esi: "+n,a0,a0,a0,a0,a0,r,a0,a0,a0))
 i.push(A.c("Do\u011frulama kodu: "+B.dwK(p.c),a0,a0,a0,a0,a0,r,a0,a0,a0))
 for(n=p.ch,m=n.length,h=0;h<n.length;n.length===m||(0,A.x)(n),++h){g=n[h]
 j=g.c
-f=D.Gx.h(0,j)
+f=D.Gy.h(0,j)
 j=f==null?j:f
 f=g.d
 f=f==null?"":"\n\u0130\u015fletme: "+f
@@ -554,11 +554,11 @@ d=d==null?a0:d.f
 d=(d==null?$.aO():d).e
 d===$&&A.b()
 m.push(A.ac(A.c(A.f(d,"sharing.basvuruyuGeriCek",a0),a0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0,new B.d8v(x,a2,e),a0,a0))}x.a.toString
-if(A.dq8(l,k,A.k3())===C.zU&&!C.c.ae(n,new B.d8w())){n=a2.C(u)
+if(A.dq8(l,k,A.k3())===C.zV&&!C.c.ae(n,new B.d8w())){n=a2.C(u)
 n=n==null?a0:n.f
 n=(n==null?$.aO():n).e
 n===$&&A.b()
-m.push(A.eE(A.c(A.f(n,"sharing.garantiBasvurusu",a0),a0,a0,a0,a0,a0,a0,a0,a0,a0),new A.d("warranty-claim-"+o,q),new B.d8x(x,p)))}i.push(new A.LV(0,C.dW,0,C.iV,C.h,m,a0))
+m.push(A.eE(A.c(A.f(n,"sharing.garantiBasvurusu",a0),a0,a0,a0,a0,a0,a0,a0,a0,a0),new A.d("warranty-claim-"+o,q),new B.d8x(x,p)))}i.push(new A.LW(0,C.dW,0,C.iV,C.h,m,a0))
 v.push(new A.ci(a0,a0,a0,a0,a0,new A.G(C.K,A.y(i,C.n,a0,C.d,C.e,0,C.h),a0),new A.d("warranty-receipt-"+o,q)))}}return A.fD(A.bz(v,a0,a0,C.K,a0,a0,!1),new B.d8y(x))},
 $S:1674}
 B.d8y.prototype={
@@ -585,7 +585,7 @@ x=3
 return A.i(E.h_(s).aR_(u.c.a),$async$$0)
 case 3:r=e
 if(s.e==null){x=1
-break}t=r instanceof A.L?"Ba\u015fvuru geri \xe7ekildi.":E.tO(r)
+break}t=r instanceof A.L?"Ba\u015fvuru geri \xe7ekildi.":E.tP(r)
 s.C(y.q).f.al(A.b_(null,null,null,null,null,C.k,null,A.c(t,null,null,null,null,null,null,null,null,null),null,C.I,null,null,null,null,null,null,null,null,null,null))
 u.a.B2()
 case 1:return A.n(v,w)}})
@@ -599,7 +599,7 @@ B.d8x.prototype={
 $0(){return this.a.MO(this.b)},
 $S:0}
 B.bJv.prototype={
-$2(d,e){return new B.PY(e,this.a.c,null)},
+$2(d,e){return new B.PZ(e,this.a.c,null)},
 $S:z+2}
 B.d8j.prototype={
 $0(){var x=this.a
@@ -610,7 +610,7 @@ $1(d){var x=this.a.a
 return A.VE(new B.a7R(x.c.a,x.d,!0,null),this.b)},
 $S:121}
 B.d8i.prototype={
-$1(d){return new B.MD(this.a,null)},
+$1(d){return new B.ME(this.a,null)},
 $S:z+1}
 B.d8o.prototype={
 $2(a4,a5){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=this,a1=null,a2="Dijital servis fi\u015fi",a3=a5.b
@@ -621,10 +621,10 @@ v=A.h(a4).e
 v===$&&A.b()
 u=y.p
 v=A.a([new F.v5("Garanti ba\u015fvurular\u0131",A.f(v,"sharing.musterilerinizinGarantiKapsamindakiBasvurulari",a1),a1,a1)],u)
-if(!(w instanceof A.L))v.push(E.tQ(w,a2,"warranty-claims"))
+if(!(w instanceof A.L))v.push(E.tR(w,a2,"warranty-claims"))
 else{t=w.a
 s=J.aG(t)
-if(s.ga5(t))v.push(D.bGS)
+if(s.ga5(t))v.push(D.bGT)
 else for(t=s.gF(t),s=y.O,r=a0.a,q=a0.c,p=a0.b,o=p.x,p=p.Q;t.k();){n=t.gt()
 m=n.a
 l=n.f
@@ -633,7 +633,7 @@ k=n.r
 if(k==null)k=""
 k=A.c(l+" \xb7 "+k,a1,a1,a1,a1,a1,o,a1,a1,a1)
 l=n.c
-j=D.Gx.h(0,l)
+j=D.Gy.h(0,l)
 if(j==null)j=l
 j=A.a([A.ai(A.a([new A.ec(1,C.aT,k,a1),new E.nU(j,a1,a1,a1)],u),C.v,a1,C.d,C.e,0,a1)],u)
 k=n.w
@@ -642,8 +642,8 @@ j.push(A.c(n.b,a1,a1,a1,a1,a1,a1,a1,a1,a1))
 k=n.d
 if(k!=null)j.push(A.c("Yan\u0131t\u0131n\u0131z: "+k,a1,a1,a1,a1,a1,p,a1,a1,a1))
 k=A.a([],u)
-for(l=B.eiQ(l),i=l.length,h="warranty-respond-"+m+"-",g=0;g<i;++g){f=l[g]
-k.push(A.ac(A.c(B.e9r(f),a1,a1,a1,a1,a1,a1,a1,a1,a1),new A.d(h+f,s),a1,a1,new B.d8l(r,a4,f,q,n),a1,a1))}j.push(new A.LV(0,C.dW,0,C.iV,C.h,k,a1))
+for(l=B.eiR(l),i=l.length,h="warranty-respond-"+m+"-",g=0;g<i;++g){f=l[g]
+k.push(A.ac(A.c(B.e9t(f),a1,a1,a1,a1,a1,a1,a1,a1,a1),new A.d(h+f,s),a1,a1,new B.d8l(r,a4,f,q,n),a1,a1))}j.push(new A.LW(0,C.dW,0,C.iV,C.h,k,a1))
 v.push(new A.ci(a1,a1,a1,a1,a1,new A.G(C.K,A.y(j,C.n,a1,C.d,C.e,0,C.h),a1),new A.d("warranty-bclaim-"+m,s)))}}v.push(C.E)
 u=A.h(a4).e
 u===$&&A.b()
@@ -651,11 +651,11 @@ u=A.f(u,"sharing.duzenlenenFisDegistirilemezHata",a1)
 t=x instanceof A.av?a1:a0.a.gbka()
 s=A.h(a4).e
 s===$&&A.b()
-v.push(new F.v5("D\xfczenlenen fi\u015fler",u,A.uu(D.aH_,D.cm7,A.c(A.f(s,"sharing.fisDuzenle",a1),a1,a1,a1,a1,a1,a1,a1,a1,a1),t),a1))
-if(!(x instanceof A.L))v.push(E.tQ(x,a2,"warranty-receipts"))
+v.push(new F.v5("D\xfczenlenen fi\u015fler",u,A.uu(D.aH_,D.cm8,A.c(A.f(s,"sharing.fisDuzenle",a1),a1,a1,a1,a1,a1,a1,a1,a1,a1),t),a1))
+if(!(x instanceof A.L))v.push(E.tR(x,a2,"warranty-receipts"))
 else{u=x.a
 t=J.aG(u)
-if(t.ga5(u))v.push(D.bGU)
+if(t.ga5(u))v.push(D.bGV)
 else for(u=t.gF(u),t=a0.a,s=y.O,r=a0.c,q=y.f;u.k();){p=u.gt()
 o=p.a
 n=A.c(p.b+" \xb7 "+p.x,a1,a1,a1,a1,a1,a1,a1,a1,a1)
@@ -676,20 +676,20 @@ if(e){m=a4.C(q)
 m=m==null?a1:m.f
 m=(m==null?$.aO():m).e
 m===$&&A.b()
-m=A.bb(a1,a1,a1,C.F_,a1,a1,a1,new B.d8m(t,a4,r,p),a1,a1,a1,a1,A.f(m,"sharing.iptalEt",a1),a1)}else m=a1
+m=A.bb(a1,a1,a1,C.F0,a1,a1,a1,new B.d8m(t,a4,r,p),a1,a1,a1,a1,A.f(m,"sharing.iptalEt",a1),a1)}else m=a1
 v.push(new A.ci(a1,a1,a1,a1,a1,new A.bg(a1,n,d,m,a1,a1,a1,a1,a1,a1,a1,a1,!0,new B.d8n(a4,p),a1,!1,a1,a1,a1,!1,a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1),new A.d("warranty-breceipt-"+o,s)))}}return A.bz(v,a1,a1,C.K,a1,a1,!1)},
 $S:1677}
 B.d8l.prototype={
 $0(){var x=0,w=A.p(y.H),v,u=this,t,s,r,q,p
 var $async$$0=A.l(function(d,e){if(d===1)return A.m(e,w)
 for(;;)switch(x){case 0:q=u.c
-p=D.Gx.h(0,q)
+p=D.Gy.h(0,q)
 if(p==null)p=q
 t=q==="rejected"
 s=t?"Gerek\xe7e (zorunlu)":"M\xfc\u015fteriye yan\u0131t (iste\u011fe ba\u011fl\u0131)"
 t=t?5:0
 x=3
-return A.i(E.Qe(u.b,"G\xf6nder",null,s,2000,t,p),$async$$0)
+return A.i(E.Qf(u.b,"G\xf6nder",null,s,2000,t,p),$async$$0)
 case 3:r=e
 if(r==null){x=1
 break}p=r.length===0?null:r
@@ -704,7 +704,7 @@ return A.b0(x,x,!0,x,new B.d8k(this.b),this.a,x,!0,!0,y.H)},
 $S:0}
 B.d8k.prototype={
 $1(d){var x=this.a
-return new B.MD(new A.FD(x.b,x.c,null,x.as,x.r),null)},
+return new B.ME(new A.FE(x.b,x.c,null,x.as,x.r),null)},
 $S:z+1}
 B.d8m.prototype={
 $0(){var x=0,w=A.p(y.H),v,u=this,t,s,r,q
@@ -716,7 +716,7 @@ q=A.f(q,"sharing.fisiIptalEt",null)
 t=A.h(r).e
 t===$&&A.b()
 x=3
-return A.i(E.Qe(r,"\u0130ptal et","Gerek\xe7e denetim kayd\u0131na yaz\u0131l\u0131r ve m\xfc\u015fteriye bildirilir.",A.f(t,"sharing.iptalGerekcesiZorunlu",null),500,5,q),$async$$0)
+return A.i(E.Qf(r,"\u0130ptal et","Gerek\xe7e denetim kayd\u0131na yaz\u0131l\u0131r ve m\xfc\u015fteriye bildirilir.",A.f(t,"sharing.iptalGerekcesiZorunlu",null),500,5,q),$async$$0)
 case 3:s=e
 if(s==null){x=1
 break}x=4
@@ -743,32 +743,32 @@ $S:0}
 B.cLe.prototype={
 $0(){var x=this.a
 x.z=!1
-x.Q=E.tO(this.b)},
+x.Q=E.tP(this.b)},
 $S:0}
 B.cLf.prototype={
 $1(d){var x,w,v,u,t,s,r=null,q=A.a([],y.p),p=this.a
 p.a.toString
-q.push(D.bUr)
+q.push(D.bUs)
 q.push(C.w)
 x=p.x
 x===$&&A.b()
-q.push(A.cD(K.dS,D.c4e,A.c("Hizmet tarihi: "+E.qY(x),r,r,r,r,r,r,r,r,r),new B.cLi(p,d),r))
+q.push(A.cD(K.dS,D.c4f,A.c("Hizmet tarihi: "+E.qY(x),r,r,r,r,r,r,r,r,r),new B.cLi(p,d),r))
 q.push(C.w)
 x=A.h(d).e
 x===$&&A.b()
 x=A.f(x,"sharing.cihazHizmetKonusu",r)
 w=A.h(d).e
 w===$&&A.b()
-q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.d,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"sharing.orSplitKlimaSalon",r),r,r,r,r,r,r,r,r,x,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.c_A,r,r,r,200,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
+q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.d,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"sharing.orSplitKlimaSalon",r),r,r,r,r,r,r,r,r,x,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.c_B,r,r,r,200,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
 x=A.h(d).e
 x===$&&A.b()
-q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.e,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"sharing.yapilanIslem",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.csy,r,r,r,2000,r,4,2,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
+q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.e,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"sharing.yapilanIslem",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.csz,r,r,r,2000,r,4,2,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
 x=A.h(d).e
 x===$&&A.b()
 x=A.f(x,"sharing.degisenParcalarHerSatira",r)
 w=A.h(d).e
 w===$&&A.b()
-q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.f,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"sharing.yalnizcaParcaAdiFiyat",r),r,r,r,r,r,r,r,r,r,r,r,r,r,x,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.cqX,r,r,r,r,r,4,1,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
+q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.f,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"sharing.yalnizcaParcaAdiFiyat",r),r,r,r,r,r,r,r,r,r,r,r,r,r,x,r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,D.cqY,r,r,r,r,r,4,1,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
 q.push(C.w)
 x=p.y
 w=A.h(d).e
@@ -776,10 +776,10 @@ w===$&&A.b()
 w=A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(w,"sharing.iscilikGarantisi",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r)
 v=A.a([],y.I)
 for(u=y.c,t=0;t<6;++t){s=D.b0J[t]
-v.push(new A.ay(s,!0,A.c(s===0?"Garanti yok":""+s+" ay",r,r,r,r,r,r,r,r,r),C.H,r,u))}q.push(A.bV(w,x,!0,v,D.csm,new B.cLj(p),y.r))
+v.push(new A.ay(s,!0,A.c(s===0?"Garanti yok":""+s+" ay",r,r,r,r,r,r,r,r,r),C.H,r,u))}q.push(A.bV(w,x,!0,v,D.csn,new B.cLj(p),y.r))
 x=this.c
 x=x==null?"Garanti biti\u015fi: yok":"Garanti biti\u015fi (sunucuda kesinle\u015fir): "+E.qY(x)
-q.push(new A.G(D.azk,A.c(x,D.c6g,r,r,r,r,this.b.Q,r,r,r),r))
+q.push(new A.G(D.azk,A.c(x,D.c6h,r,r,r,r,this.b.Q,r,r,r),r))
 x=A.h(d).e
 x===$&&A.b()
 q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.r,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"sharing.garantiKosullariIstegeBagli",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,r,r,r,r,2000,r,3,1,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
@@ -787,11 +787,11 @@ x=A.h(d).e
 x===$&&A.b()
 q.push(A.Z(r,C.l,!1,r,!0,C.k,r,A.a_(),p.w,r,r,r,r,r,2,A.X(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,"Ki\u015fisel veriyi en aza indirin; do\u011frulama ekran\u0131nda g\xf6sterilmez.",r,r,r,r,r,r,r,r,r,r,r,r,r,A.f(x,"sharing.musteriEtiketiIstegeBagli",r),r,!0,!0,!1,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r),C.m,!0,r,r,!0,r,!1,r,C.u,r,r,r,r,r,r,r,80,r,1,r,r,!1,"\u2022",r,r,r,r,r,!1,r,r,!1,r,!0,r,C.t,r,r,r,r,r,r,r,r,r,r,r,r,!0,C.o,r,C.q,r,r,r,r))
 x=p.Q
-if(x!=null)q.push(new A.G(C.au,A.c(x,D.c9U,r,r,r,r,A.cr(r,r,A.t(d).ax.fy,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),r))
+if(x!=null)q.push(new A.G(C.au,A.c(x,D.c9V,r,r,r,r,A.cr(r,r,A.t(d).ax.fy,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r),r))
 q.push(C.E)
 x=p.z
 p=x?r:p.gbCj()
-q.push(A.au(!1,A.c(x?"D\xfczenleniyor\u2026":"Fi\u015fi d\xfczenle",r,r,r,r,r,r,r,r,r),C.p,r,r,D.cb8,r,r,r,p,r,r))
+q.push(A.au(!1,A.c(x?"D\xfczenleniyor\u2026":"Fi\u015fi d\xfczenle",r,r,r,r,r,r,r,r,r),C.p,r,r,D.cb9,r,r,r,p,r,r))
 return q},
 $S:251}
 B.cLi.prototype={
@@ -823,15 +823,15 @@ x(B.amV.prototype,"gbCi","P4",0)
 x(B.amU.prototype,"gbka","Mi",0)
 x(B.ajb.prototype,"gbCj","a08",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.boH,A.U)
-w(A.J,[B.H4,B.aF7,B.MD])
+w(A.J,[B.H4,B.aF7,B.ME])
 w(A.dq,[B.bJw,B.d8E,B.d8D,B.d8r,B.d8t,B.d8u,B.d8w,B.d8h,B.d8i,B.d8k,B.cLb,B.cLf,B.cLj])
-w(A.C,[B.X9,B.abI,B.PY,B.a7R])
+w(A.C,[B.X9,B.abI,B.PZ,B.a7R])
 w(A.F,[B.amW,B.amV,B.amU,B.ajb])
 w(A.dJ,[B.d8A,B.d8B,B.d8C,B.d8s,B.d8p,B.d8q,B.d8y,B.d8v,B.d8x,B.d8j,B.d8l,B.d8n,B.d8m,B.boI,B.cLc,B.cLd,B.cLe,B.cLi,B.cLh,B.cLg])
 w(A.em,[B.d8z,B.bJv,B.d8o])})()
-A.dD(b.typeUniverse,JSON.parse('{"X9":{"C":[],"k":[]},"abI":{"C":[],"k":[]},"PY":{"C":[],"k":[]},"MD":{"J":[],"k":[]},"a7R":{"C":[],"k":[]},"H4":{"J":[],"k":[]},"amW":{"F":["X9"]},"amV":{"F":["abI"]},"aF7":{"J":[],"k":[]},"amU":{"F":["PY"]},"ajb":{"F":["a7R"]}}'))
+A.dD(b.typeUniverse,JSON.parse('{"X9":{"C":[],"k":[]},"abI":{"C":[],"k":[]},"PZ":{"C":[],"k":[]},"ME":{"J":[],"k":[]},"a7R":{"C":[],"k":[]},"H4":{"J":[],"k":[]},"amW":{"F":["X9"]},"amV":{"F":["abI"]},"aF7":{"J":[],"k":[]},"amU":{"F":["PZ"]},"ajb":{"F":["a7R"]}}'))
 var y=(function rtii(){var x=A.V
-return{f:x("fT"),c:x("ay<A>"),I:x("w<ay<A>>"),d:x("w<Q<j,U?>>"),x:x("w<xv>"),s:x("w<j>"),p:x("w<k>"),h:x("FD"),S:x("+(T<q<qt>>,T<q<tj>>)"),n:x("T<q<qt>>"),N:x("j"),O:x("d<j>"),q:x("hQ"),y:x("B"),r:x("A"),X:x("U?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{f:x("fT"),c:x("ay<A>"),I:x("w<ay<A>>"),d:x("w<Q<j,U?>>"),x:x("w<xv>"),s:x("w<j>"),p:x("w<k>"),h:x("FE"),S:x("+(T<q<qt>>,T<q<tk>>)"),n:x("T<q<qt>>"),N:x("j"),O:x("d<j>"),q:x("hQ"),y:x("B"),r:x("A"),X:x("U?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.azk=new A.aq(0,4,0,12)
 D.aDR=new A.S(61638,"MaterialIcons",!1)
 D.aH_=new A.aH(C.Qk,null,null,null,null)
@@ -839,39 +839,39 @@ D.aEV=new A.S(62768,"MaterialIcons",!1)
 D.aIA=new A.aH(D.aEV,null,null,null,null)
 D.b0J=x([0,1,3,6,12,24],A.V("w<A>"))
 D.b0R=x(["accepted","rejected"],y.s)
-D.b5X=x(["in_review","accepted","rejected"],y.s)
-D.bag=x(["resolved"],y.s)
-D.bnV={open:0,in_review:1,accepted:2,rejected:3,resolved:4,withdrawn:5}
-D.Gx=new A.a0(D.bnV,["A\xe7\u0131k","\u0130nceleniyor","Kabul edildi \u2014 i\u015flem bekliyor","Reddedildi","\xc7\xf6z\xfcld\xfc","Geri \xe7ekildi"],A.V("a0<j,j>"))
-D.bBd=new A.a3("Kod 12 karakter olmal\u0131 (\xf6r. ABCD-EFGH-JKLM).",A.V("a3<O7>"))
-D.bCp=new A.e1("/hizmet/servis-fisi",null)
-D.bGM=new E.lp("Hesab\u0131n\u0131zda servis fi\u015fi yok.","warranty-mine-empty",C.hN,null)
-D.bGS=new E.lp("Ba\u015fvuru yok.","warranty-claims-empty",null,null)
-D.bGU=new E.lp("Hen\xfcz servis fi\u015fi d\xfczenlemediniz.","warranty-receipts-empty",null,null)
-D.cu5=new B.X9(null,null)
-D.bHS=new A.Bm(C.a3,C.K,null,null,D.cu5,C.m,null,null,null)
-D.bQp=new A.a4("Hesap ba\u011flama kodu: m\xfc\u015fteriye iletin. Bu kod YALNIZCA \u015fimdi g\xf6sterilir; sunucuda saklanmaz.",null,null,C.bi,null,null,null,null,null,null,null)
-D.bRm=new A.a4("Servis fi\u015findeki do\u011frulama kodunu yaz\u0131n veya QR kodunu okutun. Sonu\xe7ta yaln\u0131zca i\u015fletme ad\u0131, hizmet tarihi, garanti biti\u015fi ve fi\u015fin ge\xe7erli olup olmad\u0131\u011f\u0131 g\xf6sterilir; ki\u015fisel bilgi g\xf6sterilmez.",null,null,null,null,null,null,null,null,null,null)
-D.bU_=new A.a4("\u0130\u015fletmenin size verdi\u011fi do\u011frulama kodunu ve tek seferlik hesap ba\u011flama kodunu yaz\u0131n.",null,null,null,null,null,null,null,null,null,null)
-D.bUr=new A.a4("D\xfczenlenen fi\u015f de\u011fi\u015ftirilemez. Bu bir servis kayd\u0131d\u0131r; \xfcr\xfcn sat\u0131\u015f\u0131, stok veya fiyat bilgisi i\xe7ermez.",null,null,null,null,null,null,null,null,null,null)
-D.c_o=new A.d("warranty-issued-dialog",y.O)
-D.c_A=new A.d("warranty-form-subject",y.O)
-D.c4e=new A.d("warranty-form-date",y.O)
-D.c6g=new A.d("warranty-form-ends",y.O)
-D.c9U=new A.d("warranty-form-error",y.O)
-D.cb8=new A.d("warranty-form-save",y.O)
-D.cbm=new A.d("warranty-receipt-form",y.O)
-D.cgk=new A.d("warranty-verify-submit",y.O)
-D.cht=new A.d("warranty-page",y.O)
-D.cj1=new A.d("warranty-link-code",y.O)
-D.ckW=new A.d("warranty-link-claim",y.O)
-D.cm7=new A.d("warranty-issue-open",y.O)
-D.cmz=new A.d("warranty-claim-code",y.O)
-D.coU=new A.d("warranty-link-submit",y.O)
-D.cpf=new A.d("warranty-link-open",y.O)
-D.cqX=new A.d("warranty-form-parts",y.O)
-D.csm=new A.d("warranty-form-months",y.O)
-D.csy=new A.d("warranty-form-work",y.O)
-D.ctG=new A.d("warranty-verify-code",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"eqo","dz7",()=>A.aa("^[A-HJ-NP-Z2-9]{12}$",!0,!1))})()};
-(a=>{a["0Ywb7Eky0YAcuZlHAHA025Fp4QU="]=a.current})($__dart_deferred_initializers__);
+D.b5Y=x(["in_review","accepted","rejected"],y.s)
+D.bah=x(["resolved"],y.s)
+D.bnX={open:0,in_review:1,accepted:2,rejected:3,resolved:4,withdrawn:5}
+D.Gy=new A.a0(D.bnX,["A\xe7\u0131k","\u0130nceleniyor","Kabul edildi \u2014 i\u015flem bekliyor","Reddedildi","\xc7\xf6z\xfcld\xfc","Geri \xe7ekildi"],A.V("a0<j,j>"))
+D.bBe=new A.a3("Kod 12 karakter olmal\u0131 (\xf6r. ABCD-EFGH-JKLM).",A.V("a3<O8>"))
+D.bCq=new A.e1("/hizmet/servis-fisi",null)
+D.bGN=new E.lp("Hesab\u0131n\u0131zda servis fi\u015fi yok.","warranty-mine-empty",C.hN,null)
+D.bGT=new E.lp("Ba\u015fvuru yok.","warranty-claims-empty",null,null)
+D.bGV=new E.lp("Hen\xfcz servis fi\u015fi d\xfczenlemediniz.","warranty-receipts-empty",null,null)
+D.cu6=new B.X9(null,null)
+D.bHT=new A.Bm(C.a3,C.K,null,null,D.cu6,C.m,null,null,null)
+D.bQq=new A.a4("Hesap ba\u011flama kodu: m\xfc\u015fteriye iletin. Bu kod YALNIZCA \u015fimdi g\xf6sterilir; sunucuda saklanmaz.",null,null,C.bi,null,null,null,null,null,null,null)
+D.bRn=new A.a4("Servis fi\u015findeki do\u011frulama kodunu yaz\u0131n veya QR kodunu okutun. Sonu\xe7ta yaln\u0131zca i\u015fletme ad\u0131, hizmet tarihi, garanti biti\u015fi ve fi\u015fin ge\xe7erli olup olmad\u0131\u011f\u0131 g\xf6sterilir; ki\u015fisel bilgi g\xf6sterilmez.",null,null,null,null,null,null,null,null,null,null)
+D.bU0=new A.a4("\u0130\u015fletmenin size verdi\u011fi do\u011frulama kodunu ve tek seferlik hesap ba\u011flama kodunu yaz\u0131n.",null,null,null,null,null,null,null,null,null,null)
+D.bUs=new A.a4("D\xfczenlenen fi\u015f de\u011fi\u015ftirilemez. Bu bir servis kayd\u0131d\u0131r; \xfcr\xfcn sat\u0131\u015f\u0131, stok veya fiyat bilgisi i\xe7ermez.",null,null,null,null,null,null,null,null,null,null)
+D.c_p=new A.d("warranty-issued-dialog",y.O)
+D.c_B=new A.d("warranty-form-subject",y.O)
+D.c4f=new A.d("warranty-form-date",y.O)
+D.c6h=new A.d("warranty-form-ends",y.O)
+D.c9V=new A.d("warranty-form-error",y.O)
+D.cb9=new A.d("warranty-form-save",y.O)
+D.cbn=new A.d("warranty-receipt-form",y.O)
+D.cgl=new A.d("warranty-verify-submit",y.O)
+D.chu=new A.d("warranty-page",y.O)
+D.cj2=new A.d("warranty-link-code",y.O)
+D.ckX=new A.d("warranty-link-claim",y.O)
+D.cm8=new A.d("warranty-issue-open",y.O)
+D.cmA=new A.d("warranty-claim-code",y.O)
+D.coV=new A.d("warranty-link-submit",y.O)
+D.cpg=new A.d("warranty-link-open",y.O)
+D.cqY=new A.d("warranty-form-parts",y.O)
+D.csn=new A.d("warranty-form-months",y.O)
+D.csz=new A.d("warranty-form-work",y.O)
+D.ctH=new A.d("warranty-verify-code",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
+x($,"eqp","dz7",()=>A.aa("^[A-HJ-NP-Z2-9]{12}$",!0,!1))})()};
+(a=>{a["1lbHnyUBMH7e8RaMc1T7t7gKYcY="]=a.current})($__dart_deferred_initializers__);
