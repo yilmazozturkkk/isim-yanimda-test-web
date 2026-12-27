@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "24e3a842e568df03",
+ "ozet": "46191c59e4e68db2",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -167,6 +167,7 @@
    "ya",
    "ye",
    "ucuz",
+   "uygun",
    "fiyatlı",
    "kaliteli",
    "güvenilir",
@@ -192,6 +193,15 @@
    "evimin",
    "evimi",
    "evimde",
+   "çocuğum",
+   "çocuğuma",
+   "oğlum",
+   "oğluma",
+   "kızım",
+   "kızıma",
+   "eşim",
+   "eşime",
+   "kardeşim",
    "bugünkü",
    "çok",
    "daha",
@@ -531,6 +541,8 @@
      "food",
      "esnaf lokantası",
      "yemek siparişi",
+     "masa ayırt",
+     "masa rezervasyonu",
      "dinner",
      "lunch"
     ],
@@ -1204,7 +1216,8 @@
      "saç boyama",
      "haircut",
      "sakal tıraşı",
-     "tıraş"
+     "tıraş",
+     "salonum"
     ],
     "baglam": [
      "saç",
@@ -2018,7 +2031,7 @@
    {
     "id": "mekanim",
     "baslik": "Mekânım & Mimarım",
-    "aciklama": "İç mimar, mimar ve ev dekorasyonu firmaları; proje ve teklif süreci. Salonum (ev iç mekânı) bu modülün parçasıdır (V5, MEKAN-003).",
+    "aciklama": "İç mimar, mimar ve ev dekorasyonu firmaları; proje ve teklif süreci.",
     "hedef": {
      "tur": "sayfa",
      "deger": "mekanim"
@@ -2034,7 +2047,6 @@
      "dekorasyon",
      "iç dekorasyon",
      "dekoratör",
-     "salonum",
      "salon dekorasyonu",
      "mekan tasarımı",
      "mekânım",
@@ -2051,9 +2063,41 @@
     "kategori": []
    },
    {
+    "id": "stilim",
+    "baslik": "Stilim Yanımda",
+    "aciklama": "Saç, sakal, makyaj, tırnak ve kombin görünümü tasarlama; uygulama reçetesi ve salona gönderme.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "stilim"
+    },
+    "terimler": [
+     "stilim",
+     "stil danışmanı",
+     "saç modeli",
+     "saç modelleri",
+     "saç rengi deneme",
+     "saç modeli deneme",
+     "makyaj deneme",
+     "sakal modeli",
+     "sakal modelleri",
+     "kıyafet deneme",
+     "renk danışmanlığı",
+     "hangi renk yakışır",
+     "hangi renkler uygun",
+     "hairstyle ideas",
+     "virtual try on"
+    ],
+    "baglam": [
+     "saç",
+     "makyaj",
+     "renk"
+    ],
+    "kategori": []
+   },
+   {
     "id": "firsat_radari",
     "baslik": "Fırsat Radarı",
-    "aciklama": "Öğrenci ve gençler için resmî kurumların burs, yarışma ve etkinlik duyuruları (RADAR-011).",
+    "aciklama": "Öğrenci ve gençler için resmî kurumların burs, yarışma ve etkinlik duyuruları.",
     "hedef": {
      "tur": "sayfa",
      "deger": "firsat_radari"
@@ -2064,6 +2108,8 @@
      "öğrenci bursu",
      "üniversite bursu",
      "yarışma",
+     "yarışmalar",
+     "hangi yarışmalar var",
      "öğrenci yarışması",
      "proje yarışması",
      "tübitak",
@@ -2073,6 +2119,10 @@
     ],
     "baglam": [
      "öğrenci",
+     "genç",
+     "gençler",
+     "ay",
+     "hangi",
      "lise",
      "ortaokul",
      "üniversite",
@@ -2083,7 +2133,7 @@
    {
     "id": "isletme_radar",
     "baslik": "İşletme Radar",
-    "aciklama": "KOBİ ve esnaf için resmî kurumların destek, hibe, teşvik ve istihdam duyuruları (RADAR-011).",
+    "aciklama": "KOBİ ve esnaf için resmî kurumların destek, hibe, teşvik ve istihdam duyuruları.",
     "hedef": {
      "tur": "sayfa",
      "deger": "isletme_radar"
@@ -2095,6 +2145,7 @@
      "kosgeb desteği",
      "hibe",
      "devlet desteği",
+     "devlet destekleri",
      "devlet hibesi",
      "teşvik",
      "istihdam teşviki",
@@ -2113,9 +2164,165 @@
     "kategori": []
    },
    {
+    "id": "evde_bakim",
+    "baslik": "Evde hasta ve yaşlı bakımı",
+    "aciklama": "Evde yaşlı, hasta ve refakat bakımı hizmetleri.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "evde-hasta-yasli-bakimi"
+    },
+    "terimler": [
+     "evde bakım",
+     "yaşlı bakımı",
+     "hasta bakımı",
+     "evde hasta bakımı",
+     "evde yaşlı bakımı",
+     "hasta bakıcı",
+     "yaşlı bakıcısı",
+     "bakacak biri",
+     "bakacak birisi",
+     "refakatçi",
+     "home care",
+     "elderly care"
+    ],
+    "baglam": [
+     "annem",
+     "babam",
+     "yaşlı",
+     "hasta",
+     "evde"
+    ],
+    "kategori": [
+     "evde bakım",
+     "hasta bakımı"
+    ]
+   },
+   {
+    "id": "gardirop",
+    "baslik": "Gardırobum Yanımda",
+    "aciklama": "Kıyafetlerinizi kaydedin ve kombin oluşturun.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "wardrobe"
+    },
+    "terimler": [
+     "gardırobum",
+     "gardırop düzenleme",
+     "kıyafetlerim",
+     "kombin",
+     "ne giysem",
+     "neyle giyebilirim",
+     "neyle giyilir",
+     "wardrobe",
+     "outfit"
+    ],
+    "baglam": [
+     "kıyafet",
+     "elbise",
+     "giysi"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "organizasyon",
+    "baslik": "Organizasyon planlama",
+    "aciklama": "Düğün, nişan, doğum günü ve etkinlik planı.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "event_organization"
+    },
+    "terimler": [
+     "organizasyon",
+     "etkinlik planla",
+     "düğün organizasyonu",
+     "nişan organizasyonu",
+     "doğum günü organizasyonu",
+     "etkinlik organizasyonu",
+     "event planning"
+    ],
+    "baglam": [
+     "düğün",
+     "nişan",
+     "davet",
+     "etkinlik"
+    ],
+    "kategori": [
+     "organizasyon"
+    ]
+   },
+   {
+    "id": "alan_paylasimi",
+    "baslik": "Alan paylaşımı",
+    "aciklama": "Atölye, stüdyo, toplantı odası ve boş çalışma alanı bulun ya da paylaşın.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "space_sharing"
+    },
+    "terimler": [
+     "alan paylaşımı",
+     "toplantı odası",
+     "ortak çalışma alanı",
+     "stüdyo kiralama",
+     "atölye kiralama",
+     "coworking",
+     "meeting room"
+    ],
+    "baglam": [
+     "saatlik",
+     "günlük"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "garanti",
+    "baslik": "Garanti ve servis kayıtlarım",
+    "aciklama": "Garanti belgeleri ve servis fişleri.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "warranty_records"
+    },
+    "terimler": [
+     "garanti",
+     "garanti belgesi",
+     "garantim",
+     "servis fişi",
+     "garanti kaydı",
+     "warranty"
+    ],
+    "baglam": [
+     "süresi",
+     "bitti",
+     "belge"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "danismanlik",
+    "baslik": "Koçluğum & Danışmanım",
+    "aciklama": "Klinik olmayan koçluk, mentorluk ve danışmanlık.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "advisory"
+    },
+    "terimler": [
+     "koçluk",
+     "yaşam koçu",
+     "kariyer koçu",
+     "öğrenci koçu",
+     "mentor",
+     "mentorluk",
+     "coaching"
+    ],
+    "baglam": [
+     "görüşme",
+     "online"
+    ],
+    "kategori": []
+   },
+   {
     "id": "talep_durumu",
     "baslik": "Taleplerim ve teklif durumu",
-    "aciklama": "Gönderdiğiniz taleplerin ve gelen tekliflerin durumunu izleyin (NAV-006).",
+    "aciklama": "Gönderdiğiniz taleplerin ve gelen tekliflerin durumunu izleyin.",
     "hedef": {
      "tur": "sayfa",
      "deger": "taleplerim"
@@ -2144,9 +2351,89 @@
     "kategori": []
    },
    {
+    "id": "masa_ayirtma",
+    "baslik": "Masa ayırt",
+    "aciklama": "Restoranda masa rezervasyonu.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "restaurant"
+    },
+    "terimler": [
+     "masa ayırt",
+     "masa ayırtmak",
+     "masa rezervasyonu",
+     "kişilik masa",
+     "table reservation"
+    ],
+    "baglam": [
+     "akşam",
+     "kişilik",
+     "restoran",
+     "cuma",
+     "cumartesi"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "dijital_kart",
+    "baslik": "Dijital kartvizit",
+    "aciklama": "Karekodlu, telefondan gösterilen kartvizit.",
+    "hedef": {
+     "tur": "modul",
+     "deger": "business_card"
+    },
+    "terimler": [
+     "dijital kartvizit",
+     "kartvizit",
+     "kartvizitim",
+     "kartımı telefondan göster",
+     "kartımı telefondan göstereyim",
+     "kartımı göster",
+     "business card"
+    ],
+    "baglam": [
+     "fuar",
+     "fuarda",
+     "karekod",
+     "telefon"
+    ],
+    "kategori": []
+   },
+   {
+    "id": "abonelik",
+    "baslik": "Aboneliğim",
+    "aciklama": "Paketiniz, deneme süreniz, sonraki ödeme ve kalan kullanım haklarınız.",
+    "hedef": {
+     "tur": "sayfa",
+     "deger": "abonelik"
+    },
+    "terimler": [
+     "aboneliğim",
+     "abonelik",
+     "abonelik iptal",
+     "paketimi yükselt",
+     "paket değiştir",
+     "ücretsiz deneme",
+     "kullanım hakkım",
+     "sms hakkım",
+     "my subscription",
+     "subscription",
+     "free trial"
+    ],
+    "baglam": [
+     "iptal",
+     "bitiyor",
+     "yenile",
+     "kaldı",
+     "yükselt",
+     "başlat"
+    ],
+    "kategori": []
+   },
+   {
     "id": "randevu_durumu",
     "baslik": "Randevularım",
-    "aciklama": "Yaklaşan ve geçmiş randevularınızı görün, iptal edin (NAV-006).",
+    "aciklama": "Yaklaşan ve geçmiş randevularınızı görün, iptal edin.",
     "hedef": {
      "tur": "sayfa",
      "deger": "randevularim"

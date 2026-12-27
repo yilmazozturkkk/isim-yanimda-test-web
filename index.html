@@ -36,7 +36,7 @@
   <meta name="twitter:title" content="Çınar Yanımda — Güvenle keşfet. Özgürce ilerle.">
   <meta name="twitter:description" content="İhtiyaçların, işin ve gelişimin için tasarlanmış akıllı bir ekosistem.">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0E171D" media="(prefers-color-scheme: dark)">
   <meta name="application-name" content="Çınar Yanımda">
   <!-- og:image burada görece yoldur; Cloudflare test derlemesi bunu test
        alan adının mutlak adresine çevirir (istemci_test_derle.sh). canonical,
@@ -78,7 +78,7 @@
   <style>
     html, body { background-color: #FFFFFF; }
     @media (prefers-color-scheme: dark) {
-      html, body { background-color: #212121; }
+      html, body { background-color: #0E171D; }
     }
 
     /* Kurumsal açılış ekranı (2026-12-25): yalnız logo ve marka adı. Sekmenin
@@ -86,15 +86,15 @@
     #iy-acilis { position: fixed; inset: 0; z-index: 2147483000; display: flex;
       align-items: center; justify-content: center; padding: 24px;
       font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #212121; color: #ECECEC; transition: opacity .28s ease; -webkit-font-smoothing: antialiased; }
-    #iy-acilis.acik { background: #FFFFFF; color: #0D0D0D; }
+      background: #0E171D; color: #E8EEF1; transition: opacity .28s ease; -webkit-font-smoothing: antialiased; }
+    #iy-acilis.acik { background: #FFFFFF; color: #14232C; }
     #iy-acilis.bitti { opacity: 0; pointer-events: none; }
     #iy-acilis .ic { display: flex; flex-direction: column; align-items: center; }
     #iy-acilis img { width: 88px; height: 88px; animation: iyLogo .7s cubic-bezier(.2,.7,.2,1) both; }
     #iy-acilis img.acik-isaret, #iy-acilis.acik img.koyu-isaret { display: none; }
     #iy-acilis.acik img.acik-isaret { display: block; }
     #iy-acilis .ad { margin-top: 20px; font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -.01em; animation: iyGiris .5s ease-out both; }
-    #iy-acilis .cizgi { width: 96px; margin-top: 28px; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(143,143,143,.25); }
+    #iy-acilis .cizgi { width: 96px; margin-top: 28px; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(116,133,143,.25); }
     #iy-acilis .cizgi::after { content: ""; display: block; width: 36%; height: 100%; border-radius: 2px;
       background: currentColor; animation: iyCizgi 1.4s ease-in-out infinite; }
     @keyframes iyLogo { from { transform: scale(.9); opacity: .2; } to { transform: none; opacity: 1; } }
@@ -115,39 +115,35 @@
        ek betik indirmez; sunucuya istek atmaz. */
     #ck { position: fixed; inset: 0; z-index: 2147483001; display: flex;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: #FFFFFF; color: #0D0D0D; transition: opacity .2s ease; -webkit-font-smoothing: antialiased; }
+      background: #FFFFFF; color: #14232C; transition: opacity .2s ease; -webkit-font-smoothing: antialiased; }
     #ck[hidden] { display: none; }
-    #ck.koyu { background: #212121; color: #ECECEC; }
+    #ck.koyu { background: #0E171D; color: #E8EEF1; }
     #ck.bitti { opacity: 0; pointer-events: none; }
-    #ck .yan { display: none; width: 260px; flex: none; background: #F9F9F9; padding: 14px 16px; box-sizing: border-box; }
-    #ck.koyu .yan { background: #181818; }
     #ck .marka { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; }
     #ck .marka img { width: 26px; height: 26px; }
     #ck .gov { flex: 1; display: flex; flex-direction: column; min-width: 0; }
-    #ck .ust { display: flex; align-items: center; gap: 8px; height: 56px; padding: 0 12px; }
+    #ck .ust { display: flex; align-items: center; gap: 8px; height: 64px; padding: 0 16px; }
     #ck .ust .marka { flex: 1; }
     #ck button { font: inherit; color: inherit; cursor: pointer; }
-    #ck .menu { width: 44px; height: 44px; border: 0; background: none; border-radius: 12px; display: grid; place-items: center; }
-    #ck .giris { height: 36px; padding: 0 16px; border: 0; border-radius: 18px; background: #0D0D0D; color: #FFFFFF; font-weight: 600; font-size: 14px; }
-    #ck.koyu .giris { background: #ECECEC; color: #0D0D0D; }
+    #ck .giris { height: 40px; padding: 0 16px; border: 0; border-radius: 12px; background: #0E4A5A; color: #FFFFFF; font-weight: 600; font-size: 14px; }
+    #ck.koyu .giris { background: #86CFDC; color: #06262E; }
     #ck .giris[hidden] { display: none; }
     #ck main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 16px 12vh; }
-    #ck h1 { margin: 0 0 28px; font-size: clamp(24px, 6vw, 30px); font-weight: 400; letter-spacing: -.01em; text-align: center; }
+    #ck h1 { margin: 0 0 28px; font-size: clamp(28px, 5vw, 40px); font-weight: 600; letter-spacing: -.02em; text-align: center; }
     #ck form { width: 100%; max-width: 768px; display: flex; align-items: center; gap: 8px; box-sizing: border-box;
-      border: 1px solid #8F8F8F; border-radius: 28px; padding: 6px 6px 6px 20px; background: inherit; }
-    #ck form:focus-within { border-color: #0D0D0D; box-shadow: 0 0 0 1px #0D0D0D; }
-    #ck.koyu form:focus-within { border-color: #ECECEC; box-shadow: 0 0 0 1px #ECECEC; }
+      border: 1px solid #74858F; border-radius: 28px; padding: 6px 6px 6px 20px; background: inherit; }
+    #ck form:focus-within { border-color: #0E4A5A; box-shadow: 0 0 0 1px #0E4A5A; }
+    #ck.koyu form:focus-within { border-color: #86CFDC; box-shadow: 0 0 0 1px #86CFDC; }
     #ck input { flex: 1; min-width: 0; height: 42px; border: 0; outline: 0; background: transparent; color: inherit; font: inherit; font-size: 16px; }
-    #ck input::placeholder { color: #5D5D5D; opacity: 1; }
-    #ck.koyu input::placeholder { color: #B4B4B4; }
-    #ck .gonder { width: 40px; height: 40px; border: 0; border-radius: 20px; background: #E5E5E5; display: grid; place-items: center; }
-    #ck.koyu .gonder { background: #424242; }
-    #ck .durum { min-height: 20px; margin: 14px 0 0; font-size: 14px; color: #5D5D5D; text-align: center; }
-    #ck.koyu .durum { color: #B4B4B4; }
-    #ck .cizgi { width: 120px; height: 2px; margin-top: 10px; border-radius: 2px; overflow: hidden; background: rgba(143,143,143,.25); }
+    #ck input::placeholder { color: #4F616C; opacity: 1; }
+    #ck.koyu input::placeholder { color: #A9B8C1; }
+    #ck .gonder { width: 40px; height: 40px; border: 0; border-radius: 20px; background: #E2E8EB; display: grid; place-items: center; }
+    #ck.koyu .gonder { background: #24343E; }
+    #ck .durum { min-height: 20px; margin: 14px 0 0; font-size: 14px; color: #4F616C; text-align: center; }
+    #ck.koyu .durum { color: #A9B8C1; }
+    #ck .cizgi { width: 120px; height: 2px; margin-top: 10px; border-radius: 2px; overflow: hidden; background: rgba(116,133,143,.25); }
     #ck .cizgi::after { content: ""; display: block; width: 40%; height: 100%; background: currentColor; animation: iyCizgi 1.4s ease-in-out infinite; }
     #ck .gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    @media (min-width: 1000px) { #ck .yan { display: block; } #ck .menu, #ck .ust .marka { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { #ck { transition: none; } #ck .cizgi::after { animation: none; width: 100%; opacity: .5; } }
   </style>
 
@@ -218,10 +214,8 @@
     })();
   </script>
   <div id="ck" hidden aria-busy="true">
-    <aside class="yan" aria-hidden="true"><div class="marka"><img src="icons/favicon-48.png?v=5" alt="" width="26" height="26"><span>Çınar Yanımda</span></div></aside>
     <div class="gov">
       <header class="ust">
-        <button type="button" class="menu" data-k="menu" aria-label="Menü"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
         <div class="marka"><img src="icons/favicon-48.png?v=5" alt="" width="26" height="26"><span>Çınar Yanımda</span></div>
         <button type="button" class="giris" data-k="giris">Oturum Aç</button>
       </header>
@@ -241,16 +235,16 @@
     (function () {
       var A = { taslak: 'cinar.ilkKabuk.taslak', gonder: 'cinar.ilkKabuk.gonder', hedef: 'cinar.ilkKabuk.hedef' };
       var M = {
-        tr: { baslik: 'Aradığınız çözüm burada.', ipucu: 'Bir şey sorun veya arayın', giris: 'Oturum Aç', menu: 'Menü', ara: 'Ara', etiket: 'Arama',
-              bekle: 'Uygulama hazırlanıyor; aramanız hazır olunca başlayacak.', bekleGiris: 'Uygulama hazırlanıyor; oturum açma ekranı hazır olunca açılacak.', bekleMenu: 'Menü, uygulama hazır olunca açılır.', yavas: 'Bağlantı yavaş; uygulama yüklenmeye devam ediyor.' },
-        en: { baslik: 'The solution you need is here.', ipucu: 'Ask or search', giris: 'Log in', menu: 'Menu', ara: 'Search', etiket: 'Search',
-              bekle: 'The app is getting ready; your search will start as soon as it is.', bekleGiris: 'The app is getting ready; the sign-in screen will open as soon as it is.', bekleMenu: 'The menu opens when the app is ready.', yavas: 'Slow connection; the app is still loading.' },
-        de: { baslik: 'Die Lösung, die Sie suchen, ist hier.', ipucu: 'Fragen oder suchen', giris: 'Anmelden', menu: 'Menü', ara: 'Suchen', etiket: 'Suche',
-              bekle: 'Die App wird vorbereitet; Ihre Suche startet, sobald sie bereit ist.', bekleGiris: 'Die App wird vorbereitet; die Anmeldung öffnet sich, sobald sie bereit ist.', bekleMenu: 'Das Menü öffnet sich, sobald die App bereit ist.', yavas: 'Langsame Verbindung; die App wird weiter geladen.' },
-        fr: { baslik: 'La solution que vous cherchez est ici.', ipucu: 'Demander ou rechercher', giris: 'Se connecter', menu: 'Menu', ara: 'Rechercher', etiket: 'Recherche',
-              bekle: 'L’application se prépare ; votre recherche démarrera dès qu’elle sera prête.', bekleGiris: 'L’application se prépare ; la connexion s’ouvrira dès qu’elle sera prête.', bekleMenu: 'Le menu s’ouvre quand l’application est prête.', yavas: 'Connexion lente ; l’application continue de se charger.' },
-        ar: { baslik: 'الحل الذي تبحث عنه هنا.', ipucu: 'اسأل أو ابحث', giris: 'تسجيل الدخول', menu: 'القائمة', ara: 'بحث', etiket: 'بحث',
-              bekle: 'يجري تجهيز التطبيق؛ سيبدأ بحثك عندما يصبح جاهزًا.', bekleGiris: 'يجري تجهيز التطبيق؛ ستفتح شاشة تسجيل الدخول عندما يصبح جاهزًا.', bekleMenu: 'تفتح القائمة عندما يصبح التطبيق جاهزًا.', yavas: 'الاتصال بطيء؛ لا يزال التطبيق قيد التحميل.' }
+        tr: { baslik: 'Aradığınız çözüm burada.', ipucu: 'Bir şey sorun veya arayın', giris: 'Oturum Aç', ara: 'Ara', etiket: 'Arama',
+              bekle: 'Uygulama hazırlanıyor; aramanız hazır olunca başlayacak.', bekleGiris: 'Uygulama hazırlanıyor; oturum açma ekranı hazır olunca açılacak.', yavas: 'Bağlantı yavaş; uygulama yüklenmeye devam ediyor.' },
+        en: { baslik: 'The solution you need is here.', ipucu: 'Ask or search', giris: 'Log in', ara: 'Search', etiket: 'Search',
+              bekle: 'The app is getting ready; your search will start as soon as it is.', bekleGiris: 'The app is getting ready; the sign-in screen will open as soon as it is.', yavas: 'Slow connection; the app is still loading.' },
+        de: { baslik: 'Die Lösung, die Sie suchen, ist hier.', ipucu: 'Fragen oder suchen', giris: 'Anmelden', ara: 'Suchen', etiket: 'Suche',
+              bekle: 'Die App wird vorbereitet; Ihre Suche startet, sobald sie bereit ist.', bekleGiris: 'Die App wird vorbereitet; die Anmeldung öffnet sich, sobald sie bereit ist.', yavas: 'Langsame Verbindung; die App wird weiter geladen.' },
+        fr: { baslik: 'La solution que vous cherchez est ici.', ipucu: 'Demander ou rechercher', giris: 'Se connecter', ara: 'Rechercher', etiket: 'Recherche',
+              bekle: 'L’application se prépare ; votre recherche démarrera dès qu’elle sera prête.', bekleGiris: 'L’application se prépare ; la connexion s’ouvrira dès qu’elle sera prête.', yavas: 'Connexion lente ; l’application continue de se charger.' },
+        ar: { baslik: 'الحل الذي تبحث عنه هنا.', ipucu: 'اسأل أو ابحث', giris: 'تسجيل الدخول', ara: 'بحث', etiket: 'بحث',
+              bekle: 'يجري تجهيز التطبيق؛ سيبدأ بحثك عندما يصبح جاهزًا.', bekleGiris: 'يجري تجهيز التطبيق؛ ستفتح شاشة تسجيل الدخول عندما يصبح جاهزًا.', yavas: 'الاتصال بطيء؛ لا يزال التطبيق قيد التحميل.' }
       };
       function oku(d, k) { try { return d.getItem(k); } catch (e) { return null; } }
       function yaz(d, k, v) { try { d.setItem(k, v); } catch (e) {} }
@@ -294,7 +288,6 @@
         yaz(S, A.taslak, ara.value.slice(0, 500)); yaz(S, A.gonder, '1'); durum.textContent = m.bekle;
       });
       ck.querySelector('.giris').addEventListener('click', function () { yaz(S, A.hedef, 'giris'); durum.textContent = m.bekleGiris; });
-      ck.querySelector('.menu').addEventListener('click', function () { durum.textContent = m.bekleMenu; });
       var yavas = setTimeout(function () { if (!durum.textContent) durum.textContent = m.yavas; }, 45000);
       function bitir() {
         clearTimeout(yavas);
