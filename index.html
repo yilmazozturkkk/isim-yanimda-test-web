@@ -109,7 +109,7 @@
     }
     /* Hafif HTML ilk kabuk (Tur 6, rapor 104). Yalnız kök adreste (/) ve
        sorgu/hash yokken açılır: Flutter (~4 MB) inerken ana sayfanın kendisi
-       (başlık + arama alanı + Oturum Aç) HTML olarak hemen kullanılabilir.
+       (başlık + arama alanı + Giriş Yap) HTML olarak hemen kullanılabilir.
        Yazılan metin sessionStorage ile Flutter'a devredilir
        (lib/core/platform/ilk_kabuk.dart). Web yazı tipi, görsel ya da
        ek betik indirmez; sunucuya istek atmaz. */
@@ -217,7 +217,7 @@
     <div class="gov">
       <header class="ust">
         <div class="marka"><img src="icons/favicon-48.png?v=5" alt="" width="26" height="26"><span>Çınar Yanımda</span></div>
-        <button type="button" class="giris" data-k="giris">Oturum Aç</button>
+        <button type="button" class="giris" data-k="giris">Giriş Yap</button>
       </header>
       <main>
         <h1 data-k="baslik">Aradığınız çözüm burada.</h1>
@@ -235,7 +235,7 @@
     (function () {
       var A = { taslak: 'cinar.ilkKabuk.taslak', gonder: 'cinar.ilkKabuk.gonder', hedef: 'cinar.ilkKabuk.hedef' };
       var M = {
-        tr: { baslik: 'Aradığınız çözüm burada.', ipucu: 'Bir şey sorun veya arayın', giris: 'Oturum Aç', ara: 'Ara', etiket: 'Arama',
+        tr: { baslik: 'Aradığınız çözüm burada.', ipucu: 'Bir şey sorun veya arayın', giris: 'Giriş Yap', ara: 'Ara', etiket: 'Arama',
               bekle: 'Uygulama hazırlanıyor; aramanız hazır olunca başlayacak.', bekleGiris: 'Uygulama hazırlanıyor; oturum açma ekranı hazır olunca açılacak.', yavas: 'Bağlantı yavaş; uygulama yüklenmeye devam ediyor.' },
         en: { baslik: 'The solution you need is here.', ipucu: 'Ask or search', giris: 'Log in', ara: 'Search', etiket: 'Search',
               bekle: 'The app is getting ready; your search will start as soon as it is.', bekleGiris: 'The app is getting ready; the sign-in screen will open as soon as it is.', yavas: 'Slow connection; the app is still loading.' },
@@ -272,7 +272,7 @@
       // Tema: açılış katmanıyla aynı Otomatik kural.
       var t = oku(L, 'pref.theme'), h = new Date().getHours();
       if (!(t === 'light' || (t !== 'dark' && h >= 7 && h < 19))) ck.classList.add('koyu');
-      // Oturum ipucu: belirteç varsa "Oturum Aç" gösterilmez (yetki kararı DEĞİL; menü/rol Flutter'da).
+      // Oturum ipucu: belirteç varsa "Giriş Yap" gösterilmez (yetki kararı DEĞİL; menü/rol Flutter'da).
       // "Beni hatırla" kapalı ve tarayıcı oturumu bitmişse Flutter belirteci siler; kabuk da misafir sayar.
       var belirtec = null;
       try { for (var j = 0; j < L.length; j++) { var ad = L.key(j); if (/^sb-[a-z0-9]+-auth-token$/.test(ad) && L.getItem(ad)) { belirtec = ad; break; } } } catch (e) {}
