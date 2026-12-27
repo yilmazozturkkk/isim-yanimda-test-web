@@ -1,7 +1,7 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,E,F,B={
-eAz(d){return new B.HV(d,null)},
-HV:function HV(d,e){this.c=d
+eAD(d){return new B.HW(d,null)},
+HW:function HW(d,e){this.c=d
 this.a=e},
 aXz:function aXz(){var _=this
 _.f=_.e=_.d=null
@@ -46,7 +46,7 @@ H=c[99]
 I=c[204]
 K=c[156]
 L=c[114]
-B.HV.prototype={
+B.HW.prototype={
 B(){return new B.aXz()}}
 B.aXz.prototype={
 Y(){var x,w=this
@@ -72,7 +72,7 @@ q=!1}if(q){if(!u.r){u.r=!0
 t.a9X(u.a.c)}u.e=A.f(r.h(0,"dil"))
 q=r.h(0,"baslik")
 q=A.f(q==null?r.h(0,"isletme"):q)
-E.dX9(A.f(r.h(0,"isletme")),!1,q)}v=s
+E.dXa(A.f(r.h(0,"isletme")),!1,q)}v=s
 x=1
 break
 case 1:return A.o(v,w)}})
@@ -128,14 +128,14 @@ s===$&&A.d()
 u.push(A.c(A.a("Fiyatlar {x} tarihinde g\xfcncellendi. Fiyatlar\u0131 i\u015fletme yazar.",A.k(["x",A.i1(s,j)],t,y.X)),D.cD2,f,f,f,f,x.Q,f,f,f))}if(v.length>1){t=A.b([],w)
 for(s=v.length,r=y.O,o=0;o<v.length;v.length===s||(0,A.w)(v),++o){i=v[o]
 p=I.yB.h(0,i)
-t.push(A.cU(f,new A.e("catalog-lang-"+i,r),A.c(p==null?i:p,f,f,f,f,f,f,f,f,f),f,new B.d6B(g,i),J.t(a1.h(0,"dil"),i),f,f))}C.c.u(u,A.b([C.v,A.a4(C.x,t,C.z,f,8,8)],w))}if(k)u.push(new A.H(C.al,A.c(A.a("\xc7evirisi olmayan \xfcr\xfcnler T\xfcrk\xe7e g\xf6sterilir.",f),D.cEl,f,f,f,f,x.Q,f,f,f),f))
+t.push(A.cU(f,new A.e("catalog-lang-"+i,r),A.c(p==null?i:p,f,f,f,f,f,f,f,f,f),f,new B.d6B(g,i),J.t(a1.h(0,"dil"),i),f,f))}C.c.u(u,A.b([C.v,A.a5(C.x,t,C.z,f,8,8)],w))}if(k)u.push(new A.H(C.al,A.c(A.a("\xc7evirisi olmayan \xfcr\xfcnler T\xfcrk\xe7e g\xf6sterilir.",f),D.cEl,f,f,f,f,x.Q,f,f,f),f))
 if(a0.length>1){v=A.b([A.er(f,f,A.c(A.a("T\xfcm\xfc",f),f,f,f,f,f,f,f,f,f),new B.d6C(g),g.f==null,f)],w)
 for(t=a0.length,s=y.O,o=0;o<a0.length;a0.length===t||(0,A.w)(a0),++o){n=a0[o]
 r=A.f(n.h(0,"id"))
 p=A.c(A.f(n.h(0,"ad")),f,f,f,f,f,f,f,f,f)
 m=g.f
 l=n.h(0,"id")
-v.push(A.er(f,new A.e("catalog-section-"+r,s),p,new B.d6D(g,n),m==null?l==null:m===l,f))}C.c.u(u,A.b([C.v,A.a4(C.x,v,C.z,f,8,8)],w))}if(a0.length===0)u.push(new A.H(C.by,new A.bs(C.R,A.a("\u015eu anda listelenen \xfcr\xfcn yok.",f),f,f),f))
+v.push(A.er(f,new A.e("catalog-section-"+r,s),p,new B.d6D(g,n),m==null?l==null:m===l,f))}C.c.u(u,A.b([C.v,A.a5(C.x,v,C.z,f,8,8)],w))}if(a0.length===0)u.push(new A.H(C.bz,new A.bs(C.R,A.a("\u015eu anda listelenen \xfcr\xfcn yok.",f),f,f),f))
 a0=A.c(A.a("Alerjen ve i\xe7erik bilgisi i\u015fletmenin beyan\u0131d\u0131r. Alerjiniz varsa i\u015fletmeye sorun.",f),f,f,f,f,f,x.Q,f,f,f)
 v=A.b([],w)
 if(a1.h(0,"restoran")!=null)v.push(A.eq(A.c(A.a("Masa ay\u0131rt",f),f,f,f,f,f,f,f,f,f),D.cs1,new B.d6E(g,a1)))
@@ -143,16 +143,16 @@ if(a1.h(0,"kart")!=null){t=g.c
 t.toString
 t=A.j(t).e
 t===$&&A.d()
-v.push(A.a0(A.c(A.i(t,"showcase.dijitalKartvizitiAc",f),f,f,f,f,f,f,f,f,f),D.cyA,f,f,new B.d6F(g,a1),f,f))}v=A.a4(C.x,v,C.z,f,0,8)
+v.push(A.a0(A.c(A.i(t,"showcase.dijitalKartvizitiAc",f),f,f,f,f,f,f,f,f,f),D.cyA,f,f,new B.d6F(g,a1),f,f))}v=A.a5(C.x,v,C.z,f,0,8)
 t=F.b6G("/menu/"+A.f(a1.h(0,"slug")))
 s=a1.h(0,e)
 h=A.b([C.G,a0,v,C.G,new F.IV(t,A.f(s==null?a1.h(0,d):s),f)],w)
 a0=g.a.c
-return E.e1t(A.ce(f,f,A.fL(!0,A.cG(new A.bO(C.nE,A.bnM(f,new B.d6G(g,u,q,h,x),u.length+q.length+5,f,C.L,!1),f),f,f),!0,C.A,!0,!0),f,D.cka),"menu",a0)},
+return E.e1u(A.ce(f,f,A.fL(!0,A.cG(new A.bO(C.nE,A.bnM(f,new B.d6G(g,u,q,h,x),u.length+q.length+5,f,C.L,!1),f),f,f),!0,C.A,!0,!0),f,D.cka),"menu",a0)},
 bPe(d,e){var x,w,v,u,t,s,r=null,q="aciklama",p=y.s,o=A.b([],p),n=y.g.a(d.h(0,"alerjen"))
 n=J.Q(n==null?C.M:n)
 while(n.k()){x=n.gv()
-w=H.dWC().h(0,x)
+w=H.dWD().h(0,x)
 o.push(w==null?A.f(x):w)}p=A.b([],p)
 if(J.t(d.h(0,"vegan"),!0))p.push(A.a("Vegan",r))
 else if(J.t(d.h(0,"vejetaryen"),!0))p.push(A.a("Vejetaryen",r))
@@ -193,7 +193,7 @@ x=!1}if(x){x=this.a.bHL(w)
 break A}if(u instanceof A.a3){x=this.a.axV(u.a,!0)
 break A}x=this.a.bdV(A.a("Bu men\xfc yay\u0131nda de\u011fil ya da adres yanl\u0131\u015f.",v))
 break A}return x},
-$S:326}
+$S:306}
 B.d6v.prototype={
 $0(){var x=this.a,w=x.e
 if(w==null){w=x.c
@@ -209,10 +209,10 @@ return A.S(x,!1).oN("/",new B.d6u(),y.X)},
 $S:0}
 B.d6u.prototype={
 $1(d){return!1},
-$S:62}
+$S:64}
 B.d6A.prototype={
 $1(d){return!d.a&&J.t(d.b.h(0,"cevrildi"),!1)},
-$S:1868}
+$S:1869}
 B.d6B.prototype={
 $1(d){return this.a.aMv(this.b)},
 $S:2}
@@ -255,16 +255,16 @@ w=s[x]
 v=w.b
 s=u.e
 return w.a?new A.H(K.DH,A.b9(t,t,t,A.c(A.f(v.h(0,"ad")),t,t,t,t,t,s.r,t,t,t),!1,t,t,t,!1,t,!1,t,t,!0,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,t,C.N,t),t):u.a.bPe(v,s)},
-$S:87}
+$S:88}
 B.d6H.prototype={
 $3(d,e,f){return C.a2},
-$S:150};(function inheritance(){var x=a.inherit,w=a.inheritMany
-x(B.HV,A.E)
+$S:136};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.HW,A.E)
 x(B.aXz,A.G)
 w(A.dH,[B.d6I,B.d6v,B.d6w,B.d6z,B.d6y,B.d6E,B.d6F])
 w(A.ex,[B.d6J,B.d6G])
 w(A.dd,[B.d6u,B.d6A,B.d6B,B.d6C,B.d6D,B.d6x,B.d6H])})()
-A.db(b.typeUniverse,JSON.parse('{"HV":{"E":[],"r":[]},"aXz":{"G":["HV"]}}'))
+A.db(b.typeUniverse,JSON.parse('{"HW":{"E":[],"r":[]},"aXz":{"G":["HW"]}}'))
 var y=(function rtii(){var x=A.V
 return{t:x("y<O<l,@>>"),Q:x("y<+(C,O<l,@>)>"),s:x("y<l>"),p:x("y<r>"),f:x("O<@,@>"),w:x("hy"),k:x("U<O<l,@>>"),N:x("l"),O:x("e<l>"),z:x("@"),g:x("u<@>?"),X:x("R?"),H:x("~")}})();(function constants(){D.cgY=new A.e("catalog-empty",y.O)
 D.cka=new A.e("public-catalog",y.O)
@@ -272,4 +272,4 @@ D.cs1=new A.e("catalog-to-restaurant",y.O)
 D.cyA=new A.e("catalog-to-card",y.O)
 D.cD2=new A.e("catalog-updated",y.O)
 D.cEl=new A.e("catalog-untranslated",y.O)})()};
-(a=>{a["23sUyVOKpfOv+i4n2puMmeRgEFg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["nkkutSoZKgyH6aL5bOsXTqPV8SQ="]=a.current})($__dart_deferred_initializers__);

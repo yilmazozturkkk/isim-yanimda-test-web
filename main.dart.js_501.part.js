@@ -14,7 +14,7 @@ u=x.N
 t=x.z
 while(w.k())s.push(A.az(v.a(w.gv()),u,t))
 return s},
-e6f(d){var w,v=null
+e6g(d){var w,v=null
 switch(d){case"bozulma":w=A.a("Bozuldu",v)
 break
 case"tarih":w=A.a("Son kullanma tarihi ge\xe7ti",v)
@@ -33,7 +33,7 @@ case"calinti":w=A.a("\xc7al\u0131nt\u0131",v)
 break
 default:w=A.a("Di\u011fer",v)
 break}return w},
-eir(d){var w,v=null
+eit(d){var w,v=null
 switch(d){case"hasarli":w=A.a("Hasarl\u0131",v)
 break
 case"yanlis":w=A.a("Yanl\u0131\u015f \xfcr\xfcn",v)
@@ -268,7 +268,7 @@ b40:function b40(){},
 b41:function b41(){},
 b4Z:function b4Z(){},
 b5_:function b5_(){},
-e3s(d){var w,v,u,t,s=A.b([],x.t)
+e3t(d){var w,v,u,t,s=A.b([],x.t)
 x.g.a(d)
 w=J.Q(d==null?C.M:d)
 v=x.f
@@ -276,26 +276,26 @@ u=x.N
 t=x.z
 while(w.k())s.push(A.az(v.a(w.gv()),u,t))
 return s},
-B2(d,e){var w,v=C.b.t(d),u=A.a5("^(\\d{1,9}|\\d{1,3}(\\.\\d{3})+)(,\\d{1,3})?$",!0,!1)
+B2(d,e){var w,v=C.b.t(d),u=A.a4("^(\\d{1,9}|\\d{1,3}(\\.\\d{3})+)(,\\d{1,3})?$",!0,!1)
 if(!u.b.test(v))return null
 u=A.aq(v,".","")
 w=A.Tt(A.aq(u,",","."))
 if(w>1e8)return null
 if(D.bMg.l(0,e)&&w!==C.i.fb(w))return null
 return w===C.i.fb(w)?C.i.X(w):w},
-ehB(d){var w
+ehC(d){var w
 if(d==null)return""
 w=d===C.i.fb(d)?""+C.i.X(d):A.f(d)
 return A.aq(w,".",",")},
-eI7(d){var w
+eIb(d){var w
 switch(d){case"Fire":w=A.a("Fire",null)
 break
 case"Fire geri al\u0131nd\u0131":w=A.a("Fire geri al\u0131nd\u0131.",null)
 break
 default:w=d
 break}return w},
-eD2(){return new B.J5(null)},
-eD3(d){return A.S(d,!1).b6(A.ch(new B.bEx(),!1,D.bI8,x.H))},
+eD6(){return new B.J5(null)},
+eD7(d){return A.S(d,!1).b6(A.ch(new B.bEx(),!1,D.bI8,x.H))},
 J5:function J5(d){this.a=d},
 bEx:function bEx(){},
 bEw:function bEw(){},
@@ -557,11 +557,11 @@ w=x.p
 v=A.b([],w)
 u=n.pN$
 if(J.t(u==null?m:u.a.h(0,"duzey"),"yonet")){u=n.yG$?m:n.gam7()
-v.push(A.ct(I.b3,D.clb,A.c(A.a("Sipari\u015f ekle",m),m,m,m,m,m,m,m,m,m),u,m))}for(u=[new A.B(!0,A.a("Bekleyen",m)),new A.B(!1,A.a("Biten",m))],t=u.length,s=x.O,r=0;r<t;++r){q={}
+v.push(A.ct(I.b4,D.clb,A.c(A.a("Sipari\u015f ekle",m),m,m,m,m,m,m,m,m,m),u,m))}for(u=[new A.B(!0,A.a("Bekleyen",m)),new A.B(!1,A.a("Biten",m))],t=u.length,s=x.O,r=0;r<t;++r){q={}
 p=u[r]
 q.a=null
 o=q.a=p.a
-v.push(A.cU(m,new A.e("purchase-open-"+o,s),A.c(p.b,m,m,m,m,m,m,m,m,m),m,new B.d7d(q,n),n.d===o,m,m))}w=A.b([A.a4(C.x,v,C.z,m,8,8)],w)
+v.push(A.cU(m,new A.e("purchase-open-"+o,s),A.c(p.b,m,m,m,m,m,m,m,m,m),m,new B.d7d(q,n),n.d===o,m,m))}w=A.b([A.a5(C.x,v,C.z,m,8,8)],w)
 v=n.d?A.a("Bekleyen sipari\u015f yok.",m):A.a("Biten sipari\u015f yok.",m)
 return n.aUv("purchase",v,new B.d7e(n,l),w)}}
 B.Aw.prototype={}
@@ -653,7 +653,7 @@ q=x.p
 a3=A.b([A.Z(a2,C.k,!1,a2,!0,C.j,a2,A.a_(),a3,a2,a2,a2,a2,a2,2,A.X(a2,a2,a2,a2,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,A.a("Tedarik\xe7i",a2),a2,!0,!0,!1,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2),C.m,!0,a2,a2,!0,a2,!1,a2,C.u,a2,a2,a2,D.cog,a2,a2,a2,120,a2,1,a2,a2,!1,"\u2022",a2,new B.dnO(a0),a2,a2,a2,!1,a2,a2,!1,a2,!0,a2,C.t,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,!0,C.o,a2,C.r,a2,a2,a2,a2)],q)
 if(a0.a.d.length!==0&&a0.gakX()==null){l=A.b([],q)
 for(k=a0.a.d,j=A.a2(k).i("a6<1>"),j=A.tv(new A.a6(k,new B.dnP(a0),j),5,j.i("ab.E")),j=new A.Jf(J.Q(j.a),j.b,A.J(j).i("Jf<1>")),k=x.O;j.k();){i=j.gv()
-l.push(A.kX(a2,new A.e("purchase-supplier-"+A.f(i.h(0,a1)),k),A.c(A.f(i.h(0,"ad")),a2,a2,a2,a2,a2,a2,a2,a2,a2),new B.dnR(a0,i),a2,a2))}a3.push(A.a4(C.x,l,C.z,a2,8,8))}if(a0.gNj()==null)l=A.a("Beklenen tarih (iste\u011fe ba\u011fl\u0131)",a2)
+l.push(A.kY(a2,new A.e("purchase-supplier-"+A.f(i.h(0,a1)),k),A.c(A.f(i.h(0,"ad")),a2,a2,a2,a2,a2,a2,a2,a2,a2),new B.dnR(a0,i),a2,a2))}a3.push(A.a5(C.x,l,C.z,a2,8,8))}if(a0.gNj()==null)l=A.a("Beklenen tarih (iste\u011fe ba\u011fl\u0131)",a2)
 else{l=A.j(a4).e
 l===$&&A.d()
 k=a0.gNj()
@@ -680,7 +680,7 @@ a3.push(C.p)
 w=A.b([],q)
 for(v=A.cz(t,0,A.cY(8,"count",x.S),x.P),t=v.$ti,v=new A.aG(v,v.gG(0),t.i("aG<ai.E>")),t=t.i("ai.E");v.k();){l=v.d
 if(l==null)l=t.a(l)
-w.push(A.kX(a2,new A.e("purchase-pick-"+A.f(l.h(0,a1)),k),A.c(A.f(l.h(0,"ad")),a2,a2,a2,a2,a2,a2,a2,a2,a2),new B.dnX(a0,l),a2,a2))}a3.push(A.a4(C.x,w,C.z,a2,8,8))
+w.push(A.kY(a2,new A.e("purchase-pick-"+A.f(l.h(0,a1)),k),A.c(A.f(l.h(0,"ad")),a2,a2,a2,a2,a2,a2,a2,a2,a2),new B.dnX(a0,l),a2,a2))}a3.push(A.a5(C.x,w,C.z,a2,8,8))
 a3=A.z(a3,C.B,a2,C.d,C.I,0,C.f)
 w=A.j(a4).e
 w===$&&A.d()
@@ -749,7 +749,7 @@ i=C.b.t(i).length===0?0:B.B2(i,A.f(m.h(0,"birim")))
 j=j.a.a
 m=C.b.t(j).length===0?0:B.B2(j,A.f(m.h(0,"birim")))
 m=(m==null?0:m)>0?o.e:null
-e.push(A.k(["satir",l,"onceki",k,"alinan",n,"reddedilen",i,"red_nedeni",m,"birim_kurus",H.ki(o.d.a.a)],r,q))}}h=A.k(["belge_no",g,"gider",f,"satirlar",e],r,x.K)
+e.push(A.k(["satir",l,"onceki",k,"alinan",n,"reddedilen",i,"red_nedeni",m,"birim_kurus",H.kj(o.d.a.a)],r,q))}}h=A.k(["belge_no",g,"gider",f,"satirlar",e],r,x.K)
 g=u.Q
 if(g.length!==0&&g!==h.n(0))u.z=G.oI()
 u.Q=h.n(0)
@@ -797,11 +797,11 @@ a4=A.c(A.f(a3.h(0,"ad")),b5,b5,b5,b5,b5,A.x(c3).ok.x,b5,b5,b5)
 a5=a3.h(0,"miktar")
 a6=a3.h(0,b7)
 a5.toString
-a6=A.a("Sipari\u015f: {x}",A.k(["x",E.Fi(c2,A.bl(a5))+" "+E.rb(A.f(a6))],h,g))
+a6=A.a("Sipari\u015f: {x}",A.k(["x",E.Fk(c2,A.bl(a5))+" "+E.rb(A.f(a6))],h,g))
 a5=a3.h(0,"alinan")
 a7=a3.h(0,b7)
 a5.toString
-a7=A.b([a6,A.a("Teslim al\u0131nan: {x}",A.k(["x",E.Fi(c2,A.bl(a5))+" "+E.rb(A.f(a7))],h,g))],f)
+a7=A.b([a6,A.a("Teslim al\u0131nan: {x}",A.k(["x",E.Fk(c2,A.bl(a5))+" "+E.rb(A.f(a7))],h,g))],f)
 if(a3.h(0,b8)!=null)a7.push(F.iG(c2,A.bl(a3.h(0,b8))/100,"TRY"))
 a4=A.b([C.bU,a4,A.c(C.c.H(a7," \xb7 "),b5,b5,b5,b5,b5,b5,b5,b5,b5)],l)
 if(r){a5=A.f(a3.h(0,b9))
@@ -821,7 +821,7 @@ a7=a2.e
 a8=A.a("Neden",b5)
 a9=A.b([],a0)
 for(b0=0;b0<5;++b0){b1=D.aZ1[b0]
-a9.push(new A.ay(b1,!0,A.c(B.eir(b1),b5,b5,b5,b5,b5,b5,b5,b5,b5),C.F,b5,e))}C.c.u(a5,A.b([C.p,a6,C.p,A.bF(new A.bQ(b5,b5,b5,a8,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,!0,!1,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,b5,b5,b5,b5,b5),a7,!0,a9,new A.e("receive-reason-"+a3,d),new B.dnA(b4,a2),h)],l))}C.c.u(a4,a5)}C.c.u(k,a4)}if(r){j=A.b([C.bU,A.Z(b5,C.k,!1,b5,!0,C.j,b5,A.a_(),b4.r,b5,b5,b5,b5,b5,2,A.X(b5,b5,b5,b5,b5,b5,b5,b5,!0,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,A.a("\u0130rsaliye ya da fatura no (iste\u011fe ba\u011fl\u0131)",b5),b5,!0,!0,!1,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5),C.m,!0,b5,b5,!0,b5,!1,b5,C.u,b5,b5,b5,D.cF4,b5,b5,b5,60,b5,1,b5,b5,!1,"\u2022",b5,b5,b5,b5,b5,!1,b5,b5,!1,b5,!0,b5,C.t,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,C.o,b5,C.r,b5,b5,b5,b5)],l)
+a9.push(new A.ay(b1,!0,A.c(B.eit(b1),b5,b5,b5,b5,b5,b5,b5,b5,b5),C.F,b5,e))}C.c.u(a5,A.b([C.p,a6,C.p,A.bF(new A.bQ(b5,b5,b5,a8,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,!0,!1,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,b5,b5,b5,b5,b5),a7,!0,a9,new A.e("receive-reason-"+a3,d),new B.dnA(b4,a2),h)],l))}C.c.u(a4,a5)}C.c.u(k,a4)}if(r){j=A.b([C.bU,A.Z(b5,C.k,!1,b5,!0,C.j,b5,A.a_(),b4.r,b5,b5,b5,b5,b5,2,A.X(b5,b5,b5,b5,b5,b5,b5,b5,!0,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,A.a("\u0130rsaliye ya da fatura no (iste\u011fe ba\u011fl\u0131)",b5),b5,!0,!0,!1,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5),C.m,!0,b5,b5,!0,b5,!1,b5,C.u,b5,b5,b5,D.cF4,b5,b5,b5,60,b5,1,b5,b5,!1,"\u2022",b5,b5,b5,b5,b5,!1,b5,b5,!1,b5,!0,b5,C.t,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,C.o,b5,C.r,b5,b5,b5,b5)],l)
 if(J.t(u.h(0,"gider_yazabilir"),!0)){i=b4.x&&n
 e=n?new B.dnB(b4):b5
 d=A.c(A.a("Tutar\u0131 gider defterine yaz",b5),b5,b5,b5,b5,b5,b5,b5,b5,b5)
@@ -834,13 +834,13 @@ a3=A.f(b3.h(0,"ad"))
 a4=b3.h(0,"alinan")
 a5=b3.h(0,b7)
 a4.toString
-a4=E.Fi(c2,A.bl(a4))
+a4=E.Fk(c2,A.bl(a4))
 a5=E.rb(A.f(a5))
 if(b3.h(0,c1)==null)a6=""
 else{a6=b3.h(0,"reddedilen")
 a7=b3.h(0,b7)
 a6.toString
-a7=" ("+A.a("kabul edilmeyen {x}",A.k(["x",E.Fi(c2,A.bl(a6))+" "+E.rb(A.f(a7))],h,g))+", "+B.eir(A.f(b3.h(0,c1)))+")"
+a7=" ("+A.a("kabul edilmeyen {x}",A.k(["x",E.Fk(c2,A.bl(a6))+" "+E.rb(A.f(a7))],h,g))+", "+B.eit(A.f(b3.h(0,c1)))+")"
 a6=a7}e.push(a3+": "+(a4+" "+a5)+a6)}if(J.t(b2.h(0,"gider"),!0))e.push(A.a("Gidere yaz\u0131ld\u0131",b5))
 j.push(A.c(C.c.H(e," \xb7 "),b5,b5,b5,b5,b5,b5,b5,b5,b5))}C.c.u(k,j)}if(b4.y)k.push(A.Z(b5,C.k,!1,b5,!0,C.j,b5,A.a_(),b4.w,b5,b5,b5,b5,b5,2,A.X(b5,b5,b5,b5,b5,b5,b5,b5,!0,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,A.a("Kapatma nedeni",b5),b5,!0,!0,!1,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5),C.m,!0,b5,b5,!0,b5,!1,b5,C.u,b5,b5,b5,D.cjx,b5,b5,b5,200,b5,1,b5,b5,!1,"\u2022",b5,new B.dnC(b4),b5,b5,b5,!1,b5,b5,!1,b5,!0,b5,C.t,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,!0,C.o,b5,C.r,b5,b5,b5,b5))
 c2=b4.as
@@ -931,7 +931,7 @@ v=w==null?s:w.a.h(0,"duzey")
 w=A.b([],x.p)
 u=J.mT(v)
 if(u.A(v,"yaz")||u.A(v,"yonet")){u=t.yG$?s:t.gam7()
-w.push(new K.Hl(A.ct(I.b3,D.cDq,A.c(A.a("Fire yaz",s),s,s,s,s,s,s,s,s,s),u,s),s))}return t.aUv("waste",A.a("Fire kayd\u0131 yok.",s),new B.dFc(t,r,d,v),w)}}
+w.push(new K.Hm(A.ct(I.b4,D.cDq,A.c(A.a("Fire yaz",s),s,s,s,s,s,s,s,s,s),u,s),s))}return t.aUv("waste",A.a("Fire kayd\u0131 yok.",s),new B.dFc(t,r,d,v),w)}}
 B.Rx.prototype={
 B(){return new B.akH(new A.L(C.y,$.F()))},
 amw(d){return this.d.$1(d)}}
@@ -996,7 +996,7 @@ l=x.O
 m=m.i("ai.E")
 while(n.k()){k=n.d
 if(k==null)k=m.a(k)
-u.push(A.kX(g,new A.e("waste-pick-"+A.f(k.h(0,"id")),l),A.c(A.f(k.h(0,"ad")),g,g,g,g,g,g,g,g,g),new B.cxZ(h,k),g,g))}C.c.u(p,A.b([w,C.p,A.a4(C.x,u,C.z,g,8,8)],q))}else{w=A.aj(A.b([A.av(A.c(A.f(f.h(0,"ad")),g,g,g,g,g,g,g,g,g),1),A.a0(A.c(A.a("De\u011fi\u015ftir",g),g,g,g,g,g,g,g,g,g),g,g,g,new B.cy_(h),g,g)],q),C.w,g,C.d,C.e,0,g)
+u.push(A.kY(g,new A.e("waste-pick-"+A.f(k.h(0,"id")),l),A.c(A.f(k.h(0,"ad")),g,g,g,g,g,g,g,g,g),new B.cxZ(h,k),g,g))}C.c.u(p,A.b([w,C.p,A.a5(C.x,u,C.z,g,8,8)],q))}else{w=A.aj(A.b([A.av(A.c(A.f(f.h(0,"ad")),g,g,g,g,g,g,g,g,g),1),A.a0(A.c(A.a("De\u011fi\u015ftir",g),g,g,g,g,g,g,g,g,g),g,g,g,new B.cy_(h),g,g)],q),C.w,g,C.d,C.e,0,g)
 n=h.ga1w()
 m=A.a("Miktar",g)
 l=E.rb(A.f(f.h(0,"birim")))
@@ -1013,7 +1013,7 @@ l=m.length
 k=x.r
 j=0
 for(;j<l;++j){i=m[j]
-n.push(new A.ay(i,!0,A.c(B.e6f(i),g,g,g,g,g,g,g,g,g),C.F,g,k))}p.push(A.bF(u,w,!0,n,D.cfv,new B.cy1(h),x.N))
+n.push(new A.ay(i,!0,A.c(B.e6g(i),g,g,g,g,g,g,g,g,g),C.F,g,k))}p.push(A.bF(u,w,!0,n,D.cfv,new B.cy1(h),x.N))
 p.push(C.v)
 p.push(A.Z(g,C.k,!1,g,!0,C.j,g,A.a_(),h.ga2h(),g,g,g,g,g,2,A.X(g,g,g,g,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g,A.a("A\xe7\u0131klama",g),g,!0,!0,!1,g,g,g,g,g,g,g,g,g,g,g,g,g,g,g),C.m,!0,g,g,!0,g,!1,g,C.u,g,g,g,D.c7G,g,g,g,200,g,1,g,g,!1,"\u2022",g,new B.cy2(h),g,g,g,!1,g,g,!1,g,!0,g,C.t,g,g,g,g,g,g,g,g,g,g,g,g,!0,C.o,g,C.r,g,g,g,g))
 w=A.z(p,C.B,g,C.d,C.I,0,C.f)
@@ -1039,7 +1039,7 @@ B.b4Z.prototype={}
 B.b5_.prototype={}
 B.J5.prototype={
 p(d){var w="Stok ve say\u0131m",v=null,u=A.c(A.a(w,v),v,v,v,v,v,v,v,v,v)
-return L.nQ(A.ce(A.cQ(v,C.ac,v,v,v,new A.j5(A.b([A.eb(v,v,v,A.a("Stok",v)),A.eb(v,v,v,A.a("Sat\u0131n alma",v)),A.eb(v,v,v,A.a("Fire",v)),A.eb(v,v,v,A.a("Rapor",v))],x.p),v,v,v),!1,v,u,56,1200),v,new A.d2(A.fL(!0,new O.HE(new B.bEw(),"stock",A.a(w,v),!0,v),!0,C.A,!0,!1),1200,!1,v),v,D.coX),0,4)}}
+return L.nQ(A.ce(A.cQ(v,C.ac,v,v,v,new A.j5(A.b([A.eb(v,v,v,A.a("Stok",v)),A.eb(v,v,v,A.a("Sat\u0131n alma",v)),A.eb(v,v,v,A.a("Fire",v)),A.eb(v,v,v,A.a("Rapor",v))],x.p),v,v,v),!1,v,u,56,1200),v,new A.d2(A.fL(!0,new O.HF(new B.bEw(),"stock",A.a(w,v),!0,v),!0,C.A,!0,!1),1200,!1,v),v,D.coX),0,4)}}
 B.aeS.prototype={
 B(){return new B.arb(new A.L(C.y,$.F()))}}
 B.arb.prototype={
@@ -1150,7 +1150,7 @@ return A.bP(!0,new B.drT(this,d),w,x.H)},
 p(d){return A.bV(new B.ds7(this),this.d,x.D)},
 bLu(d,e){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=A.x(d).ok,i=A.j(d).e
 i===$&&A.d()
-w=B.e3s(e.h(0,"urunler"))
+w=B.e3t(e.h(0,"urunler"))
 v=A.ba(e.h(0,"bulunan"))
 u=C.i.X(v==null?w.length:v)
 v=A.ba(e.h(0,"azalan"))
@@ -1168,10 +1168,10 @@ p.push(A.Z(k,C.k,!1,k,!0,C.j,k,A.a_(),o,k,k,k,k,k,2,A.X(k,k,k,k,k,k,k,k,!0,k,k,k
 p.push(C.v)
 q=A.b([],q)
 if(r){m=l.r?k:l.gbLv()
-q.push(A.ct(I.b3,D.c8o,A.c(A.a("\xdcr\xfcn ekle",k),k,k,k,k,k,k,k,k,k),m,k))}if(r)q.push(new E.zB(l.a.c,R.bAn,n,C.k,k))
+q.push(A.ct(I.b4,D.c8o,A.c(A.a("\xdcr\xfcn ekle",k),k,k,k,k,k,k,k,k,k),m,k))}if(r)q.push(new E.zB(l.a.c,R.bAn,n,C.k,k))
 if(r&&e.h(0,"duzey")!=null)q.push(A.c7(D.aN5,D.cm3,A.c(A.a("\xc7al\u0131\u015fan yetkileri",k),k,k,k,k,k,k,k,k,k),l.gbQO(),k))
 q.push(A.er(k,D.css,A.c(A.a("Ar\u015fiv",k),k,k,k,k,k,k,k,k,k),new B.ds_(l),l.f,k))
-p.push(A.a4(C.x,q,C.ab,k,8,8))
+p.push(A.a5(C.x,q,C.ab,k,8,8))
 p.push(C.v)
 q=w.length
 if(q===0){if(C.b.t(o.a.a).length!==0)q=A.a("Araman\u0131za uyan \xfcr\xfcn yok.",k)
@@ -1198,7 +1198,7 @@ u.e!==$&&A.aA()
 t=u.e=new A.L(new A.ah(w,C.D,C.C),v)}return t},
 gaE_(){var w,v,u=this,t=u.f
 if(t===$){w=u.a.d
-w=B.ehB(A.ba(w==null?null:w.h(0,"kritik")))
+w=B.ehC(A.ba(w==null?null:w.h(0,"kritik")))
 v=$.F()
 u.f!==$&&A.aA()
 t=u.f=new A.L(new A.ah(w,C.D,C.C),v)}return t},
@@ -1218,7 +1218,7 @@ w.R()},
 p(d){var w,v,u,t,s,r,q,p,o,n,m,l=this,k=null,j=l.gaE_(),i=j.a.a,h=C.b.t(i).length===0,g=B.B2(i,l.ga3U())
 i=l.gaDZ()
 w=C.b.t(i.a.a)
-if(w.length!==0){v=A.a5("^[A-Za-z0-9._/-]+$",!0,!1)
+if(w.length!==0){v=A.a4("^[A-Za-z0-9._/-]+$",!0,!1)
 u=v.b.test(w)}else u=!0
 v=l.gakm()
 if(C.b.t(v.a.a).length>=2)t=(h||g!=null)&&u
@@ -1248,7 +1248,7 @@ B(){return new B.aTa()}}
 B.aTa.prototype={
 gaEG(){var w,v,u=this,t=u.d
 if(t===$){w=u.a.e
-w=B.ehB(A.ba(w==null?null:w.h(0,"p_miktar")))
+w=B.ehC(A.ba(w==null?null:w.h(0,"p_miktar")))
 v=$.F()
 u.d!==$&&A.aA()
 t=u.d=new A.L(new A.ah(w,C.D,C.C),v)}return t},
@@ -1330,7 +1330,7 @@ w=4
 return A.h(t.pp(),$async$SS)
 case 4:case 1:return A.o(u,v)}})
 return A.p($async$SS,v)},
-p(a5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.d,a0=d instanceof A.I?B.e3s(d.a):e,a1=A.c(A.a("\xc7al\u0131\u015fan yetkileri",e),e,e,e,e,e,e,e,e,e),a2=x.p,a3=A.b([A.c(A.a("\xdcr\xfcn ekleme, d\xfczenleme ve ar\u015fivleme i\u015fletme sahibinde ve y\xf6neticisinde kal\u0131r. \u015eubeyle s\u0131n\u0131rl\u0131 \xfcyeye stok yetkisi verilemez.",e),e,e,e,e,e,e,e,e,e),C.v],a2),a4=f.e
+p(a5){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.d,a0=d instanceof A.I?B.e3t(d.a):e,a1=A.c(A.a("\xc7al\u0131\u015fan yetkileri",e),e,e,e,e,e,e,e,e,e),a2=x.p,a3=A.b([A.c(A.a("\xdcr\xfcn ekleme, d\xfczenleme ve ar\u015fivleme i\u015fletme sahibinde ve y\xf6neticisinde kal\u0131r. \u015eubeyle s\u0131n\u0131rl\u0131 \xfcyeye stok yetkisi verilemez.",e),e,e,e,e,e,e,e,e,e),C.v],a2),a4=f.e
 if(a4!=null)C.c.u(a3,A.b([new A.bs(C.R,a4,e,D.ctm),C.v],a2))
 if(d==null)a3.push(new A.hd(A.a("Ekip y\xfckleniyor\u2026",e),e))
 else if(a0==null)a3.push(new A.bs(C.R,d instanceof A.a3?d.a:A.a("Ekip al\u0131namad\u0131.",e),e,e))
@@ -1382,7 +1382,7 @@ u.pN$=new B.dir(w,v)},
 $S:0}
 B.dit.prototype={
 $2(d,e){return this.a.$1(this.b.b[e])},
-$S:87}
+$S:88}
 B.dis.prototype={
 $0(){return this.a.WR(!0)},
 $S:0}
@@ -1421,7 +1421,7 @@ if(J.t(d.h(0,"gecikti"),!0))q.push(A.a("Gecikti",w))
 if(J.t(d.h(0,"durum"),"iptal"))q.push(A.a("\u0130ptal edildi",w))
 if(J.t(d.h(0,"durum"),"kapali"))q.push(A.a("Eksik teslimle kapand\u0131",w))
 return A.aS(A.aM(!1,w,w,w,!0,w,w,w,!0,w,new A.e("purchase-"+u,x.O),w,w,w,w,w,new B.d7c(this.a,d),!1,w,w,w,w,w,A.c(C.c.H(q," \xb7 "),w,w,w,w,w,w,w,w,w),w,t,w,C.cG,w),w,w,w,w,w,w)},
-$S:101}
+$S:104}
 B.d7c.prototype={
 $0(){return this.a.QK(this.b)},
 $S:0}
@@ -1437,7 +1437,7 @@ $0(){return this.a.r=this.b},
 $S:0}
 B.dnZ.prototype={
 $1(d){var w=d.c.a.a
-return C.b.t(w).length===0||H.ki(w)!=null},
+return C.b.t(w).length===0||H.kj(w)!=null},
 $S:z+3}
 B.do_.prototype={
 $1(d){return B.B2(d.b.a.a,A.f(d.a.h(0,"birim")))},
@@ -1520,7 +1520,7 @@ m=m.gNj()
 m=m==null?null:C.b.a4(m.c_(),0,10)
 s=A.b([],x.t)
 for(r=w.length,q=this.c,p=x.N,o=x.z,u=0;u<w.length;w.length===r||(0,A.w)(w),++u){t=w[u]
-s.push(A.k(["urun",t.a.h(0,"id"),"miktar",q.$1(t),"birim_kurus",H.ki(t.c.a.a)],p,o))}return n.T(A.k(["ad",k,"tedarikci",j,"beklenen",i,"satirlar",h,"p",A.k(["tedarikci_id",v,"tedarikci_adi",l,"beklenen",m,"satirlar",s],p,x.X)],p,o))},
+s.push(A.k(["urun",t.a.h(0,"id"),"miktar",q.$1(t),"birim_kurus",H.kj(t.c.a.a)],p,o))}return n.T(A.k(["ad",k,"tedarikci",j,"beklenen",i,"satirlar",h,"p",A.k(["tedarikci_id",v,"tedarikci_adi",l,"beklenen",m,"satirlar",s],p,x.X)],p,o))},
 $S:0}
 B.dng.prototype={
 $0(){var w,v,u,t,s,r=this.a,q=r.e=this.b,p=A.b([],x.c)
@@ -1534,7 +1534,7 @@ t=A.bl(u.h(0,"miktar"))-A.bl(u.h(0,"alinan"))
 if(t<=0)t="0"
 else{if(t===C.i.fb(t))t=""+C.i.X(t)
 else{t=C.i.ah(t,3)
-s=A.a5("0+$",!0,!1)
+s=A.a4("0+$",!0,!1)
 t=A.b6I(t,s,"",0)}t=A.aq(t,".",",")}s=$.F()
 p.push(new B.a1N(u,new A.L(new A.ah(t,C.D,C.C),s),new A.L(C.y,s),new A.L(C.y,s)))}}r.f=p},
 $S:0}
@@ -1564,7 +1564,7 @@ $0(){return A.S(this.a,!1).d1()},
 $S:0}
 B.dnD.prototype={
 $1(d){var w=d.d.a.a
-return C.b.t(w).length===0||H.ki(w)!=null},
+return C.b.t(w).length===0||H.kj(w)!=null},
 $S:z+1}
 B.dnr.prototype={
 $1(d){var w,v=this.a,u=d.a,t=!1
@@ -1582,7 +1582,7 @@ return w},
 $S:z+1}
 B.dnv.prototype={
 $1(d){var w=d.a,v=this.a.HI(d.b,w)
-return(v==null?0:v)===0||w.h(0,"birim_kurus")!=null||H.ki(d.d.a.a)!=null},
+return(v==null?0:v)===0||w.h(0,"birim_kurus")!=null||H.kj(d.d.a.a)!=null},
 $S:z+1}
 B.dnw.prototype={
 $1(d){return this.a.j(new B.dnp())},
@@ -1675,8 +1675,8 @@ $S:0}
 B.dFc.prototype={
 $1(d){var w=this,v=null,u="aciklama",t="maliyet_kurus",s=A.f(d.h(0,"ad")),r=w.b,q=d.h(0,"miktar"),p=d.h(0,"birim")
 q.toString
-p=A.c(s+" \xb7 "+(E.Fi(r,A.bl(q))+" "+E.rb(A.f(p))),v,v,v,v,v,v,v,v,v)
-q=A.b([B.e6f(A.f(d.h(0,"neden")))],x.s)
+p=A.c(s+" \xb7 "+(E.Fk(r,A.bl(q))+" "+E.rb(A.f(p))),v,v,v,v,v,v,v,v,v)
+q=A.b([B.e6g(A.f(d.h(0,"neden")))],x.s)
 if(d.h(0,u)!=null)q.push(A.f(d.h(0,u)))
 q.push(A.i1(r,A.c3(A.f(d.h(0,"tarih"))).au()))
 if(d.h(0,t)!=null)q.push(A.a("yakla\u015f\u0131k {x}",A.k(["x",F.iG(r,A.bl(d.h(0,t))/100,"TRY")],x.N,x.X)))
@@ -1686,7 +1686,7 @@ if(J.t(w.d,"yonet")&&!J.t(d.h(0,"geri"),!0)){r=A.f(d.h(0,"id"))
 q=w.a
 q=q.yG$?v:new B.dFb(q,d)
 s.push(A.a0(A.c(A.a("Geri al",v),v,v,v,v,v,v,v,v,v),new A.e("waste-undo-"+r,x.O),v,v,q,v,v))}return A.aS(new A.H(C.ag,A.z(s,C.n,v,C.d,C.e,0,C.f),v),v,v,v,v,v,v)},
-$S:101}
+$S:104}
 B.dFb.prototype={
 $0(){return this.a.HH(this.b)},
 $S:0}
@@ -1748,7 +1748,7 @@ t=new B.d78(u)
 s=x.p
 r=A.b([],s)
 for(q=x.O,p=x.N,o=x.X,n=this.a,m=0;m<3;++m){l=Q.mj[m]
-r.push(A.cU(g,new A.e("purchase-days-"+l,q),A.c(A.a("Son {n} g\xfcn",A.k(["n",l],p,o)),g,g,g,g,g,g,g,g,g),g,new B.d76(n,l),n.d===l,g,g))}r=A.b([A.a4(C.x,r,C.z,g,8,8),C.v],s)
+r.push(A.cU(g,new A.e("purchase-days-"+l,q),A.c(A.a("Son {n} g\xfcn",A.k(["n",l],p,o)),g,g,g,g,g,g,g,g,g),g,new B.d76(n,l),n.d===l,g,g))}r=A.b([A.a5(C.x,r,C.z,g,8,8),C.v],s)
 if(a4==null)r.push(new A.hd(A.a("Y\xfckleniyor\u2026",g),g))
 else if(v==null||!J.t(v.h(0,"acik"),!0))r.push(new A.bs(C.R,B.auL(a4),g,g))
 else{q=u.r
@@ -1760,7 +1760,7 @@ s.push(A.c(A.a("Fire tutar\u0131 \xfcr\xfcn\xfcn son al\u0131\u015f fiyat\u0131y
 if(!J.t(v.h(0,d),0))s.push(A.c(A.a("{n} fire kayd\u0131n\u0131n al\u0131\u015f fiyat\u0131 bilinmiyor.",A.k(["n",v.h(0,d)],p,o)),g,g,g,g,g,g,g,g,g))
 if(B.tR(v.h(0,a0)).length!==0)s.push(t.$1(A.a("Fire nedenleri",g)))
 for(q=B.tR(v.h(0,a0)),n=q.length,m=0;m<q.length;q.length===n||(0,A.w)(q),++m){k=q[m]
-s.push(A.c(B.e6f(A.f(k.h(0,"neden")))+": "+F.iG(w,A.bl(k.h(0,a1))/100,f)+" \xb7 "+A.a(a2,A.k(["n",k.h(0,"adet")],p,o)),g,g,g,g,g,g,g,g,g))}if(B.tR(v.h(0,"urunler")).length!==0)s.push(t.$1(A.a("En \xe7ok fire veren \xfcr\xfcnler",g)))
+s.push(A.c(B.e6g(A.f(k.h(0,"neden")))+": "+F.iG(w,A.bl(k.h(0,a1))/100,f)+" \xb7 "+A.a(a2,A.k(["n",k.h(0,"adet")],p,o)),g,g,g,g,g,g,g,g,g))}if(B.tR(v.h(0,"urunler")).length!==0)s.push(t.$1(A.a("En \xe7ok fire veren \xfcr\xfcnler",g)))
 for(q=B.tR(v.h(0,"urunler")),n=q.length,m=0;m<q.length;q.length===n||(0,A.w)(q),++m){k=q[m]
 s.push(A.c(A.f(k.h(0,"ad"))+": "+F.iG(w,A.bl(k.h(0,a1))/100,f)+" \xb7 "+A.a(a2,A.k(["n",k.h(0,"adet")],p,o)),g,g,g,g,g,g,g,g,g))}if(B.tR(v.h(0,a3)).length!==0)s.push(t.$1(A.a("Tedarik\xe7iler",g)))
 for(q=B.tR(v.h(0,a3)),n=q.length,m=0;m<q.length;q.length===n||(0,A.w)(q),++m){k=q[m]
@@ -1768,7 +1768,7 @@ j=A.f(k.h(0,"ad"))
 i=F.iG(w,A.bl(k.h(0,a1))/100,f)
 h=J.t(k.h(0,"ret"),0)?"":" \xb7 "+A.a("{n} kez kabul edilmeyen \xfcr\xfcn",A.k(["n",k.h(0,"ret")],p,o))
 s.push(A.c(j+": "+i+h,g,g,g,g,g,g,g,g,g))}C.c.u(r,s)}return A.bC(r,g,D.cAe,C.L,g,g,!1)},
-$S:1728}
+$S:1729}
 B.d78.prototype={
 $1(d){var w=null
 return new A.H(D.aCm,A.c(d,w,w,w,w,w,this.a.w,w,w,w),w)},
@@ -1784,7 +1784,7 @@ w.e=w.mV("satin_alma_rapor",A.k(["p_gun",v],x.N,x.z))},
 $S:0}
 B.bEx.prototype={
 $1(d){return D.bPo},
-$S:384}
+$S:385}
 B.bEw.prototype={
 $2(d,e){var w=null,v=e.a
 return M.vg(A.b([new B.aeS(v,w),new B.abM(v,w),new B.agv(v,w),new B.abL(v,w)],x.p),w,new A.e(v,x.O))},
@@ -1823,11 +1823,11 @@ w=u
 break A}if(s instanceof A.b0){w=A.a("Yetkiniz yok ya da oturum sona erdi.",t)
 break A}w=A.a("Stok takibi hen\xfcz a\xe7\u0131k de\u011fil.",t)
 break A}return new A.H(C.L,new A.bs(C.R,w,t,D.cjU),t)}return this.a.bLu(d,v)},
-$S:120}
+$S:128}
 B.ds1.prototype={
 $2(d,e){d.toString
-return E.Fi(this.a,A.bl(d))+" "+E.rb(A.f(e.h(0,"birim")))},
-$S:1729}
+return E.Fk(this.a,A.bl(d))+" "+E.rb(A.f(e.h(0,"birim")))},
+$S:1730}
 B.drZ.prototype={
 $1(d){return this.a.pp()},
 $S:3}
@@ -1858,8 +1858,8 @@ if(!w.f&&o.f){v=A.f(l.h(0,n))
 u=w.r?m:new B.drX(w,l)
 e.push(A.a0(A.c(A.a("D\xfczenle",m),m,m,m,m,m,m,m,m,m),new A.e("stock-edit-"+v,j),m,m,u,m,m))}if(o.f){v=A.f(l.h(0,n))
 u=w.r?m:new B.drY(w,l)
-e.push(A.a0(A.c(w.f?A.a("Geri al",m):A.a("Ar\u015fivle",m),m,m,m,m,m,m,m,m,m),new A.e("stock-archive-"+v,j),m,m,u,m,m))}return A.aS(new A.H(C.ag,A.z(A.b([h,f,i,C.p,A.a4(C.x,e,C.z,m,8,8)],g),C.n,m,C.d,C.e,0,C.f),m),m,m,m,new A.e("stock-"+k,j),m,m)},
-$S:100}
+e.push(A.a0(A.c(w.f?A.a("Geri al",m):A.a("Ar\u015fivle",m),m,m,m,m,m,m,m,m,m),new A.e("stock-archive-"+v,j),m,m,u,m,m))}return A.aS(new A.H(C.ag,A.z(A.b([h,f,i,C.p,A.a5(C.x,e,C.z,m,8,8)],g),C.n,m,C.d,C.e,0,C.f),m),m,m,m,new A.e("stock-"+k,j),m,m)},
+$S:97}
 B.drV.prototype={
 $0(){return this.b.Pg(this.c,this.a.a)},
 $S:0}
@@ -1912,7 +1912,7 @@ $S:0}
 B.cC5.prototype={
 $1(d){var w=A.j(this.a).e
 w===$&&A.d()
-return E.Fi(w,d)+" "+E.rb(this.b)},
+return E.Fk(w,d)+" "+E.rb(this.b)},
 $S:573}
 B.cC2.prototype={
 $1(d){return this.a.j(new B.cC1())},
@@ -1930,7 +1930,7 @@ B.cAy.prototype={
 $2(d,e){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i=null,h="aciklama",g=e.b
 if(g==null)return new A.hd(A.a("Stok y\xfckleniyor\u2026",i),i)
 if(!(g instanceof A.I))return new A.bs(C.R,g instanceof A.a3?g.a:A.a("Ge\xe7mi\u015f al\u0131namad\u0131.",i),i,i)
-w=B.e3s(g.a)
+w=B.e3t(g.a)
 v=A.j(d).e
 v===$&&A.d()
 u=E.rb(A.f(this.a.c.h(0,"birim")))
@@ -1944,13 +1944,13 @@ case"cikis":k=A.a("\xc7\u0131k\u0131\u015f",i)
 break
 default:k=A.a("Say\u0131m",i)
 break}j=A.bl(l.h(0,"fark"))>0?"+":""
-j=A.c(k+" \xb7 "+j+E.Fi(v,A.bl(l.h(0,"fark")))+" "+u,i,i,i,i,i,i,i,i,i)
-k=A.b([A.i1(v,A.c3(A.f(l.h(0,"created_at"))).au()),A.a("Kalan: {x}",A.k(["x",E.Fi(v,A.bl(l.h(0,"sonra")))+" "+u],r,q))],p)
-if(l.h(0,h)!=null)k.push(B.eI7(A.f(l.h(0,h))))
+j=A.c(k+" \xb7 "+j+E.Fk(v,A.bl(l.h(0,"fark")))+" "+u,i,i,i,i,i,i,i,i,i)
+k=A.b([A.i1(v,A.c3(A.f(l.h(0,"created_at"))).au()),A.a("Kalan: {x}",A.k(["x",E.Fk(v,A.bl(l.h(0,"sonra")))+" "+u],r,q))],p)
+if(l.h(0,h)!=null)k.push(B.eIb(A.f(l.h(0,h))))
 if(!J.t(l.h(0,"benim"),!0))k.push(A.a("Ba\u015fka kullan\u0131c\u0131",i))
 t.push(A.aM(!1,C.A,i,i,!0,i,i,i,!0,i,new A.e("stock-move-"+m,o),i,i,i,i,i,i,!1,i,i,i,i,i,A.c(C.c.H(k," \xb7 "),i,i,i,i,i,i,i,i,i),i,j,i,i,i))}if(m>=100)t.push(A.c(A.a("Son 100 hareket g\xf6sterilir.",i),i,i,i,i,i,i,i,i,i))
 return A.z(t,C.B,i,C.d,C.I,0,C.f)},
-$S:120}
+$S:128}
 B.cAz.prototype={
 $0(){return A.S(this.a,!1).d1()},
 $S:0}
@@ -2065,4 +2065,4 @@ D.cF4=new A.e("receive-doc",x.O)
 D.cFd=new A.e("purchase-low",x.O)
 D.cFq=new A.e("receive-save",x.O)
 D.cFw=new A.e("receive-expense",x.O)})()};
-(a=>{a["brLT/2z/WgjQsAX6Ds/LFlPM+Kw="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Ld76OK40zNHDGcB2cbyPrWGKrXU="]=a.current})($__dart_deferred_initializers__);

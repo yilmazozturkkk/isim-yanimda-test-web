@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,G,F,E,H,I,K,L,M,N,O,B={
-ezZ(d,e,a0,a1,a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=e*a0
+eA2(d,e,a0,a1,a2){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f=e*a0
 if(f===0||d.length<f*4)return new B.Xu(a2,a1,0,0,0)
 x=new Float64Array(f)
 for(w=0,v=0;v<f;++v){u=v*4
@@ -15,12 +15,12 @@ m+=i*i;++l}p=l===0
 h=p?0:n/l
 g=p?0:m/l-h*h
 return new B.Xu(a2,a1,s,Math.sqrt(r/f),Math.sqrt(Math.max(0,g)))},
-OC(d){return B.eA_(d)},
-eA_(d){var x=0,w=A.q(y.E),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i
+OC(d){return B.eA3(d)},
+eA3(d){var x=0,w=A.q(y.E),v,u=2,t=[],s,r,q,p,o,n,m,l,k,j,i
 var $async$OC=A.m(function(e,f){if(e===1){t.push(f)
 x=u}for(;;)switch(x){case 0:u=4
 x=8
-return A.h(B.el_(d,null),$async$OC)
+return A.h(B.el1(d,null),$async$OC)
 case 8:x=7
 return A.h(f.jT(),$async$OC)
 case 7:s=f
@@ -29,7 +29,7 @@ q=s.b.d
 s.b.q()
 p=Math.min(256,A.pA(r))
 x=10
-return A.h(B.el_(d,p),$async$OC)
+return A.h(B.el1(d,p),$async$OC)
 case 10:x=9
 return A.h(f.jT(),$async$OC)
 case 9:o=f
@@ -41,7 +41,7 @@ l=o.b.d
 o.b.q()
 if(n==null){v=null
 x=1
-break}k=B.ezZ(J.u3(C.cS.ge7(n)),m,l,q,r)
+break}k=B.eA2(J.u3(C.cS.ge7(n)),m,l,q,r)
 v=k
 x=1
 break
@@ -66,26 +66,26 @@ _.b=e
 _.c=f
 _.d=g
 _.e=h},
-elp(){var x=null,w=y.N
+elr(){var x=null,w=y.N
 return A.k(["breakfast",A.a("Kahvalt\u0131",x),"lunch",A.a("\xd6\u011fle",x),"dinner",A.a("Ak\u015fam",x),"snack",A.a("Ara \xf6\u011f\xfcn",x)],w,w)},
-eje(){var x=null,w=y.N
+ejg(){var x=null,w=y.N
 return A.k(["walk",A.a("Y\xfcr\xfcy\xfc\u015f",x),"run",A.a("Ko\u015fu",x),"bike",A.a("Bisiklet",x),"swim",A.a("Y\xfczme",x),"daily",A.a("G\xfcnl\xfck hareket",x),"other",A.a("Di\u011fer",x)],w,w)},
-ejd(){var x=y.N
+ejf(){var x=y.N
 return A.k(["light",A.a("Hafif",null),"moderate",A.a("Orta",null),"vigorous",A.a("Yo\u011fun",null)],x,x)},
-eOg(){var x=y.N
+eOk(){var x=y.N
 return A.k(["front",A.a("\xd6nden",null),"side",A.a("Yandan",null),"back",A.a("Arkadan",null)],x,x)},
-eOz(){var x=y.N
+eOD(){var x=y.N
 return A.k(["near",A.a("Yak\u0131n",null),"medium",A.a("Orta",null),"far",A.a("Uzak",null)],x,x)},
-eOA(){var x=y.N
+eOE(){var x=y.N
 return A.k(["head",A.a("Ba\u015f hizas\u0131",null),"chest",A.a("G\xf6\u011f\xfcs hizas\u0131",null),"waist",A.a("Bel hizas\u0131",null)],x,x)},
-eRw(){var x=y.N
+eRA(){var x=y.N
 return A.k(["daylight",A.a("G\xfcn \u0131\u015f\u0131\u011f\u0131",null),"indoor",A.a("\u0130\xe7 mek\xe2n \u0131\u015f\u0131\u011f\u0131",null),"mixed",A.a("Kar\u0131\u015f\u0131k",null)],x,x)},
 m_(d){var x,w,v,u=C.h.n(C.i.ac(d)),t=new A.e_("")
 for(x=u.length,w=0,v="";w<x;++w){if(w>0&&C.h.a7(x-w,3)===0&&u[w-1]!=="-")v=t.a=v+"."
 v+=u[w]
 t.a=v}return t.n(0)},
 b6m(d,e){return C.i.ac(d)===C.i.ac(e)?B.m_(d)+" kcal":B.m_(d)+"\u2013"+B.m_(e)+" kcal"},
-eyS(d,e,f,g){return new B.z9(null,null,null,g,d,f,e)},
+eyW(d,e,f,g){return new B.z9(null,null,null,g,d,f,e)},
 z9:function z9(d,e,f,g,h,i,j){var _=this
 _.a=d
 _.b=e
@@ -106,7 +106,7 @@ iC(d,e){var x=null,w=A.dq(d)
 return w==null?x:w.aa(A.aR(x,x,x,x,x,C.j,x,A.c(e,x,x,x,x,x,x,x,x,x),x,C.H,x,x,x,x,x,x,x,x,x,x))},
 a27(d){var x=null
 return""+A.am(d)+" "+[A.a("Oca",x),A.a("\u015eub",x),A.a("Mar",x),A.a("Nis",x),A.a("May",x),A.a("Haz",x),A.a("Tem",x),A.a("A\u011fu",x),A.a("Eyl",x),A.a("Eki",x),A.a("Kas",x),A.a("Ara",x)][A.ac(d)-1]},
-ehK(d){return C.b.U(C.h.n(A.c_(d)),2,"0")+":"+C.b.U(C.h.n(A.cD(d)),2,"0")},
+ehL(d){return C.b.U(C.h.n(A.c_(d)),2,"0")+":"+C.b.U(C.h.n(A.cD(d)),2,"0")},
 auZ(d){var x=0,w=A.q(y.U),v,u,t,s,r
 var $async$auZ=A.m(function(e,f){if(e===1)return A.n(f,w)
 for(;;)switch(x){case 0:x=3
@@ -141,7 +141,7 @@ x=1
 break
 case 1:return A.o(v,w)}})
 return A.p($async$auZ,w)},
-eF_(){return new B.JC(null)},
+eF3(){return new B.JC(null)},
 Ka:function Ka(d,e,f,g){var _=this
 _.c=d
 _.d=e
@@ -400,7 +400,7 @@ this.b=e},
 dlD:function dlD(d){this.a=d},
 dls:function dls(d,e){this.a=d
 this.b=e},
-el_(d,e){return A.Fd(d,!0,null,e)},
+el1(d,e){return A.Ff(d,!0,null,e)},
 lT(d){var x=d.K(y.o)
 x=x==null?null:x.f
 return x==null?C.awm:x}},D
@@ -654,13 +654,13 @@ t=y.p
 w=A.aj(A.b([o,new A.f5(1,C.bm,x,q),A.b_(q,q,q,C.cG,q,q,D.cG4,v.A(0,A.bc(A.ad(u),A.ac(u),A.am(u),0,0,0,0))?q:new B.dzX(r),q,q,q,q,w,q)],t),C.w,q,C.d,C.e,0,q)
 x=A.j(d).e
 x===$&&A.d()
-x=A.ct(F.b3,D.cmW,A.c(A.i(x,"wellness.ogunEkle",q),q,q,q,q,q,q,q,q,q),r.gbaq(),q)
+x=A.ct(F.b4,D.cmW,A.c(A.i(x,"wellness.ogunEkle",q),q,q,q,q,q,q,q,q,q),r.gbaq(),q)
 o=A.j(d).e
 o===$&&A.d()
 o=A.c7(C.FB,D.cor,A.c(A.i(o,"wellness.fotograflaOgun",q),q,q,q,q,q,q,q,q,q),r.gbCp(),q)
 s=A.j(d).e
 s===$&&A.d()
-return A.z(A.b([w,C.p,A.a4(C.x,A.b([x,o,A.c7(D.aLw,D.c41,A.c(A.i(s,"wellness.hareketEkle",q),q,q,q,q,q,q,q,q,q),r.gba1(),q)],t),C.z,q,8,8),C.G,new A.eD(r.e,new B.dzY(r,p),A.a("\xd6zet haz\u0131rlan\u0131yor\u2026",q),r.gCn(),q,y.m)],t),C.B,q,C.d,C.e,0,C.f)}}
+return A.z(A.b([w,C.p,A.a5(C.x,A.b([x,o,A.c7(D.aLw,D.c41,A.c(A.i(s,"wellness.hareketEkle",q),q,q,q,q,q,q,q,q,q),r.gba1(),q)],t),C.z,q,8,8),C.G,new A.eD(r.e,new B.dzY(r,p),A.a("\xd6zet haz\u0131rlan\u0131yor\u2026",q),r.gCn(),q,y.m)],t),C.B,q,C.d,C.e,0,C.f)}}
 B.aQV.prototype={
 p(d){var x,w,v,u,t,s,r=null,q="Kay\u0131t yok",p=A.x(d),o=new B.cot(A.b8(d,C.bl,y.w).w.a.a<600?1/0:260,p),n=A.a("Enerji (yakla\u015f\u0131k)",r),m=this.c,l=m.b,k=l===0,j=k?A.a(q,r):B.b6m(m.c,m.d)
 n=o.$5("energy",D.aHY,n,j,k?A.a("\xd6\u011f\xfcn ekleyince aral\u0131k burada g\xf6r\xfcn\xfcr.",r):A.a("{meals} \xf6\u011f\xfcn \xb7 tarif ve porsiyona g\xf6re de\u011fi\u015fir",A.k(["meals",l],y.N,y.X)))
@@ -678,14 +678,14 @@ j=y.p
 x=A.b([],j)
 for(w=y.O,u=0;u<2;++u){t=D.aSM[u]
 s=""+t
-x.push(A.kX(r,new A.e("water-"+s,w),A.c("+"+s+" ml",r,r,r,r,r,r,r,r,r),new B.cou(this,t),r,r))}l=o.$6$action("water",D.aKE,"Su",v+" ml",l,new A.H(C.al,A.a4(C.x,x,C.z,r,0,6),r))
+x.push(A.kY(r,new A.e("water-"+s,w),A.c("+"+s+" ml",r,r,r,r,r,r,r,r,r),new B.cou(this,t),r,r))}l=o.$6$action("water",D.aKE,"Su",v+" ml",l,new A.H(C.al,A.a5(C.x,x,C.z,r,0,6),r))
 x=m.Q
 w=x===0
 x=w?A.a(q,r):""+x+" dk"
 if(w)w=A.a("Y\xfcr\xfcy\xfc\u015f, ko\u015fu, bisiklet, y\xfczme veya g\xfcnl\xfck hareket.",r)
 else{w=B.b6m(m.as,m.at)
 v=m.ax
-w=A.a("{x} yakla\u015f\u0131k harcama (ya\u011f yak\u0131m\u0131 de\u011fildir){x2}",A.k(["x",w,"x2",v>0?A.a(" \xb7 {x} ad\u0131m",A.k(["x",B.m_(v)],y.N,y.X)):""],y.N,y.X))}return A.a4(C.x,A.b([n,k,l,o.$5("activity",D.Fe,"Hareket",x,w),o.$5("variety",C.QF,A.a("\xc7e\u015fitlilik",r),A.a("{variety} farkl\u0131 besin",A.k(["variety",m.y],y.N,y.X)),A.a("Farkl\u0131 besin gruplar\u0131ndan se\xe7im yapmak dengeli beslenmeye yard\u0131mc\u0131 olur.",r))],j),C.z,r,12,12)}}
+w=A.a("{x} yakla\u015f\u0131k harcama (ya\u011f yak\u0131m\u0131 de\u011fildir){x2}",A.k(["x",w,"x2",v>0?A.a(" \xb7 {x} ad\u0131m",A.k(["x",B.m_(v)],y.N,y.X)):""],y.N,y.X))}return A.a5(C.x,A.b([n,k,l,o.$5("activity",D.Fe,"Hareket",x,w),o.$5("variety",C.QF,A.a("\xc7e\u015fitlilik",r),A.a("{variety} farkl\u0131 besin",A.k(["variety",m.y],y.N,y.X)),A.a("Farkl\u0131 besin gruplar\u0131ndan se\xe7im yapmak dengeli beslenmeye yard\u0131mc\u0131 olur.",r))],j),C.z,r,12,12)}}
 B.b3g.prototype={
 p(d){var x,w,v,u,t,s,r,q,p,o,n,m=null,l=A.x(d),k=A.b([],y.p)
 for(x=this.c,w=A.a2(x).i("cR<1>"),x=new A.cR(x,w),x=new A.aG(x,x.gG(0),w.i("aG<ai.E>")),v=y.N,u=y.X,t=y.s,s=l.ok.Q,w=w.i("ai.E");x.k();){r=x.d
@@ -809,7 +809,7 @@ w=A.j(a4).e
 w===$&&A.d()
 w=A.X(f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,A.i(w,"wellness.ogun",f),f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f)
 v=A.b([],y.I)
-for(u=B.elp(),u=new A.an(u,A.J(u).i("an<1,2>")).gM(0),t=y.r;u.k();){s=u.d
+for(u=B.elr(),u=new A.an(u,A.J(u).i("an<1,2>")).gM(0),t=y.r;u.k();){s=u.d
 v.push(new A.ay(s.a,!0,A.c(s.b,f,f,f,f,f,f,f,f,f),C.F,f,t))}u=y.N
 v=A.bF(w,x,!0,v,D.c9N,new B.cOr(g),u)
 x=A.j(a4).e
@@ -831,7 +831,7 @@ k=q.apG(m).a
 m=q.apG(m).b
 m=C.i.ac(k)===C.i.ac(m)?B.m_(k)+" kcal":B.m_(k)+"\u2013"+B.m_(m)+" kcal"
 k=q.z
-k=k.length===0?"":" \xb7 "+new A.a8(k,A.dT6(),A.a2(k).i("a8<1,l>")).H(0,", ")
+k=k.length===0?"":" \xb7 "+new A.a8(k,A.dT7(),A.a2(k).i("a8<1,l>")).H(0,", ")
 w.push(A.aM(!1,f,!0,f,!0,f,f,f,!0,f,new A.e("meal-food-"+p,r),f,f,f,f,f,new B.cOs(g,q),!1,f,f,f,f,f,A.c(n+" ("+l+" g) \xb7 "+m+k,f,f,f,f,f,f,f,f,f),f,o,f,N.RH,f))}x.push(new A.aD(f,180,A.bC(w,f,f,f,f,f,!1),f))
 x.push(C.bU)
 w=A.j(a4).e
@@ -870,7 +870,7 @@ for(q=[new A.bi("grams",g.r,"gram"),new A.bi("min",g.w,"en az kcal"),new A.bi("m
 t.push(new A.aD(110,f,A.Z(f,C.k,!1,f,!0,C.j,f,A.a_(),o.b,f,f,f,f,f,2,new A.bQ(f,f,f,o.c,f,f,f,f,f,f,f,f,f,f,f,f,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,!0,f,f,f,f,f),C.m,!0,f,f,!0,f,!1,f,C.u,f,f,f,new A.e("meal-manual-"+o.a,r),f,C.a7,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.t,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.o,f,C.r,f,f,f,f),f))}r=A.j(a4).e
 r===$&&A.d()
 t.push(A.a0(A.c(A.i(r,"wellness.ekle",f),f,f,f,f,f,f,f,f,f),D.cer,f,f,g.gbao(),f,f))
-x.push(A.hQ(A.b([v,A.a4(C.x,t,C.z,f,8,8)],a3),f,f,f,!1,D.cfZ,f,!1,f,f,f,C.A,w))
+x.push(A.hQ(A.b([v,A.a5(C.x,t,C.z,f,8,8)],a3),f,f,f,!1,D.cfZ,f,!1,f,f,f,C.A,w))
 w=A.j(a4).e
 w===$&&A.d()
 x.push(A.Z(f,C.k,!1,f,!0,C.j,f,A.a_(),g.e,f,f,f,f,f,2,A.X(f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,A.i(w,"wellness.notIstegeBagli",f),f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),C.m,!0,f,f,!0,f,!1,f,C.u,f,f,f,D.ceb,f,f,f,500,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.t,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.o,f,C.r,f,f,f,f))
@@ -931,12 +931,12 @@ if(this.d==null)this.iQ()},
 iQ(){this.j(new B.bUI(this,new A.aC(Date.now(),0,!1)))},
 p(d){var x,w,v,u=this,t=null,s=A.x(d),r=A.j(d).e
 r===$&&A.d()
-r=A.ct(F.b3,D.c3S,A.c(A.i(r,"wellness.hareketEkle",t),t,t,t,t,t,t,t,t,t),new B.bUM(u,d),t)
+r=A.ct(F.b4,D.c3S,A.c(A.i(r,"wellness.hareketEkle",t),t,t,t,t,t,t,t,t,t),new B.bUM(u,d),t)
 x=A.a("Sa\u011fl\u0131k uygulamas\u0131 veya ak\u0131ll\u0131 saat ba\u011flant\u0131s\u0131 bu s\xfcr\xfcmde ba\u011fl\u0131 de\u011fil.",t)
 w=A.j(d).e
 w===$&&A.d()
 v=y.p
-return A.z(A.b([A.a4(C.x,A.b([r,A.lf(A.cA(!1,A.c(A.i(w,"wellness.cihazdanIceAktarBagli",t),t,t,t,t,t,t,t,t,t),t,t,t,new A.e("activity-device",y.O),t,t,t,t,t,t),t,x,t,t)],v),C.ab,t,8,8),C.p,A.c(A.a("Enerji harcamas\u0131 ya\u015f, kilo, kondisyon ve tempoya g\xf6re de\u011fi\u015fir; aral\u0131k olarak g\xf6sterilir. Ya\u011f yak\u0131m\u0131 \xf6l\xe7\xfcm\xfc de\u011fildir.",t),t,t,t,t,t,s.ok.Q,t,t,t),C.v,new A.eD(u.d,new B.bUN(u),t,u.gCn(),t,y.k)],v),C.B,t,C.d,C.e,0,C.f)}}
+return A.z(A.b([A.a5(C.x,A.b([r,A.lf(A.cA(!1,A.c(A.i(w,"wellness.cihazdanIceAktarBagli",t),t,t,t,t,t,t,t,t,t),t,t,t,new A.e("activity-device",y.O),t,t,t,t,t,t),t,x,t,t)],v),C.ab,t,8,8),C.p,A.c(A.a("Enerji harcamas\u0131 ya\u015f, kilo, kondisyon ve tempoya g\xf6re de\u011fi\u015fir; aral\u0131k olarak g\xf6sterilir. Ya\u011f yak\u0131m\u0131 \xf6l\xe7\xfcm\xfc de\u011fildir.",t),t,t,t,t,t,s.ok.Q,t,t,t),C.v,new A.eD(u.d,new B.bUN(u),t,u.gCn(),t,y.k)],v),C.B,t,C.d,C.e,0,C.f)}}
 B.JJ.prototype={
 B(){var x=$.F()
 return new B.agY(new A.L(new A.ah("30",C.D,C.C),x),new A.L(C.y,x),new A.L(C.y,x))}}
@@ -1000,7 +1000,7 @@ w===$&&A.d()
 w=A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.i(w,"wellness.tur",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o)
 v=y.I
 u=A.b([],v)
-for(t=B.eje(),t=new A.an(t,A.J(t).i("an<1,2>")).gM(0),s=y.r;t.k();){r=t.d
+for(t=B.ejg(),t=new A.an(t,A.J(t).i("an<1,2>")).gM(0),s=y.r;t.k();){r=t.d
 u.push(new A.ay(r.a,!0,A.c(r.b,o,o,o,o,o,o,o,o,o),C.F,o,s))}t=y.N
 u=A.bF(w,x,!0,u,D.cvB,new B.bUE(p),t)
 x=p.e
@@ -1008,7 +1008,7 @@ w=A.j(d).e
 w===$&&A.d()
 w=A.X(o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o,A.i(w,"wellness.tempo",o),o,!0,!0,!1,o,o,o,o,o,o,o,o,o,o,o,o,o,o,o)
 v=A.b([],v)
-for(q=B.ejd(),q=new A.an(q,A.J(q).i("an<1,2>")).gM(0);q.k();){r=q.d
+for(q=B.ejf(),q=new A.an(q,A.J(q).i("an<1,2>")).gM(0);q.k();){r=q.d
 v.push(new A.ay(r.a,!0,A.c(r.b,o,o,o,o,o,o,o,o,o),C.F,o,s))}x=A.bF(w,x,!0,v,D.c22,new B.bUF(p),t)
 w=A.j(d).e
 w===$&&A.d()
@@ -1147,14 +1147,14 @@ w===$&&A.d()
 v=k.ok
 w=A.c(A.i(w,"wellness.yeniFotograf",m),m,m,m,m,m,v.w,m,m,m)
 v=A.c(A.a("Kar\u015f\u0131la\u015ft\u0131rman\u0131n anlaml\u0131 olmas\u0131 i\xe7in her seferinde ayn\u0131 poz, mesafe, kamera y\xfcksekli\u011fi ve \u0131\u015f\u0131\u011f\u0131 se\xe7in. Bunlar sizin beyan\u0131n\u0131zd\u0131r; parlakl\u0131k, netlik ve \xe7\xf6z\xfcn\xfcrl\xfck g\xf6r\xfcnt\xfcden \xf6l\xe7\xfcl\xfcr.",m),m,m,m,m,m,v.Q,m,m,m)
-u=n.a54("body-pose","Poz",B.eOg(),n.w,new B.c6J(n))
-t=n.a54("body-distance","Kamera mesafesi",B.eOz(),n.x,new B.c6K(n))
-s=n.a54("body-height",A.a("Kamera y\xfcksekli\u011fi",m),B.eOA(),n.y,new B.c6L(n))
-r=n.a54("body-lighting",A.a("I\u015f\u0131k",m),B.eRw(),n.z,new B.c6M(n))
+u=n.a54("body-pose","Poz",B.eOk(),n.w,new B.c6J(n))
+t=n.a54("body-distance","Kamera mesafesi",B.eOD(),n.x,new B.c6K(n))
+s=n.a54("body-height",A.a("Kamera y\xfcksekli\u011fi",m),B.eOE(),n.y,new B.c6L(n))
+r=n.a54("body-lighting",A.a("I\u015f\u0131k",m),B.eRA(),n.z,new B.c6M(n))
 q=n.at
 p=q?m:n.gbQh()
 o=y.p
-return A.z(A.b([new A.bs(C.rl,x,m,new A.e("body-limits",y.O)),C.v,w,C.J,v,C.p,A.a4(C.x,A.b([u,t,s,r,A.ct(D.aMl,D.caG,A.c(q?A.a("Y\xfckleniyor\u2026",m):A.a("Foto\u011fraf y\xfckle",m),m,m,m,m,m,m,m,m,m),p,m)],o),C.af7,m,8,12),C.G,new A.eD(n.d,new B.c6N(n,k),m,n.gCn(),m,y.V)],o),C.B,m,C.d,C.e,0,C.f)}}
+return A.z(A.b([new A.bs(C.rl,x,m,new A.e("body-limits",y.O)),C.v,w,C.J,v,C.p,A.a5(C.x,A.b([u,t,s,r,A.ct(D.aMl,D.caG,A.c(q?A.a("Y\xfckleniyor\u2026",m):A.a("Foto\u011fraf y\xfckle",m),m,m,m,m,m,m,m,m,m),p,m)],o),C.af7,m,8,12),C.G,new A.eD(n.d,new B.c6N(n,k),m,n.gCn(),m,y.V)],o),C.B,m,C.d,C.e,0,C.f)}}
 B.aqA.prototype={
 B(){return new B.aqB()},
 VG(d){return this.d.$1(d)},
@@ -1235,7 +1235,7 @@ t=A.b([],u)
 for(s=["gluten","s\xfct","yumurta","sert kabuklu","yer f\u0131st\u0131\u011f\u0131","susam","bal\u0131k","kabuklu deniz \xfcr\xfcn\xfc","soya","hardal","kereviz"],r=y.O,q=0;q<11;++q){p=s[q]
 o=A.c(A.a(p,f),f,f,f,f,f,f,f,f,f)
 n=g.d
-t.push(A.er(f,new A.e("pref-allergen-"+p,r),o,new B.dly(g,p),C.c.l((n===$?g.d=g.a.c:n).a,p),f))}t=A.a4(C.x,t,C.z,f,6,6)
+t.push(A.er(f,new A.e("pref-allergen-"+p,r),o,new B.dly(g,p),C.c.l((n===$?g.d=g.a.c:n).a,p),f))}t=A.a5(C.x,t,C.z,f,6,6)
 s=A.j(a0).e
 s===$&&A.d()
 s=A.c(A.i(s,"wellness.beslenmeTercihleri",f),f,f,f,f,f,w,f,f,f)
@@ -1243,7 +1243,7 @@ o=A.b([],u)
 for(q=0;q<5;++q){m=D.beI[q]
 l=A.c(m,f,f,f,f,f,f,f,f,f)
 n=g.d
-o.push(A.er(f,new A.e("pref-diet-"+m,r),l,new B.dlz(g,m),C.c.l((n===$?g.d=g.a.c:n).b,m),f))}r=A.a4(C.x,o,C.z,f,6,6)
+o.push(A.er(f,new A.e("pref-diet-"+m,r),l,new B.dlz(g,m),C.c.l((n===$?g.d=g.a.c:n).b,m),f))}r=A.a5(C.x,o,C.z,f,6,6)
 o=g.galX()
 l=A.j(a0).e
 l===$&&A.d()
@@ -1282,7 +1282,7 @@ o.push(C.G)
 d=A.j(a0).e
 d===$&&A.d()
 o.push(A.ap(!1,A.c(A.i(d,"wellness.kaydet",f),f,f,f,f,f,f,f,f,f),C.q,f,f,D.cC5,f,f,f,g.gT6(),f,f))
-o.push(C.bw)
+o.push(C.bx)
 o.push(C.bU)
 d=A.j(a0).e
 d===$&&A.d()
@@ -1295,7 +1295,7 @@ w=A.j(a0).e
 w===$&&A.d()
 o.push(A.c7(D.aLp,D.ceB,A.c(A.i(w,"wellness.tumBeslenmeVerilerimiSil",f),f,f,f,f,f,f,f,f,f),g.gbjt(),x))
 return A.z(o,C.n,f,C.d,C.e,0,C.f)}}
-var z=a.updateTypes(["A<~>()","~()","JY(v)","JJ(v)","A<C>(Aj)","A<~>(D)","A<~>({photo:Hh?})","A<~>(l)"])
+var z=a.updateTypes(["A<~>()","~()","JY(v)","JJ(v)","A<C>(Aj)","A<~>(D)","A<~>({photo:Hi?})","A<~>(l)"])
 B.dFh.prototype={
 $0(){var x=this.b,w=this.a
 if(x instanceof A.I){w.e=x.a
@@ -1354,7 +1354,7 @@ q=A.c(A.i(q,"wellness.ogunFotografi",r),r,r,r,r,r,r,r,r,r)
 x=this.a
 w=this.b
 v=y.p
-u=A.b([A.pQ(A.bh(12),A.e0l(x.b,r,C.dN,!1,180,r,r),C.aM),C.v,A.c(w.c,r,r,r,r,r,r,r,r,r)],v)
+u=A.b([A.pQ(A.bh(12),A.e0m(x.b,r,C.dN,!1,180,r,r),C.aM),C.v,A.c(w.c,r,r,r,r,r,r,r,r,r)],v)
 for(w=w.d,t=w.length,s=0;s<w.length;w.length===t||(0,A.w)(w),++s)u.push(new A.H(C.bV,A.c("\u2022 "+w[s],r,r,r,r,r,r,r,r,r),r))
 u.push(C.p)
 w=x.a
@@ -1408,7 +1408,7 @@ q.push(new B.b3g(u,v))
 q.push(C.p)
 q.push(A.c(e.d,v,v,v,v,v,r,v,v,v))
 return A.z(q,C.B,v,C.d,C.e,0,C.f)},
-$S:1904}
+$S:1905}
 B.dzS.prototype={
 $1(d){return d.c.A(0,this.a.d)},
 $S:604}
@@ -1417,7 +1417,7 @@ $1(d){return d.c.A(0,this.a.d)},
 $S:604}
 B.dzU.prototype={
 $1(d){return d.a+" \u2192 "+A.a(d.b,null)},
-$S:1906}
+$S:1907}
 B.dzV.prototype={
 $2(d,e){var x,w,v,u,t,s,r=null,q=J.b3(e)
 if(q.gaf(e))q=C.a2
@@ -1425,8 +1425,8 @@ else{x=A.b([],y.p)
 for(q=q.gM(e),w=y.O,v=this.a;q.k();){u=q.gv()
 t=u.a
 s=u.b
-x.push(G.aD_(r,r,new A.e("water-"+t,w),A.c(C.b.U(C.h.n(A.c_(s)),2,"0")+":"+C.b.U(C.h.n(A.cD(s)),2,"0")+" \xb7 "+u.c+" ml",r,r,r,r,r,r,r,r,r),new B.dzR(v,d,u),r,!1))}q=A.a4(C.x,x,C.z,r,6,6)}return q},
-$S:1907}
+x.push(G.aD_(r,r,new A.e("water-"+t,w),A.c(C.b.U(C.h.n(A.c_(s)),2,"0")+":"+C.b.U(C.h.n(A.cD(s)),2,"0")+" \xb7 "+u.c+" ml",r,r,r,r,r,r,r,r,r),new B.dzR(v,d,u),r,!1))}q=A.a5(C.x,x,C.z,r,6,6)}return q},
+$S:1908}
 B.dzR.prototype={
 $0(){var x=0,w=A.q(y.H),v,u=this,t,s,r
 var $async$$0=A.m(function(d,e){if(d===1)return A.n(e,w)
@@ -1447,7 +1447,7 @@ u=A.b([A.aj(A.b([A.aO(e,w.ax.b,x,x,18),C.ae,A.c(f,x,x,x,x,x,v.as,x,x,x)],u),C.w,
 if(i!=null)u.push(i)
 return new A.aD(this.a,x,A.aS(new A.H(C.L,A.z(u,C.n,x,C.d,C.e,0,C.f),x),x,x,x,new A.e("wellness-card-"+d,y.O),C.A,x),x)},
 $5(d,e,f,g,h){return this.$6$action(d,e,f,g,h,null)},
-$S:1908}
+$S:1909}
 B.cou.prototype={
 $0(){return this.a.e.$1(this.b)},
 $S:0}
@@ -1461,7 +1461,7 @@ w.as=null}else w.as=B.pu(x)},
 $S:0}
 B.cOi.prototype={
 $0(){var x,w=this,v=w.a,u=v.f
-v.z.push(B.eyS(w.b,w.d,w.c,C.b.t(u.a.a)))
+v.z.push(B.eyW(w.b,w.d,w.c,C.b.t(u.a.a)))
 for(v=[u,v.r,v.w,v.x],u=v.length,x=0;x<u;++x)v[x].cX(C.aJ)},
 $S:0}
 B.cOk.prototype={
@@ -1472,7 +1472,7 @@ $0(){return this.a.at=!1},
 $S:0}
 B.cOq.prototype={
 $2(d,e){return new A.B(d.a+e.ga9G().a,d.b+e.ga9G().b)},
-$S:1909}
+$S:1910}
 B.cOr.prototype={
 $1(d){var x=this.a
 return x.j(new B.cOp(x,d))},
@@ -1544,16 +1544,16 @@ if(J.bm(e)){x=A.j(d).e
 x===$&&A.d()
 x=new A.bs(C.R,A.i(x,"wellness.son7GundeOgun",null),null,new A.e("meals-empty",y.O))}else x=A.z(A.b([A.bd(e,new B.cOE(this.a,this.b,d),y.z)],y.p),C.B,null,C.d,C.e,0,C.f)
 return x},
-$S:1910}
+$S:1911}
 B.cOE.prototype={
 $1(d){var x,w,v,u,t,s,r,q=null,p=d.a,o=y.O,n=y.p,m=A.b([],n),l=d.e
 if(l!=null)m.push(new A.H(D.aCd,new B.Sh(l,72,q),q))
 l=d.c
-x=B.elp().h(0,l)
+x=B.elr().h(0,l)
 l=x==null?l:x
 x=d.b
 w=this.b.ok
-n=A.b([A.c(l+" \xb7 "+B.a27(x)+" "+B.ehK(x)+" \xb7 "+B.b6m(d.gc_I(),d.gc_H()),q,q,q,q,q,w.x,q,q,q),C.J],n)
+n=A.b([A.c(l+" \xb7 "+B.a27(x)+" "+B.ehL(x)+" \xb7 "+B.b6m(d.gc_I(),d.gc_H()),q,q,q,q,q,w.x,q,q,q),C.J],n)
 for(l=d.f,x=l.length,w=w.Q,v=0;v<l.length;l.length===x||(0,A.w)(l),++v){u=l[v]
 t=C.i.ac(u.c)
 s=u.d
@@ -1572,7 +1572,7 @@ n=A.j(n).e
 n===$&&A.d()
 m.push(A.b_(q,q,q,E.dT,q,q,new A.e("meal-delete-"+p,o),new B.cOD(x,d),q,q,q,q,A.i(n,"wellness.sil",q),q))
 return A.aS(new A.H(C.ag,A.aj(m,C.n,q,C.d,C.e,0,q),q),q,q,q,new A.e("meal-"+p,o),C.aC,q)},
-$S:1911}
+$S:1912}
 B.cOC.prototype={
 $0(){var x=0,w=A.q(y.H),v=this
 var $async$$0=A.m(function(d,e){if(d===1)return A.n(e,w)
@@ -1594,13 +1594,13 @@ $2(d,e){var x,w,v=null,u=e.b
 A:{if(u instanceof A.I){x=A.rN(u.a,v,C.i.ac(this.a.a.d*A.b8(d,C.dK,y.w).w.b),new B.d4J(),C.dN,v,v,v,v)
 break A}if(u==null){x=this.b
 w=x.R8
-x=A.BF(v,w==null?x.k2:w,!0)
+x=A.BG(v,w==null?x.k2:w,!0)
 break A}x=C.jm
 break A}return x},
-$S:1912}
+$S:1913}
 B.d4J.prototype={
 $3(d,e,f){return C.jm},
-$S:125}
+$S:127}
 B.bUI.prototype={
 $0(){var x,w=this.a,v=w.c
 v.toString
@@ -1625,18 +1625,18 @@ if(J.bm(e)){x=A.j(d).e
 x===$&&A.d()
 x=new A.bs(C.R,A.i(x,"wellness.son14GundeHareket",null),null,new A.e("activity-empty",y.O))}else x=A.z(A.b([A.bd(e,new B.bUK(this.a,d),y.T)],y.p),C.w,null,C.d,C.e,0,C.f)
 return x},
-$S:1913}
+$S:1914}
 B.bUK.prototype={
-$1(d){var x,w,v,u=null,t=d.a,s=y.O,r=d.c,q=B.eje().h(0,r)
+$1(d){var x,w,v,u=null,t=d.a,s=y.O,r=d.c,q=B.ejg().h(0,r)
 r=q==null?r:q
 q=d.d
-x=B.ejd().h(0,q)
+x=B.ejf().h(0,q)
 q=x==null?q:x
 x=y.N
 w=y.X
 q=A.c(A.a("{x} \xb7 {x2} \xb7 {durationMin} dk",A.k(["x",r,"x2",q,"durationMin",d.e],x,w)),u,u,u,u,u,u,u,u,u)
 r=d.b
-r=A.b([B.a27(r)+" "+B.ehK(r)],y.s)
+r=A.b([B.a27(r)+" "+B.ehL(r)],y.s)
 v=d.f
 if(v!=null)r.push(C.i.ah(v,1)+" km")
 v=d.r
@@ -1647,7 +1647,7 @@ x=this.b
 w=A.j(x).e
 w===$&&A.d()
 return A.aS(A.aM(!1,u,u,u,!0,u,u,u,!0,u,u,D.aLN,u,u,u,u,u,!1,u,u,u,u,u,r,u,q,u,A.b_(u,u,u,E.dT,u,u,new A.e("activity-delete-"+t,s),new B.bUJ(this.a,x,d),u,u,u,u,A.i(w,"wellness.sil",u),u),u),u,u,u,new A.e("activity-"+t,s),C.aC,u)},
-$S:1914}
+$S:1915}
 B.bUJ.prototype={
 $0(){var x=0,w=A.q(y.H),v,u=this,t,s,r
 var $async$$0=A.m(function(d,e){if(d===1)return A.n(e,w)
@@ -1820,7 +1820,7 @@ i=i==null?e:i.f
 i=(i==null?$.cC():i).e
 i===$&&A.d()
 m.push(A.aj(A.b([new A.M1(l,new B.c6y(x,o),e,e,e,e,!1,e,e,e,e,!1,e,e,!1,e,C.afb,new A.e("body-select-"+n,t)),k,C.hM,A.b_(e,e,e,E.dT,e,e,new A.e("body-delete-"+n,t),new B.c6z(x,o),e,e,e,e,A.i(i,"wellness.sil",e),e)],d),C.w,e,C.d,C.e,0,e))
-r.push(new A.aD(200,e,new A.bB(e,e,e,e,C.A,new A.H(C.eM,A.z(m,C.n,e,C.d,C.e,0,C.f),e),new A.e("body-photo-"+n,t)),e))}C.c.u(a0,A.b([s,C.p,A.a4(C.x,r,C.z,e,12,12)],d))}a1=f.a
+r.push(new A.aD(200,e,new A.bB(e,e,e,e,C.A,new A.H(C.eM,A.z(m,C.n,e,C.d,C.e,0,C.f),e),new A.e("body-photo-"+n,t)),e))}C.c.u(a0,A.b([s,C.p,A.a5(C.x,r,C.z,e,12,12)],d))}a1=f.a
 h=a1.f
 if(h!=null){x=f.b.ok
 w=x.Q
@@ -1830,12 +1830,12 @@ if(t===0)x.push(new A.H(C.bC,A.c(A.a("Beyan edilen poz, mesafe, y\xfckseklik ve 
 x.push(C.v)
 v=A.b([],d)
 for(a1=a1.r,u=a1.length,j=0;j<a1.length;a1.length===u||(0,A.w)(a1),++j){g=a1[j]
-v.push(A.z(A.b([new B.Sh(g.c,160,e),A.c(B.a27(g.b),e,e,e,e,e,e,e,e,e)],d),C.w,e,C.d,C.e,0,C.f))}x.push(A.a4(C.x,v,C.z,e,0,12))
+v.push(A.z(A.b([new B.Sh(g.c,160,e),A.c(B.a27(g.b),e,e,e,e,e,e,e,e,e)],d),C.w,e,C.d,C.e,0,C.f))}x.push(A.a5(C.x,v,C.z,e,0,12))
 x.push(C.v)
 x.push(A.c(h.d,e,e,e,e,e,w,e,e,e))
 if(!h.e)x.push(A.c(A.a("Foto\u011fraftan ko\u015ful de\u011ferlendirmesi hen\xfcz yok; sonu\xe7 poz ve tarih gibi \xe7ekim bilgilerine dayan\u0131r.",e),e,e,e,e,e,w,e,e,e))
 C.c.u(a0,A.b([C.G,A.aS(new A.H(C.L,A.z(x,C.n,e,C.d,C.e,0,C.f),e),e,e,e,D.cfu,C.A,e)],d))}return A.z(a0,C.B,e,C.d,C.e,0,C.f)},
-$S:1915}
+$S:1916}
 B.c6x.prototype={
 $0(){return this.a.a53(this.b)},
 $S:0}
@@ -1853,7 +1853,7 @@ $0(){return this.a.qH(this.b)},
 $S:0}
 B.dlq.prototype={
 $0(){return this.a},
-$S:1916}
+$S:1917}
 B.dlr.prototype={
 $0(){return this.a.gks().e?this.b:null},
 $S:332}
@@ -1925,7 +1925,7 @@ $S:0}
 B.dlD.prototype={
 $1(d){var x=this.a
 return x.j(new B.dls(x,d))},
-$S:51}
+$S:47}
 B.dls.prototype={
 $0(){var x=this.a
 return x.d=x.gks().bUZ(this.b)},
@@ -1957,7 +1957,7 @@ x(A.ex,[B.dzY,B.dzV,B.cOq,B.cOF,B.d4K,B.bUN,B.c6N])
 x(A.N,[B.aQV,B.b3g])})()
 A.db(b.typeUniverse,JSON.parse('{"as8":{"E":[],"r":[]},"JY":{"E":[],"r":[]},"amA":{"E":[],"r":[]},"Sh":{"E":[],"r":[]},"agZ":{"E":[],"r":[]},"JJ":{"E":[],"r":[]},"ahR":{"E":[],"r":[]},"aqA":{"E":[],"r":[]},"JC":{"E":[],"r":[]},"asP":{"G":["JC"]},"as9":{"G":["as8"]},"aQV":{"N":[],"r":[]},"b3g":{"N":[],"r":[]},"amz":{"G":["JY"]},"amB":{"G":["amA"]},"aXn":{"G":["Sh"]},"ah_":{"G":["agZ"]},"agY":{"G":["JJ"]},"ahS":{"G":["ahR"]},"aqB":{"G":["aqA"]}}'))
 var y=(function rtii(){var x=A.V
-return{T:x("pE"),f:x("jC"),r:x("ay<l>"),c:x("ay<D>"),W:x("y<w5>"),I:x("y<ay<l>>"),t:x("y<ay<D>>"),n:x("y<z9>"),s:x("y<l>"),p:x("y<r>"),G:x("z9"),z:x("rY"),w:x("hy"),K:x("R"),k:x("eD<u<pE>>"),V:x("eD<u<w5>>"),P:x("eD<u<rY>>"),l:x("eD<u<Ai>>"),m:x("eD<Ek>"),v:x("U<l>"),N:x("l"),O:x("e<l>"),o:x("agA"),y:x("C"),A:x("@"),S:x("D"),X:x("R?"),E:x("Xu?"),U:x("+(lS,l,Xu)?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+return{T:x("pE"),f:x("jC"),r:x("ay<l>"),c:x("ay<D>"),W:x("y<w5>"),I:x("y<ay<l>>"),t:x("y<ay<D>>"),n:x("y<z9>"),s:x("y<l>"),p:x("y<r>"),G:x("z9"),z:x("rY"),w:x("hy"),K:x("R"),k:x("eD<u<pE>>"),V:x("eD<u<w5>>"),P:x("eD<u<rY>>"),l:x("eD<u<Ai>>"),m:x("eD<Em>"),v:x("U<l>"),N:x("l"),O:x("e<l>"),o:x("agA"),y:x("C"),A:x("@"),S:x("D"),X:x("R?"),E:x("Xu?"),U:x("+(lS,l,Xu)?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.asz=new A.aU(0,1/0,0,820)
 D.aCd=new A.aB(0,0,12,0)
 D.aHY=new A.W(61818,"MaterialIcons",!1)
@@ -1981,7 +1981,7 @@ D.cLP=new B.Ka("V\xfccut foto\u011fraflar\u0131",C.F_,3,"body")
 D.cLR=new B.Ka("Ayarlar",C.x7,4,"settings")
 D.b4A=x([D.KP,D.cLS,D.cLQ,D.cLP,D.cLR],A.V("y<Ka>"))
 D.b8I=x([],y.W)
-D.b8J=x([],A.V("y<GH>"))
+D.b8J=x([],A.V("y<GI>"))
 D.beI=x(["vejetaryen","vegan","helal","laktozsuz","glutensiz"],y.s)
 D.c1o=new A.e("activity-editor",y.O)
 D.c22=new A.e("act-intensity",y.O)
@@ -2032,4 +2032,4 @@ D.cCH=new A.e("meal-manual-name",y.O)
 D.cDN=new A.e("pref-adult",y.O)
 D.cG4=new A.e("wellness-next-day",y.O)
 D.cIv=new B.agZ(null)})()};
-(a=>{a["YL9yTB3bdqr5H+qHBhYaVbEALQs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["TdrPXCcbu9HrRh7Ez9O7+gupeus="]=a.current})($__dart_deferred_initializers__);
