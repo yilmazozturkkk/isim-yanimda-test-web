@@ -1,26 +1,26 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A={
-e1d(d,e,f){return new A.PW(e,f,d,null)},
-PW:function PW(d,e,f,g){var _=this
+e1s(d,e,f){return new A.PX(e,f,d,null)},
+PX:function PX(d,e,f,g){var _=this
 _.f=d
 _.r=e
 _.b=f
 _.a=g},
-dKd(d,e,f,g){var y=b.G,x=y.document.querySelector(d)
+dKs(d,e,f,g){var y=b.G,x=y.document.querySelector(d)
 if(x==null){x=y.document.createElement("meta")
 x.setAttribute(e,f)
 B.e8(y.document.head,"appendChild",x,null,null,null)}x.setAttribute("content",g)},
-dWU(d,e,f){var y,x="property"
+dX8(d,e,f){var y,x="property"
 try{b.G.document.title=f
-A.dKd('meta[name="description"]',"name","description",d)
-A.dKd('meta[property="og:title"]',x,"og:title",f)
-A.dKd('meta[property="og:description"]',x,"og:description",d)
-A.dKd('meta[name="robots"]',"name","robots",e?"index, follow":"noindex, nofollow")}catch(y){}}}
+A.dKs('meta[name="description"]',"name","description",d)
+A.dKs('meta[property="og:title"]',x,"og:title",f)
+A.dKs('meta[property="og:description"]',x,"og:description",d)
+A.dKs('meta[name="robots"]',"name","robots",e?"index, follow":"noindex, nofollow")}catch(y){}}}
 B=c[0]
 A=a.updateHolder(c[74],A)
-A.PW.prototype={
+A.PX.prototype={
 cb(d){return d.f!==this.f||d.r!==this.r}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(A.PW,B.br)})()
-B.db(b.typeUniverse,JSON.parse('{"PW":{"br":[],"bv":[],"r":[]}}'))};
-(a=>{a["W2xkpwnKyI23vneJbR6kyr82xfA="]=a.current})($__dart_deferred_initializers__);
+y(A.PX,B.br)})()
+B.db(b.typeUniverse,JSON.parse('{"PX":{"br":[],"bv":[],"r":[]}}'))};
+(a=>{a["BKEMlsQDXhVOAdEN3MtFtHJ/FYQ="]=a.current})($__dart_deferred_initializers__);
