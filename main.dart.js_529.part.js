@@ -322,7 +322,9 @@ if(q.length!==0)o.push(A.c("\u201c"+q+"\u201d",k,k,k,k,k,i.z,k,k,k))
 for(q=u.w,q=new A.an(q,A.J(q).i("an<1,2>")).gM(0);q.k();){l=q.d
 o.push(A.c(l.a+": "+l.b,k,k,k,k,k,h,k,k,k))}o.push(new B.Ye(s,!1,k))
 h=u.ax
-if(h!=null){switch(h){case"computed":h=u.ay
+if(h!=null){q=u.CW
+q=q!=="cancelled"&&q!=="closed"}else q=!1
+if(q){switch(h){case"computed":h=u.ay
 h=A.k(["price",B.KP((h==null?0:h)/100),"policy",u.ch],y.N,y.X)
 q=A.j(d).e
 q===$&&A.d()
@@ -1064,4 +1066,4 @@ D.cAh=new A.e("request-gallery-video",y.O)
 D.cCg=new A.e("quote-error",y.O)
 D.cEO=new A.e("tier-add",y.O)
 D.cFN=new A.e("quote-send",y.O)})()};
-(a=>{a["28P+LAcILaJBuO89slFzdBbDt1Q="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["QusDEM1mOX1Qnfxru02Z6LTHfjQ="]=a.current})($__dart_deferred_initializers__);

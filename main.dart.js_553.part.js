@@ -891,7 +891,7 @@ cZ4:function cZ4(){},
 cZc:function cZc(){},
 cZa:function cZa(d){this.a=d},
 cZ5:function cZ5(d){this.a=d},
-cZ6:function cZ6(){},
+cZ6:function cZ6(d){this.a=d},
 cZ7:function cZ7(){},
 cZ8:function cZ8(){},
 cZ9:function cZ9(d,e){this.a=d
@@ -15792,44 +15792,44 @@ $1(d){var w=this.b,v=this.a
 if(w!==v.c)v.d.$1(w)},
 $S:2}
 B.cZb.prototype={
-$2(a2,a3){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0=null,a1=a3.b
-if(a1==null){w=A.j(a2).e
+$2(a3,a4){var w,v,u,t,s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0,a1=null,a2=a4.b
+if(a2==null){w=A.j(a3).e
 w===$&&A.d()
-return new A.hd(A.i(w,"business.ozetHazirlaniyor",a0),a0)}w=J.d7(a1)
-if(w.ab(a1,new B.cZ4())){w=A.j(a2).e
+return new A.hd(A.i(w,"business.ozetHazirlaniyor",a1),a1)}w=J.d7(a2)
+if(w.ab(a2,new B.cZ4())){w=A.j(a3).e
 w===$&&A.d()
-return new A.bs(C.R,A.i(w,"closed.business",a0),a0,C.Ki)}v=new B.cZc()
+return new A.bs(C.R,A.i(w,"closed.business",a1),a1,C.Ki)}v=new B.cZc()
 u=Date.now()
-t=[new A.jd([A.a("Yakla\u015fan randevu (7 g\xfcn)",a0),v.$2(w.h(a1,0),new B.cZ5(new A.aC(u,0,!1))),C.kt,C.f8]),new A.jd(["Cevap bekleyen talep",v.$2(w.h(a1,1),new B.cZ6()),C.Ff,C.k4]),new A.jd(["Aktif hizmet",v.$2(w.h(a1,2),new B.cZ7()),C.R8,C.qd]),new A.jd([A.a("Verilen teklif",a0),v.$2(w.h(a1,3),new B.cZ8()),C.x3,C.nx])]
-s=A.x(a2)
+t=this.b
+s=[new A.jd([A.a("Yakla\u015fan randevu (7 g\xfcn)",a1),v.$2(w.h(a2,0),new B.cZ5(new A.aC(u,0,!1))),C.kt,C.f8]),new A.jd(["Cevap bekleyen talep",v.$2(w.h(a2,1),new B.cZ6(t)),C.Ff,C.k4]),new A.jd(["Aktif hizmet",v.$2(w.h(a2,2),new B.cZ7()),C.R8,C.qd]),new A.jd([A.a("Verilen teklif",a1),v.$2(w.h(a2,3),new B.cZ8()),C.x3,C.nx])]
+r=A.x(a3)
 w=x.p
 u=A.b([],w)
-for(r=x.O,q=this.a,p=s.ax.b,o=s.ok,n=o.e,m=o.Q,l=x.w,k=0;k<4;++k){j={}
-i=t[k]
-j.a=null
-i=i.a
-h=i[0]
-g=i[1]
-f=i[2]
-e=i[3]
-j.a=e
-d=A.b8(a2,C.bl,l).w.a.a
-i=d<600?(d-40-16)/2:220
-u.push(new A.aD(i,a0,new A.tr(A.e0(!1,a0,!0,A.z(A.b([A.aO(f,p,a0,a0,a0),C.an,A.c(g,a0,a0,a0,a0,a0,n,a0,a0,a0),A.c(h,a0,a0,a0,a0,a0,m,a0,a0,a0)],w),C.n,a0,C.d,C.e,0,C.f),a0,!0,a0,a0,a0,a0,new A.e("overview-"+e.b,r),a0,a0,a0,a0,a0,a0,new B.cZ9(j,q),a0,a0,a0,a0,a0,a0,a0),18,a0),a0))}u=A.a5(C.x,u,C.z,a0,14,14)
-r=A.j(a2).e
-r===$&&A.d()
-o=A.c(A.i(r,"business.gorunurluk",a0),a0,a0,a0,a0,a0,o.w,a0,a0,a0)
-r=this.b
-q=r.f
-p=q&&r.d==="active"
-q=q&&r.d==="active"?A.a("Aramalarda listeleniyor",a0):A.a("Aramalarda listelenmiyor",a0)
-n=r.x
-m=n?A.a("Online randevu kabul ediyor",a0):A.a("Online randevu kapal\u0131",a0)
-l=r.w
-j=l?A.a("Ak\u0131ll\u0131 Ke\u015fif haritas\u0131nda g\xf6r\xfcn\xfcr",a0):A.a("Haritada gizli",a0)
-j=A.b([o,C.p,new B.SP(p,q,a0),new B.SP(n,m,a0),new B.SP(l,j,a0)],w)
-if(r.ghJ().length!==0)j.push(A.c(A.a("Konum: {place}",A.k(["place",r.ghJ()],x.N,x.X)),a0,a0,a0,a0,a0,a0,a0,a0,a0))
-return A.z(A.b([u,C.ca,new A.tr(A.z(j,C.n,a0,C.d,C.e,0,C.f),18,a0)],w),C.n,a0,C.d,C.e,0,C.f)},
+for(q=x.O,p=this.a,o=r.ax.b,n=r.ok,m=n.e,l=n.Q,k=x.w,j=0;j<4;++j){i={}
+h=s[j]
+i.a=null
+h=h.a
+g=h[0]
+f=h[1]
+e=h[2]
+d=h[3]
+i.a=d
+a0=A.b8(a3,C.bl,k).w.a.a
+h=a0<600?(a0-40-16)/2:220
+u.push(new A.aD(h,a1,new A.tr(A.e0(!1,a1,!0,A.z(A.b([A.aO(e,o,a1,a1,a1),C.an,A.c(f,a1,a1,a1,a1,a1,m,a1,a1,a1),A.c(g,a1,a1,a1,a1,a1,l,a1,a1,a1)],w),C.n,a1,C.d,C.e,0,C.f),a1,!0,a1,a1,a1,a1,new A.e("overview-"+d.b,q),a1,a1,a1,a1,a1,a1,new B.cZ9(i,p),a1,a1,a1,a1,a1,a1,a1),18,a1),a1))}u=A.a5(C.x,u,C.z,a1,14,14)
+q=A.j(a3).e
+q===$&&A.d()
+n=A.c(A.i(q,"business.gorunurluk",a1),a1,a1,a1,a1,a1,n.w,a1,a1,a1)
+q=t.f
+p=q&&t.d==="active"
+q=q&&t.d==="active"?A.a("Aramalarda listeleniyor",a1):A.a("Aramalarda listelenmiyor",a1)
+o=t.x
+m=o?A.a("Online randevu kabul ediyor",a1):A.a("Online randevu kapal\u0131",a1)
+l=t.w
+k=l?A.a("Ak\u0131ll\u0131 Ke\u015fif haritas\u0131nda g\xf6r\xfcn\xfcr",a1):A.a("Haritada gizli",a1)
+k=A.b([n,C.p,new B.SP(p,q,a1),new B.SP(o,m,a1),new B.SP(l,k,a1)],w)
+if(t.ghJ().length!==0)k.push(A.c(A.a("Konum: {place}",A.k(["place",t.ghJ()],x.N,x.X)),a1,a1,a1,a1,a1,a1,a1,a1,a1))
+return A.z(A.b([u,C.ca,new A.tr(A.z(k,C.n,a1,C.d,C.e,0,C.f),18,a1)],w),C.n,a1,C.d,C.e,0,C.f)},
 $S:1601}
 B.cZ4.prototype={
 $1(d){return d instanceof A.as},
@@ -15845,7 +15845,9 @@ B.cZ5.prototype={
 $1(d){return d instanceof A.ip&&!d.e&&d.d==="booked"&&d.b.d_(this.a)},
 $S:159}
 B.cZ6.prototype={
-$1(d){return d instanceof A.nX&&d.as==null},
+$1(d){var w=!1
+if(d instanceof A.nX)if(d.b===this.a.a){w=d.CW
+w=w!=="cancelled"&&w!=="closed"&&d.as==null}return w},
 $S:159}
 B.cZ7.prototype={
 $1(d){return d instanceof A.k2&&d.w},
@@ -22064,4 +22066,4 @@ w($,"f3R","es8",()=>A.b([new A.K2([C.kw,"advisory","advisory.manage","business.m
 w($,"f1U","erh",()=>A.eBb())
 w($,"f_S","epX",()=>A.a4("^([01]\\d|2[0-3]):[0-5]\\d$",!0,!1))
 w($,"f3F","e7I",()=>A.a4("^[a-z0-9][a-z0-9-]{1,58}[a-z0-9]$",!0,!1))})()};
-(a=>{a["QQgJrlWgVGS8ZVy9+Rc43b1M2n0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["qGRu5zqm6GglXR4H4qVkULKZzjM="]=a.current})($__dart_deferred_initializers__);
