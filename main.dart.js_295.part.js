@@ -1,11 +1,16 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-KX(){var x=null,w=y.c
-return A.k(["black",A.a("Siyah",x),"white",A.a("Beyaz",x),"grey",A.a("Gri",x),"navy",A.a("Lacivert",x),"blue",A.a("Mavi",x),"light_blue",A.a("A\xe7\u0131k mavi",x),"brown",A.a("Kahverengi",x),"beige",A.a("Bej",x),"cream",A.a("Krem",x),"green",A.a("Ye\u015fil",x),"khaki",A.a("Haki",x),"red",A.a("K\u0131rm\u0131z\u0131",x),"burgundy",A.a("Bordo",x),"pink",A.a("Pembe",x),"purple",A.a("Mor",x),"yellow",A.a("Sar\u0131",x),"orange",A.a("Turuncu",x),"gold",A.a("Alt\u0131n",x),"silver",A.a("G\xfcm\xfc\u015f",x),"multi",A.a("\xc7ok renkli",x)],w,w)},
-B4(){var x=null,w=y.c
-return A.k(["spring",A.a("\u0130lkbahar",x),"summer",A.a("Yaz",x),"autumn",A.a("Sonbahar",x),"winter",A.a("K\u0131\u015f",x)],w,w)}}
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,D,C={
+xZ(){var x=null,w=y.c
+return A.k(["top",A.a("\xdcst giyim",x),"bottom",A.a("Alt giyim",x),"dress",A.a("Elbise / tulum",x),"outerwear",A.a("D\u0131\u015f giyim",x),"suit",A.a("Tak\u0131m",x),"knitwear",A.a("Triko",x),"sportswear",A.a("Spor giyim",x),"sleepwear",A.a("Ev / uyku",x),"underwear",A.a("\u0130\xe7 giyim",x),"swimwear",A.a("Mayo / bikini",x),"shoes",A.a("Ayakkab\u0131",x),"bag",A.a("\xc7anta",x),"jewelry",A.a("Tak\u0131",x),"watch",A.a("Saat",x),"accessory",A.a("Aksesuar",x),"other",A.a("Di\u011fer",x)],w,w)},
+y_(){var x=null,w=y.c
+return A.k(["daily",A.a("G\xfcnl\xfck",x),"work",A.a("\u0130\u015f",x),"formal",A.a("Resm\xee",x),"special",A.a("\xd6zel g\xfcn",x),"sport",A.a("Spor",x),"travel",A.a("Seyahat",x),"home",A.a("Ev",x)],w,w)}},B
 A=c[0]
-B=a.updateHolder(c[104],B)
+D=c[2]
+C=a.updateHolder(c[77],C)
+B=c[256]
 var z=a.updateTypes([])
-var y={c:A.V("l")}};
-(a=>{a["RVwvIr5ze6msEVMsSzunTSQtyU0="]=a.current})($__dart_deferred_initializers__);
+var y={c:A.V("l")};(function constants(){B.qk=new A.aU(0,820,0,1/0)
+B.Sp=new A.aH(D.m6,null,null,null,null)
+B.buf={black:0,white:1,grey:2,navy:3,brown:4,beige:5,cream:6,gold:7,silver:8}
+B.tX=new A.bl(B.buf,9,A.V("bl<l>"))})()};
+(a=>{a["Dloxzj2a18mF16hlGqKrWb8G0V4="]=a.current})($__dart_deferred_initializers__);

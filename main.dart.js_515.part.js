@@ -1,37 +1,577 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,A,C={
-fr(d,e){var y,x,w,v,u,t=e.aS(0,$.pC())
-if(t===0)throw B.P(B.d5("S\u0131f\u0131ra b\xf6lme",null))
-if(e.a){d=d.kj(0)
-e=e.kj(0)}y=d.a
-x=y?d.kj(0):d
-w=x.hO(0,e)
-v=x.aL(0,w.az(0,e)).az(0,$.e6N()).aS(0,e)>=0?w.aw(0,$.vU()):w
-u=y?v.kj(0):v
-if(!u.gaU1())throw B.P(B.bT("Tutar s\u0131n\u0131r d\u0131\u015f\u0131"))
-return u.X(0)},
-avF(d,e){if(e<=0)throw B.P(B.d5("payda pozitif olmal\u0131",null))
-if(d<=0)return 0
-return A.h.hO(d+e-1,e)},
-dV(d,e){var y,x,w,v=d<0,u=v?-d:d,t=A.h.n(A.h.aO(u,100)),s=A.b.U(A.h.n(A.h.a7(u,100)),2,"0"),r=new B.e_("")
-for(y=t.length,x=0,w="";x<y;++x){if(x>0&&A.h.a7(y-x,3)===0)w=r.a=w+"."
-w+=t[x]
-r.a=w}y=v?"-":""
-return y+r.n(0)+","+s+" "+e},
-a31(d){var y,x=A.h.aO(d,1e4),w=Math.abs(A.h.a7(d,1e4))
-if(w===0)return"%"+x
-y=A.b.U(A.h.n(w),4,"0")
-while(A.b.ig(y,"0"))y=A.b.a4(y,0,y.length-1)
-return"%"+x+","+y},
-e5d(d,e){var y=C.fr(B.c4(d).az(0,B.c4(1e6)),B.c4(1e6+e))
-return new C.aDc(y,d-y)},
-aDc:function aDc(d,e){this.a=d
-this.b=e}},D
-B=c[0]
-A=c[2]
-C=a.updateHolder(c[83],C)
-D=c[180]
-C.aDc.prototype={}
-var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(C.aDc,B.R)})();(function constants(){D.F2=new B.W(62291,"MaterialIcons",!1)})()};
-(a=>{a["E3dTg2ZRGwyQCYM87eon0XVglNo="]=a.current})($__dart_deferred_initializers__);
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,C,F,G,B={
+e_a(d,e){return new B.FH(d,e)},
+mP(d,e,f,g){if(e<f||e>g)throw A.P(new B.FH(d,""+f+" ile "+g+" aras\u0131nda olmal\u0131"))},
+a2Z(d){var x,w,v,u,t=null,s=C.b.t(d)
+s=A.aq(s," ","")
+x=A.aq(s,"\u20ba","")
+s=x.length
+if(s===0)return t
+w=C.b.w5(x,A.a4("[.,]",!0,!1))
+if(w>=0&&s-w-1<=2){v=C.b.a4(x,0,w)
+u=C.b.bv(x,w+1)}else{v=x
+u=""}s=A.a4("[.,]",!0,!1)
+v=A.aq(v,s,"")
+s=A.a4("^\\d{1,11}$",!0,!1)
+if(s.b.test(v)){s=A.a4("^\\d{0,2}$",!0,!1)
+s=!s.b.test(u)}else s=!0
+if(s)return t
+return A.cH(v,t,t)*100+A.cH(C.b.DX(u,2,"0"),t,t)},
+avy(d){var x,w,v,u,t=null,s=C.b.t(d)
+s=A.aq(s,"%","")
+x=A.aq(s," ","")
+w=A.a4("^(\\d{1,3})(?:[.,](\\d{1,4}))?$",!0,!1).dL(x)
+if(w==null)return t
+s=w.b
+v=s[1]
+v.toString
+v=A.cH(v,t,t)
+s=s[2]
+u=v*1e4+A.cH(C.b.DX(s==null?"":s,4,"0"),t,t)
+return u>1e6?t:u},
+KF(d){var x=C.b.t(d),w=A.aq(x,".","")
+x=A.a4("^\\d{1,7}$",!0,!1)
+return x.b.test(w)?A.cH(w,null,null):null},
+eRB(d,e,f){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=e.length
+if(k===0||k>10)throw A.P(D.ao0)
+B.mP(A.a("Ayl\u0131k i\u015flem",null),d,0,1e7)
+B.mP("Ortalama sepet",f,0,1e10)
+x=d*f
+w=A.b([],y.B)
+for(k=e.length,v=x===0,u=y.N,t=y.X,s="0 ile "+1e11+" aras\u0131nda olmal\u0131",r=0;r<e.length;e.length===k||(0,A.w)(e),++r){q=e[r]
+p=q.a
+if(C.b.t(p).length===0)throw A.P(D.ao1)
+o=A.a("{ad} oran\u0131",A.k(["ad",p],u,t))
+n=q.b
+if(n<0||n>1e6)A.aF(B.e_a(o,"0 ile 1000000 aras\u0131nda olmal\u0131"))
+o=A.a("{ad} i\u015flem ba\u015f\u0131",A.k(["ad",p],u,t))
+m=q.c
+if(m<0||m>1e8)A.aF(B.e_a(o,"0 ile 100000000 aras\u0131nda olmal\u0131"))
+p=A.a("{ad} ayl\u0131k sabit",A.k(["ad",p],u,t))
+o=q.d
+if(o<0||o>1e11)A.aF(B.e_a(p,s))
+l=d*(E.fr(A.c4(f).az(0,A.c4(n)),A.c4(1e6))+m)+o
+p=v?0:E.fr(A.c4(l).az(0,A.c4(1e6)),A.c4(x))
+w.push(new B.H8(q,l,x-l,p))}C.c.d8(w,new B.dTk())
+return w},
+eRp(d,e,f,g,h){var x,w,v,u,t=1e6
+B.mP(A.a("Haftal\u0131k randevu",null),e,0,t)
+B.mP(A.a("\u0130ptal/gelmeme oran\u0131",null),f,0,t)
+B.mP(A.a("Ortalama \xfccret",null),g,0,1e10)
+B.mP("Yeniden doldurma",h,0,t)
+B.mP("Azalma",d,0,t)
+x=new B.dT7(e,h)
+w=new B.dT8(x,g)
+v=E.fr(A.c4(f).az(0,A.c4(1e6-d)),A.c4(t))
+u=w.$1(f)
+return new B.bmN(E.fr(A.c4(x.$1(f)),A.c4(t)),E.fr(A.c4(x.$1(f)).az(0,A.c4(g)),A.c4(t)),u,E.fr(A.c4(u),A.c4(12)),u-w.$1(v))},
+eQV(d){var x,w,v,u=C.c.dP(D.G7,0,new B.dSK()),t=A.b([],y.d)
+for(x=0,w=0;w<9;++w){v=D.G7[w]
+if(d.l(0,v.a))x+=v.c
+else t.push(v)}C.c.d8(t,new B.dSL())
+return new B.bkI(E.fr(A.c4(x*100),A.c4(u)),t)},
+FH:function FH(d,e){this.a=d
+this.b=e},
+aIt:function aIt(d,e,f,g){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g},
+H8:function H8(d,e,f,g){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g},
+dTk:function dTk(){},
+bmN:function bmN(d,e,f,g,h){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g
+_.e=h},
+dT7:function dT7(d,e){this.a=d
+this.b=e},
+dT8:function dT8(d,e){this.a=d
+this.b=e},
+mn:function mn(d,e,f,g){var _=this
+_.a=d
+_.b=e
+_.c=f
+_.d=g},
+bkI:function bkI(d,e){this.a=d
+this.b=e},
+dSK:function dSK(){},
+dSL:function dSL(){},
+e8P(d){return A.S(d,!1).b6(A.ch(new B.bbx(),!1,D.bIa,y.H))},
+AL(d,e){return d==null?A.aF(new B.amH(e)):d},
+G5:function G5(d){this.a=d},
+bbx:function bbx(){},
+ER:function ER(d,e,f,g,h){var _=this
+_.c=d
+_.d=e
+_.e=f
+_.f=g
+_.a=h},
+aio:function aio(){},
+cc7:function cc7(d){this.a=d},
+cc9:function cc9(d){this.a=d},
+cc8:function cc8(){},
+amH:function amH(d){this.a=d},
+a5v:function a5v(d){this.a=d},
+aPk:function aPk(d){this.d=d
+this.c=this.a=null},
+abA:function abA(d){this.a=d},
+aXl:function aXl(d){var _=this
+_.w=!0
+_.d=d
+_.c=_.a=null},
+d4y:function d4y(d){this.a=d},
+d4x:function d4x(d,e){this.a=d
+this.b=e},
+a5X:function a5X(d){this.a=d},
+aPQ:function aPQ(d){this.d=d
+this.c=this.a=null},
+a5r:function a5r(d){this.a=d},
+aPi:function aPi(d){this.d=d
+this.c=this.a=null},
+agr:function agr(d){this.a=d},
+b3b:function b3b(d){this.d=d
+this.c=this.a=null},
+dDQ:function dDQ(d,e){this.a=d
+this.b=e},
+dDP:function dDP(d,e,f){this.a=d
+this.b=e
+this.c=f},
+abT:function abT(d){this.a=d},
+aXG:function aXG(d,e,f){var _=this
+_.d=d
+_.e=e
+_.f=f
+_.c=_.a=null},
+d7x:function d7x(d,e){this.a=d
+this.b=e},
+d7w:function d7w(d,e){this.a=d
+this.b=e},
+d7y:function d7y(d){this.a=d},
+d7v:function d7v(){},
+d7z:function d7z(d){this.a=d},
+d7u:function d7u(){},
+d7A:function d7A(d,e){this.a=d
+this.b=e},
+d7B:function d7B(d,e){this.a=d
+this.b=e},
+eTX(d,e,f){var x,w,v,u,t,s=null,r=C.b.t(e)
+if(r.length===0)return s
+switch(d.a){case 0:x=A.a4("\\s",!0,!1)
+if(x.b.test(r))return s
+x=A.a4("^[a-zA-Z][a-zA-Z0-9+.-]*:",!0,!1)
+w=A.kO(x.b.test(r)?r:"https://"+r)
+if(w==null||w.geV()!=="https")return s
+x=A.a4("^[^.\\s]+(\\.[^.\\s]+)+$",!0,!1)
+v=w.geY()
+if(!x.b.test(v))return s
+x=A.a4("^[\\d.]+$",!0,!1)
+v=w.geY()
+if(x.b.test(v))return s
+if(w.gEw().length!==0)return s
+return w.n(0)
+case 1:x=A.a4("[^\\d\\s()+.-]",!0,!1)
+if(x.b.test(r))return s
+x=A.a4("\\D",!0,!1)
+u=A.aq(r,x,"")
+if(C.b.ao(u,"00"))u=C.b.bv(u,2)
+else if(!C.b.ao(r,"+")){if(C.b.ao(u,"0"))u=C.b.bv(u,1)
+if(u.length===10)u="90"+u}x=u.length
+if(x<11||x>15)return s
+t=C.b.t(f)
+x=t.length===0?"":"?text="+A.ke(2,t,C.aF,!1)
+return"https://wa.me/"+u+x
+case 2:x=f.length
+v=x===0
+if(!v)x=x<8||x>63
+else x=!1
+if(x)return s
+x=new B.dWl()
+return v?"WIFI:T:nopass;S:"+A.f(x.$1(r))+";;":"WIFI:T:WPA;S:"+A.f(x.$1(r))+";P:"+A.f(x.$1(f))+";;"}},
+XS:function XS(d,e){this.a=d
+this.b=e},
+dWl:function dWl(){},
+dWm:function dWm(){},
+eAQ(d){var x,w,v=A.ecV(d),u=v.length,t=u+8,s=new A.e_(""),r=""+t,q=""+t*8
+s.a='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+r+" "+r+'" width="'+q+'" height="'+q+'" shape-rendering="crispEdges"><rect width="'+r+'" height="'+r+'" fill="#fff"/><path fill="#000" d="'
+for(x=0;x<u;++x)for(r=x+4,w=0;w<u;++w)if(v[x][w])s.a+="M"+(w+4)+" "+r+"h1v1h-1z"
+u=s.a+='"/></svg>'
+return u.charCodeAt(0)==0?u:u}},D,E,H,I
+A=c[0]
+C=c[2]
+F=c[262]
+G=c[201]
+B=a.updateHolder(c[48],B)
+D=c[271]
+E=c[83]
+H=c[180]
+I=c[195]
+B.FH.prototype={
+n(d){return this.a+": "+this.b},
+$icP:1}
+B.aIt.prototype={}
+B.H8.prototype={}
+B.bmN.prototype={}
+B.mn.prototype={}
+B.bkI.prototype={}
+B.G5.prototype={
+p(d){var x,w,v,u,t,s=null,r=A.cQ(s,C.ac,s,s,s,s,!1,s,A.c(A.a("\xdccretsiz i\u015fletme ara\xe7lar\u0131",s),s,s,s,s,s,s,s,s,s),56,1200),q=A.c(A.a("Hesaplar cihaz\u0131n\u0131zda yap\u0131l\u0131r; girdi\u011finiz de\u011ferler kaydedilmez ya da g\xf6nderilmez. Oranlar\u0131 kendiniz girersiniz; sonu\xe7lar senaryodur. Vergi ve muhasebe kararlar\u0131 i\xe7in mali m\xfc\u015favirinize dan\u0131\u015f\u0131n.",s),new A.e("bt-note",y.O),s,s,s,s,s,s,s,s),p=A.j(d).e
+p===$&&A.d()
+p=A.i(p,"business_tools.randevuKapasitesi",s)
+x=A.j(d).e
+x===$&&A.d()
+x=A.i(x,"business_tools.fiyatSenaryosu",s)
+w=A.j(d).e
+w===$&&A.d()
+w=A.i(w,"business_tools.komisyonKarsilastirma",s)
+v=A.j(d).e
+v===$&&A.d()
+v=A.i(v,"business_tools.iptalVeGelmemeKaybi",s)
+u=A.j(d).e
+u===$&&A.d()
+u=A.i(u,"business_tools.gorunurlukVeProfilKontrol",s)
+t=A.j(d).e
+t===$&&A.d()
+return A.ce(r,s,new A.d2(A.bC(A.b([q,new A.aD(s,12,s,s),new B.ER("capacity",p,C.et,new B.a5v(s),s),new B.ER("price",x,H.F2,new B.abA(s),s),new B.ER("commission",w,D.aHs,new B.a5X(s),s),new B.ER("cancel",v,G.re,new B.a5r(s),s),new B.ER("visibility",u,D.aHp,new B.agr(s),s),new B.ER("qr",A.i(t,"business_tools.qrKod",s),I.Ro,D.bA5,s)],y.p),s,D.c4n,C.L,s,s,!1),720,!1,s),s,s)}}
+B.ER.prototype={
+p(d){var x=this,w=null,v=A.aO(x.e,w,w,w,w),u=A.c(x.d,w,w,w,w,w,w,w,w,w)
+return A.aS(A.hQ(A.b([x.f],y.p),F.P1,w,w,!1,new A.e("bt-"+x.c,y.O),v,!1,w,w,w,w,u),w,w,w,w,w,w)}}
+B.aio.prototype={
+aQo(d,e){return this.d.cW(d,new B.cc7(e))},
+iy(d){return this.aQo(d,"")},
+tA(d,e,f,g){var x=null
+return new A.H(C.al,A.Z(x,C.k,!1,x,!0,C.j,x,A.a_(),this.aQo(d,g),x,x,x,x,x,2,A.X(x,x,x,x,x,x,x,x,!0,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,x,e,x,!0,!0,!1,x,x,x,x,x,x,x,x,x,x,x,x,f,x,x),C.m,!0,x,x,!0,x,!1,x,C.u,x,x,x,new A.e("bt-f-"+d,y.O),x,C.bb,x,x,x,1,x,x,!1,"\u2022",x,new B.cc9(this),x,x,x,!1,x,x,!1,x,!0,x,C.t,x,x,x,x,x,x,x,x,x,x,x,x,!0,C.o,x,C.r,x,x,x,x),x)},
+a7r(d,e,f){return this.tA(d,e,null,f)},
+vQ(d,e,f){return this.tA(d,e,f,"")},
+aoy(d,e){return this.tA(d,e,null,"")},
+q(){var x,w
+for(x=this.d,x=new A.eL(x,x.r,x.e);x.k();){w=x.d
+w.G$=$.F()
+w.E$=0}this.R()},
+aai(d){var x,w,v,u,t,s,r,q,p,o,n,m,l=null,k=null,j=null
+try{k=this.a6o()}catch(v){u=A.at(v)
+if(u instanceof B.FH){x=u
+k=C.oE
+j=x.a+": "+x.b}else if(u instanceof B.amH){w=u
+k=C.oE
+j=A.a("Ge\xe7erli bir de\u011fer girin: {alan}",A.k(["alan",w.a],y.N,y.X))}else throw v}if(j!=null){u=j
+t=this.c
+t.toString
+t=A.c(u,new A.e("bt-"+d+"-error",y.O),l,l,l,l,A.cm(l,l,A.x(t).ax.fy,l,l,l,l,l,l,l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)
+u=t}else{u=y.p
+t=A.b([],u)
+for(s=k,r=s.length,q="bt-"+d+"-",p=y.O,o=0;o<s.length;s.length===r||(0,A.w)(s),++o){n=s[o]
+m=n.a
+t.push(A.aj(A.b([new A.ed(1,C.aN,A.c(m,l,l,l,l,l,l,l,l,l),l),C.ae,new A.f5(1,C.bm,A.c(n.b,new A.e(q+m,p),l,l,l,l,C.JT,C.iF,l,l),l)],u),C.w,l,C.d,C.e,0,l))}u=A.z(t,C.B,l,C.d,C.e,0,C.f)}return new A.H(C.bz,u,l)}}
+B.amH.prototype={$icP:1}
+B.a5v.prototype={
+B(){return new B.aPk(A.M(y.N,y.c))}}
+B.aPk.prototype={
+a6o(){var x,w,v,u,t=this,s=null,r=B.AL(B.KF(t.iy("dk").a.a),A.a("g\xfcnl\xfck \xe7al\u0131\u015fma",s)),q=B.AL(B.KF(t.iy("kisi").a.a),A.a("\xe7al\u0131\u015fan",s)),p=B.AL(B.KF(t.iy("hizmet").a.a),A.a("hizmet s\xfcresi",s)),o=B.KF(t.iy("ara").a.a)
+if(o==null)o=0
+x=B.AL(B.KF(t.iy("gun").a.a),A.a("haftal\u0131k g\xfcn",s))
+w=B.KF(t.iy("randevu").a.a)
+if(w==null)w=0
+B.mP(A.a("G\xfcnl\xfck \xe7al\u0131\u015fma (dk)",s),r,1,1440)
+B.mP(A.a("\xc7al\u0131\u015fan/koltuk",s),q,1,500)
+B.mP(A.a("Hizmet s\xfcresi (dk)",s),p,5,1440)
+B.mP("Ara (dk)",o,0,240)
+B.mP(A.a("Haftal\u0131k g\xfcn",s),x,1,7)
+B.mP(A.a("Haftal\u0131k randevu",s),w,0,1e6)
+v=C.h.hO(r,p+o)*q
+u=v*x
+r=u===0?0:E.fr(A.c4(w).az(0,A.c4(1e6)),A.c4(u))
+q=u>w?u-w:0
+p=w>u?w-u:0
+q=A.b([new A.B(A.a("G\xfcnl\xfck randevu kapasitesi",s),""+v),new A.B(A.a("Haftal\u0131k kapasite",s),""+u),new A.B("Doluluk",E.a31(r)),new A.B(A.a("Bo\u015f randevu yeri (hafta)",s),""+q)],y.L)
+if(p>0)q.push(new A.B(A.a("Kapasiteyi a\u015fan",s),""+p))
+return q},
+p(d){var x=this,w="dk",v=null
+return A.z(A.b([x.tA(w,A.a("G\xfcnl\xfck \xe7al\u0131\u015fma s\xfcresi",v),w,"540"),x.a7r("kisi",A.a("Ayn\u0131 anda hizmet veren ki\u015fi/koltuk",v),"1"),x.tA("hizmet",A.a("Ortalama hizmet s\xfcresi",v),w,"45"),x.tA("ara",A.a("\u0130ki randevu aras\u0131 haz\u0131rl\u0131k",v),w,"15"),x.a7r("gun",A.a("Haftada \xe7al\u0131\u015f\u0131lan g\xfcn",v),"6"),x.aoy("randevu",A.a("Bu hafta al\u0131nan randevu",v)),x.aai("capacity")],y.p),C.w,v,C.d,C.e,0,C.f)}}
+B.abA.prototype={
+B(){return new B.aXl(A.M(y.N,y.c))}}
+B.aXl.prototype={
+a6o(){var x,w,v,u,t,s,r,q,p,o,n,m,l,k=this,j=null,i="KDV oran\u0131",h=1e10,g=1e6,f="\u20ba",e=C.b.t(k.iy("adet").a.a).length===0?j:B.KF(k.iy("adet").a.a),d=B.AL(B.a2Z(k.iy("fiyat").a.a),"fiyat"),a0=k.w,a1=B.AL(B.avy(k.iy("kdv").a.a),A.a(i,j)),a2=B.a2Z(k.iy("maliyet").a.a)
+if(a2==null)a2=0
+x=B.avy(k.iy("kom").a.a)
+if(x==null)x=0
+w=B.a2Z(k.iy("sabit").a.a)
+if(w==null)w=0
+B.mP("Fiyat",d,1,h)
+B.mP(A.a(i,j),a1,0,g)
+B.mP("Komisyon",x,0,g)
+B.mP("Birim maliyet",a2,0,h)
+B.mP("Sabit gider",w,0,1e11)
+v=e==null
+if(!v)B.mP(A.a("Ayl\u0131k adet",j),e,0,1e7)
+u=a0?E.e5l(d,a1):new E.aDc(d,E.fr(A.c4(d).az(0,A.c4(a1)),A.c4(g)))
+d=u.a
+a0=u.b
+a1=d+a0
+t=E.fr(A.c4(a1).az(0,A.c4(x)),A.c4(g))
+s=d-a2-t
+a2=d===0?0:E.fr(A.c4(s).az(0,A.c4(g)),A.c4(d))
+x=s>0?E.avF(w,s):j
+w=v?j:e*s-w
+v=A.a("KDV hari\xe7 fiyat",j)
+d=E.dV(d,f)
+r=A.a("KDV (gelir de\u011fildir)",j)
+a0=E.dV(a0,f)
+q=A.a("M\xfc\u015fteri \xf6der",j)
+a1=E.dV(a1,f)
+p=E.dV(t,f)
+o=A.a("Birim katk\u0131",j)
+n=E.dV(s,f)
+m=A.a("Katk\u0131 oran\u0131",j)
+a2=E.a31(a2)
+l=A.a("Ba\u015fa ba\u015f (ayl\u0131k adet)",j)
+x=x==null?A.a("Yok \u2014 fiyat maliyeti kar\u015f\u0131lam\u0131yor",j):A.f(x)
+x=A.b([new A.B(v,d),new A.B(r,a0),new A.B(q,a1),new A.B("Komisyon/kesinti",p),new A.B(o,n),new A.B(m,a2),new A.B(l,x)],y.L)
+if(w!=null)x.push(new A.B(A.a("Ayl\u0131k sonu\xe7",j),E.dV(w,f)))
+return x},
+p(d){var x=this,w=null,v=x.tA("fiyat",A.a("Hizmet fiyat\u0131",w),"\u20ba","1.200"),u=A.j(d).e
+u===$&&A.d()
+return A.z(A.b([v,A.cV(C.A,w,D.cBC,new B.d4y(x),w,A.c(A.i(u,"business_tools.fiyataKdvDahil",w),w,w,w,w,w,w,w,w,w),x.w),x.vQ("kdv",A.a("KDV oran\u0131 (kendi oran\u0131n\u0131z\u0131 girin)",w),"%"),x.vQ("maliyet",A.a("Birim malzeme/do\u011frudan maliyet",w),"\u20ba"),x.vQ("kom",A.a("Komisyon/\xf6deme kesintisi",w),"%"),x.vQ("sabit",A.a("Ayl\u0131k sabit gider (kira, maa\u015f\u2026)",w),"\u20ba"),x.aoy("adet",A.a("Ayl\u0131k beklenen sat\u0131\u015f adedi (iste\u011fe ba\u011fl\u0131)",w)),x.aai("price")],y.p),C.w,w,C.d,C.e,0,C.f)}}
+B.a5X.prototype={
+B(){return new B.aPQ(A.M(y.N,y.c))}}
+B.aPQ.prototype={
+a6o(){var x,w,v,u,t,s,r,q,p=this,o=A.b([],y.b)
+for(x=0;x<3;++x){w=""+x
+v="ad"+w
+if(C.b.t(p.iy(v).a.a).length!==0){v=C.b.t(p.iy(v).a.a)
+u=B.avy(p.iy("oran"+w).a.a)
+if(u==null)u=0
+t=B.a2Z(p.iy("islem"+w).a.a)
+if(t==null)t=0
+w=B.a2Z(p.iy("sabit"+w).a.a)
+o.push(new B.aIt(v,u,t,w==null?0:w))}}s=B.eRB(B.AL(B.KF(p.iy("adet").a.a),A.a("ayl\u0131k i\u015flem",null)),o,B.AL(B.a2Z(p.iy("sepet").a.a),"ortalama sepet"))
+o=A.b([],y.L)
+for(w=s.length,r=0;r<s.length;s.length===w||(0,A.w)(s),++r){q=s[r]
+o.push(new A.B(q.a.a,E.dV(q.b,"\u20ba")+" \xb7 "+E.a31(q.d)+" \xb7 net "+E.dV(q.c,"\u20ba")))}return o},
+p(d){var x,w,v,u,t,s=this,r=null,q=y.p,p=A.b([s.a7r("adet",A.a("Ayl\u0131k i\u015flem say\u0131s\u0131",r),"100"),s.tA("sepet",A.a("Ortalama sepet",r),"\u20ba","500")],q)
+for(x=y.N,w=y.X,v=0;v<3;v=u){u=v+1
+t=""+v
+C.c.u(p,A.b([C.p,A.c(A.a("Kanal {x}",A.k(["x",u],x,w)),r,r,r,r,r,A.x(d).ok.as,r,r,r),s.aoy("ad"+t,A.a("Kanal ad\u0131",r)),s.vQ("oran"+t,A.a("Komisyon oran\u0131",r),"%"),s.vQ("islem"+t,A.a("\u0130\u015flem ba\u015f\u0131 sabit \xfccret",r),"\u20ba"),s.vQ("sabit"+t,A.a("Ayl\u0131k sabit \xfccret",r),"\u20ba")],q))}p.push(new A.H(C.al,A.c(A.a("Haz\u0131r oran yoktur; s\xf6zle\u015fmenizdeki g\xfcncel oranlar\u0131 girin. S\u0131ralama en d\xfc\u015f\xfck ayl\u0131k maliyetten ba\u015flar.",r),r,r,r,r,r,r,r,r,r),r))
+p.push(s.aai("commission"))
+return A.z(p,C.B,r,C.d,C.e,0,C.f)}}
+B.a5r.prototype={
+B(){return new B.aPi(A.M(y.N,y.c))}}
+B.aPi.prototype={
+a6o(){var x,w,v=this,u=null,t=B.AL(B.KF(v.iy("randevu").a.a),A.a("haftal\u0131k randevu",u)),s=B.AL(B.avy(v.iy("iptal").a.a),A.a("iptal oran\u0131",u)),r=B.AL(B.a2Z(v.iy("ucret").a.a),A.a("ortalama \xfccret",u)),q=B.avy(v.iy("dolum").a.a)
+if(q==null)q=0
+x=B.avy(v.iy("azalma").a.a)
+w=B.eRp(x==null?0:x,t,s,r,q)
+t=A.b([new A.B(A.a("Haftal\u0131k bo\u015f kalan randevu",u),""+w.a),new A.B(A.a("Haftal\u0131k kay\u0131p",u),E.dV(w.b,"\u20ba")),new A.B(A.a("Ayl\u0131k ortalama kay\u0131p",u),E.dV(w.d,"\u20ba")),new A.B(A.a("Y\u0131ll\u0131k kay\u0131p",u),E.dV(w.c,"\u20ba"))],y.L)
+s=w.e
+if(s>0)t.push(new A.B(A.a("\u0130ptal azal\u0131rsa y\u0131ll\u0131k kazan\u0131m",u),E.dV(s,"\u20ba")))
+return t},
+p(d){var x=this,w=null
+return A.z(A.b([x.a7r("randevu",A.a("Haftal\u0131k randevu",w),"100"),x.tA("iptal",A.a("\u0130ptal + gelmeme oran\u0131",w),"%","10"),x.tA("ucret",A.a("Ortalama randevu \xfccreti",w),"\u20ba","500"),x.vQ("dolum",A.a("Bo\u015falan yerin yeniden dolma oran\u0131",w),"%"),x.vQ("azalma",A.a("Hat\u0131rlatma/kapora ile beklenen azalma",w),"%"),x.aai("cancel")],y.p),C.w,w,C.d,C.e,0,C.f)}}
+B.agr.prototype={
+B(){return new B.b3b(A.aJ(y.N))}}
+B.b3b.prototype={
+p(d){var x,w,v,u,t,s,r=null,q=this.d,p=B.eQV(q),o=A.b([],y.p)
+for(x=y.O,w=0;w<9;++w){v=D.G7[w]
+u=v.a
+t=q.l(0,u)
+s=A.c(v.b,r,r,r,r,r,r,r,r,r)
+o.push(A.fz(C.A,r,r,new A.e("bt-v-"+u,x),new B.dDQ(this,v),A.c(v.d,r,r,r,r,r,r,r,r,r),s,t))}q=y.N
+x=y.X
+o.push(A.c(A.a("Profil puan\u0131: {puan}/100",A.k(["puan",p.a],q,x)),D.cCU,r,r,r,r,A.x(d).ok.w,r,r,r))
+u=p.b
+if(u.length!==0)o.push(A.c(A.a("\xd6nce: {baslik}",A.k(["baslik",C.c.gW(u).b],q,x)),D.cgr,r,r,r,r,r,r,r,r))
+return A.z(o,C.B,r,C.d,C.e,0,C.f)}}
+B.abT.prototype={
+B(){var x=$.F()
+return new B.aXG(D.I0,new A.L(C.y,x),new A.L(C.y,x))}}
+B.aXG.prototype={
+q(){var x=this.e,w=$.F()
+x.G$=w
+x.E$=0
+x=this.f
+x.G$=w
+x.E$=0
+this.R()},
+beT(d){var x=null,w=this.c.K(y.q).f
+w.je()
+w.aa(A.aR(x,x,x,x,x,C.j,x,A.c(d,x,x,x,x,x,x,x,x,x),x,C.H,x,x,x,x,x,x,x,x,x,x))
+return w},
+ZD(d){return this.bhM(d)},
+bhM(d){var x=0,w=A.q(y.H),v=this,u
+var $async$ZD=A.m(function(e,f){if(e===1)return A.n(f,w)
+for(;;)switch(x){case 0:x=2
+return A.h(A.kZ(new A.jX(d)),$async$ZD)
+case 2:u=v.c
+if(u!=null){u=A.j(u).e
+u===$&&A.d()
+v.beT(A.i(u,"business_tools.qrKopyalandi",null))}return A.o(null,w)}})
+return A.p($async$ZD,w)},
+p(d){var x,w,v,u,t,s,r,q=this,p=null,o="business_tools.qr.",n=q.e,m=n.a.a,l=C.b.t(m),k=q.f,j=B.eTX(q.d,m,k.a.a)
+m=y.p
+x=A.b([],m)
+for(w=y.O,v=y.f,u=0;u<3;++u){t=D.bfe[u]
+s=t.b
+r=d.K(v)
+r=r==null?p:r.f
+r=(r==null?$.cC():r).e
+r===$&&A.d()
+x.push(A.cU(p,new A.e("bt-qr-"+s,w),A.c(A.i(r,o+s,p),p,p,p,p,p,p,p,p,p),p,new B.d7x(q,t),q.d===t,p,p))}x=A.a5(C.x,x,C.z,p,0,6)
+w=q.d
+switch(w.a){case 0:v=C.pv
+break
+case 1:v=C.dJ
+break
+case 2:v=C.d6
+break
+default:v=p}s=A.j(d).e
+s===$&&A.d()
+w=A.i(s,o+w.b+".a",p)
+if(l.length!==0&&j==null){l=q.d
+s=A.j(d).e
+s===$&&A.d()
+l=A.i(s,o+l.b+".hata",p)}else l=p
+v=A.b([x,A.Z(p,C.k,!1,p,!0,C.j,p,A.a_(),n,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,l,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,w,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.c1F,p,v,p,300,p,1,p,p,!1,"\u2022",p,new B.d7y(q),p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.r,p,p,p,p)],m)
+n=q.d
+if(n!==D.I0){l=n===D.aa8?120:63
+x=A.j(d).e
+x===$&&A.d()
+v.push(A.Z(p,C.k,!1,p,!0,C.j,p,A.a_(),k,p,p,p,p,p,2,A.X(p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p,A.i(x,o+n.b+".b",p),p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),C.m,!0,p,p,!0,p,!1,p,C.u,p,p,p,D.cq2,p,p,p,l,p,1,p,p,!1,"\u2022",p,new B.d7z(q),p,p,p,!1,p,p,!1,p,!0,p,C.t,p,p,p,p,p,p,p,p,p,p,p,p,!0,C.o,p,C.r,p,p,p,p))}if(j!=null){n=A.j(d).e
+n===$&&A.d()
+n=A.cG(new A.D8(j,240,A.i(n,"business_tools.qrKod",p),D.cqY),p,p)
+l=A.j(d).e
+l===$&&A.d()
+l=A.b([A.cO(C.Sb,D.c8S,A.c(A.i(l,"business_tools.qrIndir",p),p,p,p,p,p,p,p,p,p),new B.d7A(q,j),p)],m)
+if(q.d!==D.aa9){k=A.j(d).e
+k===$&&A.d()
+l.push(A.cO(C.rC,D.cob,A.c(A.i(k,"business_tools.qrKopyala",p),p,p,p,p,p,p,p,p,p),new B.d7B(q,j),p))}C.c.u(v,A.b([C.p,n,C.p,A.a5(C.hQ,l,C.z,p,0,8)],m))}return A.z(v,C.B,p,C.d,C.e,0,C.f)}}
+B.XS.prototype={
+P(){return"QrKind."+this.b}}
+var z=a.updateTypes(["D(H8,H8)","D(D,mn)","D(mn,mn)"])
+B.dTk.prototype={
+$2(d,e){var x=C.h.aS(d.b,e.b)
+return x!==0?x:C.b.aS(d.a.a,e.a.a)},
+$S:z+0}
+B.dT7.prototype={
+$1(d){return E.fr(A.c4(this.a).az(0,A.c4(d)).az(0,A.c4(1e6-this.b)),A.c4(1e6))},
+$S:80}
+B.dT8.prototype={
+$1(d){return E.fr(A.c4(this.a.$1(d)).az(0,A.c4(this.b)).az(0,A.c4(52)),A.c4(1e6))},
+$S:80}
+B.dSK.prototype={
+$2(d,e){return d+e.c},
+$S:z+1}
+B.dSL.prototype={
+$2(d,e){var x=C.h.aS(e.c,d.c)
+return x!==0?x:C.b.aS(d.a,e.a)},
+$S:z+2}
+B.bbx.prototype={
+$1(d){return D.atu},
+$S:383}
+B.cc7.prototype={
+$0(){return new A.L(new A.ah(this.a,C.D,C.C),$.F())},
+$S:455}
+B.cc9.prototype={
+$1(d){return this.a.j(new B.cc8())},
+$S:3}
+B.cc8.prototype={
+$0(){},
+$S:0}
+B.d4y.prototype={
+$1(d){var x=this.a
+return x.j(new B.d4x(x,d))},
+$S:2}
+B.d4x.prototype={
+$0(){return this.a.w=this.b},
+$S:0}
+B.dDQ.prototype={
+$1(d){var x=this.a
+return x.j(new B.dDP(x,d,this.b))},
+$S:19}
+B.dDP.prototype={
+$0(){var x=this.a.d,w=this.c.a
+return this.b===!0?x.J(0,w):x.S(0,w)},
+$S:0}
+B.d7x.prototype={
+$1(d){var x=this.a
+return x.j(new B.d7w(x,this.b))},
+$S:2}
+B.d7w.prototype={
+$0(){var x=this.a
+x.d=this.b
+x.e.cX(C.aJ)
+x.f.cX(C.aJ)},
+$S:0}
+B.d7y.prototype={
+$1(d){return this.a.j(new B.d7v())},
+$S:3}
+B.d7v.prototype={
+$0(){},
+$S:0}
+B.d7z.prototype={
+$1(d){return this.a.j(new B.d7u())},
+$S:3}
+B.d7u.prototype={
+$0(){},
+$S:0}
+B.d7A.prototype={
+$0(){A.AO(B.eAQ(this.b),"qr-kod.svg","image/svg+xml")
+return null},
+$S:0}
+B.d7B.prototype={
+$0(){return this.a.ZD(this.b)},
+$S:0}
+B.dWl.prototype={
+$1(d){return A.rd(d,A.a4('[\\\\;,":]',!0,!1),new B.dWm(),null)},
+$S:13}
+B.dWm.prototype={
+$1(d){return"\\"+A.f(d.h(0,0))},
+$S:55};(function inheritance(){var x=a.inheritMany,w=a.inherit
+x(A.R,[B.FH,B.aIt,B.H8,B.bmN,B.mn,B.bkI,B.amH])
+x(A.ex,[B.dTk,B.dSK,B.dSL])
+x(A.dd,[B.dT7,B.dT8,B.bbx,B.cc9,B.d4y,B.dDQ,B.d7x,B.d7y,B.d7z,B.dWl,B.dWm])
+x(A.N,[B.G5,B.ER])
+x(A.G,[B.aio,B.b3b,B.aXG])
+x(A.dH,[B.cc7,B.cc8,B.d4x,B.dDP,B.d7w,B.d7v,B.d7u,B.d7A,B.d7B])
+x(A.E,[B.a5v,B.abA,B.a5X,B.a5r,B.agr,B.abT])
+x(B.aio,[B.aPk,B.aXl,B.aPQ,B.aPi])
+w(B.XS,A.iS)})()
+A.db(b.typeUniverse,JSON.parse('{"FH":{"cP":[]},"a5v":{"E":[],"r":[]},"abA":{"E":[],"r":[]},"a5X":{"E":[],"r":[]},"a5r":{"E":[],"r":[]},"agr":{"E":[],"r":[]},"abT":{"E":[],"r":[]},"G5":{"N":[],"r":[]},"ER":{"N":[],"r":[]},"aio":{"G":["1"]},"amH":{"cP":[]},"aPk":{"G":["a5v"]},"aXl":{"G":["abA"]},"aPQ":{"G":["a5X"]},"aPi":{"G":["a5r"]},"b3b":{"G":["agr"]},"aXG":{"G":["abT"]}}'))
+A.a1W(b.typeUniverse,JSON.parse('{"aio":1}'))
+var y=(function rtii(){var x=A.V
+return{f:x("jC"),B:x("y<H8>"),d:x("y<mn>"),L:x("y<+(l,l)>"),b:x("y<aIt>"),p:x("y<r>"),N:x("l"),c:x("L"),O:x("e<l>"),q:x("hj"),X:x("R?"),H:x("~")}})();(function constants(){var x=a.makeConstList
+D.ao0=new B.FH("Kanal","1 ile 10 aras\u0131nda kanal girin")
+D.ao1=new B.FH("Kanal ad\u0131","bo\u015f olamaz")
+D.atu=new B.G5(null)
+D.aHp=new A.W(61258,"MaterialIcons",!1)
+D.aHs=new A.W(61296,"MaterialIcons",!1)
+D.aR9=new B.mn("ad_bolge","\u0130\u015fletme ad\u0131 ve hizmet b\xf6lgesi a\xe7\u0131k",15,"M\xfc\u015fteri do\u011fru i\u015fletmeyi ve size ula\u015f\u0131p ula\u015famayaca\u011f\u0131n\u0131 hemen anlar.")
+D.aR2=new B.mn("hizmet_fiyat","Hizmetler s\xfcre ve fiyatla listeli",15,"Fiyat\u0131 g\xf6r\xfcnen hizmet daha az soru, daha \xe7ok randevu getirir.")
+D.aR3=new B.mn("calisma_saati","\xc7al\u0131\u015fma saatleri g\xfcncel",10,"Kapal\u0131 saatte gelen m\xfc\u015fteri kayb\u0131 ve olumsuz deneyim azal\u0131r.")
+D.aR5=new B.mn("online_randevu","\xc7evrim i\xe7i randevu ba\u011flant\u0131s\u0131 var",15,"Telefon a\xe7mak istemeyen m\xfc\u015fteri de randevu alabilir.")
+D.aR6=new B.mn("fotograf","En az 3 g\xfcncel ve ger\xe7ek foto\u011fraf",10,"Mek\xe2n\u0131 ve i\u015fi g\xf6rmek g\xfcven verir.")
+D.aR7=new B.mn("aciklama","Kendi c\xfcmlelerinizle en az 80 karakter tan\u0131t\u0131m",10,"\xd6zg\xfcn tan\u0131t\u0131m arama sonu\xe7lar\u0131nda ve vitrinde daha iyi anla\u015f\u0131l\u0131r.")
+D.aRa=new B.mn("iptal_politikasi","\u0130ptal ve de\u011fi\u015fiklik kural\u0131 yaz\u0131l\u0131",10,"Belirsizlik azal\u0131r; gelmeme ve son dakika iptali d\xfc\u015fer.")
+D.aR4=new B.mn("iletisim","Telefon ya da mesaj kanal\u0131 do\u011fru",10,"Soru soramayan m\xfc\u015fteri ba\u015fka i\u015fletmeye gider.")
+D.aR8=new B.mn("yorum_yanit","M\xfc\u015fteri yorumlar\u0131na nazik\xe7e yan\u0131t veriliyor",5,"Yan\u0131tlanan yorum, ilgilendi\u011finizi g\xf6sterir.")
+D.G7=x([D.aR9,D.aR2,D.aR3,D.aR5,D.aR6,D.aR7,D.aRa,D.aR4,D.aR8],y.d)
+D.I0=new B.XS(0,"link")
+D.aa8=new B.XS(1,"whatsapp")
+D.aa9=new B.XS(2,"wifi")
+D.bfe=x([D.I0,D.aa8,D.aa9],A.V("y<XS>"))
+D.bA5=new B.abT(null)
+D.bIa=new A.dU("/isletme-araclari",null)
+D.c1F=new A.e("bt-qr-a",y.O)
+D.c4n=new A.e("bt-list",y.O)
+D.c8S=new A.e("bt-qr-indir",y.O)
+D.cgr=new A.e("bt-visibility-next",y.O)
+D.cob=new A.e("bt-qr-kopyala",y.O)
+D.cq2=new A.e("bt-qr-b",y.O)
+D.cqY=new A.e("bt-qr-kod",y.O)
+D.cBC=new A.e("bt-price-dahil",y.O)
+D.cCU=new A.e("bt-visibility-score",y.O)})()};
+(a=>{a["OkixjHz/auzSxSBgjk/SC+mRj1o="]=a.current})($__dart_deferred_initializers__);

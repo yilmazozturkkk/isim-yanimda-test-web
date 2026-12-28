@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "46191c59e4e68db2",
+ "ozet": "d46ed26edcea2a8e",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -2338,7 +2338,15 @@
      "siparişim",
      "my requests",
      "my quotes",
-     "request status"
+     "request status",
+     "talebimi geri çek",
+     "talebimi iptal",
+     "talebimi iptal et",
+     "teklif talebimi geri çek",
+     "teklif talebimi iptal",
+     "teklif isteğimi iptal",
+     "teklif isteğini iptal",
+     "withdraw my request"
     ],
     "baglam": [
      "durum",
@@ -2346,7 +2354,10 @@
      "nerede",
      "ne oldu",
      "takip",
-     "durumda"
+     "durumda",
+     "geri",
+     "iptal",
+     "etmek"
     ],
     "kategori": []
    },
