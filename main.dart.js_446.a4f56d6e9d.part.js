@@ -1,6 +1,0 @@
-((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
-A=c[0]
-B=c[154]
-var z=a.updateTypes([]);(function constants(){B.Px=new A.V(61719,"MaterialIcons",!1)})()};
-(a=>{a["t6mpwN4ZGdr1I6sX0pl8j4Gud8A="]=a.current})($__dart_deferred_initializers__);
