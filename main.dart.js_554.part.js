@@ -467,7 +467,7 @@ case 5:case 1:return A.o(v,w)}})
 return A.p($async$PQ,w)},
 p(d){var x,w,v=this,u=null,t=A.x(d),s=v.e,r=y.O,q=A.a("De\u011ferler yakla\u015f\u0131kt\u0131r ve aral\u0131k olarak g\xf6sterilir; laboratuvar \xf6l\xe7\xfcm\xfc de\u011fildir. T\u0131bbi te\u015fhis veya tedavi \xf6nerisi sunulmaz. Kilo verme, ya\u011f yakma, ya\u011f oran\u0131 veya v\xfccut puan\u0131 hesaplanmaz. Sa\u011fl\u0131k sorununuz varsa bir sa\u011fl\u0131k profesyoneline dan\u0131\u015f\u0131n.",u),p=v.d,o=y.p,n=A.b([],o)
 for(x=0;x<5;++x){w=D.b4A[x]
-n.push(A.cU(A.aO(w.d,u,u,u,18),new A.e("wellness-tab-"+w.b,r),A.c(A.a(w.c,u),u,u,u,u,u,u,u,u,u),u,new B.dFt(v,w),v.d===w,u,u))}q=A.b([new A.bs(K.wR,q,u,new A.e("wellness-limits",r)),C.v,new A.ww(n,p.a,C.A,8,u),C.G],o)
+n.push(A.cU(A.aO(w.d,u,u,u,18),new A.e("wellness-tab-"+w.b,r),A.c(A.a(w.c,u),u,u,u,u,u,u,u,u,u),u,new B.dFt(v,w),v.d===w,!1,u))}q=A.b([new A.bs(K.wR,q,u,new A.e("wellness-limits",r)),C.v,new A.ww(n,p.a,C.A,8,u),C.G],o)
 p=v.f
 if(p!=null)q.push(new A.bs(C.R,p,u,D.cdk))
 else if(s==null){r=A.j(d).e
@@ -1235,7 +1235,7 @@ t=A.b([],u)
 for(s=["gluten","s\xfct","yumurta","sert kabuklu","yer f\u0131st\u0131\u011f\u0131","susam","bal\u0131k","kabuklu deniz \xfcr\xfcn\xfc","soya","hardal","kereviz"],r=y.O,q=0;q<11;++q){p=s[q]
 o=A.c(A.a(p,f),f,f,f,f,f,f,f,f,f)
 n=g.d
-t.push(A.es(f,new A.e("pref-allergen-"+p,r),o,new B.dlG(g,p),C.c.l((n===$?g.d=g.a.c:n).a,p),f))}t=A.a5(C.x,t,C.z,f,6,6)
+t.push(A.es(f,new A.e("pref-allergen-"+p,r),o,new B.dlG(g,p),C.c.l((n===$?g.d=g.a.c:n).a,p),f,f))}t=A.a5(C.x,t,C.z,f,6,6)
 s=A.j(a0).e
 s===$&&A.d()
 s=A.c(A.i(s,"wellness.beslenmeTercihleri",f),f,f,f,f,f,w,f,f,f)
@@ -1243,7 +1243,7 @@ o=A.b([],u)
 for(q=0;q<5;++q){m=D.beI[q]
 l=A.c(m,f,f,f,f,f,f,f,f,f)
 n=g.d
-o.push(A.es(f,new A.e("pref-diet-"+m,r),l,new B.dlH(g,m),C.c.l((n===$?g.d=g.a.c:n).b,m),f))}r=A.a5(C.x,o,C.z,f,6,6)
+o.push(A.es(f,new A.e("pref-diet-"+m,r),l,new B.dlH(g,m),C.c.l((n===$?g.d=g.a.c:n).b,m),f,f))}r=A.a5(C.x,o,C.z,f,6,6)
 o=g.gam_()
 l=A.j(a0).e
 l===$&&A.d()
@@ -1256,7 +1256,7 @@ if(g.gks().e){d=g.gam0()
 v=A.j(a0).e
 v===$&&A.d()
 v=A.i(v,"wellness.kiloKgIstegeBagli",f)
-o.push(new A.H(C.aC,new A.aD(320,f,A.Z(f,C.k,!1,f,!0,C.j,f,A.a_(),d,f,f,f,f,f,2,A.X(f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,3,f,A.a("Yaln\u0131zca hareket enerjisi aral\u0131\u011f\u0131n\u0131 daralt\u0131r. Ge\xe7mi\u015fi tutulmaz, grafik \xe7izilmez, hedef konmaz.",f),f,f,f,f,f,f,f,f,f,f,f,f,f,v,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),C.m,!0,f,f,!0,f,!1,f,C.u,f,f,f,D.ccH,f,C.a7,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.t,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.o,f,C.r,f,f,f,f),f),f))}d=g.gks()
+o.push(new A.H(C.aB,new A.aD(320,f,A.Z(f,C.k,!1,f,!0,C.j,f,A.a_(),d,f,f,f,f,f,2,A.X(f,f,f,f,f,f,f,f,!0,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f,3,f,A.a("Yaln\u0131zca hareket enerjisi aral\u0131\u011f\u0131n\u0131 daralt\u0131r. Ge\xe7mi\u015fi tutulmaz, grafik \xe7izilmez, hedef konmaz.",f),f,f,f,f,f,f,f,f,f,f,f,f,f,v,f,!0,!0,!1,f,f,f,f,f,f,f,f,f,f,f,f,f,f,f),C.m,!0,f,f,!0,f,!1,f,C.u,f,f,f,D.ccH,f,C.a7,f,f,f,1,f,f,!1,"\u2022",f,f,f,f,f,!1,f,f,!1,f,!0,f,C.t,f,f,f,f,f,f,f,f,f,f,f,f,!0,C.o,f,C.r,f,f,f,f),f),f))}d=g.gks()
 v=A.j(a0).e
 v===$&&A.d()
 v=A.c(A.i(v,"wellness.ogunFotograflarimiSaklamaIzni",f),f,f,f,f,f,f,f,f,f)
@@ -1571,7 +1571,7 @@ m.push(A.b_(q,q,q,H.eO,q,q,new A.e("meal-edit-"+p,o),new B.cOC(x,n,d),q,q,q,q,A.
 n=A.j(n).e
 n===$&&A.d()
 m.push(A.b_(q,q,q,E.dT,q,q,new A.e("meal-delete-"+p,o),new B.cOD(x,d),q,q,q,q,A.i(n,"wellness.sil",q),q))
-return A.aS(new A.H(C.ag,A.aj(m,C.n,q,C.d,C.e,0,q),q),q,q,q,new A.e("meal-"+p,o),C.aC,q)},
+return A.aS(new A.H(C.ag,A.aj(m,C.n,q,C.d,C.e,0,q),q),q,q,q,new A.e("meal-"+p,o),C.aB,q)},
 $S:1912}
 B.cOC.prototype={
 $0(){var x=0,w=A.q(y.H),v=this
@@ -1646,7 +1646,7 @@ r=A.c(C.c.H(r," \xb7 "),u,u,u,u,u,u,u,u,u)
 x=this.b
 w=A.j(x).e
 w===$&&A.d()
-return A.aS(A.aM(!1,u,u,u,!0,u,u,u,!0,u,u,D.aLN,u,u,u,u,u,!1,u,u,u,u,u,r,u,q,u,A.b_(u,u,u,E.dT,u,u,new A.e("activity-delete-"+t,s),new B.bUJ(this.a,x,d),u,u,u,u,A.i(w,"wellness.sil",u),u),u),u,u,u,new A.e("activity-"+t,s),C.aC,u)},
+return A.aS(A.aM(!1,u,u,u,!0,u,u,u,!0,u,u,D.aLN,u,u,u,u,u,!1,u,u,u,u,u,r,u,q,u,A.b_(u,u,u,E.dT,u,u,new A.e("activity-delete-"+t,s),new B.bUJ(this.a,x,d),u,u,u,u,A.i(w,"wellness.sil",u),u),u),u,u,u,new A.e("activity-"+t,s),C.aB,u)},
 $S:1915}
 B.bUJ.prototype={
 $0(){var x=0,w=A.q(y.H),v,u=this,t,s,r
@@ -2032,4 +2032,4 @@ D.cCJ=new A.e("meal-manual-name",y.O)
 D.cDQ=new A.e("pref-adult",y.O)
 D.cG7=new A.e("wellness-next-day",y.O)
 D.cIy=new B.agZ(null)})()};
-(a=>{a["zfIeobkwSbbFdyXCW3jjUXeQVIc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["IV3M6T956gYyYjgpqRCrlFMIy20="]=a.current})($__dart_deferred_initializers__);

@@ -1136,7 +1136,7 @@ if(w==null)w=x.a(w)
 v=w.a
 s=w.bWp(a4)
 w=w.r
-a2.push(new A.H(C.ia,new A.b7(C.aU,j,j,A.c(s+(w==null?"":"\nNot: "+w),j,j,j,j,j,j,j,j,j),j),new A.e("arch-proposal-event-"+v,a1)))}C.c.u(t,a2)}a3.push(A.hQ(t,C.aC,j,j,!1,new A.e("arch-proposal-history-"+a0,a1),j,!1,j,j,j,C.A,u))}return A.z(a3,C.n,new A.e("arch-proposal-"+a0,a1),C.d,C.e,0,C.f)}}
+a2.push(new A.H(C.ia,new A.b7(C.aU,j,j,A.c(s+(w==null?"":"\nNot: "+w),j,j,j,j,j,j,j,j,j),j),new A.e("arch-proposal-event-"+v,a1)))}C.c.u(t,a2)}a3.push(A.hQ(t,C.aB,j,j,!1,new A.e("arch-proposal-history-"+a0,a1),j,!1,j,j,j,C.A,u))}return A.z(a3,C.n,new A.e("arch-proposal-"+a0,a1),C.d,C.e,0,C.f)}}
 B.aom.prototype={
 p(d){var x,w=this,v=null,u=w.d,t=A.x(d),s=w.c.aWy(u),r=s==null?C.k:B.ejD(s,u),q=u.gc_C(),p=u.r==="change",o=p?A.a("Ek teklif",v):A.a("Teklif",v),n=u.x,m=n>1?A.a(" (s\xfcr\xfcm {version})",A.k(["version",n],y.N,y.X)):"",l=p?"+":"",k=E.vO(u.c),j=p&&u.d>0?"+":"",i=y.N,h=y.X,g=u.a,f=y.O
 j=A.b([A.c(A.a("{head}{x} \xb7 {x2}{x3} \xb7 {x4}{durationDays} g\xfcn \xb7 {statusText}",A.k(["head",o,"x",m,"x2",l,"x3",k,"x4",j,"durationDays",u.d,"statusText",u.gwH()],i,h)),new A.e("arch-proposal-status-"+g,f),v,v,v,v,t.ok.x,v,v,v)],y.p)
@@ -1213,7 +1213,7 @@ p=h&&k.Q!=null?" ("+A.f(k.Q)+")":""
 r.push(new A.H(C.bC,A.c(u+": "+q+p,new A.e("arch-change-request-response-"+w,v),l,l,l,l,l,l,l,l),l))}if(t&&!h)r.push(new A.H(C.bC,A.c(A.a("B\xfcro yan\u0131tlayana kadar yeni ek de\u011fi\u015fiklik talebi g\xf6nderilemez; isterseniz talebinizi geri \xe7ekebilirsiniz.",l),l,l,l,l,l,l,l,l,l),l))
 h=this.e
 if(J.dx(h))r.push(new A.H(C.al,A.a5(C.x,h,C.z,l,6,6),l))
-return A.aS(new A.H(C.ag,A.z(r,C.n,l,C.d,C.e,0,C.f),l),l,s,l,new A.e("arch-change-request-box-"+w,v),C.aC,l)}}
+return A.aS(new A.H(C.ag,A.z(r,C.n,l,C.d,C.e,0,C.f),l),l,s,l,new A.e("arch-change-request-box-"+w,v),C.aB,l)}}
 B.ya.prototype={
 cb(d){return d.f!==this.f}}
 var z=a.updateTypes(["A<~>()","C(pL)","dj(ri)","A<Uh>()","A<Ui>()","A<Uj>()","ya(v)","C(lr)","a1Z(v)"])
@@ -1521,4 +1521,4 @@ D.cxX=new A.e("arch-msg-older",y.O)
 D.czO=new A.e("arch-msg-empty",y.O)
 D.czP=new A.e("arch-msg-input",y.O)
 D.cFq=new A.e("arch-msg-refresh",y.O)})()};
-(a=>{a["fc1XibbYlznkI0696LkEl7DGFTc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["JUkSg2PPHLY6G2z583qEdS0ChHY="]=a.current})($__dart_deferred_initializers__);

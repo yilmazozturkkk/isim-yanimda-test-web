@@ -1189,7 +1189,7 @@ a0===$&&A.d()
 e.push(A.c(A.i(a0,"restaurant.alerjenler",g),g,g,g,g,g,g,g,g,g))
 a0=A.b([],a1)
 for(t=["gluten","s\xfct","yumurta","yer f\u0131st\u0131\u011f\u0131","sert kabuklu meyve","soya","bal\u0131k","kabuklu deniz \xfcr\xfcn\xfc","yumu\u015fak\xe7a","susam","kereviz","hardal",A.a("ac\u0131 bakla",g),"s\xfclfit"],q=x.O,l=0;l<14;++l){j=t[l]
-a0.push(A.es(g,new A.e("surplus-f-allergen-"+j,q),A.c(A.a(j,g),g,g,g,g,g,g,g,g,g),new B.duS(h,j),h.gN2().l(0,j),g))}e.push(A.a5(C.x,a0,C.z,g,0,6))
+a0.push(A.es(g,new A.e("surplus-f-allergen-"+j,q),A.c(A.a(j,g),g,g,g,g,g,g,g,g,g),new B.duS(h,j),h.gN2().l(0,j),g,g))}e.push(A.a5(C.x,a0,C.z,g,0,6))
 e.push(C.v)
 if(a2){a0=w.a
 if(a0!=null)e.push(A.c(A.a("Son t\xfcketim {x} ({x2}). Bu s\xfcre sonra uzat\u0131lamaz; s\xfcre dolunca ilan kendili\u011finden kalkar.",A.k(["x",B.Kn(a0),"x2",C.b.h7(C.b.h7(A.a(w.b.c,g).toLowerCase()," doldu","")," bitti","")],r,x.X)),D.csp,g,g,g,g,g,g,g,g))
@@ -2186,4 +2186,4 @@ D.cCf=new A.e("surplus-f-publish",x.O)
 D.cCP=new A.e("surplus-f-address",x.O)
 D.cDO=new A.e("surplus-f-qty",x.O)
 D.cEp=new A.e("surplus-reserved",x.O)})()};
-(a=>{a["vYs6vEHvBEZiyJLpRagYTyjQKCI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["/2CnxqFT3txxt7G635iG2dEmNi4="]=a.current})($__dart_deferred_initializers__);

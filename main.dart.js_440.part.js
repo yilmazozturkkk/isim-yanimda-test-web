@@ -741,7 +741,7 @@ u=A.jQ(!1,D.ciL,new B.dfw(o),m,A.bR([x],u),!0,u)
 m=y.p
 t=A.b([],m)
 for(x=x.gaam(),s=x.length,r=y.O,q=o.d,w=0;w<s;++w){p=x[w]
-t.push(new A.H(C.qZ,A.cU(A.aO(p.d,n,n,n,18),new A.e("logistics-tab-"+p.b,r),A.c(A.a(p.c,n),n,n,n,n,n,n,n,n,n),n,new B.dfx(o,p),p===q,n,n),n))}return new A.H(C.P5,A.z(A.b([u,C.an,A.cw(A.aj(t,C.w,n,C.d,C.e,0,n),n,C.m,n,n,n,n,n,C.bG)],m),C.n,n,C.d,C.e,0,C.f),n)}}
+t.push(new A.H(C.qZ,A.cU(A.aO(p.d,n,n,n,18),new A.e("logistics-tab-"+p.b,r),A.c(A.a(p.c,n),n,n,n,n,n,n,n,n,n),n,new B.dfx(o,p),p===q,!1,n),n))}return new A.H(C.P5,A.z(A.b([u,C.an,A.cw(A.aj(t,C.w,n,C.d,C.e,0,n),n,C.m,n,n,n,n,n,C.bG)],m),C.n,n,C.d,C.e,0,C.f),n)}}
 B.aW3.prototype={
 p(d){var x,w=null,v="Ta\u015f\u0131malar\u0131m",u=this.c
 switch(u.a){case 0:x=A.b([new A.bi(D.GZ,A.a("Y\xfck yay\u0131nla",w),A.a("G\xfczerg\xe2h, y\xfck ve tarih bilgisini ad\u0131m ad\u0131m girin.",w)),new A.bi(D.H_,A.a("Y\xfcklerim ve gelen teklifler",w),A.a("Uygun ta\u015f\u0131y\u0131c\u0131lar\u0131 gerek\xe7eleriyle g\xf6r\xfcn, teklifleri kar\u015f\u0131la\u015ft\u0131r\u0131n.",w)),new A.bi(D.mB,A.a(v,w),A.a("Y\xfckleme, yol ve teslimat ad\u0131mlar\u0131n\u0131 izleyin; teslimat\u0131 do\u011frulay\u0131n.",w))],y.b)
@@ -946,7 +946,7 @@ u.push(new A.ay(n.a,!0,A.c((l==null?m:l)+" \xb7 "+n.e,i,i,i,i,i,i,i,i,i),C.F,i,o
 w.push(A.c(A.a("Dahil hizmetler",i),i,i,i,i,i,A.x(d).ok.as,i,i,i))
 h=A.b([],q)
 for(x=j.ax,s=0;s<5;++s){k=D.b3x[s]
-h.push(A.es(i,i,A.c(A.a(k,i),i,i,i,i,i,i,i,i,i),new B.cW2(j,k),x.l(0,k),i))}w.push(A.a5(C.x,h,C.z,i,0,6))
+h.push(A.es(i,i,A.c(A.a(k,i),i,i,i,i,i,i,i,i,i),new B.cW2(j,k),x.l(0,k),i,i))}w.push(A.a5(C.x,h,C.z,i,0,6))
 w.push(C.v)
 h=A.j(d).e
 h===$&&A.d()
@@ -1314,12 +1314,12 @@ for(x=B.e5n(),x=new A.fb(x,x.r,x.e);x.k();){v=x.d
 u=A.c(v,m,m,m,m,m,m,m,m,m)
 t=B.e5n().h(0,v)
 if(t==null)t=v
-w.push(A.es(m,m,u,new B.dCO(n,v),n.ga_9().l(0,v),t))}i.push(A.a5(C.x,w,C.z,m,0,6))
+w.push(A.es(m,m,u,new B.dCO(n,v),n.ga_9().l(0,v),m,t))}i.push(A.a5(C.x,w,C.z,m,0,6))
 i.push(C.p)
 i.push(A.c(A.a("Uygun y\xfck t\xfcrleri",m),m,m,m,m,m,A.x(d).ok.as,m,m,m))
 x=A.b([],j)
 for(w=B.dTJ(),w=new A.an(w,A.J(w).i("an<1,2>")).gM(0);w.k();){r=w.d
-x.push(A.es(m,m,A.c(r.b,m,m,m,m,m,m,m,m,m),new B.dCG(n,r),n.gZM().l(0,r.a),m))}i.push(A.a5(C.x,x,C.z,m,0,6))
+x.push(A.es(m,m,A.c(r.b,m,m,m,m,m,m,m,m,m),new B.dCG(n,r),n.gZM().l(0,r.a),m,m))}i.push(A.a5(C.x,x,C.z,m,0,6))
 i.push(C.p)
 i.push(new A.bs(C.rd,A.a('Ruhsat, yetki belgesi ve sigorta y\xfckleme/do\u011frulama bu s\xfcr\xfcmde yok; belge do\u011frulamas\u0131 yap\u0131lmad\u0131\u011f\u0131 i\xe7in ara\xe7 "do\u011frulanm\u0131\u015f" olarak g\xf6sterilmez.',m),m,m))
 x=n.dy
@@ -2623,4 +2623,4 @@ D.cBK=new A.e("logistics-page",y.O)
 D.cCj=new A.e("logistics-party",y.O)
 D.cES=new A.e("post-weight",y.O)
 D.cLu=new B.b0_(null)})()};
-(a=>{a["aQkStbWNR+RCewABLqa8/R7Ne5o="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["bmPS0560uOkP3JKoycNRn9Rkye8="]=a.current})($__dart_deferred_initializers__);

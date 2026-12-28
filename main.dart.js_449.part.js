@@ -429,7 +429,7 @@ p(d){var x,w=this,v=null,u=w.a.c==="courier",t=u&&A.dUy(A.j4(d),"courier",!1),s=
 if(t){x=A.j(d).e
 x===$&&A.d()
 x=A.c(A.i(x,"tracking.kuryemHazirlaniyor",v),D.clJ,v,v,v,v,v,v,v,v)}else{x=w.a.c
-x=new G.Hm(A.ct(L.b4,new A.e("new-"+x,y.O),A.c(u?A.a("Yeni kurye talebi",v):A.a("Yeni nakliye / ta\u015f\u0131nma talebi",v),v,v,v,v,v,v,v,v,v),new B.cny(w,d),v),v)}return new B.EM(s,r,new B.cnz(w),new A.H(C.aC,x,v),v,y.T)}}
+x=new G.Hm(A.ct(L.b4,new A.e("new-"+x,y.O),A.c(u?A.a("Yeni kurye talebi",v):A.a("Yeni nakliye / ta\u015f\u0131nma talebi",v),v,v,v,v,v,v,v,v,v),new B.cny(w,d),v),v)}return new B.EM(s,r,new B.cnz(w),new A.H(C.aB,x,v),v,y.T)}}
 B.H7.prototype={
 B(){return new B.alX(new A.c2(null,y.o))}}
 B.alX.prototype={
@@ -2022,4 +2022,4 @@ D.cD7=new A.e("live-panel",y.O)
 D.cEr=new A.e("business-view",y.O)
 D.cFw=new A.e("cargo-no",y.O)
 D.cFx=new A.e("offer-note",y.O)})()};
-(a=>{a["1h8cXHDLnjGAzEJ/x+bdt8zREWs="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["haU5flPWezAEImIbBHaf2KWyscw="]=a.current})($__dart_deferred_initializers__);

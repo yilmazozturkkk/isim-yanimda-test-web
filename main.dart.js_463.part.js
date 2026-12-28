@@ -482,7 +482,7 @@ t=A.j(d).e
 t===$&&A.d()
 s=m.gAq()
 t=A.Z(l,C.k,!1,l,!0,C.j,l,A.a_(),m.d,l,l,l,l,l,2,A.X(l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,u,l,!0,!0,!1,l,C.cF,l,l,l,l,l,l,A.b_(l,l,l,C.kx,l,l,l,s,l,l,l,l,A.i(t,"architecture.ara",l),l),l,l,l,l,l,l),C.m,!0,l,l,!0,l,!1,l,C.u,l,l,l,D.c2h,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,new B.c1q(m),l,!1,l,l,!1,l,!0,l,C.t,l,l,l,l,l,l,l,l,l,l,l,l,!0,C.o,l,C.r,l,C.dI,l,l)
-u=A.es(l,D.ceM,A.c(A.a("Proje alanlar",l),l,l,l,l,l,l,l,l,l),new B.c1r(m),m.f,l)
+u=A.es(l,D.ceM,A.c(A.a("Proje alanlar",l),l,l,l,l,l,l,l,l,l),new B.c1r(m),m.f,l,l)
 r=A.j(d).e
 r===$&&A.d()
 r=A.b([u,A.cU(l,l,A.c(A.i(r,"architecture.tumu",l),l,l,l,l,l,l,l,l,l),l,new B.c1s(m),m.e==null,l,l)],v)
@@ -654,7 +654,7 @@ g=A.c(A.a("\u0130stedi\u011finiz hizmetler",a3),a3,a3,a3,a3,a3,A.x(a6).ok.as,a3,
 f=A.b([],n)
 for(e=E.dNZ(),e=new A.an(e,A.J(e).i("an<1,2>")).gM(0),d=x.O,a0=a2.cx;e.k();){q=e.d
 a1=q.a
-f.push(A.es(a3,new A.e("arch-service-"+a1,d),A.c(q.b,a3,a3,a3,a3,a3,a3,a3,a3,a3),new B.d5J(a2,q),a0.l(0,a1),a3))}f=A.a5(C.x,f,C.z,a3,6,6)
+f.push(A.es(a3,new A.e("arch-service-"+a1,d),A.c(q.b,a3,a3,a3,a3,a3,a3,a3,a3,a3),new B.d5J(a2,q),a0.l(0,a1),a3,a3))}f=A.a5(C.x,f,C.z,a3,6,6)
 e=A.j(a6).e
 e===$&&A.d()
 e=B.eiV(a6,A.i(e,"architecture.ihtiyacVeBeklentiler",a3))
@@ -1925,4 +1925,4 @@ D.cB2=new A.e("arch-meet-note",x.O)
 D.cBB=new A.e("arch-empty",x.O)
 D.cDE=new A.e("arch-pfc-decline",x.O)
 D.cEi=new A.e("arch-meet-confirm-text",x.O)})();(function staticFields(){$.egY=A.aJ(x.N)})()};
-(a=>{a["NrNyIcCnLtQMUY0bkVN2SlxbjRM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Q+QYCR0lCuIaDGY51PybLp5Bz5U="]=a.current})($__dart_deferred_initializers__);
