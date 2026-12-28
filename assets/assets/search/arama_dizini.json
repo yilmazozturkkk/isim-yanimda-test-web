@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "d46ed26edcea2a8e",
+ "ozet": "0575e226f64704ce",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -842,6 +842,7 @@
      "elektrik ustası",
      "elektrik arızası",
      "sigorta attı",
+     "sigorta",
      "elektrik tesisatı",
      "electric",
      "electricity",
@@ -1874,6 +1875,7 @@
     },
     "terimler": [
      "kasko",
+     "sigorta",
      "trafik sigortası",
      "dask",
      "konut sigortası",
