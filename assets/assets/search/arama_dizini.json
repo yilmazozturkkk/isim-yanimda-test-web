@@ -1,6 +1,6 @@
 {
  "uretici": "services/arama_motoru/derle.py",
- "ozet": "0575e226f64704ce",
+ "ozet": "ebcc1f5a9fd6e2f7",
  "bilgi": {
   "surum": 1,
   "aciklama": "Çınar Yanımda merkezi arama bilgi tabanı (kaynak). Python motoru bunu okur; derle.py uygulama dizinini (assets/search/arama_dizini.json) üretir. Elle düzenlenir; gerçek kişi/işletme verisi içermez.",
@@ -544,7 +544,12 @@
      "masa ayırt",
      "masa rezervasyonu",
      "dinner",
-     "lunch"
+     "lunch",
+     "karnım aç",
+     "acıktım",
+     "ne yesem",
+     "kahvaltı",
+     "dışarıda yemek"
     ],
     "baglam": [
      "akşam",
@@ -674,7 +679,9 @@
      "ygs",
      "yks",
      "kpss",
-     "sınav hazırlık"
+     "sınav hazırlık",
+     "dersten kaldım",
+     "matematikten kaldım"
     ],
     "baglam": [
      "online",
@@ -730,7 +737,9 @@
      "vitrin",
      "dükkanımı ekle",
      "my business",
-     "business account"
+     "business account",
+     "dükkan açacağım",
+     "iş yeri açacağım"
     ],
     "baglam": [
      "kayıt",
@@ -1927,7 +1936,9 @@
      "optik",
      "optisyen",
      "gözlük",
-     "lens"
+     "lens",
+     "gözlüğüm",
+     "gözlüğüm kırıldı"
     ],
     "baglam": [
      "göz",
@@ -2154,7 +2165,9 @@
      "işletme desteği",
      "kobi desteği",
      "esnaf desteği",
-     "grant"
+     "grant",
+     "dükkan açacağım",
+     "iş yeri açacağım"
     ],
     "baglam": [
      "işletme",
@@ -2185,14 +2198,21 @@
      "bakacak birisi",
      "refakatçi",
      "home care",
-     "elderly care"
+     "elderly care",
+     "bakıcı",
+     "annem için bakıcı",
+     "babam için bakıcı"
     ],
     "baglam": [
      "annem",
      "babam",
      "yaşlı",
      "hasta",
-     "evde"
+     "evde",
+     "annem",
+     "babam",
+     "yaşlı",
+     "hasta"
     ],
     "kategori": [
      "evde bakım",
@@ -2240,7 +2260,10 @@
      "nişan organizasyonu",
      "doğum günü organizasyonu",
      "etkinlik organizasyonu",
-     "event planning"
+     "event planning",
+     "evlilik hazırlığı",
+     "düğün hazırlığı",
+     "doğum günü partisi"
     ],
     "baglam": [
      "düğün",
@@ -2470,6 +2493,397 @@
      "etmek"
     ],
     "kategori": []
+   },
+   {
+    "id": "paket_yemek",
+    "baslik": "Paket servis yemek",
+    "aciklama": "Eve ya da iş yerine yemek getiren işletmeler. Sipariş ve fiyat işletmeyle görüşülür.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "paket-servis-yemek"
+    },
+    "terimler": [
+     "paket servis",
+     "eve yemek",
+     "eve servis",
+     "pizza",
+     "pizza siparişi",
+     "takeaway",
+     "food delivery"
+    ],
+    "baglam": [
+     "eve",
+     "sipariş",
+     "söyle"
+    ],
+    "kategori": [
+     "paket servis",
+     "pizza"
+    ]
+   },
+   {
+    "id": "donerci",
+    "baslik": "Dönerci ve kebapçı",
+    "aciklama": "Döner, kebap, pide ve lahmacun yapan işletmeler.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "donerci-kebapcilar"
+    },
+    "terimler": [
+     "dönerci",
+     "kebapçı",
+     "döner",
+     "kebap",
+     "pideci",
+     "lahmacun"
+    ],
+    "baglam": [
+     "yakın",
+     "akşam"
+    ],
+    "kategori": [
+     "dönerci",
+     "pideci"
+    ]
+   },
+   {
+    "id": "kafe",
+    "baslik": "Kafe ve kahve",
+    "aciklama": "Kafeler ve kahve dükkanları.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "kafeler-kahve-dukkanlari"
+    },
+    "terimler": [
+     "kafe",
+     "cafe",
+     "kahve",
+     "kahve içecek",
+     "kahveci",
+     "coffee"
+    ],
+    "baglam": [
+     "yakın",
+     "oturacak"
+    ],
+    "kategori": [
+     "kafe"
+    ]
+   },
+   {
+    "id": "toplu_yemek",
+    "baslik": "Catering ve toplu yemek",
+    "aciklama": "Davet, ofis ve etkinlik için toplu yemek.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "catering-toplu-yemek"
+    },
+    "terimler": [
+     "catering",
+     "toplu yemek",
+     "kişilik yemek",
+     "tabldot",
+     "davet yemeği"
+    ],
+    "baglam": [
+     "ofis",
+     "davet"
+    ],
+    "kategori": [
+     "catering",
+     "toplu yemek"
+    ]
+   },
+   {
+    "id": "giyim",
+    "baslik": "Giyim mağazaları",
+    "aciklama": "Mağaza bulma. Ürün, fiyat ve stok bilgisi gösterilmez.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "tekstil-giyim-magazalari"
+    },
+    "terimler": [
+     "giyim",
+     "giyim mağazası",
+     "mont",
+     "kıyafet almak",
+     "okul kıyafeti",
+     "kıyafet mağazası",
+     "clothing store"
+    ],
+    "baglam": [
+     "kışlık",
+     "çocuk",
+     "beden"
+    ],
+    "kategori": [
+     "giyim"
+    ]
+   },
+   {
+    "id": "terzi",
+    "baslik": "Terzi ve tadilat",
+    "aciklama": "Dikim, daraltma, paça ve fermuar işleri.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "terziler-tadilatcilar"
+    },
+    "terimler": [
+     "terzi",
+     "paça",
+     "paçası",
+     "paçası kısaltılacak",
+     "paça kısaltma",
+     "fermuar değişimi",
+     "fermuar bozuldu",
+     "gelinlik diktirmek",
+     "elbise diktirmek",
+     "kıyafet tadilatı",
+     "tailor"
+    ],
+    "baglam": [
+     "pantolon",
+     "elbise",
+     "gelinlik",
+     "dikiş"
+    ],
+    "kategori": [
+     "terzi"
+    ]
+   },
+   {
+    "id": "ayakkabi_onarim",
+    "baslik": "Ayakkabı onarımı",
+    "aciklama": "Ayakkabı ve çanta onarımı, boyama ve bakım.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "ayakkabi-bakim-boyama"
+    },
+    "terimler": [
+     "ayakkabı tamiri",
+     "ayakkabım yırtıldı",
+     "ayakkabı boyama",
+     "kunduracı",
+     "shoe repair"
+    ],
+    "baglam": [
+     "taban",
+     "topuk",
+     "çanta"
+    ],
+    "kategori": [
+     "ayakkabı bakım"
+    ]
+   },
+   {
+    "id": "kuru_temizleme",
+    "baslik": "Kuru temizleme",
+    "aciklama": "Takım elbise, mont ve abiye temizliği, ütü.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "kuru-temizleme"
+    },
+    "terimler": [
+     "kuru temizleme",
+     "kuru temizlemeci",
+     "dry cleaning",
+     "ütü"
+    ],
+    "baglam": [
+     "takım elbise",
+     "leke"
+    ],
+    "kategori": [
+     "kuru temizleme"
+    ]
+   },
+   {
+    "id": "market",
+    "baslik": "Market",
+    "aciklama": "Yakındaki marketler. Ürün, fiyat ve stok bilgisi gösterilmez.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "marketler-supermarketler"
+    },
+    "terimler": [
+     "market",
+     "süpermarket",
+     "market alışverişi",
+     "bakkal"
+    ],
+    "baglam": [
+     "yakın",
+     "alışveriş"
+    ],
+    "kategori": [
+     "market"
+    ]
+   },
+   {
+    "id": "cicekci",
+    "baslik": "Çiçekçi",
+    "aciklama": "Çiçek ve aranjman hazırlayan işletmeler.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "cicekci-isletmeciligi"
+    },
+    "terimler": [
+     "çiçekçi",
+     "çiçek",
+     "çiçek göndermek",
+     "florist"
+    ],
+    "baglam": [
+     "buket",
+     "gül"
+    ],
+    "kategori": [
+     "çiçekçi"
+    ]
+   },
+   {
+    "id": "surucu_kursu",
+    "baslik": "Sürücü kursu",
+    "aciklama": "Ehliyet ve direksiyon eğitimi.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "surucu-kurslari"
+    },
+    "terimler": [
+     "sürücü kursu",
+     "direksiyon dersi",
+     "ehliyet kursu",
+     "driving school"
+    ],
+    "baglam": [
+     "ehliyet",
+     "direksiyon"
+    ],
+    "kategori": [
+     "sürücü kurs"
+    ]
+   },
+   {
+    "id": "cocuk_bakimi",
+    "baslik": "Çocuk bakıcısı",
+    "aciklama": "Evde çocuk bakımı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "cocuk-bakiciligi"
+    },
+    "terimler": [
+     "bakıcı",
+     "çocuk bakıcısı",
+     "bebek bakıcısı",
+     "oyun ablası",
+     "babysitter",
+     "nanny"
+    ],
+    "baglam": [
+     "çocuk",
+     "bebek",
+     "oğlum",
+     "kızım"
+    ],
+    "kategori": [
+     "çocuk bak"
+    ]
+   },
+   {
+    "id": "havaalani_transfer",
+    "baslik": "Havaalanı transferi",
+    "aciklama": "Havaalanına ya da havaalanından ulaşım.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "havalimani-transfer-hizmetleri"
+    },
+    "terimler": [
+     "havaalanı",
+     "havalimanı",
+     "havaalanı transferi",
+     "havalimanı transferi",
+     "airport transfer"
+    ],
+    "baglam": [
+     "uçuş",
+     "karşılama",
+     "gitmem"
+    ],
+    "kategori": [
+     "havalimanı transfer"
+    ]
+   },
+   {
+    "id": "dijital_reklam",
+    "baslik": "Dijital reklam",
+    "aciklama": "Google, Instagram ve benzeri yerlerde reklam yönetimi yapan işletmeler.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "dijital-reklam-yonetimi"
+    },
+    "terimler": [
+     "reklam",
+     "reklam vermek",
+     "google reklam",
+     "instagram reklamı",
+     "satışlarım düştü",
+     "satışlarımı artırmak",
+     "digital advertising"
+    ],
+    "baglam": [
+     "google",
+     "instagram",
+     "müşteri"
+    ],
+    "kategori": [
+     "reklam yönetim"
+    ]
+   },
+   {
+    "id": "sosyal_medya",
+    "baslik": "Sosyal medya yönetimi",
+    "aciklama": "Hesap yönetimi, içerik ve paylaşım planı hazırlayan işletmeler.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "sosyal-medya-yonetimi"
+    },
+    "terimler": [
+     "sosyal medya",
+     "sosyal medya yönetimi",
+     "instagram yönetimi",
+     "instagram hesabımı yönetecek",
+     "social media"
+    ],
+    "baglam": [
+     "instagram",
+     "içerik",
+     "paylaşım"
+    ],
+    "kategori": [
+     "sosyal medya yönetim"
+    ]
+   },
+   {
+    "id": "logo",
+    "baslik": "Logo tasarımı",
+    "aciklama": "Logo ve kurumsal kimlik tasarımı.",
+    "hedef": {
+     "tur": "kategori",
+     "deger": "logo-tasarimi"
+    },
+    "terimler": [
+     "logo",
+     "logo tasarımı",
+     "kurumsal kimlik",
+     "logo design"
+    ],
+    "baglam": [
+     "tasarım",
+     "marka"
+    ],
+    "kategori": [
+     "logo tasarım"
+    ]
    }
   ]
  }
