@@ -1,0 +1,19 @@
+((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,E,C={Hf:function Hf(d,e){this.c=d
+this.a=e}},D
+A=c[0]
+B=c[2]
+E=c[130]
+C=a.updateHolder(c[123],C)
+D=c[232]
+C.Hf.prototype={
+n(d){var x=null,w=A.x(d).ax,v=w.rx,u=v==null,t=A.aL(D.Ro,u?w.k3:v,x,x,18),s=A.x(d).ok.Q
+if(s==null)v=x
+else v=s.a1(u?w.k3:v)
+return A.af(A.b([t,B.ac,A.at(A.c(this.c,x,x,x,x,x,v,x,x,x),1)],y.a),B.m,x,B.d,B.e,0,x)}}
+var z=a.updateTypes([]);(function inheritance(){var x=a.inherit
+x(C.Hf,A.O)})()
+A.cN(b.typeUniverse,JSON.parse('{"Hf":{"O":[],"r":[]}}'))
+var y={a:A.S("z<r>")};(function constants(){D.Ro=new A.V(984740,"MaterialIcons",!1)
+D.a8_=new E.nF("Demo",B.o5,null,null)})()};
+(a=>{a["EgKLdDbgnbRk97DTr83cwy+DizI="]=a.current})($__dart_deferred_initializers__);
