@@ -1,9 +1,0 @@
-((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-ayZ(){var x=null,w=y.c
-return A.j(["searching",A.a("Kurye aran\u0131yor",x),"accepted",A.a("Kurye g\xf6revi kabul etti",x),"near_pickup",A.a("Kurye al\u0131m adresine yakla\u015f\u0131yor",x),"picked_up",A.a("Paket teslim al\u0131nd\u0131",x),"en_route_dropoff",A.a("Kurye teslimat adresine ilerliyor",x),"delivering",A.a("Teslimat yap\u0131l\u0131yor",x),"delivered",A.a("Teslim edildi",x),"failed",A.a("Teslimat ba\u015far\u0131s\u0131z",x),"awaiting_offers",A.a("Teklif bekleniyor",x),"offered",A.a("Teklif verildi",x),"customer_reviewing",A.a("Teklifler inceleniyor",x),"agreed",A.a("Anla\u015fma sa\u011fland\u0131",x),"planning",A.a("Planlama yap\u0131l\u0131yor",x),"driver_started",A.a("S\xfcr\xfcc\xfc g\xf6reve ba\u015flad\u0131",x),"loading",A.a("Y\xfckleme ba\u015flad\u0131",x),"loaded",A.a("Y\xfckleme tamamland\u0131",x),"in_transit",A.a("Ta\u015f\u0131ma ba\u015flad\u0131",x),"unloading",A.a("Bo\u015faltma ba\u015flad\u0131",x),"unloaded",A.a("Bo\u015faltma tamamland\u0131",x),"completed",A.a("\u0130\u015f tamamland\u0131",x),"assigned",A.a("S\xfcr\xfcc\xfc/kurye ve ara\xe7 atand\u0131",x),"en_route_pickup",A.a("Al\u0131nacak adrese ilerliyor",x),"at_pickup",A.a("Al\u0131nacak adrese ula\u015ft\u0131",x),"at_dropoff",A.a("Var\u0131\u015f adresine ula\u015f\u0131ld\u0131",x),"cancelled",A.a("\u0130ptal edildi",x),"issue",A.a("Sorun / aksakl\u0131k bildirildi",x)],w,w)}}
-A=c[0]
-B=a.updateHolder(c[74],B)
-var z=a.updateTypes([])
-var y={c:A.S("i")}};
-(a=>{a["EU81W2CdVmT9SJFGD9ol2eexrUU="]=a.current})($__dart_deferred_initializers__);
